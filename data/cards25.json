@@ -304,5 +304,109 @@
         "In the portrait, she wears a fitted velvet dress that accentuates her zaftig figure. — 肖像画の彼女は、ふくよかな体の曲線を引き立てる、体に沿ったベルベットのドレスを着ている。"
       ]
     }
+  },
+  {
+    "id": "envoy",
+    "sid": "2026-02104",
+    "word": "envoy",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "diplomacy",
+      "news"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable",
+      "forms": {
+        "base": "envoy",
+        "plural": "envoys"
+      },
+      "patterns": [
+        "send an envoy to + place / person",
+        "appoint someone as envoy for + issue",
+        "a special envoy for + issue",
+        "the envoy to + country / organization"
+      ],
+      "usage": {
+        "roles": "To usually introduces the destination or the party an envoy deals with. For can introduce the issue or mission the envoy is responsible for."
+      }
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈen.vɔɪ/",
+        "uk": "/ˈen.vɔɪ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a person sent or appointed by a government, leader, or organization to represent them, often on a diplomatic mission"
+      ],
+      "ja": [
+        "政府・指導者・組織を代表して派遣・任命される人。使節、特使。特に外交任務を担う人。"
+      ]
+    },
+    "nuance": {
+      "en": "Envoy often emphasizes the mission or the authority that sent the person. A special envoy is appointed to deal with a particular issue, region, or set of talks. News reports can also call an ambassador an envoy when discussing their role as a diplomatic representative.",
+      "ja": "誰の代表として、どんな任務を託されているかに焦点がある。special envoy は特定の問題や地域、交渉を担当する「特使」。報道では、大使も外交上の代表者という意味で envoy と呼ばれることがある。"
+    },
+    "minimal": {
+      "en": [
+        "ambassador: Usually a formal diplomatic title for a senior representative accredited to a country or organization. Envoy is also used more broadly for someone sent on a specific mission.",
+        "delegate: A representative chosen to attend a meeting or conference or take part in a vote. Envoy often suggests carrying out a mission on behalf of the sender.",
+        "emissary: Close in meaning, often with a more literary tone. It can describe someone sent privately on another person’s behalf."
+      ],
+      "ja": [
+        "ambassador：通常、相手国や国際機関に派遣される高位の外交代表者の正式な肩書で、「大使」。envoy は特定の任務を託された人にも広く使う。",
+        "delegate：会議や大会に出席したり、投票に参加したりするために選ばれた代表。envoy は派遣元に代わって任務を果たすという含みが出やすい。",
+        "emissary：意味は近く、やや文語的に響くことがある。個人の代理として内々に派遣された人にも使える。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "diplomatic representative",
+        "note": {
+          "en": "A general paraphrase when the envoy represents a government or organization in diplomatic dealings.",
+          "ja": "政府や組織を外交上代表するという意味での言い換え。"
+        }
+      }
+    ],
+    "equivalents": {
+      "de": "Gesandter / Sondergesandter",
+      "it": "inviato / inviato speciale",
+      "fr": "envoyé / envoyé spécial",
+      "es": "enviado / enviado especial"
+    },
+    "collocations": {
+      "en": [
+        "a special envoy",
+        "a presidential envoy",
+        "a UN envoy",
+        "send an envoy to the region",
+        "appoint an envoy for climate policy",
+        "meet with a foreign envoy"
+      ],
+      "ja": [
+        "a special envoy — 特使",
+        "a presidential envoy — 大統領特使",
+        "a UN envoy — 国連の使節・特使",
+        "send an envoy to the region — その地域に使節を派遣する",
+        "appoint an envoy for climate policy — 気候政策を担当する特使を任命する",
+        "meet with a foreign envoy — 外国の使節と会談する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The government sent a special envoy to reopen talks with its neighbour.",
+        "The UN envoy met separately with representatives of both sides.",
+        "She was appointed special envoy for climate policy and began meeting with officials from other countries."
+      ],
+      "ja": [
+        "The government sent a special envoy to reopen talks with its neighbour. — 政府は隣国との協議を再開するため、特使を派遣した。",
+        "The UN envoy met separately with representatives of both sides. — 国連特使は双方の代表者と個別に会談した。",
+        "She was appointed special envoy for climate policy and began meeting with officials from other countries. — 彼女は気候政策担当の特使に任命され、各国の当局者との会談を始めた。"
+      ]
+    }
   }
 ]
