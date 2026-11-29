@@ -1691,5 +1691,126 @@
         "He took a few quiet minutes for his morning devotions before breakfast. — 彼は朝食の前に、静かに朝の祈りをささげる時間を数分取った。"
       ]
     }
+  },
+  {
+    "id": "purify",
+    "sid": "2026-02116",
+    "word": "purify",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "materials",
+      "environment",
+      "religion"
+    ],
+    "grammar": {
+      "pos": "verb",
+      "transitivity": "transitive",
+      "forms": {
+        "base": "purify",
+        "thirdPerson": "purifies",
+        "past": "purified",
+        "pastParticiple": "purified",
+        "presentParticiple": "purifying"
+      },
+      "patterns": [
+        "purify + water / air / substance",
+        "purify A by + -ing",
+        "be purified before + noun / -ing",
+        "purify oneself"
+      ],
+      "usage": {
+        "object": "Purify normally takes the thing made purer as its object, as in purify the water. To name what is taken out, say remove impurities from the water."
+      }
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈpjʊr.ə.faɪ/",
+        "uk": "/ˈpjʊə.rɪ.faɪ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to remove unwanted substances from water, air, or another material, making it cleaner or purer",
+        "(religious or figurative) to cleanse someone or something of what is regarded as spiritually or morally impure"
+      ],
+      "ja": [
+        "（空気・水などを）浄化する、（物質から不純物を除いて）精製する",
+        "（宗教・比喩）心や身などを清める、浄める"
+      ]
+    },
+    "nuance": {
+      "en": "Purify focuses on reducing impurities in the thing itself. It is natural for water, air, and materials. In religious writing, it can describe ritual or spiritual cleansing. The noun is purification, and a device that purifies air or water is a purifier.",
+      "ja": "対象そのものに含まれる不純物を減らすことに焦点がある。水・空気・物質について使いやすい。宗教の文脈では儀礼的、精神的な清めを指せる。名詞は purification（浄化・精製）、装置は purifier（浄化装置）。"
+    },
+    "minimal": {
+      "en": [
+        "clean: A broad word for removing dirt or making something clean. It is natural for surfaces. Purify commonly refers to removing unwanted matter from within a substance.",
+        "filter: Describes using a filter or separating things by some criterion. Filtration may be one part of a purification process.",
+        "refine: Close for processing raw materials such as sugar or oil. It also means to improve something by making small changes, as in refine a proposal."
+      ],
+      "ja": [
+        "clean：汚れを落としてきれいにする広い語で、表面の掃除にも自然。purify は物質の中から不要なものを除く場合によく使う。",
+        "filter：フィルターを通す、あるいは基準を設けて選別する。ろ過は浄化工程の一部になり得る。",
+        "refine：砂糖や油などの原料を精製する場合に近い。refine a proposal のように「細部を詰めて改善する」とも言える。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "cleanse",
+        "note": {
+          "en": "Close in ritual or spiritual contexts.",
+          "ja": "儀礼的・精神的な清めを指す場合に近い。"
+        }
+      },
+      {
+        "word": "refine",
+        "note": {
+          "en": "Close in some contexts involving the removal of impurities from raw materials.",
+          "ja": "原料から不純物を取り除く意味で重なる場合がある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Related to pure through the verb-forming ending -ify, which expresses making something become a particular way.",
+      "ja": "pure（純粋な）と、「〜にする」を表す動詞語尾 -ify の組み合わせとして覚えられる。"
+    },
+    "equivalents": {
+      "de": "reinigen / aufreinigen / läutern",
+      "it": "purificare / depurare",
+      "fr": "purifier / épurer",
+      "es": "purificar / depurar"
+    },
+    "collocations": {
+      "en": [
+        "purify water",
+        "purify the air",
+        "purify a compound",
+        "purified water",
+        "purify the mind",
+        "an air purifier"
+      ],
+      "ja": [
+        "purify water — 水を浄化する",
+        "purify the air — 空気を浄化する",
+        "purify a compound — 化合物を精製する",
+        "purified water — 精製水、浄化した水",
+        "purify the mind — 心を清める",
+        "an air purifier — 空気清浄機"
+      ]
+    },
+    "example": {
+      "en": [
+        "The facility purifies the water before it is sent to homes.",
+        "The researchers purified the compound before analysing its properties.",
+        "In the novel, the pilgrim fasts and prays to purify his soul."
+      ],
+      "ja": [
+        "The facility purifies the water before it is sent to homes. — その施設では、家庭に送る前に水を浄化している。",
+        "The researchers purified the compound before analysing its properties. — 研究者たちは性質を分析する前に、その化合物を精製した。",
+        "In the novel, the pilgrim fasts and prays to purify his soul. — 小説の中で、巡礼者は魂を清めるために断食し、祈りをささげる。"
+      ]
+    }
   }
 ]
