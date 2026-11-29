@@ -1086,5 +1086,123 @@
         "The defendant entered a plea of not guilty. — 被告人は無罪を主張する答弁をした。"
       ]
     }
+  },
+  {
+    "id": "convulse",
+    "sid": "2026-02111",
+    "word": "convulse",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "verb",
+      "movement",
+      "emotion",
+      "figurative"
+    ],
+    "grammar": {
+      "pos": "verb",
+      "transitivity": "transitive or intransitive",
+      "forms": {
+        "base": "convulse",
+        "thirdPerson": "convulses",
+        "past": "convulsed",
+        "pastParticiple": "convulsed",
+        "presentParticiple": "convulsing"
+      },
+      "patterns": [
+        "someone / someone’s body convulses",
+        "something convulses + body / country",
+        "convulse with + laughter / pain",
+        "be convulsed with + laughter / sobs",
+        "be convulsed by + upheaval"
+      ],
+      "usage": {
+        "prepositions": "With often introduces a feeling or bodily reaction, as in convulsed with laughter. By can name an external cause, as in a region convulsed by political unrest."
+      }
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kənˈvʌls/",
+        "uk": "/kənˈvʌls/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to shake with sudden, strong, involuntary movements, or to cause the body to do so",
+        "to shake or cause someone to shake with intense laughter or emotion",
+        "(figurative) to throw a country, society, or institution into severe turmoil"
+      ],
+      "ja": [
+        "体が急に激しくけいれんする、または体をけいれんさせる",
+        "激しい笑いや感情で体を震わせる、体が震える",
+        "（比喩）国や社会、組織などを大きく揺るがし、混乱に陥れる"
+      ]
+    },
+    "nuance": {
+      "en": "Convulse suggests sudden movement that is difficult or impossible to control. With laughter, it vividly describes the body shaking. In historical or journalistic writing, it can describe disruption that affects a whole society.",
+      "ja": "突然、抑えられないほど激しく体が動く様子を表す。with laughter と使えば、笑いで体まで震える様子が浮かぶ。歴史や報道の文章では、社会全体に及ぶような大きな混乱も表せる。"
+    },
+    "minimal": {
+      "en": [
+        "shake: A broad verb for repeated movement. Convulse suggests especially abrupt and uncontrolled movement.",
+        "twitch: Make a brief, usually small movement, often of one muscle or body part. Convulse usually depicts a much stronger movement.",
+        "burst out laughing: Emphasizes the moment laughter starts. Be convulsed with laughter describes how intensely someone is laughing."
+      ],
+      "ja": [
+        "shake：繰り返し揺れることを広く表す。convulse には急激で制御できない動きの含みがある。",
+        "twitch：筋肉や体の一部などが一瞬ぴくっと動く。convulse は通常、もっと激しい動きを描く。",
+        "burst out laughing：突然笑い出す瞬間に焦点がある。be convulsed with laughter は体が震えるほど笑う様子を描く。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "shake violently",
+        "note": {
+          "en": "A broad paraphrase of the physical sense.",
+          "ja": "身体の激しい震えを表す言い換え。"
+        }
+      },
+      {
+        "word": "throw into turmoil",
+        "note": {
+          "en": "Close in figurative descriptions of political or social upheaval.",
+          "ja": "政治・社会が混乱に陥る比喩的な用法に近い。"
+        }
+      }
+    ],
+    "equivalents": {
+      "de": "zucken / sich vor Lachen schütteln / erschüttern",
+      "it": "avere convulsioni / sussultare dalle risate / sconvolgere",
+      "fr": "être pris de convulsions / être secoué de rire / bouleverser",
+      "es": "convulsionar / sacudirse de risa / sacudir"
+    },
+    "collocations": {
+      "en": [
+        "convulse with laughter",
+        "be convulsed with laughter",
+        "be convulsed with sobs",
+        "a cough convulsed his body",
+        "be convulsed by political unrest"
+      ],
+      "ja": [
+        "convulse with laughter — 体を震わせて笑う",
+        "be convulsed with laughter — 笑いで体が震える",
+        "be convulsed with sobs — しゃくり上げて体を震わせる",
+        "a cough convulsed his body — せきで彼の体が激しく震えた",
+        "be convulsed by political unrest — 政治不安で大きく揺らぐ"
+      ]
+    },
+    "example": {
+      "en": [
+        "Both of us were convulsed with laughter when the dog strutted into the room wearing one of my slippers.",
+        "A sudden coughing fit convulsed his whole body.",
+        "A wave of strikes convulsed the country that winter."
+      ],
+      "ja": [
+        "Both of us were convulsed with laughter when the dog strutted into the room wearing one of my slippers. — 犬が私のスリッパを片方だけ履いて得意げに部屋に入ってくると、私たちは二人とも体を震わせて笑った。",
+        "A sudden coughing fit convulsed his whole body. — 突然せき込んで、彼の全身が激しく震えた。",
+        "A wave of strikes convulsed the country that winter. — その冬、ストライキの波が国全体を揺るがした。"
+      ]
+    }
   }
 ]
