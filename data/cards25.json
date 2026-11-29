@@ -977,5 +977,114 @@
         "The letter began as a polite request and ended as a supplication for mercy. — その手紙は丁寧なお願いで始まり、最後には慈悲を求める嘆願になっていた。"
       ]
     }
+  },
+  {
+    "id": "plea",
+    "sid": "2026-02110",
+    "word": "plea",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "communication",
+      "law"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable",
+      "forms": {
+        "base": "plea",
+        "plural": "pleas"
+      },
+      "patterns": [
+        "a plea for + help / mercy",
+        "a plea to + authority + to + verb",
+        "make / issue a plea for + noun",
+        "a plea of guilty / not guilty",
+        "enter a guilty / not-guilty plea"
+      ],
+      "usage": {
+        "prepositions": "For names what is sought. Of introduces the response to a charge in a plea of guilty or a plea of not guilty. The corresponding verb is plead."
+      }
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/pliː/",
+        "uk": "/pliː/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "an earnest or urgent request for help, mercy, or action",
+        "(law) a defendant’s formal response to a criminal charge, such as guilty or not guilty"
+      ],
+      "ja": [
+        "切実な頼み、助け・慈悲・行動などを求める訴え、嘆願",
+        "（法律）刑事事件で、被告人が罪状を認めるかどうかなどについて正式に示す答弁"
+      ]
+    },
+    "nuance": {
+      "en": "A plea often suggests that something important is at stake. It can ask a specific person for help or urge the public or an authority to act. In court, plea names the formal response to a charge and need not carry the emotional force of the everyday sense.",
+      "ja": "plea には、大切なことがかかっていて、切実に頼んでいるという響きが出やすい。個人に助けを求める場合にも、市民や当局に行動を呼びかける場合にも使える。裁判での plea は罪状に対する正式な答弁を指し、日常の意味にある切迫感は伴わないことがある。"
+    },
+    "minimal": {
+      "en": [
+        "request: A broad, often neutral word for asking for something. Plea suggests an earnest or urgent appeal.",
+        "supplication: A more formal word that brings out humility or dependence and is also used of prayer. A plea can be a forceful public call for action.",
+        "appeal: Often suggests a public call for support or action. A plea can feel more personal or urgent. In law, appeal also commonly refers to asking a higher court to review a decision."
+      ],
+      "ja": [
+        "request：何かを求めることを広く表し、比較的中立的。plea は切実さや緊急性を感じさせる。",
+        "supplication：より改まった語で、願う側のへりくだった姿勢が前面に出る。祈りにも使う。plea は世間に強く行動を求める場合にも使える。",
+        "appeal：公に支援や行動を呼びかける場面でよく使う。plea は個人的な切実さや緊迫感を帯びやすい。法律の文脈では appeal に上訴の意味もある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "earnest appeal",
+        "note": {
+          "en": "A close paraphrase for a serious call for help or action.",
+          "ja": "助けや行動を切実に求める場面で近い。"
+        }
+      }
+    ],
+    "equivalents": {
+      "de": "Bitte / Hilferuf / Erklärung zur Anklage",
+      "it": "appello / supplica / dichiarazione di colpevolezza o di non colpevolezza",
+      "fr": "appel / supplication / plaidoyer de culpabilité ou de non-culpabilité",
+      "es": "súplica / llamamiento / declaración de culpabilidad o de no culpabilidad"
+    },
+    "collocations": {
+      "en": [
+        "a desperate plea for help",
+        "a plea for mercy",
+        "a plea for calm",
+        "ignore someone’s pleas",
+        "enter a plea of not guilty",
+        "change one’s plea",
+        "a plea bargain"
+      ],
+      "ja": [
+        "a desperate plea for help — 必死に助けを求める訴え",
+        "a plea for mercy — 慈悲を求める嘆願",
+        "a plea for calm — 冷静さを求める呼びかけ",
+        "ignore someone’s pleas — 人の懇願を聞き入れない",
+        "enter a plea of not guilty — 無罪答弁をする",
+        "change one’s plea — 答弁を変更する",
+        "a plea bargain — 司法取引（刑事事件での答弁に関する合意）"
+      ]
+    },
+    "example": {
+      "en": [
+        "The family issued a plea for anyone who had seen their missing cat to get in touch.",
+        "The organisers’ plea for calm went largely unheeded.",
+        "The defendant entered a plea of not guilty."
+      ],
+      "ja": [
+        "The family issued a plea for anyone who had seen their missing cat to get in touch. — 家族は、行方不明の猫を見かけた人は連絡してほしいと切実に呼びかけた。",
+        "The organisers’ plea for calm went largely unheeded. — 主催者は冷静になるよう呼びかけたが、その声はほとんど聞き入れられなかった。",
+        "The defendant entered a plea of not guilty. — 被告人は無罪を主張する答弁をした。"
+      ]
+    }
   }
 ]
