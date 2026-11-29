@@ -2808,5 +2808,114 @@
         "The guide points out a few common faux pas to avoid at a formal dinner. — そのガイドでは、格式ある晩餐会で避けたい、よくある作法上の失敗をいくつか紹介している。"
       ]
     }
+  },
+  {
+    "id": "germane",
+    "sid": "2026-02126",
+    "word": "germane",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "adjective",
+      "formal",
+      "reasoning",
+      "business"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": {
+        "base": "germane"
+      },
+      "patterns": [
+        "be germane to + issue / question / discussion",
+        "be directly germane to + noun",
+        "a germane + point / observation"
+      ],
+      "usage": {
+        "preposition": "Use germane to to specify the matter under discussion. The first syllable is unstressed, unlike the country adjective German."
+      }
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/dʒɚˈmeɪn/",
+        "uk": "/dʒɜːˈmeɪn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "directly relevant to the subject or question under discussion"
+      ],
+      "ja": [
+        "（改まった語）いま扱っている論点や問題に直接関係のある、議題に即した"
+      ]
+    },
+    "nuance": {
+      "en": "Germane is a formal way to say that a point belongs in the discussion because it bears on the issue being decided. It is useful when distinguishing material that helps answer the current question from background that is merely interesting.",
+      "ja": "ある発言や資料が、いま判断すべき論点に関係するため、議論で取り上げる意味があることを示す改まった語。興味深い背景情報と、目の前の問いに答えるための情報を区別する文脈に合う。"
+    },
+    "minimal": {
+      "en": [
+        "relevant: The usual, broadly applicable word. Germane is more formal and often points to the issue currently under discussion.",
+        "pertinent: Very close. A pertinent question is well directed and worth asking in context. Germane often marks a point as belonging within the scope of a discussion.",
+        "material: In formal contexts, significant enough to affect a decision or outcome. A detail can be germane to the topic even if it is unlikely to change the outcome."
+      ],
+      "ja": [
+        "relevant：関連性を広く表す一般的な語。germane はより改まっていて、その場で検討中の論点との関係を示しやすい。",
+        "pertinent：意味はかなり近い。a pertinent question は要点を突いた、聞く意味のある質問。germane は話が議論の範囲内にあるかを示す場面によく合う。",
+        "material：改まった文脈では判断や結論に影響し得るほど重要な。germane は、結論を左右しそうにない細部でも、その論点に直接関係があれば使える。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "directly relevant",
+        "note": {
+          "en": "A plain equivalent when a point bears directly on the current issue.",
+          "ja": "いまの論点に直接関わるという意味での平易な言い換え。"
+        }
+      },
+      {
+        "word": "pertinent",
+        "note": {
+          "en": "Close when information is relevant and appropriate to the matter at hand.",
+          "ja": "情報が目の前の論点に即している場合に近い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via French germain from Latin germanus ‘of the same parents, genuine’. The older sense of close kinship developed into the sense of being closely related to a subject.",
+      "ja": "フランス語 germain を経て、ラテン語 germanus（同じ親から生まれた、本物の）に由来する。近い血縁を表す発想から、論点に密接に関係するという意味になった。"
+    },
+    "equivalents": {
+      "de": "einschlägig / sachdienlich",
+      "it": "pertinente / attinente",
+      "fr": "pertinent / directement lié au sujet",
+      "es": "pertinente / directamente relacionado"
+    },
+    "collocations": {
+      "en": [
+        "germane to the issue",
+        "germane to the discussion",
+        "germane to the question at hand",
+        "a germane observation"
+      ],
+      "ja": [
+        "germane to the issue — その論点に直接関係する",
+        "germane to the discussion — 議論に直接関係する",
+        "germane to the question at hand — 目下の問いに即した",
+        "a germane observation — 論点に即した指摘"
+      ]
+    },
+    "example": {
+      "en": [
+        "The filing history is interesting, but it isn’t germane to how we interpret this clause.",
+        "Only the last two comments were germane to the question of whether we should extend the trial period.",
+        "She made a germane observation about the cost of maintaining the software after launch."
+      ],
+      "ja": [
+        "The filing history is interesting, but it isn’t germane to how we interpret this clause. — 出願経過は興味深いが、この条項をどう解釈するかには直接関係しない。",
+        "Only the last two comments were germane to the question of whether we should extend the trial period. — 試用期間を延長すべきかという問いに直接関わっていたのは、最後の二つの意見だけだった。",
+        "She made a germane observation about the cost of maintaining the software after launch. — 彼女は、公開後のソフトウェアの保守費用について、議論の論点に即した指摘をした。"
+      ]
+    }
   }
 ]
