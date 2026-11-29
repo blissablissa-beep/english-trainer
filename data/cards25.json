@@ -3025,5 +3025,110 @@
         "We don’t need new furniture. A couple of lamps would zhuzh up the room. — 家具を買い替える必要はないよ。照明を二つほど置けば、部屋の雰囲気がぐっとよくなる。"
       ]
     }
+  },
+  {
+    "id": "zetetic",
+    "sid": "2026-02128",
+    "word": "zetetic",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "adjective",
+      "noun",
+      "formal",
+      "philosophy",
+      "reasoning"
+    ],
+    "grammar": {
+      "pos": "adjective / noun",
+      "countability": "countable in the rare historical noun use",
+      "forms": {
+        "base": "zetetic",
+        "plural": "zetetics"
+      },
+      "patterns": [
+        "a zetetic + approach / method",
+        "zetetic inquiry",
+        "a zetetic (historical noun)"
+      ],
+      "usage": {
+        "register": "Rare and learned. The adjective commonly characterizes a method or stance. An inquiry-based approach is a plainer equivalent in general writing."
+      }
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/zəˈtɛt.ɪk/",
+        "uk": "/zəˈtet.ɪk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(adjective, rare) proceeding through questioning or investigation",
+        "(adjective, philosophy) relating to a skeptical tradition of continuing inquiry",
+        "(noun, historical) a seeker or inquirer, especially a follower of Pyrrhonian skepticism"
+      ],
+      "ja": [
+        "（形容詞、まれ）問いを立て、調べながら進む、探究的な",
+        "（形容詞、哲学）探究を続けることを重んじる懐疑主義の伝統に関する",
+        "（名詞、歴史的）探究者。特にピュロン主義の懐疑論者。"
+      ]
+    },
+    "nuance": {
+      "en": "A zetetic approach is characterized by how it proceeds: it investigates questions instead of simply presenting established answers. The word can describe a general inquiry-based method. In discussions of ancient skepticism, the emphasis is on keeping inquiry open.",
+      "ja": "zetetic approach は、問いを調べながら進むという方法を表す。探究を軸とした取り組み一般にも使える。古代の懐疑主義を論じる文脈では、結論を保留して探究を続ける姿勢が前面に出る。"
+    },
+    "minimal": {
+      "en": [
+        "inquisitive: Often describes someone who is curious and likes asking questions. Zetetic usually describes an approach or mode of inquiry.",
+        "skeptical: Focuses on doubting or withholding belief. Zetetic emphasizes the activity of questioning and investigating.",
+        "heuristic: Describes a practical rule or technique that helps people discover answers or solve problems. Zetetic characterizes the inquiry itself."
+      ],
+      "ja": [
+        "inquisitive：好奇心が強く、よく質問する人などを表しやすい。zetetic は探究の方法や姿勢に使いやすい。",
+        "skeptical：疑いを持つことや、判断を保留することに焦点がある。zetetic は問いを立てて調べ続けることを強調する。",
+        "heuristic：答えの発見や問題解決に役立つ実用的な手がかりや方法を指す。zetetic は、探究を通じて進むこと自体を表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "inquiry-based",
+        "note": {
+          "en": "A plainer alternative when the focus is learning or reasoning through inquiry.",
+          "ja": "問いや調査を通じて学ぶ・考えるという意味での平易な言い換え。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via New Latin from Greek zētētikos ‘inclined to inquire’, related to zēteō ‘seek, inquire’.",
+      "ja": "近代ラテン語を経て、ギリシャ語 zētētikos（探究する傾向のある）にさかのぼる。zēteō（求める、探究する）と関連する。"
+    },
+    "equivalents": {
+      "de": "zetetisch / untersuchend",
+      "it": "zetetico / orientato alla ricerca",
+      "fr": "zététique / fondé sur l’enquête",
+      "es": "zetético / basado en la indagación"
+    },
+    "collocations": {
+      "en": [
+        "a zetetic approach",
+        "the zetetic method",
+        "a zetetic stance"
+      ],
+      "ja": [
+        "a zetetic approach — 問いと調査を軸にした取り組み方",
+        "the zetetic method — 探究を通じて進む方法",
+        "a zetetic stance — 問いを開いたまま探究する姿勢"
+      ]
+    },
+    "example": {
+      "en": [
+        "The seminar took a zetetic approach: students tested their first answers against counterexamples and revised them as they went.",
+        "The author calls the dialogue zetetic because it ends with a sharper question rather than a settled answer."
+      ],
+      "ja": [
+        "The seminar took a zetetic approach: students tested their first answers against counterexamples and revised them as they went. — そのゼミでは探究を重視した。学生たちは最初に出した答えを反例に照らして検討し、議論を進めながら修正した。",
+        "The author calls the dialogue zetetic because it ends with a sharper question rather than a settled answer. — その対話は結論を出さず、問いをより明確にして終わるため、著者はこれを探究的だと評している。"
+      ]
+    }
   }
 ]
