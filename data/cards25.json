@@ -2592,5 +2592,116 @@
         "He announced that he was going to perambulate around the block, which was his grand way of saying he needed some air. — 彼は『近所をひと巡りしてくる』と大仰に宣言した。少し外の空気を吸いたいだけだった。"
       ]
     }
+  },
+  {
+    "id": "solecism",
+    "sid": "2026-02124",
+    "word": "solecism",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "noun",
+      "formal",
+      "grammar",
+      "etiquette"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable",
+      "forms": {
+        "base": "solecism",
+        "plural": "solecisms"
+      },
+      "patterns": [
+        "commit a solecism",
+        "a grammatical / social solecism",
+        "a solecism in + speech / writing"
+      ],
+      "usage": {
+        "register": "A formal, often literary word. Grammatical or social can make the intended sense explicit."
+      }
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsoʊ.lə.sɪ.zəm/",
+        "uk": "/ˈsɒl.ɪ.sɪ.zəm/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a mistake in grammar or conventional usage",
+        "a breach of manners, etiquette, or social convention"
+      ],
+      "ja": [
+        "文法や慣用的な語法における誤り",
+        "礼儀作法や社会的慣習に反する言動、無作法、失態"
+      ]
+    },
+    "nuance": {
+      "en": "The word suggests a departure from an expected convention, whether in language or in social behaviour. In the grammatical sense it can sound more judgmental than mistake. In the social sense it often refers to a lapse of etiquette.",
+      "ja": "言葉遣いや社交の場で、期待される決まりから外れたことを指す。文法の意味では mistake より改まっていて、誤りをとがめる響きが出ることもある。社交の意味では、場にふさわしい作法を外した言動を指すことが多い。"
+    },
+    "minimal": {
+      "en": [
+        "typo: An accidental typing or printing error. A solecism in language concerns grammar or usage.",
+        "faux pas: A close equivalent for an embarrassing breach of social convention. Solecism also has a language sense.",
+        "malapropism: The mistaken use of a word that sounds like the intended word. A solecism can instead involve sentence structure or agreement."
+      ],
+      "ja": [
+        "typo：入力や印刷の際のうっかりした誤り。言葉についての solecism は文法や語の使い方に関わる。",
+        "faux pas：社交の場での気まずい失態を指し、社会的な意味の solecism に近い。solecism には言葉遣いの意味もある。",
+        "malapropism：使おうとした語と音が似ている別の語を誤って使うこと。solecism は文の構造や主語と動詞の一致の誤りにも使える。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "grammatical error",
+        "note": {
+          "en": "The plain equivalent for a breach of grammatical convention.",
+          "ja": "文法上の誤りを指す平易な言い換え。"
+        }
+      },
+      {
+        "word": "breach of etiquette",
+        "note": {
+          "en": "Close in the social sense.",
+          "ja": "礼儀作法に反する言動という意味で近い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via Latin soloecismus from Greek soloikismos, traditionally linked to Soloi, a city in Cilicia whose Greek speech was regarded by outsiders as nonstandard.",
+      "ja": "ラテン語 soloecismus を経て、ギリシャ語 soloikismos に由来する。伝統的には、外部の人々からギリシャ語の話し方が標準的でないと見なされたキリキアの都市ソロイ（Soloi）の名と結びつけられている。"
+    },
+    "equivalents": {
+      "de": "Solözismus / Grammatikfehler / Fauxpas",
+      "it": "solecismo / errore grammaticale / gaffe",
+      "fr": "solécisme / faute de grammaire / faux pas",
+      "es": "solecismo / error gramatical / descortesía"
+    },
+    "collocations": {
+      "en": [
+        "commit a solecism",
+        "a grammatical solecism",
+        "a social solecism",
+        "spot a solecism in the draft"
+      ],
+      "ja": [
+        "commit a solecism — 文法上の誤りを犯す、作法を外す",
+        "a grammatical solecism — 文法・語法上の誤り",
+        "a social solecism — 社交上の失態",
+        "spot a solecism in the draft — 草稿の文法・語法上の誤りに気づく"
+      ]
+    },
+    "example": {
+      "en": [
+        "The editor spotted a solecism in the draft: ‘Each of the claims are supported’ should read ‘Each of the claims is supported.’",
+        "At the formal dinner, starting to eat before the host was considered a social solecism."
+      ],
+      "ja": [
+        "The editor spotted a solecism in the draft: ‘Each of the claims are supported’ should read ‘Each of the claims is supported.’ — 編集者は草稿に文法上の誤りを見つけた。Each of the claims are supported の are は、主語の each に合わせて is にすべきだった。",
+        "At the formal dinner, starting to eat before the host was considered a social solecism. — その格式ある晩餐会では、招待主より先に食べ始めるのは作法に反するとされていた。"
+      ]
+    }
   }
 ]
