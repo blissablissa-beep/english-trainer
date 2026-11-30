@@ -6050,5 +6050,101 @@
         "The government opted for tighter regulation rather than nationalization. — 政府は国有化ではなく、規制の強化を選んだ。"
       ]
     }
+  },
+  {
+    "id": "nationalize",
+    "sid": "2026-02159",
+    "word": "nationalize",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "economics",
+      "politics"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "variants": [
+        "nationalise"
+      ],
+      "forms": {
+        "base": "nationalize",
+        "past": "nationalized",
+        "pastParticiple": "nationalized",
+        "presentParticiple": "nationalizing"
+      },
+      "patterns": [
+        "nationalize + company/industry",
+        "be nationalized",
+        "plans to nationalize + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈnæʃənəlaɪz/",
+        "uk": "/ˈnæʃənəlaɪz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to bring a privately owned company, industry, or asset into state ownership"
+      ],
+      "ja": [
+        "民間の企業・産業・資産を国有化する、国の所有に移す"
+      ]
+    },
+    "nuance": {
+      "en": "The entity that changes ownership is the direct object of nationalize. With the noun nationalization, use of before that entity. Nationalise is a common British spelling.",
+      "ja": "動詞 nationalize では国有化の対象を直後に置く。名詞 nationalization では対象の前に of を置く。英国では nationalise の綴りも一般的。"
+    },
+    "minimal": {
+      "en": [
+        "Nationalize the railways means to bring them into state ownership. Privatize the railways means to transfer them to private ownership."
+      ],
+      "ja": [
+        "nationalize the railways は「鉄道を国有化する」。privatize the railways は「鉄道の所有を民間に移す」。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "bring into state ownership",
+        "note": {
+          "en": "An explicit way to describe the change in ownership.",
+          "ja": "所有主体が国に移ることを明示する表現。"
+        }
+      }
+    ],
+    "equivalents": {
+      "de": "verstaatlichen",
+      "it": "nazionalizzare",
+      "fr": "nationaliser",
+      "es": "nacionalizar"
+    },
+    "collocations": {
+      "en": [
+        "nationalize the railways",
+        "nationalize a bank",
+        "nationalize an industry",
+        "temporarily nationalize a company",
+        "be fully nationalized"
+      ],
+      "ja": [
+        "nationalize the railways — 鉄道を国有化する",
+        "nationalize a bank — 銀行を国有化する",
+        "nationalize an industry — 産業を国有化する",
+        "temporarily nationalize a company — 企業を一時的に国有化する",
+        "be fully nationalized — 完全に国有化される"
+      ]
+    },
+    "example": {
+      "en": [
+        "The government announced plans to nationalize the railways.",
+        "The bank was temporarily nationalized during the crisis."
+      ],
+      "ja": [
+        "The government announced plans to nationalize the railways. — 政府は鉄道を国有化する計画を発表した。",
+        "The bank was temporarily nationalized during the crisis. — 危機のさなかに、その銀行は一時的に国有化された。"
+      ]
+    }
   }
 ]
