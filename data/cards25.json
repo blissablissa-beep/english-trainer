@@ -4822,5 +4822,124 @@
         "The museum temporarily relocated the collection while the roof was being repaired. — 屋根の修理中、博物館は収蔵品を一時的に別の場所へ移した。"
       ]
     }
+  },
+  {
+    "id": "move",
+    "sid": "2026-02146",
+    "word": "move",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "verb / countable noun",
+      "forms": {
+        "base": "move",
+        "past": "moved",
+        "pastParticiple": "moved",
+        "presentParticiple": "moving",
+        "plural": "moves"
+      },
+      "patterns": [
+        "move to + place",
+        "move something to/from/off + place",
+        "move someone to tears",
+        "make a move",
+        "It’s your move."
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/muːv/",
+        "uk": "/muːv/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to change position or cause someone or something to change position",
+        "to go to a different place to live or work",
+        "to affect someone emotionally",
+        "an action or step, a physical movement, or a turn in a game"
+      ],
+      "ja": [
+        "動く、～を動かす・移動させる",
+        "引っ越す、拠点を移す",
+        "～の心を動かす、感動させる",
+        "行動、措置、一手、動き、ゲームでの手番"
+      ]
+    },
+    "nuance": {
+      "en": "Move to Osaka usually suggests a change of home or base. Go to Osaka can simply describe a trip. Relocate is more formal and often appears in job or business contexts. As a noun, a move can also mean a change of home or workplace.",
+      "ja": "move to Osaka は通常、大阪へ住まいや拠点を移すこと。go to Osaka は旅行などで大阪に行く場合にも使う。relocate はより改まった語で、求人や企業の移転などでよく使う。名詞の a move は「引っ越し・移転」も表せる。"
+    },
+    "minimal": {
+      "en": [
+        "I moved to Osaka describes a change of home. I moved the chair describes a change in the chair’s position.",
+        "It’s your move means you are next to play. Your next move means the next action you take."
+      ],
+      "ja": [
+        "I moved to Osaka. は大阪へ引っ越したこと。I moved the chair. は椅子の位置を変えたこと。",
+        "It’s your move. は「君の手番だ」。your next move は「君が次に取る行動」。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "relocate",
+        "note": {
+          "en": "A more formal choice for moving a home, office, or operating base.",
+          "ja": "住居や職場、事業拠点を移すときの改まった表現。"
+        }
+      }
+    ],
+    "equivalents": {
+      "de": "sich bewegen / bewegen / umziehen / Schritt",
+      "it": "muoversi / spostare / traslocare / mossa",
+      "fr": "bouger / déplacer / déménager / coup",
+      "es": "moverse / mover / mudarse / jugada"
+    },
+    "collocations": {
+      "en": [
+        "move to Osaka",
+        "move house",
+        "move in / move out",
+        "move out of the way",
+        "move on to the next topic",
+        "move someone to tears",
+        "make the first move",
+        "a smart move",
+        "a dance move"
+      ],
+      "ja": [
+        "move to Osaka — 大阪に引っ越す",
+        "move house — 引っ越す（主に英）",
+        "move in / move out — 入居する／退去する",
+        "move out of the way — 邪魔にならないようにどく",
+        "move on to the next topic — 次の話題に移る",
+        "move someone to tears — 人を感動させて泣かせる",
+        "make the first move — 先に行動を起こす",
+        "a smart move — 賢明な一手",
+        "a dance move — ダンスの動き"
+      ]
+    },
+    "example": {
+      "en": [
+        "Don’t move. The floor is slippery.",
+        "Could you move your bag off the seat?",
+        "We’re moving to Osaka next month.",
+        "Her speech moved me to tears.",
+        "Hiring a local guide was a smart move.",
+        "It’s your move."
+      ],
+      "ja": [
+        "Don’t move. The floor is slippery. — 動かないで。床が滑りやすいから。",
+        "Could you move your bag off the seat? — かばんを座席からどけてもらえますか。",
+        "We’re moving to Osaka next month. — 来月、大阪に引っ越します。",
+        "Her speech moved me to tears. — 彼女のスピーチに感動して涙が出た。",
+        "Hiring a local guide was a smart move. — 地元のガイドを雇ったのは賢明な判断だった。",
+        "It’s your move. — 君の番だよ。"
+      ]
+    }
   }
 ]
