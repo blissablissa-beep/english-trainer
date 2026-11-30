@@ -3939,5 +3939,97 @@
         "The meeting was recorded without my knowledge. — 私の知らないうちに会議が録音されていた。"
       ]
     }
+  },
+  {
+    "id": "accusatory",
+    "sid": "2026-02137",
+    "word": "accusatory",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "communication"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "an accusatory tone",
+        "give someone an accusatory look",
+        "sound accusatory"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈkjuːzətɔːri/",
+        "uk": "/əˈkjuːzətəri/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "expressing or suggesting that someone has done something wrong"
+      ],
+      "ja": [
+        "相手に非があると決めつけるような、相手を責めるような"
+      ]
+    },
+    "nuance": {
+      "en": "Often describes how a question, remark, or look comes across. Even a request for information can sound accusatory if the speaker seems to have decided who is at fault.",
+      "ja": "質問や発言の響き、視線についてよく使う。事実を尋ねるだけの質問でも、誰に非があるかすでに決めてかかっているように聞こえれば accusatory と言える。"
+    },
+    "minimal": {
+      "en": [
+        "critical expresses an unfavorable judgment. Accusatory suggests that someone is to blame.",
+        "accused describes the person facing an accusation. Accusatory describes words or behavior that convey one."
+      ],
+      "ja": [
+        "critical は否定的な評価を示す。accusatory には「あなたに非がある」という含みがある。",
+        "the accused person は非を問われている人。an accusatory look は相手の非を問うような視線。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "accusing",
+        "note": {
+          "en": "Especially close in expressions such as an accusing look.",
+          "ja": "とくに an accusing look（責めるような視線）のような表現では近い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Related to accuse and accusation, from Latin accusare, “to bring a charge against.”",
+      "ja": "accuse（非難する、告発する）、accusation（非難、告発）と同系で、ラテン語 accusare（告発する）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "anklagend / vorwurfsvoll",
+      "it": "accusatorio",
+      "fr": "accusateur / accusatrice",
+      "es": "acusatorio"
+    },
+    "collocations": {
+      "en": [
+        "an accusatory tone",
+        "an accusatory look",
+        "an accusatory question",
+        "sound accusatory",
+        "point an accusatory finger at someone"
+      ],
+      "ja": [
+        "an accusatory tone — 責めるような口調",
+        "an accusatory look — とがめるような視線",
+        "an accusatory question — 相手を責めるような質問",
+        "sound accusatory — 責めているように聞こえる",
+        "point an accusatory finger at someone — 非難を込めて人を指さす"
+      ]
+    },
+    "example": {
+      "en": [
+        "“Who else had a key?” she asked. She tried to keep her tone from sounding accusatory.",
+        "When the last slice of cake disappeared, my sister gave me an accusatory look."
+      ],
+      "ja": [
+        "“Who else had a key?” she asked. She tried to keep her tone from sounding accusatory. — 「ほかに誰が鍵を持っていたの？」と彼女は尋ねた。相手を責めるような口調にならないよう気をつけた。",
+        "When the last slice of cake disappeared, my sister gave me an accusatory look. — 最後の一切れのケーキがなくなると、姉は私をとがめるような目で見た。"
+      ]
+    }
   }
 ]
