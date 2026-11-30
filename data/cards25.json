@@ -5686,5 +5686,98 @@
         "The economy grew briefly before slipping into a double-dip recession. — 経済は短期間成長した後、再び景気後退に陥った。"
       ]
     }
+  },
+  {
+    "id": "neglect",
+    "sid": "2026-02155",
+    "word": "neglect",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "transitive verb / uncountable noun",
+      "forms": {
+        "base": "neglect",
+        "past": "neglected",
+        "pastParticiple": "neglected",
+        "presentParticiple": "neglecting"
+      },
+      "patterns": [
+        "neglect + noun",
+        "neglect to + verb",
+        "years of neglect"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/nɪˈɡlekt/",
+        "uk": "/nɪˈɡlekt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to fail to give someone or something the care or attention they need",
+        "to fail to do something that should be done",
+        "a lack of necessary care or attention"
+      ],
+      "ja": [
+        "必要な世話や注意を怠る、放っておく",
+        "すべきことを怠る、しそびれる",
+        "放置、世話や手入れの不足、ネグレクト"
+      ]
+    },
+    "nuance": {
+      "en": "Neglect suggests that some care or action was needed or expected. It can describe a long period of inattention or a single omission in the pattern neglect to do something.",
+      "ja": "neglect は、必要な世話や期待される対応が欠けていたことを示す。長期の放置にも使い、neglect to do は一度のし忘れや対応漏れにも使える。"
+    },
+    "minimal": {
+      "en": [
+        "Ignore a warning often suggests paying it no attention. Neglect to check the warning log emphasizes the failure to take an expected step.",
+        "Forget to reply focuses on a lapse of memory. Neglect to reply focuses on the omission."
+      ],
+      "ja": [
+        "ignore a warning は警告を取り合わないこと。neglect to check the warning log は、確認すべき警告ログを確認しなかったこと。",
+        "forget to reply は返信を忘れたこと。neglect to reply は返信すべきところ返信しなかったことに焦点がある。"
+      ]
+    },
+    "equivalents": {
+      "de": "vernachlässigen / versäumen / Vernachlässigung",
+      "it": "trascurare / omettere / trascuratezza",
+      "fr": "négliger / omettre / négligence",
+      "es": "descuidar / omitir / descuido"
+    },
+    "collocations": {
+      "en": [
+        "neglect your health",
+        "neglect your duties",
+        "neglect to mention something",
+        "fall into neglect",
+        "years of neglect",
+        "child neglect"
+      ],
+      "ja": [
+        "neglect your health — 健康管理をおろそかにする",
+        "neglect your duties — 職務を怠る",
+        "neglect to mention something — ～に言及しそびれる",
+        "fall into neglect — 手入れされずに放置される",
+        "years of neglect — 長年の放置",
+        "child neglect — 子どもへの養育放棄・ネグレクト"
+      ]
+    },
+    "example": {
+      "en": [
+        "The garden had been neglected for years.",
+        "I neglected to attach the file to my email.",
+        "After years of neglect, the old station finally reopened."
+      ],
+      "ja": [
+        "The garden had been neglected for years. — その庭は何年も手入れされずに放置されていた。",
+        "I neglected to attach the file to my email. — メールにファイルを添付し忘れた。",
+        "After years of neglect, the old station finally reopened. — 長年放置されていた古い駅が、ようやく再開した。"
+      ]
+    }
   }
 ]
