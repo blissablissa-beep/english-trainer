@@ -3840,5 +3840,104 @@
         "She sustained a traumatic brain injury in the fall. — 彼女は転落で外傷性脳損傷を負った。"
       ]
     }
+  },
+  {
+    "id": "knowledge",
+    "sid": "2026-02136",
+    "word": "knowledge",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "usually uncountable",
+      "patterns": [
+        "knowledge of something",
+        "a working knowledge of something",
+        "to the best of my knowledge",
+        "without someone’s knowledge"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈnɑːlɪdʒ/",
+        "uk": "/ˈnɒlɪdʒ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "what someone knows or understands through learning or experience",
+        "awareness of a fact or situation"
+      ],
+      "ja": [
+        "学習や経験を通して得た知識・理解",
+        "ある事実や状況を知っていること、認識"
+      ]
+    },
+    "nuance": {
+      "en": "Knowledge is usually uncountable (some knowledge, extensive knowledge). A working knowledge of German describes a particular level of practical ability. Without my knowledge means that I did not know about it.",
+      "ja": "知識一般は some knowledge や extensive knowledge のように表す。特定分野の習熟度を述べるときは a working knowledge of German（実用に足るドイツ語の知識）のように a を使える。without my knowledge は「私の知らないうちに」。"
+    },
+    "minimal": {
+      "en": [
+        "Information can be passed on in a message. Knowledge is what someone knows and understands.",
+        "A skill is an ability to do something. Knowledge of a technique can precede the skill to use it."
+      ],
+      "ja": [
+        "information はメッセージなどで伝えられる情報。knowledge は人が知り、理解している内容。",
+        "skill は何かを実行する技能。技法についての knowledge があっても、使いこなすには練習が要ることがある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "expertise",
+        "note": {
+          "en": "Specialized knowledge or skill in a field.",
+          "ja": "ある分野での専門知識や技能。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The Middle English noun knowleche is related to the verb know.",
+      "ja": "中英語の名詞 knowleche にさかのぼり、動詞 know と同系。"
+    },
+    "equivalents": {
+      "de": "Wissen / Kenntnis",
+      "it": "conoscenza / sapere",
+      "fr": "connaissance / savoir",
+      "es": "conocimiento / saber"
+    },
+    "collocations": {
+      "en": [
+        "gain knowledge of a subject",
+        "put your knowledge to use",
+        "first-hand knowledge",
+        "a working knowledge of German",
+        "common knowledge",
+        "to the best of my knowledge",
+        "without my knowledge"
+      ],
+      "ja": [
+        "gain knowledge of a subject — ある分野の知識を得る",
+        "put your knowledge to use — 自分の知識を生かす",
+        "first-hand knowledge — 直接の経験から得た知識",
+        "a working knowledge of German — 実用に足るドイツ語の知識",
+        "common knowledge — 広く知られていること",
+        "to the best of my knowledge — 私の知る限りでは",
+        "without my knowledge — 私の知らないうちに"
+      ]
+    },
+    "example": {
+      "en": [
+        "A working knowledge of German helped me follow the discussion.",
+        "The meeting was recorded without my knowledge."
+      ],
+      "ja": [
+        "A working knowledge of German helped me follow the discussion. — ドイツ語の実用的な知識があったおかげで、議論の内容を追えた。",
+        "The meeting was recorded without my knowledge. — 私の知らないうちに会議が録音されていた。"
+      ]
+    }
   }
 ]
