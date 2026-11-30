@@ -3749,5 +3749,96 @@
         "The report described trauma to the chest caused by the impact. — 報告書には、衝撃によって生じた胸部外傷について記載されていた。"
       ]
     }
+  },
+  {
+    "id": "traumatic",
+    "sid": "2026-02135",
+    "word": "traumatic",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "psychology",
+      "medicine"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "a traumatic experience",
+        "be traumatic for someone",
+        "find something traumatic"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/trəˈmætɪk/",
+        "uk": "/trɔːˈmætɪk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "causing deep emotional distress",
+        "caused by physical injury"
+      ],
+      "ja": [
+        "心に深い傷を残す、精神的に大きな衝撃を与える",
+        "外傷による、外傷性の"
+      ]
+    },
+    "nuance": {
+      "en": "The experience was traumatic describes what happened. She was traumatized describes how it affected her. In traumatic brain injury, the adjective identifies a physical cause.",
+      "ja": "The experience was traumatic は体験の性質を、She was traumatized はそれを経験した人が受けた影響を表す。traumatic brain injury（外傷性脳損傷）では、身体に外から力が加わったことを示す。"
+    },
+    "minimal": {
+      "en": [
+        "upsetting can describe everyday distress. Traumatic suggests a much deeper impact."
+      ],
+      "ja": [
+        "upsetting は日常で気持ちが乱れる出来事にも使う。traumatic は心に深く響くほどの強い衝撃を表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "deeply distressing",
+        "note": {
+          "en": "A close paraphrase for an emotionally painful experience.",
+          "ja": "精神的に非常につらい体験を表すときの言い換え。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Greek traumatikos, from trauma (wound).",
+      "ja": "ギリシャ語 trauma（傷）から派生した形容詞 traumatikos に由来する。"
+    },
+    "equivalents": {
+      "de": "traumatisch",
+      "it": "traumatico",
+      "fr": "traumatique",
+      "es": "traumático"
+    },
+    "collocations": {
+      "en": [
+        "a traumatic experience",
+        "a traumatic event",
+        "find the experience traumatic",
+        "traumatic brain injury"
+      ],
+      "ja": [
+        "a traumatic experience — 心に深い傷を残す体験",
+        "a traumatic event — 精神的に大きな衝撃を与える出来事",
+        "find the experience traumatic — その体験を精神的にとてもつらいと感じる",
+        "traumatic brain injury — 外傷性脳損傷"
+      ]
+    },
+    "example": {
+      "en": [
+        "Losing their home in the flood was traumatic for the whole family.",
+        "She sustained a traumatic brain injury in the fall."
+      ],
+      "ja": [
+        "Losing their home in the flood was traumatic for the whole family. — 洪水で家を失ったことは、家族全員の心に深い傷を残した。",
+        "She sustained a traumatic brain injury in the fall. — 彼女は転落で外傷性脳損傷を負った。"
+      ]
+    }
   }
 ]
