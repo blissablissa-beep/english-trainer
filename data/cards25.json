@@ -4417,5 +4417,111 @@
         "Italian and Spanish have many similar words. — イタリア語とスペイン語には、よく似た単語がたくさんある。"
       ]
     }
+  },
+  {
+    "id": "resemble",
+    "sid": "2026-02142",
+    "word": "resemble",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": {
+        "base": "resemble",
+        "past": "resembled",
+        "pastParticiple": "resembled",
+        "presentParticiple": "resembling"
+      },
+      "patterns": [
+        "A resembles B",
+        "A resembles B in shape",
+        "A closely resembles B"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/rɪˈzembəl/",
+        "uk": "/rɪˈzembəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to be like someone or something in appearance or in some other feature"
+      ],
+      "ja": [
+        "（外見や性質などが）～に似ている"
+      ]
+    },
+    "nuance": {
+      "en": "Resemble takes a direct object: This key resembles mine in shape. The equivalent adjective pattern is This key is similar to mine in shape. In both sentences, in shape specifies the shared feature.",
+      "ja": "他動詞なので、似ている相手を直後に置く。This key resembles mine in shape. は、前回の This key is similar to mine in shape. と同じく「この鍵は私の鍵と形が似ている」の意味。どちらも in shape が似ている点を示す。"
+    },
+    "minimal": {
+      "en": [
+        "She resembles her mother can refer to looks or other traits. She looks like her mother points to appearance in this context.",
+        "She takes after her mother suggests a family resemblance in appearance or character."
+      ],
+      "ja": [
+        "She resembles her mother. は外見にも性格などにも使える。She looks like her mother. はこの文脈では外見が似ているという意味。",
+        "She takes after her mother. は外見や性格に親子の共通点があることを表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "be similar to",
+        "note": {
+          "en": "A flexible adjective phrase for comparing people, objects, or ideas.",
+          "ja": "人、物、考え方などを幅広く比較できる形容詞表現。"
+        }
+      },
+      {
+        "word": "bear a resemblance to",
+        "note": {
+          "en": "A noun phrase pattern that expresses the same idea.",
+          "ja": "名詞 resemblance を使って「～に似ている」と言う表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French resembler. Its Latin root similis, meaning “like,” is also the source of similar.",
+      "ja": "古フランス語 resembler に由来する。similar と同じく、ラテン語 similis（似ている）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "jemandem / einer Sache ähneln",
+      "it": "assomigliare a",
+      "fr": "ressembler à",
+      "es": "parecerse a"
+    },
+    "collocations": {
+      "en": [
+        "closely resemble",
+        "strongly resemble",
+        "resemble each other",
+        "resemble a family member",
+        "resemble the original"
+      ],
+      "ja": [
+        "closely resemble — よく似ている",
+        "strongly resemble — 非常によく似ている",
+        "resemble each other — 互いに似ている",
+        "resemble a family member — 家族の誰かに似ている",
+        "resemble the original — 元のものに似ている"
+      ]
+    },
+    "example": {
+      "en": [
+        "This key resembles mine in shape, but it won’t open my door.",
+        "She resembles her father, especially when she smiles.",
+        "The final draft closely resembles the original proposal."
+      ],
+      "ja": [
+        "This key resembles mine in shape, but it won’t open my door. — この鍵は私の鍵と形が似ているが、うちのドアは開かない。",
+        "She resembles her father, especially when she smiles. — 彼女は父親に似ていて、特に笑ったときによく似ている。",
+        "The final draft closely resembles the original proposal. — 最終稿は当初の提案によく似ている。"
+      ]
+    }
   }
 ]
