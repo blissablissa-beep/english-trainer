@@ -4527,7 +4527,7 @@
   {
     "id": "mog-out",
     "sid": "2026-02143",
-    "word": "mog out",
+    "word": "mog",
     "level": "C1",
     "freq": "rare",
     "tags": [
@@ -4536,7 +4536,13 @@
       "social media"
     ],
     "grammar": {
-      "pos": "verb (internet slang; standard slang pattern: mog someone)",
+      "pos": "transitive verb (internet slang)",
+      "forms": {
+        "base": "mog",
+        "past": "mogged",
+        "pastParticiple": "mogged",
+        "presentParticiple": "mogging"
+      },
       "patterns": [
         "mog someone",
         "get mogged by someone",
@@ -4545,21 +4551,21 @@
     },
     "pronunciation": {
       "ipa": {
-        "us": "/mɑɡ aʊt/",
-        "uk": "/mɒɡ aʊt/"
+        "us": "/mɑɡ/",
+        "uk": "/mɒɡ/"
       }
     },
     "meaning": {
       "en": [
-        "For the established slang verb mog: to outshine or outclass someone, especially in looks or style."
+        "to outshine or outclass someone, especially in looks or style"
       ],
       "ja": [
         "ネットスラングの mog は、見た目や服装などで相手を圧倒する、相手よりずっと目立つ、という意味。"
       ]
     },
     "nuance": {
-      "en": "This entry records mog out as a lookup phrase. Its use as a fixed expression is unclear. In the attested pattern mog someone, the person being outshone is the direct object. The examples below use that pattern or its passive. The word can sound mocking or be used jokingly.",
-      "ja": "mog out は検索用の見出し。定着した句としての用法は未確認。用例が確認できる形は mog someone（相手を圧倒する）や get mogged（相手に圧倒される）。外見の比較をからかったり、冗談で大げさに言ったりするときに使われる。"
+      "en": "In mog someone, the person being outshone is the direct object. Get mogged by someone describes the same comparison from the other person's perspective. The word can be mocking or playfully exaggerated.",
+      "ja": "mog someone は「相手よりずっと目立つ」、get mogged by someone は「相手に見栄えで負ける」。外見の比較をからかったり、冗談で大げさに言ったりするときに使われる。"
     },
     "synonyms": [
       {
