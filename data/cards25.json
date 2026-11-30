@@ -4719,5 +4719,108 @@
         "She has a strong constitution and rarely falls ill. — 彼女は体が丈夫で、めったに病気にならない。"
       ]
     }
+  },
+  {
+    "id": "relocate",
+    "sid": "2026-02145",
+    "word": "relocate",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "business"
+    ],
+    "grammar": {
+      "pos": "intransitive / transitive verb",
+      "forms": {
+        "base": "relocate",
+        "past": "relocated",
+        "pastParticiple": "relocated",
+        "presentParticiple": "relocating"
+      },
+      "patterns": [
+        "relocate to + place",
+        "relocate from A to B",
+        "relocate someone/something to + place",
+        "relocate for work"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌriːˈloʊkeɪt/",
+        "uk": "/ˌriːləʊˈkeɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to move to a different place to live or operate",
+        "to move someone or something to a different location"
+      ],
+      "ja": [
+        "転居する、移住する、事業拠点を移す",
+        "人を別の場所に移す、施設・物などを移転させる"
+      ]
+    },
+    "nuance": {
+      "en": "Relocate often suggests a change of home, workplace, or operating base. It is common in business and employment contexts and can also describe a temporary move.",
+      "ja": "住まいや職場、事業拠点を別の場所に移すときに使う。求人や企業の告知でよく見かける。一時的な移転にも使え、temporarily relocate と言える。"
+    },
+    "minimal": {
+      "en": [
+        "We relocated to Osaka describes our own move. The company relocated us to Osaka makes the company the organizer of the move.",
+        "Move is the everyday choice in I moved across town last week. Relocate sounds more formal."
+      ],
+      "ja": [
+        "We relocated to Osaka. は自分たちが大阪に移ったことを表す。The company relocated us to Osaka. では会社が私たちを大阪へ移したことを表す。",
+        "「先週、市内で引っ越した」なら日常会話では I moved across town last week. が自然。relocate はより改まった響きがある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "move",
+        "note": {
+          "en": "The everyday verb for changing where you live or moving something.",
+          "ja": "引っ越す、物を移動させるという日常的な動詞。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from re- and locate.",
+      "ja": "re- と locate（場所を定める）から成る。"
+    },
+    "equivalents": {
+      "de": "umziehen / verlegen",
+      "it": "trasferirsi / trasferire",
+      "fr": "déménager / transférer",
+      "es": "mudarse / trasladar"
+    },
+    "collocations": {
+      "en": [
+        "relocate to another city",
+        "relocate for work",
+        "relocate the headquarters",
+        "temporarily relocate",
+        "be willing to relocate"
+      ],
+      "ja": [
+        "relocate to another city — 別の都市に移住する",
+        "relocate for work — 仕事のために引っ越す",
+        "relocate the headquarters — 本社を移転する",
+        "temporarily relocate — 一時的に移転する",
+        "be willing to relocate — 転居してもよいと思っている"
+      ]
+    },
+    "example": {
+      "en": [
+        "She relocated to Osaka for work.",
+        "The company relocated its headquarters from Tokyo to Yokohama.",
+        "The museum temporarily relocated the collection while the roof was being repaired."
+      ],
+      "ja": [
+        "She relocated to Osaka for work. — 彼女は仕事のために大阪に引っ越した。",
+        "The company relocated its headquarters from Tokyo to Yokohama. — その会社は本社を東京から横浜に移転した。",
+        "The museum temporarily relocated the collection while the roof was being repaired. — 屋根の修理中、博物館は収蔵品を一時的に別の場所へ移した。"
+      ]
+    }
   }
 ]
