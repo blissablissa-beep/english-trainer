@@ -6609,5 +6609,89 @@
         "I noticed the new logo’s similarity to the old one immediately. — 新しいロゴが旧ロゴに似ていることにすぐ気づいた。"
       ]
     }
+  },
+  {
+    "id": "dissimilarity",
+    "sid": "2026-02165",
+    "word": "dissimilarity",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable for distinct differences and uncountable for overall lack of similarity",
+      "forms": {
+        "plural": "dissimilarities"
+      },
+      "patterns": [
+        "dissimilarity between A and B",
+        "dissimilarity in + feature",
+        "a measure of dissimilarity"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌdɪsɪməˈlærəti/",
+        "uk": "/ˌdɪsɪmɪˈlærəti/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the extent to which people or things are unlike",
+        "a particular feature in which two or more things differ"
+      ],
+      "ja": [
+        "似ていないこと、非類似性、似ていない度合い",
+        "相違点、似ていない点"
+      ]
+    },
+    "nuance": {
+      "en": "Dissimilarity sounds more formal or analytical than difference. A dissimilarity measure expresses how unlike two items are. The plural can refer to distinct points of difference.",
+      "ja": "difference より改まった響きがあり、比較・分析の文脈になじむ。dissimilarity measure は二つの対象がどれほど似ていないかを表す尺度。複数形は個々の相違点を指せる。"
+    },
+    "minimal": {
+      "en": [
+        "Difference is the everyday word for a contrast and also for a numerical gap, as in a difference of ten euros. Dissimilarity focuses on how unlike the things being compared are."
+      ],
+      "ja": [
+        "difference は日常的な「違い」や a difference of ten euros（10ユーロの差）のような数値差にも使う。dissimilarity は、比較するもの同士がどれほど似ていないかに焦点を置く。"
+      ]
+    },
+    "etymology": {
+      "en": "Formed from dissimilar and the noun-forming suffix -ity. Dissimilar consists of the negative prefix dis- and similar.",
+      "ja": "dissimilar（似ていない）に名詞を作る接尾辞 -ity が付いた形。dissimilar は否定の接頭辞 dis- と similar（似ている）から成る。"
+    },
+    "equivalents": {
+      "de": "Unähnlichkeit / Unterschied",
+      "it": "dissomiglianza / differenza",
+      "fr": "dissimilarité / différence",
+      "es": "disimilitud / diferencia"
+    },
+    "collocations": {
+      "en": [
+        "dissimilarities between A and B",
+        "dissimilarity in structure",
+        "a degree of dissimilarity",
+        "a dissimilarity measure"
+      ],
+      "ja": [
+        "dissimilarities between A and B — AとBの相違点",
+        "dissimilarity in structure — 構造上の非類似性",
+        "a degree of dissimilarity — 似ていない度合い",
+        "a dissimilarity measure — 非類似度の尺度"
+      ]
+    },
+    "example": {
+      "en": [
+        "The study examined similarities and dissimilarities between the two dialects.",
+        "We used a dissimilarity measure to compare the two sets of images."
+      ],
+      "ja": [
+        "The study examined similarities and dissimilarities between the two dialects. — その研究では、二つの方言の共通点と相違点を調べた。",
+        "We used a dissimilarity measure to compare the two sets of images. — 二組の画像を比べるため、似ていない度合いを表す尺度を用いた。"
+      ]
+    }
   }
 ]
