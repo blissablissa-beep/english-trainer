@@ -7691,5 +7691,116 @@
         "The ball glanced off the wall and rolled under the bench. — ボールは壁をかすめて向きを変え、ベンチの下に転がり込んだ。"
       ]
     }
+  },
+  {
+    "id": "look",
+    "sid": "2026-02177",
+    "word": "look",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "verb / noun",
+      "forms": {
+        "base": "look",
+        "past": "looked",
+        "pastParticiple": "looked",
+        "presentParticiple": "looking",
+        "plural": "looks"
+      },
+      "patterns": [
+        "look at + person/thing",
+        "look for + person/thing",
+        "look + adjective",
+        "look like + noun/clause",
+        "look as if + clause",
+        "take/have a look at + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/lʊk/",
+        "uk": "/lʊk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to direct your eyes somewhere or inspect something",
+        "to try to find someone or something, in look for",
+        "to appear a certain way",
+        "a glance, facial expression, style, or appearance",
+        "used as Look! to draw attention"
+      ],
+      "ja": [
+        "目を向ける、見る、調べる",
+        "look for の形で、人や物を探す",
+        "～に見える、～のようだ",
+        "一見すること、視線、表情、外見・装い",
+        "Look! の形で「ほら」「いいかい」と注意を引く"
+      ]
+    },
+    "nuance": {
+      "en": "Use look at to name what you direct your eyes toward. With an adjective, look describes an impression: You look tired. Look like can take a noun or a clause: It looks like rain. / It looks like it’s going to rain. A look can also describe the way someone looks at you or a style you create.",
+      "ja": "look at の後ろには視線を向ける対象を置く。You look tired. は形容詞 tired を続けて「疲れているように見える」。look like の後ろには名詞や文を置ける。名詞の a look は視線や表情のほか、服装などで作る見た目の印象も指す。"
+    },
+    "minimal": {
+      "en": [
+        "I looked at the roof and saw a bird. Look at describes where you direct your attention. See describes what you perceive. Watch the bird suggests following it over time.",
+        "Look at is neutral about duration. Glance at suggests a very brief look, and gaze at suggests a sustained one."
+      ],
+      "ja": [
+        "I looked at the roof and saw a bird. では look at が視線を向ける動作、see が視界に入ったものを表す。watch the bird なら、鳥の様子をしばらく目で追うこと。",
+        "look at 自体は視線を向ける時間の長さを指定しない。glance at はちらっと見ること、gaze at はじっと見つめることを表す。"
+      ]
+    },
+    "etymology": {
+      "en": "From Old English locian, referring to looking or directing the eyes. The sense of having a certain appearance developed later.",
+      "ja": "古英語 locian（見る、目を向ける）に由来する。「～に見える」という外見・印象の用法は後に発達した。"
+    },
+    "equivalents": {
+      "de": "schauen / aussehen / Blick",
+      "it": "guardare / sembrare / sguardo",
+      "fr": "regarder / avoir l’air / regard",
+      "es": "mirar / parecer / mirada"
+    },
+    "collocations": {
+      "en": [
+        "look at a photo",
+        "look for your keys",
+        "look tired",
+        "look like your father",
+        "take a closer look",
+        "have a look at this",
+        "give someone a puzzled look",
+        "a new look"
+      ],
+      "ja": [
+        "look at a photo — 写真を見る",
+        "look for your keys — 鍵を探す",
+        "look tired — 疲れているように見える",
+        "look like your father — 父親に似ている",
+        "take a closer look — もっとよく見る",
+        "have a look at this — これをちょっと見る",
+        "give someone a puzzled look — 困惑した顔で人を見る",
+        "a new look — 新しい見た目・装い"
+      ]
+    },
+    "example": {
+      "en": [
+        "I looked at the roof and saw a bird.",
+        "You look tired. Did you sleep well?",
+        "Could you have a look at this draft before I send it?",
+        "She gave me a puzzled look when I mentioned the old address."
+      ],
+      "ja": [
+        "I looked at the roof and saw a bird. — 屋根に目を向けると、鳥がいた。",
+        "You look tired. Did you sleep well? — 疲れてるみたいだね。よく眠れた？",
+        "Could you have a look at this draft before I send it? — 送る前に、この下書きにちょっと目を通してもらえますか。",
+        "She gave me a puzzled look when I mentioned the old address. — 私が以前の住所を口にすると、彼女は困惑した顔で私を見た。"
+      ]
+    }
   }
 ]
