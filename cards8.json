@@ -591,7 +591,15 @@
       "past_participle": "seemed",
       "gerund": "seeming"
     },
-    "transitivity": "intransitive / linking verb"
+    "transitivity": "intransitive / linking verb",
+    "patterns": [
+      "seem + adjective",
+      "seem to + verb",
+      "seem to have + past participle",
+      "It seems that + clause",
+      "There seems to be + singular noun",
+      "can’t seem to + verb"
+    ]
   },
   "pronunciation": {
     "ipa": {
@@ -622,7 +630,9 @@
       "sound：聞いた内容・音から〜のように思える。",
       "appear：seem に近いが、よりフォーマルなことが多い。",
       "come across as：他人に〜という印象を与える。",
-      "seem to do：〜するようだ、〜らしい。"
+      "seem to do：〜するようだ、〜らしい。",
+      "seem to have done は、今の判断から見て、すでに起きたらしい出来事を表す。",
+      "can’t seem to do は、試しているのに「どうも〜できない」という困惑を表す。"
     ],
     "en": [
       "seem gives a general impression without specifying its source.",
@@ -630,12 +640,14 @@
       "sound often bases an impression on what is heard.",
       "appear is close to seem but is often more formal.",
       "come across as emphasizes the impression someone gives to others.",
-      "seem to do means to appear to do or be something."
+      "seem to do means to appear to do or be something.",
+      "Seem to have done places the apparent action before the impression.",
+      "Can’t seem to do suggests difficulty despite trying."
     ]
   },
   "etymology": {
-    "ja": "古ノルド語系の語に由来し、『ふさわしい、見える』に関連する語から発達した。英語では古くから、物事が観察者に『そのように見える・思われる』ことを表す動詞として使われている。",
-    "en": "The word comes from a Scandinavian source and developed from senses related to appearing or being fitting. In English it has long been used to describe how something appears to an observer rather than asserting what it actually is."
+    "ja": "古ノルド語 soema（敬う、適合する）にさかのぼるとされる。関連する形容詞 soemr は「ふさわしい」の意。初期の英語には hit semeth（～のように思われる）という用法があった。",
+    "en": "Traced to Old Norse soema, related to soemr, meaning “fitting.” Early English used the impersonal form hit semeth, the predecessor of it seems."
   },
   "synonyms": [
     {
@@ -705,14 +717,20 @@
       "She seems to know a lot about the subject. — 彼女はその話題についてかなり詳しいようだ。",
       "It seems that we made the right decision. — 私たちは正しい判断をしたようだ。",
       "Something doesn't seem right. — 何かがおかしい気がする。",
-      "He seemed friendly at first, but he came across as rather rude during the meeting. — 最初は親しみやすそうだったが、会議ではかなり無礼な印象を与えた。"
+      "He seemed friendly at first, but he came across as rather rude during the meeting. — 最初は親しみやすそうだったが、会議ではかなり無礼な印象を与えた。",
+      "She seems to have missed the last train. — 彼女は終電に乗り遅れたようだ。",
+      "I can’t seem to find my keys. — どうも鍵が見つからない。",
+      "There seems to be a mistake in the invoice. — 請求書に間違いがあるようだ。"
     ],
     "en": [
       "You seem tired today.",
       "She seems to know a lot about the subject.",
       "It seems that we made the right decision.",
       "Something doesn't seem right.",
-      "He seemed friendly at first, but he came across as rather rude during the meeting."
+      "He seemed friendly at first, but he came across as rather rude during the meeting.",
+      "She seems to have missed the last train.",
+      "I can’t seem to find my keys.",
+      "There seems to be a mistake in the invoice."
     ]
   }
 },
