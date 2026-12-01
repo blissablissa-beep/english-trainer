@@ -6784,5 +6784,95 @@
         "Please notify the personnel department if your address changes. — 住所が変わった場合は人事部に届け出てください。"
       ]
     }
+  },
+  {
+    "id": "business-activities",
+    "sid": "2026-02167",
+    "word": "business activities",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "business"
+    ],
+    "grammar": {
+      "pos": "plural noun phrase",
+      "countability": "countable",
+      "forms": {
+        "singular": "business activity",
+        "plural": "business activities"
+      },
+      "patterns": [
+        "carry out / conduct business activities",
+        "business activities in + place",
+        "business activities include + noun/-ing"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈbɪznəs ækˈtɪvətiz/",
+        "uk": "/ˈbɪznəs ækˈtɪvətiz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the things an organization or person does in the course of running a business, such as developing products, selling goods, or providing services"
+      ],
+      "ja": [
+        "事業活動、企業や個人が事業の一環として行う活動。製品開発、販売、サービス提供など"
+      ]
+    },
+    "nuance": {
+      "en": "Business activities often introduces the scope or types of work a company does, especially in reports and company profiles. The singular a business activity refers to one activity. Uncountable business activity can describe overall commercial activity, as in Business activity slowed this quarter.",
+      "ja": "企業概要や報告書などで、事業として何を行っているか、その範囲や種類を示すのによく使う。a business activity は一つの事業活動。無冠詞の business activity は Business activity slowed this quarter.（今四半期は企業活動が鈍化した）のように、企業活動全般を指すこともある。"
+    },
+    "minimal": {
+      "en": [
+        "Business activities often highlights what the company does. Business operations often highlights how the business runs or whether it can keep running. The phrases overlap.",
+        "Business activities refers to work carried out. Lines of business refers to the areas in which a company operates."
+      ],
+      "ja": [
+        "business activities は事業として行う活動の中身に、business operations は事業の運営や稼働の状況に焦点を置きやすい。文脈によってはどちらも使える。",
+        "business activities は企業が行う活動。lines of business は企業が手がける事業分野を指す。"
+      ]
+    },
+    "etymology": {
+      "en": "A noun phrase in which business modifies activities, the plural of activity. Business identifies the commercial context of the activities.",
+      "ja": "名詞 business（事業）が activity（活動）の複数形 activities を前から修飾する名詞句。事業の一環として行う活動を指す。"
+    },
+    "equivalents": {
+      "de": "Geschäftstätigkeiten",
+      "it": "attività aziendali / commerciali",
+      "fr": "activités de l’entreprise / activités commerciales",
+      "es": "actividades empresariales / comerciales"
+    },
+    "collocations": {
+      "en": [
+        "principal business activities",
+        "carry out business activities",
+        "expand business activities",
+        "suspend business activities",
+        "business activities overseas"
+      ],
+      "ja": [
+        "principal business activities — 主な事業活動",
+        "carry out business activities — 事業活動を行う",
+        "expand business activities — 事業活動を拡大する",
+        "suspend business activities — 事業活動を一時停止する",
+        "business activities overseas — 海外での事業活動"
+      ]
+    },
+    "example": {
+      "en": [
+        "The company’s principal business activities include developing software and providing technical support.",
+        "The company has expanded its business activities in Southeast Asia.",
+        "The outage disrupted business operations throughout the afternoon."
+      ],
+      "ja": [
+        "The company’s principal business activities include developing software and providing technical support. — 同社の主な事業活動には、ソフトウェア開発と技術サポートの提供が含まれる。",
+        "The company has expanded its business activities in Southeast Asia. — 同社は東南アジアでの事業活動を拡大してきた。",
+        "The outage disrupted business operations throughout the afternoon. — その停電で午後いっぱい業務に支障が出た。"
+      ]
+    }
   }
 ]
