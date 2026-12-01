@@ -7910,5 +7910,102 @@
         "Her recommendation was based on sound reasoning. — 彼女の提案は筋の通った判断に基づいていた。"
       ]
     }
+  },
+  {
+    "id": "wicket",
+    "sid": "2026-02179",
+    "word": "wicket",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "cricket",
+      "sports"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": {
+        "plural": "wickets"
+      },
+      "patterns": [
+        "take/lose a wicket",
+        "win by + number + wickets",
+        "go through a wicket gate"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈwɪkɪt/",
+        "uk": "/ˈwɪkɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "in cricket, a set of three upright stumps with two bails resting on top",
+        "in cricket, a batter’s dismissal",
+        "a small gate, sometimes built into a larger gate or door"
+      ],
+      "ja": [
+        "クリケットのウィケット。3本の杭（スタンプ）の上に2本の小さな横木（ベイル）を載せたもの",
+        "クリケットで打者がアウトになること。アウトの数を数える単位にもなる",
+        "小門、くぐり戸。大きな門や扉に組み込まれた小さな出入口を指すこともある"
+      ]
+    },
+    "nuance": {
+      "en": "In hit the wicket, wicket can refer to the physical structure. In take a wicket or lose a wicket, it refers to a dismissal, from the fielding or batting side’s point of view respectively. In cricket commentary, wicket can also mean the pitch, especially when discussing its condition.",
+      "ja": "hit the wicket の wicket は器具を指す。take a wicket は守備側から見て「打者をアウトにする」、lose a wicket は打撃側から見て「打者が一人アウトになる」。クリケットの実況では、表面の状態を話すときなどに wicket が pitch（投球と打撃が行われる細長い区画）を指すこともある。"
+    },
+    "minimal": {
+      "en": [
+        "A stump is one upright post. A wicket is the whole set, including the bails.",
+        "Won by three wickets means the winning side reached its target with three wickets still in hand."
+      ],
+      "ja": [
+        "stump は杭一本。wicket は横木まで含めた一組を指す。",
+        "won by three wickets は、勝ったチームがあと3人アウトになる余裕を残して目標得点に達したことを表す。"
+      ]
+    },
+    "etymology": {
+      "en": "From Anglo-French and Old Northern French wiket, meaning a small gate or door. The cricket sense developed later.",
+      "ja": "アングロ・フランス語や古北部フランス語の wiket（小門、小さな扉）に由来する。クリケットでの意味は後に生まれた。"
+    },
+    "equivalents": {
+      "de": "Wicket / kleines Tor",
+      "it": "wicket / cancelletto",
+      "fr": "guichet / portillon",
+      "es": "wicket / portillo"
+    },
+    "collocations": {
+      "en": [
+        "hit the wicket",
+        "take a wicket",
+        "lose a wicket",
+        "win by three wickets",
+        "a wicket gate",
+        "a sticky wicket"
+      ],
+      "ja": [
+        "hit the wicket — ウィケットにボールを当てる",
+        "take a wicket — 打者を一人アウトにする",
+        "lose a wicket — 打者が一人アウトになる",
+        "win by three wickets — 3ウィケット差で勝つ",
+        "a wicket gate — 小門、くぐり戸",
+        "a sticky wicket — 厄介な状況（主に英、比喩）"
+      ]
+    },
+    "example": {
+      "en": [
+        "The bowler took two wickets in the first over.",
+        "The ball hit the wicket and knocked one of the bails off.",
+        "We went through a wicket gate into the garden.",
+        "We’re on a sticky wicket now that our main sponsor has pulled out."
+      ],
+      "ja": [
+        "The bowler took two wickets in the first over. — 投手は最初のオーバーで打者を二人アウトにした。",
+        "The ball hit the wicket and knocked one of the bails off. — ボールがウィケットに当たり、横木が一本落ちた。",
+        "We went through a wicket gate into the garden. — 私たちは小さな門を通って庭に入った。",
+        "We’re on a sticky wicket now that our main sponsor has pulled out. — 主要スポンサーが手を引いたので、私たちは厄介な状況に立たされている。"
+      ]
+    }
   }
 ]
