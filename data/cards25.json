@@ -7137,5 +7137,110 @@
         "Building a good vocabulary takes a substantial investment of time and effort. — 語彙をしっかり増やすには、かなりの時間と労力がかかる。"
       ]
     }
+  },
+  {
+    "id": "grant",
+    "sid": "2026-02171",
+    "word": "grant",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun",
+      "business"
+    ],
+    "grammar": {
+      "pos": "transitive verb / countable noun",
+      "forms": {
+        "base": "grant",
+        "past": "granted",
+        "pastParticiple": "granted",
+        "presentParticiple": "granting",
+        "plural": "grants"
+      },
+      "patterns": [
+        "grant someone something",
+        "grant something to someone",
+        "grant (someone) access to + noun",
+        "grant that + clause",
+        "a grant for + purpose",
+        "a grant from + funder",
+        "take someone/something for granted"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɡrænt/",
+        "uk": "/ɡrɑːnt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to give or officially allow something such as permission, a right, or a request",
+        "to acknowledge that something is true, often as a concession",
+        "money awarded by an organization for a particular purpose, such as research or education"
+      ],
+      "ja": [
+        "許可や権利などを与える、申請や要請を正式に認める",
+        "事実や相手の言い分を認める、一点を譲歩する",
+        "助成金、補助金、給付型の奨学金など"
+      ]
+    },
+    "nuance": {
+      "en": "Grant is common when someone with authority formally gives permission or approves a request. I grant that … introduces a point you are willing to concede. In take something for granted, the phrase can mean assuming it is true or treating it as something you can always count on.",
+      "ja": "grant は、権限のある人や機関が許可を与えたり、申請を認めたりする場面によく使う。I grant that … は、議論で相手の指摘の一部を認める言い方。take something for granted は「当然だと思い込む」「ありがたみを忘れる」という意味にもなる。"
+    },
+    "minimal": {
+      "en": [
+        "Grant someone access names what is given. Allow someone to enter names the action that is permitted.",
+        "A research grant funds a particular purpose. A loan is money that is expected to be repaid."
+      ],
+      "ja": [
+        "grant someone access では、与えるものが access（利用・立入の権限）。allow someone to enter では、許される行為を to enter で示す。",
+        "a research grant は研究のために支給される助成金。a loan は返済を前提とする貸付金。"
+      ]
+    },
+    "etymology": {
+      "en": "The verb comes from Old French graanter, a variant of creanter, used for assenting, promising, or authorizing. It ultimately goes back to Latin credere, “to believe or trust.” The noun came through Anglo-French graunt.",
+      "ja": "動詞は古フランス語 graanter に由来する。同意する、約束する、認めるなどを表した creanter の異形で、ラテン語 credere（信じる、信頼する）にさかのぼる。名詞はアングロ・フランス語 graunt を経て英語に入った。"
+    },
+    "equivalents": {
+      "de": "gewähren / einräumen / Zuschuss",
+      "it": "concedere / ammettere / contributo",
+      "fr": "accorder / admettre / subvention",
+      "es": "conceder / admitir / subvención"
+    },
+    "collocations": {
+      "en": [
+        "grant permission",
+        "grant access to a database",
+        "grant a patent",
+        "grant an extension",
+        "apply for a research grant",
+        "award a grant",
+        "take something for granted"
+      ],
+      "ja": [
+        "grant permission — 許可を与える",
+        "grant access to a database — データベースへのアクセス権を与える",
+        "grant a patent — 特許を付与する",
+        "grant an extension — 期限の延長を認める",
+        "apply for a research grant — 研究助成金を申請する",
+        "award a grant — 助成金を交付する",
+        "take something for granted — ～を当たり前だと思う"
+      ]
+    },
+    "example": {
+      "en": [
+        "The patent office granted the company a patent for its new device.",
+        "The team received a grant to study how children learn new words.",
+        "I grant that the plan is ambitious, but it is still worth considering."
+      ],
+      "ja": [
+        "The patent office granted the company a patent for its new device. — 特許庁は、その会社の新しい装置に特許を付与した。",
+        "The team received a grant to study how children learn new words. — そのチームは、子どもが新しい単語をどう覚えるかを研究するための助成金を受け取った。",
+        "I grant that the plan is ambitious, but it is still worth considering. — その計画が野心的なのは認めるが、検討する価値はある。"
+      ]
+    }
   }
 ]
