@@ -7802,5 +7802,113 @@
         "She gave me a puzzled look when I mentioned the old address. — 私が以前の住所を口にすると、彼女は困惑した顔で私を見た。"
       ]
     }
+  },
+  {
+    "id": "sound",
+    "sid": "2026-02178",
+    "word": "sound",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun",
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "verb / noun / adjective",
+      "countability": "countable for individual noises; uncountable for sound in general",
+      "forms": {
+        "base": "sound",
+        "past": "sounded",
+        "pastParticiple": "sounded",
+        "presentParticiple": "sounding",
+        "plural": "sounds"
+      },
+      "patterns": [
+        "sound + adjective",
+        "sound like + noun/clause",
+        "sound as if + clause",
+        "sound + alarm/horn",
+        "a sound + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/saʊnd/",
+        "uk": "/saʊnd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to give a particular impression through a sound or through what someone says or writes",
+        "to make a noise or cause something to make a noise",
+        "something you hear; audible noise in general",
+        "reliable, sensible, or in good condition"
+      ],
+      "ja": [
+        "音や話・文章から～のように感じられる",
+        "音が鳴る、警報などを鳴らす",
+        "音、物音",
+        "妥当な、信頼できる、健全な、傷みのない"
+      ]
+    },
+    "nuance": {
+      "en": "You sound tired can be a judgment based on someone’s voice. That sounds good can respond to a suggestion you read in a message. A sound argument is an argument that is well reasoned.",
+      "ja": "You sound tired. は相手の声から疲れを感じ取ったときに使える。That sounds good. は、メッセージで読んだ提案にも「それ、いいね」と返せる。a sound argument の sound は「筋の通った」という形容詞。"
+    },
+    "minimal": {
+      "en": [
+        "You sound tired points to what you hear or what the person says. You look tired points to appearance. You seem tired gives an impression without specifying its source.",
+        "That sounds good comments on a suggestion. That sounds like a good idea expresses a similar reaction and uses a noun phrase after like."
+      ],
+      "ja": [
+        "You sound tired. は声や話の内容から受けた印象。You look tired. は見た目から受けた印象。You seem tired. は何を根拠にそう思ったかを特に示さない。",
+        "That sounds good. は提案に「いいね」と返す表現。That sounds like a good idea. も同じように使え、like の後ろに名詞句が続く。"
+      ]
+    },
+    "etymology": {
+      "en": "The noun for audible noise came via Old French son from Latin sonus. The adjective meaning healthy or reliable has a separate origin in Old English gesund and is related to German gesund.",
+      "ja": "「音」の名詞は古フランス語 son を経てラテン語 sonus（音）にさかのぼる。「健全な、妥当な」の形容詞は別系統で、古英語 gesund に由来し、ドイツ語 gesund（健康な）と同系。"
+    },
+    "equivalents": {
+      "de": "klingen / Geräusch / fundiert",
+      "it": "sembrare / suono / solido",
+      "fr": "avoir l’air / son / solide",
+      "es": "sonar / sonido / sólido"
+    },
+    "collocations": {
+      "en": [
+        "sound tired",
+        "That sounds good.",
+        "sound like a good idea",
+        "sound the alarm",
+        "the sound of rain",
+        "a sound argument",
+        "safe and sound"
+      ],
+      "ja": [
+        "sound tired — 声などから疲れているように感じられる",
+        "That sounds good. — それ、いいですね",
+        "sound like a good idea — よさそうな案だと思える",
+        "sound the alarm — 警報を鳴らす",
+        "the sound of rain — 雨の音",
+        "a sound argument — 筋の通った議論",
+        "safe and sound — 無事で"
+      ]
+    },
+    "example": {
+      "en": [
+        "You sound tired. Did you get much sleep last night?",
+        "That sounds like a good idea. Let’s try it.",
+        "I woke up to the sound of rain against the window.",
+        "Her recommendation was based on sound reasoning."
+      ],
+      "ja": [
+        "You sound tired. Did you get much sleep last night? — 声が疲れてるね。昨夜はよく眠れた？",
+        "That sounds like a good idea. Let’s try it. — それ、よさそうだね。やってみよう。",
+        "I woke up to the sound of rain against the window. — 雨が窓を打つ音で目を覚ました。",
+        "Her recommendation was based on sound reasoning. — 彼女の提案は筋の通った判断に基づいていた。"
+      ]
+    }
   }
 ]
