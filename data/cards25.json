@@ -9897,5 +9897,89 @@
         "This battery still lasts all day on a single charge, but it is nearing the end of its lifespan. — このバッテリーは今も一回の充電で一日もつが、寿命が近づいている。"
       ]
     }
+  },
+  {
+    "id": "expectancy",
+    "sid": "2026-02200",
+    "word": "expectancy",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun",
+      "patterns": [
+        "an air of expectancy",
+        "with expectancy",
+        "life expectancy at birth"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪkˈspektənsi/",
+        "uk": "/ɪkˈspektənsi/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a feeling of anticipation that something is about to happen",
+        "an expected duration in expressions such as life expectancy"
+      ],
+      "ja": [
+        "何かが起こりそうだという期待、期待して待つ気持ち",
+        "life expectancy などで、ある時点から先にどれだけ続くと見込まれるかを表す"
+      ]
+    },
+    "nuance": {
+      "en": "On its own, expectancy often evokes the mood of waiting for something, as in an air of expectancy. In life expectancy, it refers to a statistical estimate of years remaining at a given age. At birth, this is the average number of years a newborn is expected to live.",
+      "ja": "単独では an air of expectancy のように、何かが始まりそうで待ち受けている雰囲気を表しやすい。life expectancy は、ある年齢からあと何年生きると見込まれるかという統計上の指標。出生時の値は日本語で「平均寿命」と呼ぶ。"
+    },
+    "minimal": {
+      "en": [
+        "Expectation can be a specific belief or standard, as in high expectations for the team. Expectancy on its own often describes the feeling of waiting for something to happen.",
+        "Lifespan can describe how long someone actually lived. Life expectancy is an estimate of how many years people of a given age can expect to live on average."
+      ],
+      "ja": [
+        "expectation は high expectations for the team のように、具体的な期待や求める水準を指せる。単独の expectancy は、何かが起こるのを待つ気持ちを表しやすい。",
+        "lifespan は個体が実際に生きた期間にも使える。life expectancy は、ある年齢の人々が平均してあと何年生きると見込まれるかを表す。"
+      ]
+    },
+    "etymology": {
+      "en": "From Medieval Latin expectantia, based on the present participle of Latin expectare or exspectare, “to wait for, anticipate.” Expect and expectation share this Latin verb as their root.",
+      "ja": "中世ラテン語 expectantia に由来する。そのもとはラテン語 expectare / exspectare（待ち受ける、予期する）の現在分詞。expect や expectation も同じラテン語の動詞にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "Erwartung / Lebenserwartung",
+      "it": "attesa / aspettativa di vita",
+      "fr": "attente / espérance de vie",
+      "es": "expectación / esperanza de vida"
+    },
+    "collocations": {
+      "en": [
+        "an air of expectancy",
+        "a hush of expectancy",
+        "wait with expectancy",
+        "life expectancy at birth",
+        "life expectancy at age 65"
+      ],
+      "ja": [
+        "an air of expectancy — 期待が漂う雰囲気",
+        "a hush of expectancy — 何かが始まるのを待つ静けさ",
+        "wait with expectancy — 期待しながら待つ",
+        "life expectancy at birth — 出生時の平均余命、平均寿命",
+        "life expectancy at age 65 — 65歳時点の平均余命"
+      ]
+    },
+    "example": {
+      "en": [
+        "There was a hush of expectancy as the curtain began to rise.",
+        "The report compares life expectancy at birth with life expectancy at age 65."
+      ],
+      "ja": [
+        "There was a hush of expectancy as the curtain began to rise. — 幕が上がり始めると、観客は期待に息をひそめた。",
+        "The report compares life expectancy at birth with life expectancy at age 65. — その報告書では、出生時の平均余命と65歳時点の平均余命を比較している。"
+      ]
+    }
   }
 ]
