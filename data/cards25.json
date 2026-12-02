@@ -8504,5 +8504,98 @@
         "The fund used borrowed money to increase its leverage. — そのファンドは借入金を使ってレバレッジを高めた。"
       ]
     }
+  },
+  {
+    "id": "commodity",
+    "sid": "2026-02185",
+    "word": "commodity",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "economics",
+      "business"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": {
+        "plural": "commodities"
+      },
+      "patterns": [
+        "trade in commodities",
+        "treat + noun + as a commodity",
+        "become a commodity"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kəˈmɑːdəti/",
+        "uk": "/kəˈmɒdəti/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a good that can be bought and sold, especially a raw material or agricultural product traded in bulk",
+        "a product or service seen as interchangeable with others of the same kind",
+        "something useful or valuable, often one that is scarce"
+      ],
+      "ja": [
+        "売買される商品、特に原油・金属・農産物などの一次産品",
+        "他社のものと差別化しにくい製品・サービス",
+        "役に立つもの、価値のあるもの。特に手に入りにくいもの"
+      ]
+    },
+    "nuance": {
+      "en": "In commodity markets, the word often refers to goods traded in standardized grades. In business, calling a service a commodity can suggest that customers see little difference between providers. A scarce commodity may be something intangible, such as time.",
+      "ja": "商品市場では、品質や規格をそろえて取引される資源や農産物などを指すことが多い。サービスを a commodity と呼ぶと、顧客から見て提供元による違いが小さいという含みが出る。a scarce commodity は、時間のように形のないものにも使える。"
+    },
+    "minimal": {
+      "en": [
+        "Product is a broad term and readily covers a branded item with distinctive features. Commodity often focuses on trading or interchangeability. A raw material is an input to production; commodity focuses on how something is bought and sold."
+      ],
+      "ja": [
+        "product は広く「製品」を指し、独自の特徴を持つブランド品にも使える。commodity は取引や代替のしやすさに焦点を置くことが多い。raw material は製造工程での「原材料」、commodity は市場での「取引商品」という観点の語。"
+      ]
+    },
+    "etymology": {
+      "en": "From French forms and Latin commoditas, meaning convenience or advantage, from commodus, “suitable.” Early English uses included both benefit and an article of trade.",
+      "ja": "フランス語系の語やラテン語 commoditas（便利さ、利点）に由来し、そのもとは commodus（適した）。初期の英語では「利益・利便」と「取引される商品」の両方の意味があった。"
+    },
+    "equivalents": {
+      "de": "Handelsware / Rohstoff / kostbares Gut",
+      "it": "merce / materia prima / bene prezioso",
+      "fr": "marchandise / matière première / bien précieux",
+      "es": "mercancía / materia prima / bien preciado"
+    },
+    "collocations": {
+      "en": [
+        "commodity prices",
+        "commodity markets",
+        "agricultural commodities",
+        "commodity futures",
+        "a scarce commodity",
+        "treat something as a commodity"
+      ],
+      "ja": [
+        "commodity prices — 一次産品などの相場",
+        "commodity markets — 商品市場",
+        "agricultural commodities — 農産物の商品・農産物取引の対象",
+        "commodity futures — 商品先物",
+        "a scarce commodity — なかなか手に入らない貴重なもの",
+        "treat something as a commodity — ～を売買の対象として扱う"
+      ]
+    },
+    "example": {
+      "en": [
+        "Wheat and crude oil are traded on global commodity markets.",
+        "Once customers saw storage as a commodity, providers had to compete on price.",
+        "Free time became a scarce commodity after we moved."
+      ],
+      "ja": [
+        "Wheat and crude oil are traded on global commodity markets. — 小麦や原油は世界の商品市場で取引されている。",
+        "Once customers saw storage as a commodity, providers had to compete on price. — 顧客がストレージをどの会社でも大差ないサービスと見るようになると、各社は価格で競争せざるを得なくなった。",
+        "Free time became a scarce commodity after we moved. — 引っ越してからは、自由な時間がなかなか取れなくなった。"
+      ]
+    }
   }
 ]
