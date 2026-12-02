@@ -264,5 +264,96 @@
         "He set his notes on the podium before taking questions. — 彼は質疑応答に入る前に、演台に手元のメモを置いた。"
       ]
     }
+  },
+  {
+    "id": "describe",
+    "sid": "2026-02204",
+    "word": "describe",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": {
+        "base": "describe",
+        "past": "described",
+        "pastParticiple": "described",
+        "presentParticiple": "describing"
+      },
+      "patterns": [
+        "describe + noun",
+        "describe A to someone",
+        "describe A as + adjective/noun",
+        "describe what/how + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/dɪˈskraɪb/",
+        "uk": "/dɪˈskraɪb/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to tell or write what someone or something is like, or what happened",
+        "to characterize someone or something in a particular way"
+      ],
+      "ja": [
+        "様子や特徴、起きたことを言葉で説明する、描写する",
+        "～を…と評する、～を…と表現する"
+      ]
+    },
+    "nuance": {
+      "en": "Describe a scene means to give details that help someone picture it. Describe the scene to me uses to for the listener. Describe the scene as chaotic uses as for the characterization.",
+      "ja": "describe a scene は、聞き手がその場面を思い浮かべられるように様子を伝えること。describe the scene to me の to は伝える相手を、describe the scene as chaotic の as はどう表現するかを示す。"
+    },
+    "minimal": {
+      "en": [
+        "Describe what happened asks for an account of the events. Explain why it happened asks for the reason. Describe A as B presents B as a characterization of A."
+      ],
+      "ja": [
+        "describe what happened は「何が起きたか」を伝えること。explain why it happened は「なぜ起きたか」を説明すること。describe A as B は「AをBだと表現する」。"
+      ]
+    },
+    "etymology": {
+      "en": "From Latin describere, “to write down, set out, or delineate,” from de- and scribere, “to write.” Description belongs to the same word family.",
+      "ja": "ラテン語 describere（書き記す、描写する）に由来する。de- と scribere（書く）から成る。名詞 description（説明、描写）も同じ語族。"
+    },
+    "equivalents": {
+      "de": "beschreiben / schildern",
+      "it": "descrivere",
+      "fr": "décrire",
+      "es": "describir"
+    },
+    "collocations": {
+      "en": [
+        "describe what happened",
+        "describe something in detail",
+        "describe something as a success",
+        "be described as unusual",
+        "hard to describe"
+      ],
+      "ja": [
+        "describe what happened — 何が起きたかを説明する",
+        "describe something in detail — ～を詳しく説明する",
+        "describe something as a success — ～を成功だったと評する",
+        "be described as unusual — 異例だと評される",
+        "hard to describe — 言葉で説明しにくい"
+      ]
+    },
+    "example": {
+      "en": [
+        "Could you describe what you saw?",
+        "She described the negotiations as difficult but productive.",
+        "He described the route to me in detail."
+      ],
+      "ja": [
+        "Could you describe what you saw? — 何を見たか、説明してもらえますか。",
+        "She described the negotiations as difficult but productive. — 彼女は交渉について、難しかったが実りがあったと述べた。",
+        "He described the route to me in detail. — 彼は私に道順を詳しく説明してくれた。"
+      ]
+    }
   }
 ]
