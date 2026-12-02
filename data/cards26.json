@@ -1817,5 +1817,116 @@
         "This clause should not be read in isolation from the rest of the agreement. — この条項は契約書のほかの部分から切り離して読むべきではない。"
       ]
     }
+  },
+  {
+    "id": "isolate",
+    "sid": "2026-02217",
+    "word": "isolate",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": {
+        "base": "isolate",
+        "past": "isolated",
+        "pastParticiple": "isolated",
+        "presentParticiple": "isolating"
+      },
+      "patterns": [
+        "isolate A from B",
+        "isolate oneself from + group",
+        "isolate the cause/variable"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈaɪsəleɪt/",
+        "uk": "/ˈaɪsəleɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to separate someone or something from others",
+        "to separate out a particular factor so that it can be identified or studied on its own"
+      ],
+      "ja": [
+        "人や物を他から切り離す、隔離する、孤立させる",
+        "原因や変数などを切り分けて特定する、個別に調べられるようにする"
+      ]
+    },
+    "nuance": {
+      "en": "Isolate A from B names what is separated and what it is separated from. Isolate the source of a problem means to narrow it down to the specific source so it can be dealt with separately.",
+      "ja": "isolate A from B では、A が切り離す対象、B が切り離す相手や環境。isolate the source of a problem は、個別に対処できるよう問題の発生源を絞り込むこと。"
+    },
+    "minimal": {
+      "en": [
+        "Isolate one variable uses the verb. Examine one variable in isolation uses the noun phrase and describes how the variable is examined."
+      ],
+      "ja": [
+        "isolate one variable は「変数を一つ切り分ける」。examine one variable in isolation は「その変数を他から切り離して検討する」。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "separate",
+        "note": {
+          "en": "A broad verb for putting or keeping things apart.",
+          "ja": "物事を分ける、離しておくことを広く指す。"
+        }
+      },
+      {
+        "word": "single out",
+        "note": {
+          "en": "Pick one person or item from a group for particular attention.",
+          "ja": "集団から一人・一つを選び出して、特に注目する。"
+        }
+      },
+      {
+        "word": "pinpoint",
+        "note": {
+          "en": "Identify an exact cause or location, as in pinpoint the source of the noise.",
+          "ja": "原因や場所を正確に特定する。pinpoint the source of the noise は「騒音の発生源を特定する」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed by back-formation from isolated, using what looked like the base of an -ed form. The word family ultimately goes back to Latin insula, “island.”",
+      "ja": "isolated（隔てられた）の語尾 -ed を取り除く「逆成」によってできた動詞。前回の isolation と同じく、ラテン語 insula（島）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "isolieren / absondern",
+      "it": "isolare",
+      "fr": "isoler",
+      "es": "aislar"
+    },
+    "collocations": {
+      "en": [
+        "isolate someone from others",
+        "isolate oneself from friends",
+        "isolate a variable",
+        "isolate the source of a problem"
+      ],
+      "ja": [
+        "isolate someone from others — 人を他の人たちから隔離する",
+        "isolate oneself from friends — 友人と距離を置き、孤立する",
+        "isolate a variable — 一つの変数を切り分ける",
+        "isolate the source of a problem — 問題の発生源を切り分けて特定する"
+      ]
+    },
+    "example": {
+      "en": [
+        "We tested each speaker separately to isolate the source of the noise.",
+        "The researchers tried to isolate the effect of light by keeping the temperature constant.",
+        "After the move, she felt isolated from her old friends."
+      ],
+      "ja": [
+        "We tested each speaker separately to isolate the source of the noise. — 騒音の発生源を特定するため、スピーカーを一台ずつ調べた。",
+        "The researchers tried to isolate the effect of light by keeping the temperature constant. — 研究者たちは温度を一定に保ち、光の影響だけを調べようとした。",
+        "After the move, she felt isolated from her old friends. — 引っ越しのあと、彼女は以前からの友人たちとのつながりが途切れたように感じた。"
+      ]
+    }
   }
 ]
