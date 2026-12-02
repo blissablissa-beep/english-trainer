@@ -9429,5 +9429,102 @@
         "The museum displays the oldest coins in a glass showcase. — 博物館は最も古い硬貨をガラスの展示ケースに入れて展示している。"
       ]
     }
+  },
+  {
+    "id": "monetize",
+    "sid": "2026-02195",
+    "word": "monetize",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "business",
+      "finance"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "variants": [
+        "monetise"
+      ],
+      "forms": {
+        "base": "monetize",
+        "past": "monetized",
+        "pastParticiple": "monetized",
+        "presentParticiple": "monetizing"
+      },
+      "patterns": [
+        "monetize + product/content/asset",
+        "monetize something through + method",
+        "be monetized"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈmɑːnətaɪz/",
+        "uk": "/ˈmʌnɪtaɪz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to generate revenue from a product, service, content, or other asset",
+        "to turn an asset into money or bring something into use as money"
+      ],
+      "ja": [
+        "製品・サービス・コンテンツなどを収益化する、そこから収入を得る仕組みを作る",
+        "資産などを現金化する、貨幣として流通させる"
+      ]
+    },
+    "nuance": {
+      "en": "In business and online media, monetize often concerns how something earns revenue, such as through advertising, paid subscriptions, or licensing. A free app can be monetized with advertising. The verb focuses on generating revenue and leaves profitability open.",
+      "ja": "ビジネスやネットメディアでは、広告・有料購読・ライセンスなどで収入を得る方法に焦点がある。無料アプリでも広告で収益化できる。monetize は収入を得ることを指し、費用を差し引いた結果が黒字かどうかは文脈による。"
+    },
+    "minimal": {
+      "en": [
+        "Monetize a video means to enable or earn revenue from it. A platform may demonetize a video by disabling its eligibility for ad revenue.",
+        "Commoditize focuses on a product becoming interchangeable with alternatives. Monetize focuses on bringing in revenue."
+      ],
+      "ja": [
+        "monetize a video は動画を収益化すること。プラットフォームが動画を demonetize する場合、広告収益の対象外にすることなどを指す。",
+        "commoditize は競合品で代替しやすくなることに焦点がある。monetize はそこから収入を得ることに焦点がある。"
+      ]
+    },
+    "etymology": {
+      "en": "From Latin moneta, meaning money or coinage, and the verb-forming suffix -ize. An early English sense was to put something into circulation as money.",
+      "ja": "ラテン語 moneta（貨幣）と、動詞を作る接尾辞 -ize に由来する。英語での初期の意味は「貨幣として流通させる」。"
+    },
+    "equivalents": {
+      "de": "monetarisieren / zu Geld machen",
+      "it": "monetizzare",
+      "fr": "monétiser",
+      "es": "monetizar"
+    },
+    "collocations": {
+      "en": [
+        "monetize content",
+        "monetize an app",
+        "monetize through advertising",
+        "monetize through subscriptions",
+        "monetize intellectual property"
+      ],
+      "ja": [
+        "monetize content — コンテンツを収益化する",
+        "monetize an app — アプリを収益化する",
+        "monetize through advertising — 広告で収益化する",
+        "monetize through subscriptions — 有料購読で収益化する",
+        "monetize intellectual property — 知的財産から収益を得る"
+      ]
+    },
+    "example": {
+      "en": [
+        "The developers monetized the free app through advertising.",
+        "The studio licenses its characters to other companies to monetize its intellectual property.",
+        "Creators can monetize their videos through ads or paid memberships."
+      ],
+      "ja": [
+        "The developers monetized the free app through advertising. — 開発者たちは広告で無料アプリを収益化した。",
+        "The studio licenses its characters to other companies to monetize its intellectual property. — そのスタジオは他社にキャラクターの使用を許諾し、知的財産から収益を得ている。",
+        "Creators can monetize their videos through ads or paid memberships. — クリエイターは広告や有料会員制度で動画を収益化できる。"
+      ]
+    }
   }
 ]
