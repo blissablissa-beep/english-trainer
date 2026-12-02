@@ -2836,5 +2836,117 @@
         "The software mismatched several photos and captions. — ソフトが何枚かの写真に誤ったキャプションを対応づけた。"
       ]
     }
+  },
+  {
+    "id": "inconsistency",
+    "sid": "2026-02226",
+    "word": "inconsistency",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable or uncountable noun",
+      "forms": {
+        "plural": "inconsistencies"
+      },
+      "patterns": [
+        "an inconsistency between A and B",
+        "an inconsistency in + account/data",
+        "inconsistency in + quality/performance"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌɪnkənˈsɪstənsi/",
+        "uk": "/ˌɪnkənˈsɪstənsi/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a point at which facts, statements, or rules fail to agree",
+        "a lack of uniformity or reliability over time or across cases"
+      ],
+      "ja": [
+        "事実・説明・規則などの食い違い、不整合、矛盾点",
+        "品質や対応などの一貫性のなさ、ばらつき"
+      ]
+    },
+    "nuance": {
+      "en": "An inconsistency often raises a question about whether the same facts, rules, or standards have been applied throughout. Countable inconsistencies are specific points of conflict. Uncountable inconsistency can describe a general lack of steadiness.",
+      "ja": "inconsistency は、事実関係や基準が全体を通じてそろっていないときに使いやすい。複数形 inconsistencies は個々の食い違いを指し、不可算では品質や対応が安定しない状態を表せる。"
+    },
+    "minimal": {
+      "en": [
+        "A mismatch between a candidate’s skills and a job’s requirements concerns fit. Inconsistencies in a candidate’s account concern details that do not agree with one another. Incongruity often emphasizes how oddly two things go together."
+      ],
+      "ja": [
+        "a mismatch between a candidate’s skills and a job’s requirements は、技能と職務要件の不適合。inconsistencies in a candidate’s account は、その人の説明の中でつじつまが合わない点。incongruity は、組み合わせの場違いさやちぐはぐさを表すことが多い。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "discrepancy",
+        "note": {
+          "en": "Often used for a difference between two figures or records that are expected to agree.",
+          "ja": "一致するはずの二つの数字や記録に食い違いがあるときによく使う。"
+        }
+      },
+      {
+        "word": "contradiction",
+        "note": {
+          "en": "Suggests a direct conflict, especially when two statements cannot both be true.",
+          "ja": "特に二つの発言が同時には成り立たないような、明確な矛盾を表す。"
+        }
+      },
+      {
+        "word": "variability",
+        "note": {
+          "en": "A more neutral word for how much something varies across cases or over time.",
+          "ja": "ケースや時期によってどれくらい変動するかを表す、より中立的な語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "In- negates consistency. The related verb consist goes back to Latin consistere, used for standing firm or taking a stand.",
+      "ja": "否定の接頭辞 in- と consistency（一貫性）から成る。関連する consist は、ラテン語 consistere（しっかり立つ、立ち止まる）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "Widerspruch / Unstimmigkeit / Uneinheitlichkeit",
+      "it": "incoerenza / incongruenza / disomogeneità",
+      "fr": "incohérence / irrégularité",
+      "es": "incoherencia / inconsistencia / irregularidad"
+    },
+    "collocations": {
+      "en": [
+        "an inconsistency between two statements",
+        "spot an inconsistency",
+        "resolve inconsistencies in the data",
+        "internal inconsistency",
+        "inconsistency in quality",
+        "inconsistency in enforcement"
+      ],
+      "ja": [
+        "an inconsistency between two statements — 二つの発言の食い違い",
+        "spot an inconsistency — 矛盾点に気づく",
+        "resolve inconsistencies in the data — データの不整合を解消する",
+        "internal inconsistency — 内部の不整合",
+        "inconsistency in quality — 品質のばらつき",
+        "inconsistency in enforcement — 規則の適用に一貫性がないこと"
+      ]
+    },
+    "example": {
+      "en": [
+        "The reviewer pointed out an inconsistency between the dates in the report and those in the appendix.",
+        "Customers complained about inconsistency in the quality of the service.",
+        "The examiner identified several inconsistencies in the applicant’s explanation."
+      ],
+      "ja": [
+        "The reviewer pointed out an inconsistency between the dates in the report and those in the appendix. — 査読者は、報告書と付録の日付に食い違いがあると指摘した。",
+        "Customers complained about inconsistency in the quality of the service. — 利用客から、サービスの質にばらつきがあると苦情が出た。",
+        "The examiner identified several inconsistencies in the applicant’s explanation. — 審査官は、出願人の説明につじつまが合わない点をいくつか見つけた。"
+      ]
+    }
   }
 ]
