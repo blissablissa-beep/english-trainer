@@ -9708,5 +9708,101 @@
         "The doctor carried out a head-to-toe examination. — 医師は全身を診察した。"
       ]
     }
+  },
+  {
+    "id": "argue",
+    "sid": "2026-02198",
+    "word": "argue",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive / intransitive verb",
+      "forms": {
+        "base": "argue",
+        "past": "argued",
+        "pastParticiple": "argued",
+        "presentParticiple": "arguing"
+      },
+      "patterns": [
+        "argue with + person",
+        "argue about/over + subject",
+        "argue that + clause",
+        "argue for/against + proposal",
+        "argue in favor of + proposal"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈɑːrɡjuː/",
+        "uk": "/ˈɑːɡjuː/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to disagree with someone in words, often heatedly",
+        "to give reasons in support of or against a position"
+      ],
+      "ja": [
+        "口論する、言い争う",
+        "根拠を挙げて主張する、賛成・反対の論拠を示す"
+      ]
+    },
+    "nuance": {
+      "en": "Argue with names the other person, and argue about or over names the issue. In articles and formal discussions, argue that introduces a position presented with reasons. Argue for or against indicates the side being supported.",
+      "ja": "argue with は言い争う相手、argue about / over は争点を示す。論文や改まった議論では、argue that は根拠を添えて示す主張の内容を導く。argue for / against は、どちらの立場を支持するかを示す。"
+    },
+    "minimal": {
+      "en": [
+        "Discuss a proposal means to talk it over. Argue for a proposal means to give reasons for supporting it.",
+        "Claim that introduces something asserted to be true. Argue that usually signals that reasons are offered for the assertion."
+      ],
+      "ja": [
+        "discuss a proposal は提案について話し合うこと。argue for a proposal は理由を挙げて提案を支持すること。",
+        "claim that は事実だと主張する内容を導く。argue that はその主張に論拠を示すという含みが出やすい。"
+      ]
+    },
+    "etymology": {
+      "en": "From Old French arguer, ultimately from Latin arguere, meaning to make clear, demonstrate, or prove.",
+      "ja": "古フランス語 arguer を経て、ラテン語 arguere（明らかにする、立証する）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "streiten / argumentieren / geltend machen",
+      "it": "litigare / sostenere",
+      "fr": "se disputer / soutenir",
+      "es": "discutir / argumentar / sostener"
+    },
+    "collocations": {
+      "en": [
+        "argue with a colleague",
+        "argue over money",
+        "argue that a proposal is flawed",
+        "argue for change",
+        "argue against the proposal",
+        "argue a case"
+      ],
+      "ja": [
+        "argue with a colleague — 同僚と言い争う",
+        "argue over money — お金のことで言い争う",
+        "argue that a proposal is flawed — 提案に欠陥があると論じる",
+        "argue for change — 改革の必要性を論じる",
+        "argue against the proposal — 提案への反対理由を述べる",
+        "argue a case — 根拠を挙げて立場を弁護する"
+      ]
+    },
+    "example": {
+      "en": [
+        "They argued over who should pay for the repairs.",
+        "The authors argue that the policy benefits larger firms more than smaller ones.",
+        "The lawyer argued that the two trademarks were unlikely to be confused."
+      ],
+      "ja": [
+        "They argued over who should pay for the repairs. — 修理代を誰が払うべきかをめぐって、二人は言い争った。",
+        "The authors argue that the policy benefits larger firms more than smaller ones. — 著者らは、その政策が小規模企業よりも大企業に利益をもたらすと論じている。",
+        "The lawyer argued that the two trademarks were unlikely to be confused. — 弁護士は、二つの商標が混同されるおそれは低いと主張した。"
+      ]
+    }
   }
 ]
