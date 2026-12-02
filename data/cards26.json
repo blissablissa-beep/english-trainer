@@ -565,5 +565,120 @@
         }
       }
     ]
+  },
+  {
+    "id": "depict",
+    "sid": "2026-02206",
+    "word": "depict",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "art"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": {
+        "base": "depict",
+        "past": "depicted",
+        "pastParticiple": "depicted",
+        "presentParticiple": "depicting"
+      },
+      "patterns": [
+        "depict + person/scene/event",
+        "depict A as + noun/adjective",
+        "depict someone + -ing",
+        "be depicted in + medium"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/dɪˈpɪkt/",
+        "uk": "/dɪˈpɪkt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to show someone or something in a picture, film, or other visual medium",
+        "to present a scene, event, or person in words so that the audience can imagine it"
+      ],
+      "ja": [
+        "人や物事を絵・映像などで描く、表す",
+        "場面や出来事、人物の姿を言葉で描写する"
+      ]
+    },
+    "nuance": {
+      "en": "Depict often draws attention to what a picture, film, or text shows. Depict A as B tells us how A is represented. Depict someone doing something identifies the action shown.",
+      "ja": "depict は、絵・映像・文章が何を描き出しているかに焦点を置くことが多い。depict A as B は「AをBとして描く」。depict someone doing something は「人が～しているところを描く」。"
+    },
+    "minimal": {
+      "en": [
+        "The witness described the scene is natural for an account given to someone. The painting depicts the scene is natural for a visual representation."
+      ],
+      "ja": [
+        "The witness described the scene. は目撃者が場面の様子を言葉で伝えたこと。The painting depicts the scene. は絵にその場面が描かれていること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "describe",
+        "note": {
+          "en": "Common when someone gives details in words, as in describe the route to me.",
+          "ja": "様子や特徴を言葉で伝えるときに広く使う。describe the route to me は「私に道順を説明する」。"
+        }
+      },
+      {
+        "word": "portray",
+        "note": {
+          "en": "Often highlights the impression created of a person or group. It can also mean to play a character in a film or play.",
+          "ja": "人物や集団がどんな印象に描かれるかに焦点を置きやすい。映画や芝居で役を演じる意味もある。"
+        }
+      },
+      {
+        "word": "represent",
+        "note": {
+          "en": "A broader term that also covers standing for something symbolically, as when a color represents an idea.",
+          "ja": "表現することを広く指し、色がある概念を象徴するような場合にも使える。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin depictus, the past participle of depingere, “to paint or portray.” Its root pingere means “to paint.” In English, the visual sense later extended to portrayal in words.",
+      "ja": "ラテン語 depingere（絵に描く、描写する）の過去分詞 depictus に由来する。語根は pingere（絵を描く）。英語では絵で描く意味から、言葉で描写する意味にも広がった。"
+    },
+    "equivalents": {
+      "de": "darstellen / abbilden",
+      "it": "raffigurare / rappresentare",
+      "fr": "représenter / dépeindre",
+      "es": "representar / retratar"
+    },
+    "collocations": {
+      "en": [
+        "depict a scene",
+        "depict everyday life",
+        "depict someone as a hero",
+        "vividly depict",
+        "be depicted in a painting"
+      ],
+      "ja": [
+        "depict a scene — 場面を描く",
+        "depict everyday life — 日常生活を描く",
+        "depict someone as a hero — 人を英雄として描く",
+        "vividly depict — 生き生きと描写する",
+        "be depicted in a painting — 絵に描かれている"
+      ]
+    },
+    "example": {
+      "en": [
+        "The painting depicts two children playing by the river.",
+        "The novel depicts everyday life in a small town after the factory closes.",
+        "The film depicts her as a leader who listens to her team."
+      ],
+      "ja": [
+        "The painting depicts two children playing by the river. — その絵は、川辺で遊ぶ二人の子どもを描いている。",
+        "The novel depicts everyday life in a small town after the factory closes. — その小説は、工場が閉鎖されたあとの小さな町の日常を描いている。",
+        "The film depicts her as a leader who listens to her team. — その映画は彼女を、チームの声に耳を傾けるリーダーとして描いている。"
+      ]
+    }
   }
 ]
