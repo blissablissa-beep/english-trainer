@@ -1348,5 +1348,130 @@
         "The sensor’s relative insensitivity to changes in humidity makes it suitable for outdoor use. — そのセンサーは湿度の変化に比較的影響されにくく、屋外での使用に向いている。"
       ]
     }
+  },
+  {
+    "id": "organ",
+    "sid": "2026-02213",
+    "word": "organ",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "biology",
+      "music"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": {
+        "plural": "organs"
+      },
+      "patterns": [
+        "a vital organ",
+        "play the organ",
+        "an organ of + organization",
+        "the official organ of + organization"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈɔːrɡən/",
+        "uk": "/ˈɔːɡən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a part of a living thing with a particular function",
+        "a keyboard instrument, traditionally one that produces sound by sending air through pipes",
+        "a body within an organization or system that performs a particular function",
+        "a publication that expresses the views of an organization"
+      ],
+      "ja": [
+        "生き物の器官、身体の臓器",
+        "鍵盤楽器のオルガン。伝統的なパイプオルガンは管に空気を送って音を出す",
+        "組織などの中で特定の役割を担う機関",
+        "団体の見解などを伝える機関紙・機関誌"
+      ]
+    },
+    "nuance": {
+      "en": "Organ is broader than internal organ. The skin is an organ, and plants have organs such as leaves. In organizational contexts, organ is a formal term for a body with an assigned function. If the context is publishing, an official organ may be the group’s newspaper or journal.",
+      "ja": "organ は「内臓」に限らず、皮膚や植物の葉なども含む。組織についての organ は、特定の機能を担う「機関」を指す改まった語。出版の文脈で official organ とあれば、団体の機関紙・機関誌を指すことがある。"
+    },
+    "minimal": {
+      "en": [
+        "An organ performs a function in the body. An organ system is a group of organs that work together, as in the digestive system."
+      ],
+      "ja": [
+        "organ は個々の器官。organ system（器官系）は、消化器系のように、複数の器官が協力して機能するまとまり。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "body part",
+        "note": {
+          "en": "A broader everyday expression for any part of the body. Organ highlights a distinct biological function.",
+          "ja": "体の一部を広く指す日常語。organ は特定の生物学的な機能を持つことに焦点がある。"
+        }
+      },
+      {
+        "word": "body",
+        "note": {
+          "en": "A general term for a group with an assigned role, as in a governing body.",
+          "ja": "役割のある集団や機関を指す一般的な語。a governing body は「運営機関」。"
+        }
+      },
+      {
+        "word": "mouthpiece",
+        "note": {
+          "en": "Can describe a person or publication that voices a group’s views, often with a critical tone.",
+          "ja": "団体の意見を代弁する人や媒体を指し、批判的な響きを伴うことが多い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Greek organon, “tool” or “instrument,” through Latin organum and early French and English forms. The idea of a part or tool that performs a function connects several of the modern senses.",
+      "ja": "ギリシャ語 organon（道具、楽器）が、ラテン語 organum や古いフランス語・英語の形を経て入った語。「ある働きを担うもの」という考え方が、楽器・器官・機関の意味をつないでいる。"
+    },
+    "equivalents": {
+      "de": "Organ / Orgel / offizielles Sprachrohr",
+      "it": "organo",
+      "fr": "organe / orgue",
+      "es": "órgano"
+    },
+    "collocations": {
+      "en": [
+        "a vital organ",
+        "internal organs",
+        "a sensory organ",
+        "organ donation",
+        "play the organ",
+        "a pipe organ",
+        "an organ of the state",
+        "the official organ of an association"
+      ],
+      "ja": [
+        "a vital organ — 生命維持に重要な臓器",
+        "internal organs — 内臓",
+        "a sensory organ — 感覚器官",
+        "organ donation — 臓器提供",
+        "play the organ — オルガンを弾く",
+        "a pipe organ — パイプオルガン",
+        "an organ of the state — 国家機関",
+        "the official organ of an association — 協会の公式機関紙・機関誌"
+      ]
+    },
+    "example": {
+      "en": [
+        "The skin is the largest organ in the human body.",
+        "She played the organ at the church service.",
+        "The assembly is the main decision-making organ of the association.",
+        "The monthly journal became the official organ of the association."
+      ],
+      "ja": [
+        "The skin is the largest organ in the human body. — 皮膚は人体で最も大きな器官だ。",
+        "She played the organ at the church service. — 彼女は教会の礼拝でオルガンを弾いた。",
+        "The assembly is the main decision-making organ of the association. — 総会は、その協会の主要な意思決定機関だ。",
+        "The monthly journal became the official organ of the association. — その月刊誌は協会の公式機関誌になった。"
+      ]
+    }
   }
 ]
