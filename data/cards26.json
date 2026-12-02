@@ -792,5 +792,120 @@
         "The exhibition includes several early depictions of the city. — 展覧会には、その街を描いた初期の作品がいくつか展示されている。"
       ]
     }
+  },
+  {
+    "id": "portray",
+    "sid": "2026-02208",
+    "word": "portray",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "art"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": {
+        "base": "portray",
+        "past": "portrayed",
+        "pastParticiple": "portrayed",
+        "presentParticiple": "portraying"
+      },
+      "patterns": [
+        "portray + person/place/event",
+        "portray A as + noun/adjective",
+        "be portrayed by + actor",
+        "be portrayed in + medium"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/pɔːrˈtreɪ/",
+        "uk": "/pɔːˈtreɪ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to represent someone or something in a particular way in art, writing, or media",
+        "to play a person or character in a film, play, or other performance"
+      ],
+      "ja": [
+        "人や物事を絵・文章・映像などで描く、ある人物像や印象を伝える",
+        "映画や芝居などで人物・役を演じる"
+      ]
+    },
+    "nuance": {
+      "en": "Portray A as B highlights the impression a work or speaker creates of A. When an actor is the subject, portray often means to play the role. In She was portrayed by a newcomer, by introduces the actor.",
+      "ja": "portray A as B は「AをBとして描く」。作品や人物がどんな印象で描き出されているかに注目するときに使う。俳優が主語なら「役を演じる」という意味になりやすい。She was portrayed by a newcomer. の by の後ろには演じた俳優が来る。"
+    },
+    "minimal": {
+      "en": [
+        "The film depicts the protests refers to the events it shows. The film portrays the mayor as indecisive highlights the impression it creates of the mayor."
+      ],
+      "ja": [
+        "The film depicts the protests. は映画がどんな出来事を描いているかを述べる。The film portrays the mayor as indecisive. は、市長を優柔不断な人物として描いた、という人物像に焦点がある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "depict",
+        "note": {
+          "en": "Often focuses on what a picture, film, or text shows. It also works with as to describe a particular representation.",
+          "ja": "絵・映像・文章が何を描いているかに焦点を置きやすい。as を使って、どう描いたかを示すこともできる。"
+        }
+      },
+      {
+        "word": "describe",
+        "note": {
+          "en": "A broad verb for giving details in words, as in describe the route to me.",
+          "ja": "様子や特徴を言葉で伝えるときに広く使う。describe the route to me は「私に道順を説明する」。"
+        }
+      },
+      {
+        "word": "play",
+        "note": {
+          "en": "The everyday verb for acting a role. Portray can draw more attention to the actor’s interpretation of the character.",
+          "ja": "役を演じるときの一般的な動詞。portray には、俳優がその人物をどう表現するかに焦点が当たることがある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Anglo-French purtraire and Old French portraire, “to draw or paint.” The second element goes back to Latin trahere, “to draw or pull.” Portrait comes from the same French word family.",
+      "ja": "アングロ・フランス語 purtraire や古フランス語 portraire（絵に描く）に由来する。後半の要素はラテン語 trahere（引く）にさかのぼる。portrait（肖像）も同じフランス語の語族。"
+    },
+    "equivalents": {
+      "de": "darstellen / schildern / spielen",
+      "it": "ritrarre / rappresentare / interpretare",
+      "fr": "dépeindre / représenter / incarner",
+      "es": "retratar / representar / interpretar"
+    },
+    "collocations": {
+      "en": [
+        "portray someone as a hero",
+        "portray a historical figure",
+        "portray a character convincingly",
+        "be portrayed in the media",
+        "be portrayed by an actor"
+      ],
+      "ja": [
+        "portray someone as a hero — 人を英雄として描く",
+        "portray a historical figure — 歴史上の人物を描く・演じる",
+        "portray a character convincingly — 説得力のある演技で役を演じる",
+        "be portrayed in the media — メディアで描かれる",
+        "be portrayed by an actor — 俳優が演じる"
+      ]
+    },
+    "example": {
+      "en": [
+        "The documentary portrays the mayor as a cautious negotiator.",
+        "In the film, she portrays a young lawyer taking on her first major case.",
+        "The novel portrays family life through the eyes of a child."
+      ],
+      "ja": [
+        "The documentary portrays the mayor as a cautious negotiator. — そのドキュメンタリーは市長を慎重な交渉役として描いている。",
+        "In the film, she portrays a young lawyer taking on her first major case. — その映画で彼女は、初めての大きな事件を担当する若手弁護士を演じる。",
+        "The novel portrays family life through the eyes of a child. — その小説は、子どもの目を通して家族の暮らしを描いている。"
+      ]
+    }
   }
 ]
