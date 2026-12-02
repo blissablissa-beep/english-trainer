@@ -8597,5 +8597,93 @@
         "Free time became a scarce commodity after we moved. — 引っ越してからは、自由な時間がなかなか取れなくなった。"
       ]
     }
+  },
+  {
+    "id": "commoditize",
+    "sid": "2026-02186",
+    "word": "commoditize",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "business",
+      "economics"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "variants": [
+        "commoditise"
+      ],
+      "forms": {
+        "base": "commoditize",
+        "past": "commoditized",
+        "pastParticiple": "commoditized",
+        "presentParticiple": "commoditizing"
+      },
+      "patterns": [
+        "commoditize + product/service",
+        "become commoditized"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kəˈmɑːdətaɪz/",
+        "uk": "/kəˈmɒdɪtaɪz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to make a product or service interchangeable with competing offerings, often making price a key factor"
+      ],
+      "ja": [
+        "製品・サービスをコモディティ化する。他社のものとの差が小さくなり、価格が選択の決め手になりやすい状態にする"
+      ]
+    },
+    "nuance": {
+      "en": "Common in business discussions. As competing offerings come to be seen as interchangeable, buyers can switch suppliers more easily. Become commoditized describes this change without naming a cause.",
+      "ja": "ビジネスで使われる語。買い手が他社の製品・サービスでも同じように使えると見なすと、提供元を替えやすくなる。原因に触れずに「コモディティ化する」と述べるなら become commoditized が使える。"
+    },
+    "minimal": {
+      "en": [
+        "Commoditize often emphasizes the loss of differentiation between competing offerings. Commodify often emphasizes turning something into an item of trade, as in commodify personal data. The two verbs can overlap."
+      ],
+      "ja": [
+        "commoditize は競合との違いが薄れ、代替しやすくなることに焦点を置きやすい。commodify は commodify personal data（個人データを売買の対象にする）のように、何かを商品として扱うことに焦点を置きやすい。両語の意味が重なる場合もある。"
+      ]
+    },
+    "etymology": {
+      "en": "Formed from commodity with the verb-forming suffix -ize, giving the sense of making something into a commodity.",
+      "ja": "commodity（取引される商品）をもとに、動詞を作る接尾辞 -ize を加えた語。商品として代替しやすくするという意味で使われる。"
+    },
+    "equivalents": {
+      "de": "zur austauschbaren Ware machen",
+      "it": "rendere un prodotto intercambiabile",
+      "fr": "banaliser / rendre interchangeable",
+      "es": "convertir en un producto indiferenciado"
+    },
+    "collocations": {
+      "en": [
+        "commoditize a service",
+        "become increasingly commoditized",
+        "a commoditized product",
+        "a commoditized market"
+      ],
+      "ja": [
+        "commoditize a service — サービスをコモディティ化する",
+        "become increasingly commoditized — 差別化がますます難しくなる",
+        "a commoditized product — 競合品で代替しやすい製品",
+        "a commoditized market — 製品の差が小さい市場"
+      ]
+    },
+    "example": {
+      "en": [
+        "Standard interfaces helped commoditize basic cloud storage.",
+        "As basic hosting became commoditized, providers began competing on price."
+      ],
+      "ja": [
+        "Standard interfaces helped commoditize basic cloud storage. — 標準化されたインターフェースの普及で、基本的なクラウドストレージは他社のサービスでも代替しやすくなった。",
+        "As basic hosting became commoditized, providers began competing on price. — 基本的なホスティングサービスの差が小さくなるにつれ、各社は価格で競争するようになった。"
+      ]
+    }
   }
 ]
