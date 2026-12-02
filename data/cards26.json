@@ -2720,5 +2720,121 @@
         "A bright red vending machine looked incongruous in the quiet stone courtyard. — 静かな石造りの中庭で、真っ赤な自動販売機が妙に浮いて見えた。"
       ]
     }
+  },
+  {
+    "id": "mismatch",
+    "sid": "2026-02225",
+    "word": "mismatch",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb"
+    ],
+    "grammar": {
+      "pos": "countable noun / transitive verb",
+      "forms": {
+        "base": "mismatch",
+        "past": "mismatched",
+        "pastParticiple": "mismatched",
+        "presentParticiple": "mismatching",
+        "plural": "mismatches"
+      },
+      "patterns": [
+        "a mismatch between A and B",
+        "a mismatch in + feature",
+        "mismatch A and B",
+        "be mismatched"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "noun /ˈmɪsmætʃ/, verb /ˌmɪsˈmætʃ/",
+        "uk": "noun /ˈmɪsmætʃ/, verb /ˌmɪsˈmætʃ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a lack of fit or agreement between two things that are expected to correspond",
+        "to put together or pair things that do not fit each other"
+      ],
+      "ja": [
+        "不一致、ミスマッチ。本来かみ合うはずのものが合っていないこと",
+        "合わないもの同士を組み合わせる、誤った相手と対応づける"
+      ]
+    },
+    "nuance": {
+      "en": "A mismatch can concern expectations, requirements, or records. It often describes a concrete problem, as in a mismatch between a candidate’s skills and the job requirements. Mismatched is common as an adjective, as in mismatched socks.",
+      "ja": "期待と実際、要件と技能、二つの記録の値などが合わない場合に使える。a mismatch between a candidate’s skills and the job requirements は「応募者の技能と職務要件の不一致」。mismatched socks（左右がそろっていない靴下）のように mismatched もよく使う。"
+    },
+    "minimal": {
+      "en": [
+        "A mismatch between supply and demand describes a practical imbalance. An incongruity between a cheerful tone and bad news highlights how oddly the two go together."
+      ],
+      "ja": [
+        "a mismatch between supply and demand は需給がかみ合わないという実務的な問題。an incongruity between a cheerful tone and bad news は、明るい口調で悪い知らせを伝えることのちぐはぐさを表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "discrepancy",
+        "note": {
+          "en": "Natural for a difference between figures, measurements, or accounts that should agree.",
+          "ja": "一致するはずの数字・測定値・説明に食い違いがあるときに使いやすい。"
+        }
+      },
+      {
+        "word": "incongruity",
+        "note": {
+          "en": "Emphasizes the oddness of a combination that seems out of place.",
+          "ja": "場にそぐわない組み合わせのちぐはぐさに焦点を置く。"
+        }
+      },
+      {
+        "word": "poor fit",
+        "note": {
+          "en": "Common when someone or something is poorly suited to a role, need, or environment.",
+          "ja": "人や物が、役割・ニーズ・環境に合っていないときに使いやすい。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From mis-, “wrongly” or “badly,” and match, “to fit or correspond.”",
+      "ja": "mis-（誤って、うまくいかず）と match（合う、一致する）から成る。"
+    },
+    "equivalents": {
+      "de": "Diskrepanz / fehlende Übereinstimmung",
+      "it": "mancata corrispondenza / discrepanza",
+      "fr": "inadéquation / écart",
+      "es": "desajuste / discrepancia"
+    },
+    "collocations": {
+      "en": [
+        "a mismatch between expectations and reality",
+        "a mismatch between supply and demand",
+        "a skills mismatch",
+        "a mismatch in the records",
+        "mismatched socks"
+      ],
+      "ja": [
+        "a mismatch between expectations and reality — 期待と現実のずれ",
+        "a mismatch between supply and demand — 需給のミスマッチ",
+        "a skills mismatch — 求められる技能と実際の技能のずれ",
+        "a mismatch in the records — 記録上の不一致",
+        "mismatched socks — 左右がそろっていない靴下"
+      ]
+    },
+    "example": {
+      "en": [
+        "There was a mismatch between the skills the job required and the training we offered.",
+        "We found a mismatch between the amount on the invoice and the amount paid.",
+        "The software mismatched several photos and captions."
+      ],
+      "ja": [
+        "There was a mismatch between the skills the job required and the training we offered. — その仕事に必要な技能と、私たちが提供した研修の内容にずれがあった。",
+        "We found a mismatch between the amount on the invoice and the amount paid. — 請求書の金額と実際の支払額が一致していないことが分かった。",
+        "The software mismatched several photos and captions. — ソフトが何枚かの写真に誤ったキャプションを対応づけた。"
+      ]
+    }
   }
 ]
