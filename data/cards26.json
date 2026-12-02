@@ -3065,5 +3065,114 @@
         "There was a striking dissonance between the company’s public promises and its actions. — その会社が公に約束したことと実際の行動には、際立った食い違いがあった。"
       ]
     }
+  },
+  {
+    "id": "entire",
+    "sid": "2026-02228",
+    "word": "entire",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "the entire + noun",
+        "an entire + singular noun",
+        "my/your/their entire + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˈtaɪr/",
+        "uk": "/ɪnˈtaɪə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "including every part, member, or moment of something, considered as a whole"
+      ],
+      "ja": [
+        "全体の、すべての、丸ごとの、ひと続きの期間すべてにわたる"
+      ]
+    },
+    "nuance": {
+      "en": "Entire usually comes before a noun. It can emphasize full coverage, as in the entire report, or an unexpectedly large amount or duration, as in an entire week.",
+      "ja": "通常は名詞の前に置く。the entire report は報告書を最初から最後まで含むことを強調する。an entire week は「丸一週間」と、期間の長さを強調できる。"
+    },
+    "minimal": {
+      "en": [
+        "The entire team and the whole team both include every member. All the team members expresses the same idea with a plural noun, and all comes before the.",
+        "I read the entire report emphasizes that I read every part. I read all the reports means I read every report in the group."
+      ],
+      "ja": [
+        "the entire team と the whole team はどちらもチームの全員を指す。all the team members でも同じことを表せるが、名詞は複数形で、all は the の前に置く。",
+        "I read the entire report. は一つの報告書を隅々まで読んだこと。I read all the reports. は複数の報告書を一つ残らず読んだこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "whole",
+        "note": {
+          "en": "The closest everyday equivalent in phrases such as the whole day or the whole story.",
+          "ja": "the whole day（一日中）や the whole story（話の全体）のように使える、日常的で意味の近い語。"
+        }
+      },
+      {
+        "word": "all",
+        "note": {
+          "en": "Can cover every member or the full amount, as in all the files or all the water.",
+          "ja": "all the files（すべてのファイル）や all the water（水の全量）のように、複数のものや量全体にも使う。"
+        }
+      },
+      {
+        "word": "complete",
+        "note": {
+          "en": "Often emphasizes that all the required parts are present, as in a complete set.",
+          "ja": "a complete set（一式そろったセット）のように、必要なものが欠けずにそろっていることを強調する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French entier, “whole” or “intact,” ultimately from Latin integer, “whole” or “untouched.” The mathematical noun integer comes from the same Latin word.",
+      "ja": "古フランス語 entier（完全な、欠けていない）を経て、ラテン語 integer（完全な、手を加えられていない）にさかのぼる。数学の integer（整数）も同じラテン語に由来する。"
+    },
+    "equivalents": {
+      "de": "ganz / gesamt",
+      "it": "intero",
+      "fr": "entier",
+      "es": "entero"
+    },
+    "collocations": {
+      "en": [
+        "the entire team",
+        "the entire document",
+        "the entire process",
+        "an entire week",
+        "my entire life",
+        "across the entire country"
+      ],
+      "ja": [
+        "the entire team — チーム全員",
+        "the entire document — 文書全体",
+        "the entire process — 工程全体、一連の手順すべて",
+        "an entire week — 丸一週間",
+        "my entire life — 私の人生のすべて",
+        "across the entire country — 全国にわたって"
+      ]
+    },
+    "example": {
+      "en": [
+        "I read the entire report before the meeting.",
+        "The entire team helped prepare for the launch.",
+        "We spent an entire week trying to figure out what had gone wrong."
+      ],
+      "ja": [
+        "I read the entire report before the meeting. — 会議の前に報告書を最初から最後まで読んだ。",
+        "The entire team helped prepare for the launch. — 立ち上げの準備にはチーム全員が協力した。",
+        "We spent an entire week trying to figure out what had gone wrong. — 何がうまくいかなかったのかを突き止めるのに、丸一週間かかった。"
+      ]
+    }
   }
 ]
