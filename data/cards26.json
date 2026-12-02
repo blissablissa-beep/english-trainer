@@ -1243,5 +1243,110 @@
         "The search is case-insensitive, so typing ABC also finds abc. — この検索は大文字と小文字を区別しないので、ABC と入力しても abc が見つかる。"
       ]
     }
+  },
+  {
+    "id": "insensitivity",
+    "sid": "2026-02212",
+    "word": "insensitivity",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun",
+      "patterns": [
+        "insensitivity to + noun",
+        "show insensitivity to + noun",
+        "criticize someone for their insensitivity"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˌsensəˈtɪvəti/",
+        "uk": "/ɪnˌsensɪˈtɪvəti/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a failure to notice or consider other people’s feelings or needs",
+        "a lack of sensitivity or responsiveness to a particular stimulus or change"
+      ],
+      "ja": [
+        "人の気持ちや事情に対する無神経さ、配慮の欠如",
+        "特定の刺激や変化に対する感度の低さ、反応しにくさ"
+      ]
+    },
+    "nuance": {
+      "en": "In social contexts, insensitivity often criticizes a failure to consider how others are affected. In technical contexts, it describes little or no response to a factor, which can be desirable in a device.",
+      "ja": "対人関係では、相手への影響を考えなかったことを非難する響きがある。技術的には、ある要因にほとんど反応しない性質を指し、装置の長所になる場合もある。"
+    },
+    "minimal": {
+      "en": [
+        "The remark was insensitive to local concerns uses the adjective. The remark showed insensitivity to local concerns uses the noun. Both take to before the concern that was overlooked."
+      ],
+      "ja": [
+        "The remark was insensitive to local concerns. では形容詞を使う。The remark showed insensitivity to local concerns. では名詞を使う。どちらも配慮を欠いた対象を to の後ろに置く。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "inconsiderateness",
+        "note": {
+          "en": "Emphasizes failure to consider other people’s needs or convenience.",
+          "ja": "人の必要や都合を考慮しない、思いやりのなさに焦点がある。"
+        }
+      },
+      {
+        "word": "tactlessness",
+        "note": {
+          "en": "Emphasizes saying or doing something that is poorly judged in a delicate situation.",
+          "ja": "微妙な場面で配慮に欠けたことを言ったりしたりする、気の利かなさに焦点がある。"
+        }
+      },
+      {
+        "word": "unresponsiveness",
+        "note": {
+          "en": "Describes a lack of response. In a technical context, it can apply to an input or stimulus that produces no noticeable change.",
+          "ja": "反応が見られないこと。技術的な文脈では、入力や刺激を与えても目立つ変化が起きない場合に使える。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from insensitive and the noun-forming suffix -ity. The base sensitive belongs to the word family of Latin sentire, “to feel or perceive.”",
+      "ja": "insensitive（無神経な、反応しにくい）に名詞を作る接尾辞 -ity が付いた形。土台の sensitive はラテン語 sentire（感じる、知覚する）につながる語族。"
+    },
+    "equivalents": {
+      "de": "Taktlosigkeit / Unempfindlichkeit",
+      "it": "insensibilità / mancanza di tatto",
+      "fr": "insensibilité / manque de tact",
+      "es": "insensibilidad / falta de tact"
+    },
+    "collocations": {
+      "en": [
+        "insensitivity to other people’s feelings",
+        "show insensitivity to local needs",
+        "criticize someone for their insensitivity",
+        "relative insensitivity to temperature changes",
+        "case insensitivity"
+      ],
+      "ja": [
+        "insensitivity to other people’s feelings — 他人の気持ちへの無神経さ",
+        "show insensitivity to local needs — 地域の事情に配慮を欠く",
+        "criticize someone for their insensitivity — 配慮を欠いたとして人を批判する",
+        "relative insensitivity to temperature changes — 温度変化の影響を比較的受けにくいこと",
+        "case insensitivity — 大文字と小文字を区別しない性質"
+      ]
+    },
+    "example": {
+      "en": [
+        "His apology acknowledged his insensitivity to how the joke might affect others.",
+        "The sensor’s relative insensitivity to changes in humidity makes it suitable for outdoor use."
+      ],
+      "ja": [
+        "His apology acknowledged his insensitivity to how the joke might affect others. — 彼は謝罪の中で、その冗談が他の人にどう影響するかへの配慮が足りなかったと認めた。",
+        "The sensor’s relative insensitivity to changes in humidity makes it suitable for outdoor use. — そのセンサーは湿度の変化に比較的影響されにくく、屋外での使用に向いている。"
+      ]
+    }
   }
 ]
