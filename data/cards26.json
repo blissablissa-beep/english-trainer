@@ -1130,5 +1130,118 @@
         "The researchers measured the rate of photosynthesis in leaves exposed to different levels of light. — 研究者たちは、異なる強さの光を当てた葉の光合成速度を測った。"
       ]
     }
+  },
+  {
+    "id": "insensitive",
+    "sid": "2026-02211",
+    "word": "insensitive",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": {
+        "comparative": "more insensitive",
+        "superlative": "most insensitive"
+      },
+      "patterns": [
+        "be insensitive to + noun",
+        "an insensitive + remark/person",
+        "It was insensitive of + person + to-infinitive"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˈsensətɪv/",
+        "uk": "/ɪnˈsensɪtɪv/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "failing to notice or consider other people’s feelings or needs",
+        "not reacting, or reacting very little, to a stimulus or change"
+      ],
+      "ja": [
+        "人の気持ちや事情に無神経な、配慮を欠いた",
+        "刺激や変化に反応しない、反応しにくい、影響を受けにくい"
+      ]
+    },
+    "nuance": {
+      "en": "An insensitive remark can hurt someone even if the speaker did not intend to. In technical writing, insensitive to describes a weak or absent response, as in a sensor insensitive to changes in humidity.",
+      "ja": "an insensitive remark は、悪気がなくても相手を傷つけるような配慮に欠けた発言。技術文書の insensitive to は反応が弱い、または反応しないことを表す。たとえば湿度の変化に反応しにくいセンサーについて使える。"
+    },
+    "minimal": {
+      "en": [
+        "Case-insensitive search treats A and a alike. The word insensitive can be neutral in a technical context.",
+        "It was insensitive of him to make that joke judges the act. He was insensitive to her feelings identifies what he failed to consider."
+      ],
+      "ja": [
+        "case-insensitive search は A と a を区別しない検索。技術用語の insensitive は中立的に使える。",
+        "It was insensitive of him to make that joke. は冗談を言った行為への評価。He was insensitive to her feelings. は配慮が足りなかった対象を示す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "inconsiderate",
+        "note": {
+          "en": "Often describes behavior that overlooks other people’s needs or convenience.",
+          "ja": "相手の都合や必要なことを考えずに行動する「思いやりのない」の意味で使いやすい。"
+        }
+      },
+      {
+        "word": "tactless",
+        "note": {
+          "en": "Especially natural for a remark made without the tact a delicate situation calls for.",
+          "ja": "微妙な場面で気の利かない発言をしたり、余計なことを言ったりするときに合う。"
+        }
+      },
+      {
+        "word": "unresponsive",
+        "note": {
+          "en": "Useful for a system or device that does not respond to an input or change.",
+          "ja": "入力や変化に反応しない装置やシステムを表すときに使える。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from the negative prefix in- and sensitive. Sensitive belongs to the word family of Latin sentire, “to feel or perceive.”",
+      "ja": "否定の接頭辞 in- と sensitive（敏感な）から成る。sensitive は、ラテン語 sentire（感じる、知覚する）につながる語族。"
+    },
+    "equivalents": {
+      "de": "taktlos / unsensibel / unempfindlich",
+      "it": "insensibile / privo di tatto",
+      "fr": "insensible / indélicat",
+      "es": "insensible / falto de tacto"
+    },
+    "collocations": {
+      "en": [
+        "an insensitive remark",
+        "insensitive to someone’s feelings",
+        "insensitive to local needs",
+        "relatively insensitive to changes",
+        "case-insensitive search"
+      ],
+      "ja": [
+        "an insensitive remark — 無神経な発言",
+        "insensitive to someone’s feelings — 人の気持ちに無神経な",
+        "insensitive to local needs — 地域の事情に配慮しない",
+        "relatively insensitive to changes — 変化の影響を比較的受けにくい",
+        "case-insensitive search — 大文字と小文字を区別しない検索"
+      ]
+    },
+    "example": {
+      "en": [
+        "It was insensitive of me to joke about your job search.",
+        "The sensor is relatively insensitive to changes in humidity.",
+        "The search is case-insensitive, so typing ABC also finds abc."
+      ],
+      "ja": [
+        "It was insensitive of me to joke about your job search. — 君の就職活動を冗談のネタにしたのは、配慮が足りなかった。",
+        "The sensor is relatively insensitive to changes in humidity. — そのセンサーは湿度変化の影響を比較的受けにくい。",
+        "The search is case-insensitive, so typing ABC also finds abc. — この検索は大文字と小文字を区別しないので、ABC と入力しても abc が見つかる。"
+      ]
+    }
   }
 ]
