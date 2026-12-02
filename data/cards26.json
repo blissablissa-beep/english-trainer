@@ -1033,5 +1033,102 @@
         "Online sales represent 40% of our total revenue. — オンライン販売は当社の総売上高の40%を占める。"
       ]
     }
+  },
+  {
+    "id": "photosynthesis",
+    "sid": "2026-02210",
+    "word": "photosynthesis",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "biology",
+      "science"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "patterns": [
+        "carry out photosynthesis",
+        "use light for photosynthesis",
+        "through photosynthesis",
+        "the rate of photosynthesis"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌfoʊtoʊˈsɪnθəsɪs/",
+        "uk": "/ˌfəʊtəʊˈsɪnθəsɪs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the process by which plants, algae, and certain bacteria use light energy to make organic compounds, typically from carbon dioxide"
+      ],
+      "ja": [
+        "光合成。植物・藻類・一部の細菌が、光のエネルギーを使って、一般に二酸化炭素から有機物を作る過程"
+      ]
+    },
+    "nuance": {
+      "en": "In plants, algae, and cyanobacteria, photosynthesis uses water and releases oxygen. Some other photosynthetic bacteria carry out forms that do not release oxygen. The related adjective is photosynthetic.",
+      "ja": "植物・藻類・シアノバクテリアの光合成は、水を利用して酸素を放出する。一部の細菌には酸素を放出しない光合成もある。形容詞は photosynthetic（光合成の、光合成を行う）。"
+    },
+    "minimal": {
+      "en": [
+        "Photosynthesis uses light energy to build organic compounds. Cellular respiration releases usable energy from fuels such as sugars. Plants carry out both processes."
+      ],
+      "ja": [
+        "photosynthesis（光合成）は光のエネルギーを使って有機物を作る。cellular respiration（細胞呼吸）は糖などから細胞が使えるエネルギーを取り出す。植物は両方を行う。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "photosynthetic carbon fixation",
+        "note": {
+          "en": "A narrower technical term for the incorporation of carbon dioxide into organic compounds during photosynthesis.",
+          "ja": "光合成のうち、二酸化炭素を有機物に取り込む「炭素固定」を指す、より範囲の狭い専門表現。"
+        }
+      },
+      {
+        "word": "oxygenic photosynthesis",
+        "note": {
+          "en": "Specifies the form of photosynthesis that releases oxygen, as in plants.",
+          "ja": "植物などが行う、酸素を放出するタイプに限った「酸素発生型光合成」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From photo-, “light,” and synthesis, “putting together.” The components go back to Greek phōs (genitive phōtos), “light,” and synthesis, “composition.”",
+      "ja": "photo-（光）と synthesis（合成）から成る。photo- はギリシャ語 phōs（属格 phōtos、「光」）、synthesis はギリシャ語 synthesis（組み合わせること）に由来する。"
+    },
+    "equivalents": {
+      "de": "Photosynthese / Fotosynthese",
+      "it": "fotosintesi",
+      "fr": "photosynthèse",
+      "es": "fotosíntesis"
+    },
+    "collocations": {
+      "en": [
+        "carry out photosynthesis",
+        "through photosynthesis",
+        "the rate of photosynthesis",
+        "oxygenic photosynthesis"
+      ],
+      "ja": [
+        "carry out photosynthesis — 光合成を行う",
+        "through photosynthesis — 光合成によって",
+        "the rate of photosynthesis — 光合成速度",
+        "oxygenic photosynthesis — 酸素発生型光合成"
+      ]
+    },
+    "example": {
+      "en": [
+        "Plants use light energy to make sugars through photosynthesis.",
+        "The researchers measured the rate of photosynthesis in leaves exposed to different levels of light."
+      ],
+      "ja": [
+        "Plants use light energy to make sugars through photosynthesis. — 植物は光のエネルギーを使い、光合成によって糖を作る。",
+        "The researchers measured the rate of photosynthesis in leaves exposed to different levels of light. — 研究者たちは、異なる強さの光を当てた葉の光合成速度を測った。"
+      ]
+    }
   }
 ]
