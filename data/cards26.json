@@ -1705,5 +1705,117 @@
         "After the storm, volunteers replanted the park with native trees. — 嵐のあと、ボランティアが公園に在来種の木を植え直した。"
       ]
     }
+  },
+  {
+    "id": "isolation",
+    "sid": "2026-02216",
+    "word": "isolation",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun",
+      "patterns": [
+        "isolation from + person/group/place",
+        "in isolation",
+        "consider A in isolation",
+        "a sense of isolation"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌaɪsəˈleɪʃən/",
+        "uk": "/ˌaɪsəˈleɪʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the state of being separated from others or having little contact with them",
+        "the act of keeping someone or something physically separate",
+        "consideration of something on its own, apart from relevant context"
+      ],
+      "ja": [
+        "孤立、周囲との接触が少ない状態",
+        "隔離、人や物を物理的に切り離すこと",
+        "他との関係や文脈を切り離して単独で扱うこと"
+      ]
+    },
+    "nuance": {
+      "en": "Isolation can be voluntary or imposed, and it can be social or physical. In The figures should not be read in isolation, the phrase means the figures need to be read in context.",
+      "ja": "isolation は自ら距離を置く場合にも、周囲から隔離される場合にも使い、社会的・物理的な切り離しを表せる。The figures should not be read in isolation. では、数字をそれだけで判断せず、文脈とあわせて読むべきだという意味。"
+    },
+    "minimal": {
+      "en": [
+        "Social isolation concerns how much contact you have. Loneliness concerns how you feel about the quality or amount of connection."
+      ],
+      "ja": [
+        "social isolation は人との接触が少ない状態。loneliness は、人とのつながりが足りないと感じる寂しさを指す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "separation",
+        "note": {
+          "en": "A broad word for being kept apart. It also applies to a physical gap or division.",
+          "ja": "離れていることや切り離すことを広く指す。物理的な隔たりや分離にも使う。"
+        }
+      },
+      {
+        "word": "solitude",
+        "note": {
+          "en": "Being alone, often by choice and sometimes enjoyed.",
+          "ja": "一人でいること。自分から一人になる場合や、一人の時間を楽しむ場合にも使う。"
+        }
+      },
+      {
+        "word": "seclusion",
+        "note": {
+          "en": "Being away from other people or public attention, often in a private or quiet place.",
+          "ja": "人目や世間の注目から離れること。静かで私的な場所にこもるような場面に合う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Either formed from isolate or borrowed from French isolation. The word family ultimately goes back to Latin insula, “island,” evoking something set apart like an island.",
+      "ja": "英語の isolate（切り離す）から作られたか、フランス語 isolation から借用されたとされる。語族はラテン語 insula（島）にさかのぼり、島のように他から離れていることをイメージできる。"
+    },
+    "equivalents": {
+      "de": "Isolation / Absonderung",
+      "it": "isolamento",
+      "fr": "isolement",
+      "es": "aislamiento"
+    },
+    "collocations": {
+      "en": [
+        "social isolation",
+        "a sense of isolation",
+        "live in isolation",
+        "keep someone in isolation",
+        "consider a factor in isolation",
+        "isolation from the outside world"
+      ],
+      "ja": [
+        "social isolation — 社会的孤立",
+        "a sense of isolation — 孤立感",
+        "live in isolation — 周囲との交流が少ない状態で暮らす",
+        "keep someone in isolation — 人を隔離しておく",
+        "consider a factor in isolation — ある要因を切り離して考える",
+        "isolation from the outside world — 外界からの隔絶"
+      ]
+    },
+    "example": {
+      "en": [
+        "After moving to a new city, she struggled with a sense of isolation.",
+        "The shelter kept the sick cat in isolation from the other animals.",
+        "This clause should not be read in isolation from the rest of the agreement."
+      ],
+      "ja": [
+        "After moving to a new city, she struggled with a sense of isolation. — 新しい街に引っ越したあと、彼女は孤立感に悩んだ。",
+        "The shelter kept the sick cat in isolation from the other animals. — 保護施設は病気の猫をほかの動物から隔離した。",
+        "This clause should not be read in isolation from the rest of the agreement. — この条項は契約書のほかの部分から切り離して読むべきではない。"
+      ]
+    }
   }
 ]
