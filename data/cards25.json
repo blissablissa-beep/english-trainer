@@ -8317,5 +8317,92 @@
         "The system sends an automated email when an order is shipped. — 注文品が発送されると、システムが自動でメールを送る。"
       ]
     }
+  },
+  {
+    "id": "automation",
+    "sid": "2026-02183",
+    "word": "automation",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "business",
+      "technology"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun",
+      "patterns": [
+        "the automation of + task/process",
+        "use automation to + verb",
+        "invest in automation",
+        "automation in + field"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌɑːtəˈmeɪʃən/",
+        "uk": "/ˌɔːtəˈmeɪʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the process of making tasks or systems run automatically",
+        "the use of software or machinery to carry out work with less manual intervention"
+      ],
+      "ja": [
+        "自動化、作業やシステムが自動で動くようにすること",
+        "機械やソフトウェアで作業を行い、人が手を動かす部分を減らすこと"
+      ]
+    },
+    "nuance": {
+      "en": "Automation can refer to the change itself or to the use of automated processes. It can cover one step or a whole workflow. Human review can remain part of an automated workflow.",
+      "ja": "automation は自動化への移行にも、自動化された仕組みの利用にも使う。個別の工程から業務全体まで対象にでき、自動化後も人による確認を残す場合がある。"
+    },
+    "minimal": {
+      "en": [
+        "Automate the backups uses the verb to name what someone does. The automation of backups names the process or practice. The backups run automatically describes how they run.",
+        "Digitization changes information into digital form. Automation changes how tasks are performed. A project may involve both."
+      ],
+      "ja": [
+        "automate the backups は「バックアップを自動化する」。the automation of backups は「バックアップの自動化」。The backups run automatically. は「バックアップが自動で行われる」。",
+        "digitization は情報を電子データに変えること。automation は作業の進め方を自動化すること。一つのプロジェクトで両方を行うこともある。"
+      ]
+    },
+    "etymology": {
+      "en": "Formed from automatic on the model of nouns ending in -ation. Its industrial sense spread in the mid-twentieth century. The verb automate came later.",
+      "ja": "automatic（自動の）をもとに、-ation で終わる名詞にならって作られた。20世紀半ばに製造業での用法が広がった。動詞 automate は後から現れた。"
+    },
+    "equivalents": {
+      "de": "Automatisierung",
+      "it": "automazione",
+      "fr": "automatisation",
+      "es": "automatización"
+    },
+    "collocations": {
+      "en": [
+        "process automation",
+        "workflow automation",
+        "industrial automation",
+        "the automation of repetitive tasks",
+        "invest in automation"
+      ],
+      "ja": [
+        "process automation — 工程・業務プロセスの自動化",
+        "workflow automation — ワークフローの自動化",
+        "industrial automation — 産業自動化",
+        "the automation of repetitive tasks — 反復作業の自動化",
+        "invest in automation — 自動化に投資する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The automation of routine backups freed up time for the support team.",
+        "We use automation to send appointment reminders, and staff handle replies."
+      ],
+      "ja": [
+        "The automation of routine backups freed up time for the support team. — 定期バックアップの自動化で、サポート担当者はほかの作業に時間を使えるようになった。",
+        "We use automation to send appointment reminders, and staff handle replies. — 予約のリマインダーは自動送信し、返信には担当者が対応する。"
+      ]
+    }
   }
 ]
