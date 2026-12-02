@@ -86,5 +86,90 @@
         "The hotel advertises itself as the ultimate in comfort. — そのホテルは、この上ない快適さを売りにしている。"
       ]
     }
+  },
+  {
+    "id": "remnant",
+    "sid": "2026-02202",
+    "word": "remnant",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": {
+        "plural": "remnants"
+      },
+      "patterns": [
+        "a remnant of + noun",
+        "the remnants of + noun",
+        "a fabric remnant"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈremnənt/",
+        "uk": "/ˈremnənt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a part that remains after most of something has disappeared, been destroyed, or been used",
+        "a leftover piece of fabric"
+      ],
+      "ja": [
+        "大部分がなくなったあとに残ったもの、残存物、名残",
+        "布の残り、端切れ"
+      ]
+    },
+    "nuance": {
+      "en": "Remnant often evokes a small part that survives of something once larger or more widespread. It can describe physical traces or a surviving custom.",
+      "ja": "かつてもっと大きかったものや広く行われていたことの一部が残っている、という響きがある。建物の痕跡にも、今に残る習慣にも使える。"
+    },
+    "minimal": {
+      "en": [
+        "The remainder of the budget is the amount still available. The remnants of a city wall are pieces that survive of a structure that has mostly disappeared."
+      ],
+      "ja": [
+        "the remainder of the budget は「予算の残額」。the remnants of a city wall は、大部分が失われた城壁の「残存部分」を指す。"
+      ]
+    },
+    "etymology": {
+      "en": "A shortened form of Middle English remenant, from Old French remanant, “what remains.” The verb remain goes back to the same Old French verb, remanoir.",
+      "ja": "中英語 remenant が縮まった形で、古フランス語 remanant（残ったもの）に由来する。remain（残る）と同じ古フランス語の動詞 remanoir にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "Überrest / Stoffrest",
+      "it": "resto / residuo / ritaglio di stoffa",
+      "fr": "vestige / reste / chute de tissu",
+      "es": "vestigio / resto / retal de tela"
+    },
+    "collocations": {
+      "en": [
+        "the remnants of a city wall",
+        "a remnant of the past",
+        "a remnant of an old custom",
+        "a fabric remnant"
+      ],
+      "ja": [
+        "the remnants of a city wall — 城壁の残存部分",
+        "a remnant of the past — 昔の名残",
+        "a remnant of an old custom — 古い習慣の名残",
+        "a fabric remnant — 布の端切れ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The remnants of the old city wall can still be seen near the river.",
+        "The ceremony is a remnant of an old harvest tradition.",
+        "She made a cushion cover from a fabric remnant."
+      ],
+      "ja": [
+        "The remnants of the old city wall can still be seen near the river. — 川の近くでは、今も旧市街の城壁の一部が見られる。",
+        "The ceremony is a remnant of an old harvest tradition. — その儀式は、昔の収穫のしきたりの名残だ。",
+        "She made a cushion cover from a fabric remnant. — 彼女は布の端切れでクッションカバーを作った。"
+      ]
+    }
   }
 ]
