@@ -9140,5 +9140,100 @@
         "She went into the interview with a positive mindset. — 彼女は前向きな気持ちで面接に臨んだ。"
       ]
     }
+  },
+  {
+    "id": "resume",
+    "sid": "2026-02192",
+    "word": "resume",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive / intransitive verb",
+      "forms": {
+        "base": "resume",
+        "past": "resumed",
+        "pastParticiple": "resumed",
+        "presentParticiple": "resuming"
+      },
+      "patterns": [
+        "resume + activity",
+        "resume + -ing",
+        "activity + resumes",
+        "resume your seat"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/rɪˈzuːm/",
+        "uk": "/rɪˈzjuːm/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to begin again or continue after a pause",
+        "to return to a seat, position, or role that one held before"
+      ],
+      "ja": [
+        "中断したことを再開する、再び始まる",
+        "元の席や位置、役割に戻る"
+      ]
+    },
+    "nuance": {
+      "en": "Resume presupposes an interruption and often sounds more formal than start again. The verb takes a noun or an -ing form and can also stand without an object.",
+      "ja": "resume はそれまで続いていたことがいったん中断した場面で使う。start again より改まった響きがあり、目的語には名詞や動名詞を置ける。The talks resumed. のように目的語なしでも使える。"
+    },
+    "minimal": {
+      "en": [
+        "Resume often suggests picking up where you left off. Restart can also mean starting a process over from the beginning.",
+        "The verb resume has stress on the second syllable. The noun résumé (also spelled resume in American English) means a brief account of your qualifications and work experience, with first-syllable stress in /ˈrezəmeɪ/."
+      ],
+      "ja": [
+        "resume は中断したところから続けるという意味で使いやすい。restart は、過程を最初からやり直す意味でも使える。",
+        "動詞 resume は第2音節に強勢がある。名詞 résumé は「履歴書・職務経歴書」で、米語では resume とも綴る。/ˈrezəmeɪ/ では第1音節に強勢がある。"
+      ]
+    },
+    "etymology": {
+      "en": "From Old French resumer and Latin resumere, “to take up again,” from re- (“again”) and sumere (“to take”). The noun résumé was borrowed separately from French résumé, “summary.”",
+      "ja": "古フランス語 resumer やラテン語 resumere（再び取り上げる）に由来する。ラテン語では re-（再び）と sumere（取る）から成る。「履歴書」の résumé はフランス語 résumé（要約）から別に借用した語。"
+    },
+    "equivalents": {
+      "de": "fortsetzen / wieder aufnehmen",
+      "it": "riprendere",
+      "fr": "reprendre",
+      "es": "reanudar / retomar"
+    },
+    "collocations": {
+      "en": [
+        "resume work",
+        "resume negotiations",
+        "resume operations",
+        "resume reading",
+        "resume your seat",
+        "service resumes"
+      ],
+      "ja": [
+        "resume work — 仕事を再開する",
+        "resume negotiations — 交渉を再開する",
+        "resume operations — 操業・業務を再開する",
+        "resume reading — 読書を再開する",
+        "resume your seat — 元の席に戻る",
+        "service resumes — 運行・サービスが再開する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The talks will resume on Monday after a two-day break.",
+        "She closed the email and resumed reading the report.",
+        "After answering the question, he resumed his seat."
+      ],
+      "ja": [
+        "The talks will resume on Monday after a two-day break. — 交渉は2日間の休みを挟んで月曜日に再開する。",
+        "She closed the email and resumed reading the report. — 彼女はメールを閉じ、読みかけの報告書に戻った。",
+        "After answering the question, he resumed his seat. — 質問に答えたあと、彼は元の席に戻った。"
+      ]
+    }
   }
 ]
