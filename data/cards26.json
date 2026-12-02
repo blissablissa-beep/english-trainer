@@ -1473,5 +1473,127 @@
         "The monthly journal became the official organ of the association. — その月刊誌は協会の公式機関誌になった。"
       ]
     }
+  },
+  {
+    "id": "transplant",
+    "sid": "2026-02214",
+    "word": "transplant",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "noun",
+      "medicine",
+      "gardening"
+    ],
+    "grammar": {
+      "pos": "transitive verb / countable noun",
+      "forms": {
+        "base": "transplant",
+        "past": "transplanted",
+        "pastParticiple": "transplanted",
+        "presentParticiple": "transplanting",
+        "plural": "transplants"
+      },
+      "patterns": [
+        "transplant A into + place/body",
+        "transplant A from B to C",
+        "receive/undergo a transplant",
+        "a transplant recipient"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "verb /trænsˈplænt/, noun /ˈtrænsplænt/",
+        "uk": "verb /trænˈsplɑːnt/, noun /ˈtrænsplɑːnt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to transfer an organ or tissue to another person or part of the body",
+        "to move a plant and plant it in a new place",
+        "an operation to transfer an organ or tissue, or the organ or tissue transferred"
+      ],
+      "ja": [
+        "臓器や組織を別の人や身体の別の部位に移植する",
+        "植物を別の場所に移して植える、植え替える",
+        "臓器・組織の移植手術、移植された臓器・組織"
+      ]
+    },
+    "nuance": {
+      "en": "In an organ transplant, transplant names the procedure. In reject a transplant, it can name the transplanted organ or tissue. In gardening, transplant emphasizes moving a plant that is already growing.",
+      "ja": "an organ transplant は臓器の移植手術を指す。reject a transplant では、移植された臓器や組織に拒絶反応を起こすことを表せる。園芸では、すでに育っている植物を別の場所に移すことに焦点がある。"
+    },
+    "minimal": {
+      "en": [
+        "The surgeon transplanted a kidney uses the verb. The patient received a kidney transplant uses the noun. The verb normally stresses the second syllable, and the noun the first."
+      ],
+      "ja": [
+        "The surgeon transplanted a kidney. は「外科医が腎臓を移植した」。The patient received a kidney transplant. は「患者が腎移植を受けた」。通常、動詞は第2音節、名詞は第1音節に主強勢を置く。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "replant",
+        "note": {
+          "en": "A close gardening term when a plant is planted again. It can also describe putting new plants in an area.",
+          "ja": "植物を植え直すときに近い園芸用語。ある場所に新たな植物を植えることも表せる。"
+        }
+      },
+      {
+        "word": "repot",
+        "note": {
+          "en": "Specifically means to put a plant into a different pot.",
+          "ja": "鉢植えを別の鉢に移す「鉢替え」に使う。"
+        }
+      },
+      {
+        "word": "graft",
+        "note": {
+          "en": "As a noun in medicine, often refers to transferred tissue, as in a skin graft. In gardening, the verb means to join plant parts so that they grow together.",
+          "ja": "医療では a skin graft（皮膚移植・移植皮膚）のように使う。園芸で動詞なら、植物の一部を別の株などにつなぐ「接ぎ木をする」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Late Latin transplantare, combining trans, “across,” with plantare, “to plant.” The gardening sense came first, and the medical sense developed later.",
+      "ja": "後期ラテン語 transplantare に由来し、trans（向こうへ）と plantare（植える）から成る。もとは植物の植え替えを指し、後に医療の「移植」に広がった。"
+    },
+    "equivalents": {
+      "de": "transplantieren / umpflanzen / Transplantation",
+      "it": "trapiantare / trapianto",
+      "fr": "transplanter / repiquer / greffe",
+      "es": "trasplantar / trasplante"
+    },
+    "collocations": {
+      "en": [
+        "an organ transplant",
+        "a kidney transplant",
+        "receive a transplant",
+        "a transplant recipient",
+        "transplant seedlings",
+        "transplant a tree to a new location"
+      ],
+      "ja": [
+        "an organ transplant — 臓器移植",
+        "a kidney transplant — 腎移植",
+        "receive a transplant — 移植を受ける",
+        "a transplant recipient — 移植を受ける人・受けた人",
+        "transplant seedlings — 苗を植え替える",
+        "transplant a tree to a new location — 木を別の場所に移植する"
+      ]
+    },
+    "example": {
+      "en": [
+        "She received a kidney transplant last year.",
+        "We transplanted the seedlings from their trays into the garden.",
+        "The surgeon transplanted a donor kidney."
+      ],
+      "ja": [
+        "She received a kidney transplant last year. — 彼女は昨年、腎移植を受けた。",
+        "We transplanted the seedlings from their trays into the garden. — 苗を育苗トレーから庭に植え替えた。",
+        "The surgeon transplanted a donor kidney. — 外科医は提供された腎臓を移植した。"
+      ]
+    }
   }
 ]
