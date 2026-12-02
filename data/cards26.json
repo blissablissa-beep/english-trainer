@@ -907,5 +907,131 @@
         "The novel portrays family life through the eyes of a child. — その小説は、子どもの目を通して家族の暮らしを描いている。"
       ]
     }
+  },
+  {
+    "id": "represent",
+    "sid": "2026-02209",
+    "word": "represent",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "business"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": {
+        "base": "represent",
+        "past": "represented",
+        "pastParticiple": "represented",
+        "presentParticiple": "representing"
+      },
+      "patterns": [
+        "represent + person/group",
+        "represent A as B",
+        "represent + percentage + of …",
+        "represent a change/opportunity"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌreprɪˈzent/",
+        "uk": "/ˌreprɪˈzent/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to act or speak on behalf of a person, group, or organization",
+        "to stand for an idea or show something in a particular form",
+        "to constitute part of a total or amount to a particular development"
+      ],
+      "ja": [
+        "人・団体などを代表する、代理する",
+        "記号や絵などで～を表す、～をある形で描く",
+        "全体の一部を占める、ある変化や機会を意味する"
+      ]
+    },
+    "nuance": {
+      "en": "A lawyer represents a client by acting on their behalf. In a chart, a line can represent a variable. In The project represents a major change, the verb characterizes what the project amounts to.",
+      "ja": "弁護士が represent a client といえば依頼人を代理すること。グラフで線が変数を表す場合にも使う。The project represents a major change. では、その事業が大きな変化に当たることを表す。"
+    },
+    "minimal": {
+      "en": [
+        "The color green represents growth describes a symbolic association. The painting depicts a tree describes what is shown. Online sales represent 40% of revenue means they account for that share."
+      ],
+      "ja": [
+        "The color green represents growth. は緑が成長を象徴すること。The painting depicts a tree. は絵に木が描かれていること。Online sales represent 40% of revenue. はオンライン販売が売上高の40%を占めるという意味。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "act for",
+        "note": {
+          "en": "Common in legal or professional contexts for acting on someone’s behalf.",
+          "ja": "法律や専門業務の文脈で、人の代理を務めることを表す。"
+        }
+      },
+      {
+        "word": "stand for",
+        "note": {
+          "en": "Natural when a sign, letter, or abbreviation has a conventional meaning.",
+          "ja": "記号や文字、略語が決まった意味を表すときに自然。"
+        }
+      },
+      {
+        "word": "depict",
+        "note": {
+          "en": "Emphasizes what a picture, film, or text shows.",
+          "ja": "絵・映像・文章が何を描いているかに焦点を置く。"
+        }
+      },
+      {
+        "word": "account for",
+        "note": {
+          "en": "Often interchangeable with represent when stating a share of a total.",
+          "ja": "全体に占める割合を述べるときは represent と同じように使えることが多い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via French forms from Latin repraesentare, meaning to bring before someone’s eyes or show, from re- and praesentare, “to present.”",
+      "ja": "フランス語系の形を経てラテン語 repraesentare（目の前に示す、提示する）にさかのぼる。re- と praesentare（示す）から成る。"
+    },
+    "equivalents": {
+      "de": "vertreten / darstellen / ausmachen",
+      "it": "rappresentare / costituire",
+      "fr": "représenter / constituer",
+      "es": "representar / constituir"
+    },
+    "collocations": {
+      "en": [
+        "represent a client",
+        "represent your country",
+        "represent someone’s interests",
+        "represent a concept visually",
+        "represent a significant share",
+        "represent a major shift"
+      ],
+      "ja": [
+        "represent a client — 依頼人を代理する",
+        "represent your country — 国を代表する",
+        "represent someone’s interests — 人の利益を代弁する",
+        "represent a concept visually — 概念を視覚的に表す",
+        "represent a significant share — かなりの割合を占める",
+        "represent a major shift — 大きな転換を意味する"
+      ]
+    },
+    "example": {
+      "en": [
+        "Our firm represents clients in trademark disputes.",
+        "Each dot on the map represents a reported sighting.",
+        "Online sales represent 40% of our total revenue."
+      ],
+      "ja": [
+        "Our firm represents clients in trademark disputes. — 当事務所は商標紛争で依頼人の代理を務めている。",
+        "Each dot on the map represents a reported sighting. — 地図上の点はそれぞれ、報告された目撃情報を一件ずつ示している。",
+        "Online sales represent 40% of our total revenue. — オンライン販売は当社の総売上高の40%を占める。"
+      ]
+    }
   }
 ]
