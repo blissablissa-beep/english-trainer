@@ -1595,5 +1595,115 @@
         "The surgeon transplanted a donor kidney. — 外科医は提供された腎臓を移植した。"
       ]
     }
+  },
+  {
+    "id": "replant",
+    "sid": "2026-02215",
+    "word": "replant",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "gardening"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": {
+        "base": "replant",
+        "past": "replanted",
+        "pastParticiple": "replanted",
+        "presentParticiple": "replanting"
+      },
+      "patterns": [
+        "replant + plant",
+        "replant + area + with + plants",
+        "replant + plant + in + place"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌriːˈplænt/",
+        "uk": "/ˌriːˈplɑːnt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to plant a plant again after removing or moving it",
+        "to plant an area again, often with new plants"
+      ],
+      "ja": [
+        "抜いた株や移動した植物を植え直す",
+        "ある場所に改めて植物を植える、植栽をやり直す"
+      ]
+    },
+    "nuance": {
+      "en": "The object can be a plant or an area. Replant the rose means to plant the rose again. Replant the bed with roses means to plant roses in the bed again, which can involve new plants.",
+      "ja": "目的語には植物も場所も置ける。replant the rose はそのバラを植え直すこと。replant the bed with roses は花壇に改めてバラを植えることで、新しい株を植える場合にも使える。"
+    },
+    "minimal": {
+      "en": [
+        "Replant emphasizes planting again. Transplant emphasizes moving a plant to a new location. The same gardening task can involve both."
+      ],
+      "ja": [
+        "replant は改めて植えることに、transplant は育っている植物を別の場所へ移すことに焦点がある。同じ作業をどちらの語で表せる場合もある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "transplant",
+        "note": {
+          "en": "Move an established plant to another location.",
+          "ja": "育っている植物を別の場所へ移植する。"
+        }
+      },
+      {
+        "word": "repot",
+        "note": {
+          "en": "Put a plant into another pot or give it fresh potting mix.",
+          "ja": "鉢植えを別の鉢に移したり、新しい培養土に替えたりする。"
+        }
+      },
+      {
+        "word": "reseed",
+        "note": {
+          "en": "Sow seeds again in an area, such as a lawn.",
+          "ja": "芝生などに改めて種をまく。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from re-, “again,” and plant, “to put a plant or seed in the ground.”",
+      "ja": "re-（再び）と plant（植える、種をまく）を組み合わせた語。"
+    },
+    "equivalents": {
+      "de": "neu pflanzen / wieder einpflanzen",
+      "it": "ripiantare",
+      "fr": "replanter",
+      "es": "replantar / volver a plantar"
+    },
+    "collocations": {
+      "en": [
+        "replant a tree",
+        "replant a flower bed",
+        "replant an area with native species",
+        "replant the seedlings in fresh soil"
+      ],
+      "ja": [
+        "replant a tree — 木を植え直す",
+        "replant a flower bed — 花壇の植栽をやり直す",
+        "replant an area with native species — 在来種を植えてその場所の植栽を再生する",
+        "replant the seedlings in fresh soil — 苗を新しい土に植え直す"
+      ]
+    },
+    "example": {
+      "en": [
+        "We dug up the rose and replanted it in a sunnier spot.",
+        "After the storm, volunteers replanted the park with native trees."
+      ],
+      "ja": [
+        "We dug up the rose and replanted it in a sunnier spot. — バラを掘り上げて、もっと日当たりのよい場所に植え直した。",
+        "After the storm, volunteers replanted the park with native trees. — 嵐のあと、ボランティアが公園に在来種の木を植え直した。"
+      ]
+    }
   }
 ]
