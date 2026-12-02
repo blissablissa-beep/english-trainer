@@ -8404,5 +8404,105 @@
         "We use automation to send appointment reminders, and staff handle replies. — 予約のリマインダーは自動送信し、返信には担当者が対応する。"
       ]
     }
+  },
+  {
+    "id": "leverage",
+    "sid": "2026-02184",
+    "word": "leverage",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb",
+      "business",
+      "finance"
+    ],
+    "grammar": {
+      "pos": "uncountable noun / transitive verb",
+      "forms": {
+        "base": "leverage",
+        "past": "leveraged",
+        "pastParticiple": "leveraged",
+        "presentParticiple": "leveraging"
+      },
+      "patterns": [
+        "leverage + resource + to-infinitive",
+        "gain leverage over + person/organization",
+        "give someone leverage in + negotiation",
+        "use leverage to + verb"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈlevərɪdʒ/",
+        "uk": "/ˈliːvərɪdʒ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the mechanical advantage gained by using a lever",
+        "power or an advantage that helps you influence an outcome",
+        "the use of borrowed funds to increase the potential return on an investment, also increasing potential losses",
+        "to use a resource or advantage to achieve a result"
+      ],
+      "ja": [
+        "てこの作用、てこで得られる力",
+        "影響力、交渉などを有利に進める力や材料",
+        "財務レバレッジ。借入などで投資の損益の振れ幅を大きくすること",
+        "資源や強みを活用して、狙った結果につなげる"
+      ]
+    },
+    "nuance": {
+      "en": "As a verb, leverage is common in business English. It often presents something you already have, such as data or expertise, as a means to a specific end. As a noun in negotiations, leverage often comes from a concrete advantage such as having another offer.",
+      "ja": "動詞 leverage はビジネスでよく使われ、データや専門知識など、すでにある資源を目的のために活用するという響きがある。交渉で名詞として使う場合は、他社からの提案など、相手との交渉を有利にする具体的な材料を指すことが多い。"
+    },
+    "minimal": {
+      "en": [
+        "Use is the general-purpose verb. Leverage often emphasizes making an existing resource or advantage work toward a goal. Bargaining power is close to leverage in negotiations."
+      ],
+      "ja": [
+        "use は広く「使う」と言える基本語。leverage は、手持ちの資源や強みを目的のために生かす点を強調しやすい。交渉での leverage は bargaining power（交渉力）に近い。"
+      ]
+    },
+    "etymology": {
+      "en": "From lever and the noun-forming suffix -age. The original sense was the action of a lever. That mechanical idea later came to express a figurative advantage.",
+      "ja": "lever（てこ）に名詞を作る接尾辞 -age が付いた形。もとは「てこの作用」を指し、のちに、何かを有利に進めるための力や材料を比喩的に表すようになった。"
+    },
+    "equivalents": {
+      "de": "Hebelwirkung / Verhandlungsmacht / gezielt nutzen",
+      "it": "leva / potere contrattuale / sfruttare",
+      "fr": "effet de levier / pouvoir de négociation / tirer parti de",
+      "es": "apalancamiento / poder de negociación / aprovechar"
+    },
+    "collocations": {
+      "en": [
+        "leverage existing expertise",
+        "leverage customer data",
+        "gain leverage in negotiations",
+        "give someone more leverage",
+        "financial leverage",
+        "a highly leveraged company"
+      ],
+      "ja": [
+        "leverage existing expertise — 既存の専門知識を活用する",
+        "leverage customer data — 顧客データを活用する",
+        "gain leverage in negotiations — 交渉を有利に進める力を得る",
+        "give someone more leverage — 人の交渉上の立場を強くする",
+        "financial leverage — 財務レバレッジ",
+        "a highly leveraged company — 借入への依存度が高い企業"
+      ]
+    },
+    "example": {
+      "en": [
+        "We can leverage the data we already have to improve the search results.",
+        "Having a second offer gave her more leverage in the salary negotiations.",
+        "The fund used borrowed money to increase its leverage."
+      ],
+      "ja": [
+        "We can leverage the data we already have to improve the search results. — すでにあるデータを活用して、検索結果を改善できる。",
+        "Having a second offer gave her more leverage in the salary negotiations. — ほかにも一社からオファーがあったので、彼女は給与交渉を有利に進められた。",
+        "The fund used borrowed money to increase its leverage. — そのファンドは借入金を使ってレバレッジを高めた。"
+      ]
+    }
   }
 ]
