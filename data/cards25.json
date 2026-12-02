@@ -8222,5 +8222,100 @@
         "The rocket launch was postponed because of high winds. — 強風のため、ロケットの打ち上げは延期された。"
       ]
     }
+  },
+  {
+    "id": "automate",
+    "sid": "2026-02182",
+    "word": "automate",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "business",
+      "technology"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": {
+        "base": "automate",
+        "past": "automated",
+        "pastParticiple": "automated",
+        "presentParticiple": "automating"
+      },
+      "patterns": [
+        "automate + task/process",
+        "automate the process of + -ing",
+        "automate + -ing",
+        "be fully/partly automated"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈɑːtəmeɪt/",
+        "uk": "/ˈɔːtəmeɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to use software or machinery to make a task or process run automatically, reducing or removing the need for manual action"
+      ],
+      "ja": [
+        "作業や工程を自動化する。ソフトウェアや機械を使って、人が手作業で行う部分を減らしたりなくしたりする"
+      ]
+    },
+    "nuance": {
+      "en": "Automate takes the task or process as its object. You can automate one step in a workflow while leaving the other steps manual. An automated email is sent automatically, often in response to an event.",
+      "ja": "automate の目的語には自動化する作業や工程を置く。業務の一工程だけを自動化する場合にも使える。an automated email は、注文などをきっかけに自動送信されるメールを指す。"
+    },
+    "minimal": {
+      "en": [
+        "Digitize paper records means to convert them into digital form. Automate data entry means to have a system perform the input with less manual work.",
+        "The team automated the backup describes what the team changed. The backup runs automatically describes how it now operates."
+      ],
+      "ja": [
+        "digitize paper records は紙の記録を電子化すること。automate data entry はデータ入力をシステムに任せ、手作業を減らすこと。",
+        "The team automated the backup. はチームがバックアップを自動化したこと。The backup runs automatically. はバックアップが自動で行われること。"
+      ]
+    },
+    "etymology": {
+      "en": "Recorded in the 1950s. One account traces automate to a back-formation from automated, which was based on automation. Speakers treated -ed as an ending and used automate as the base verb.",
+      "ja": "1950年代に用例がある。一説では、automation（自動化）をもとに生まれた automated から、語尾の -ed を取り除いて動詞 automate が作られた。このような造語を逆成という。"
+    },
+    "equivalents": {
+      "de": "automatisieren",
+      "it": "automatizzare",
+      "fr": "automatiser",
+      "es": "automatizar"
+    },
+    "collocations": {
+      "en": [
+        "automate repetitive tasks",
+        "automate data entry",
+        "automate invoice processing",
+        "automate backups",
+        "an automated workflow",
+        "be partly automated"
+      ],
+      "ja": [
+        "automate repetitive tasks — 繰り返し作業を自動化する",
+        "automate data entry — データ入力を自動化する",
+        "automate invoice processing — 請求書の処理を自動化する",
+        "automate backups — バックアップを自動化する",
+        "an automated workflow — 自動化された作業フロー",
+        "be partly automated — 一部が自動化されている"
+      ]
+    },
+    "example": {
+      "en": [
+        "We automated the process of sending appointment reminders.",
+        "The team automated data entry, but staff still review flagged records.",
+        "The system sends an automated email when an order is shipped."
+      ],
+      "ja": [
+        "We automated the process of sending appointment reminders. — 予約のリマインダーを送る作業を自動化した。",
+        "The team automated data entry, but staff still review flagged records. — チームはデータ入力を自動化したが、要確認とされた記録は今も担当者が確認している。",
+        "The system sends an automated email when an order is shipped. — 注文品が発送されると、システムが自動でメールを送る。"
+      ]
+    }
   }
 ]
