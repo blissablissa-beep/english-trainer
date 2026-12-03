@@ -3503,5 +3503,122 @@
         "I’m not wholly convinced that the two patents cover the same invention. — その二つの特許が同じ発明をカバーしているとまでは確信が持てない。"
       ]
     }
+  },
+  {
+    "id": "subsidiary",
+    "sid": "2026-02232",
+    "word": "subsidiary",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "adjective",
+      "business"
+    ],
+    "grammar": {
+      "pos": "countable noun / adjective",
+      "patterns": [
+        "a subsidiary of + company",
+        "set up / acquire a subsidiary",
+        "a wholly owned subsidiary",
+        "subsidiary + noun"
+      ],
+      "plural": "subsidiaries"
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/səbˈsɪdiˌeri/",
+        "uk": "/səbˈsɪdiəri/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a company controlled by another company, known as its parent company",
+        "secondary or subordinate to something more important"
+      ],
+      "ja": [
+        "子会社。親会社の支配下にある会社",
+        "副次的な、従属的な、補助的な"
+      ]
+    },
+    "nuance": {
+      "en": "In business, subsidiary usually refers to a company under a parent company’s control. Wholly owned adds that the parent owns all of it. As an adjective, subsidiary describes a point, aim, or role of lesser importance.",
+      "ja": "ビジネスでは subsidiary は通常「子会社」を指し、wholly owned が付くと「完全子会社」になる。形容詞では subsidiary issue（副次的な論点）のように、主となるものに比べて重要性が低いことを表す。"
+    },
+    "minimal": {
+      "en": [
+        "A subsidiary is a separate company under a parent company’s control. A branch is an office or operating unit of the same company.",
+        "A subsidiary issue is a secondary issue. A subsidy is financial support, often from a government."
+      ],
+      "ja": [
+        "subsidiary は親会社の支配下にある別会社。branch は同じ会社の支店や支社。",
+        "subsidiary issue は「副次的な論点」。綴りが似ている subsidy は、政府などが支給する「補助金」。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "subsidiary company",
+        "note": {
+          "en": "The fuller form of the business noun subsidiary.",
+          "ja": "名詞 subsidiary（子会社）を company まで含めて明示した言い方。"
+        }
+      },
+      {
+        "word": "affiliate",
+        "note": {
+          "en": "A broader term for a company linked to another company, for example through common ownership. The relationship can vary with context.",
+          "ja": "資本関係などで結びついた会社を広く指す語。「関連会社」などと訳され、具体的な関係は文脈によって異なる。"
+        }
+      },
+      {
+        "word": "secondary",
+        "note": {
+          "en": "A common alternative for the adjective, as in a secondary concern or objective.",
+          "ja": "形容詞の「副次的な」に近い一般的な語。secondary concern（副次的な懸念）や secondary objective（副次的な目標）など。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin subsidiarius, “serving as a reserve or reinforcement,” from subsidium, “support” or “reinforcements.” Subsidy comes from the same Latin root.",
+      "ja": "ラテン語 subsidiarius（予備・援軍として控える）に由来し、そのもとは subsidium（援助、援軍）。subsidy（補助金）も同じラテン語にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "Tochtergesellschaft / nachgeordnet",
+      "it": "società controllata / secondario",
+      "fr": "filiale / secondaire",
+      "es": "filial / secundario"
+    },
+    "collocations": {
+      "en": [
+        "a wholly owned subsidiary",
+        "a foreign subsidiary",
+        "set up a subsidiary",
+        "acquire a subsidiary",
+        "operate through a subsidiary",
+        "a subsidiary issue",
+        "a subsidiary role"
+      ],
+      "ja": [
+        "a wholly owned subsidiary — 完全子会社",
+        "a foreign subsidiary — 海外子会社",
+        "set up a subsidiary — 子会社を設立する",
+        "acquire a subsidiary — 子会社を買収する",
+        "operate through a subsidiary — 子会社を通じて事業を展開する",
+        "a subsidiary issue — 副次的な論点",
+        "a subsidiary role — 補助的な役割"
+      ]
+    },
+    "example": {
+      "en": [
+        "The company set up a wholly owned subsidiary in Germany.",
+        "The Japanese subsidiary handles sales and customer support.",
+        "The report treats cost as a subsidiary issue."
+      ],
+      "ja": [
+        "The company set up a wholly owned subsidiary in Germany. — その会社はドイツに完全子会社を設立した。",
+        "The Japanese subsidiary handles sales and customer support. — 日本の子会社が販売と顧客サポートを担当している。",
+        "The report treats cost as a subsidiary issue. — その報告書では、費用を副次的な論点として扱っている。"
+      ]
+    }
   }
 ]
