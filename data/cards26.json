@@ -3759,5 +3759,109 @@
         "The publisher is branching out into audiobooks. — その出版社はオーディオブックにも事業を広げている。"
       ]
     }
+  },
+  {
+    "id": "parent-company",
+    "sid": "2026-02234",
+    "word": "parent company",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "business"
+    ],
+    "grammar": {
+      "pos": "countable noun phrase",
+      "patterns": [
+        "the parent company of + company",
+        "a subsidiary of + parent company",
+        "be controlled by + one’s parent company"
+      ],
+      "plural": "parent companies"
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈperənt ˌkʌmpəni/",
+        "uk": "/ˈpeərənt ˌkʌmpəni/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a company that controls one or more other companies, known as its subsidiaries"
+      ],
+      "ja": [
+        "親会社。子会社を支配する会社"
+      ]
+    },
+    "nuance": {
+      "en": "Parent company and subsidiary describe the same relationship from opposite sides. A subsidiary can have an immediate parent company and, higher up the ownership chain, an ultimate parent company. A parent company can also run its own business operations.",
+      "ja": "parent company（親会社）と subsidiary（子会社）は、同じ関係をそれぞれの側から表す。持株関係が何層にもなっている場合は、immediate parent company（直接の親会社）や ultimate parent company（最上位の親会社）と言い分けられる。親会社自身が事業を営む場合もある。"
+    },
+    "minimal": {
+      "en": [
+        "A company can be both a parent company and a subsidiary. If A controls B and B controls C, B is C’s immediate parent company and A’s subsidiary.",
+        "The parent company is a company that controls a subsidiary. The head office is the main office of a company."
+      ],
+      "ja": [
+        "一つの会社が親会社と子会社を兼ねることもある。A社がB社を、B社がC社を支配する場合、B社はC社の直接の親会社であると同時に、A社の子会社でもある。",
+        "parent company は子会社を支配する「親会社」。head office は一つの会社の主要な拠点である「本社」。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "parent",
+        "note": {
+          "en": "A shorter form used when the corporate context is clear, as in the subsidiary and its parent.",
+          "ja": "企業の話だと明らかな文脈で使う略し方。the subsidiary and its parent で「子会社とその親会社」。"
+        }
+      },
+      {
+        "word": "holding company",
+        "note": {
+          "en": "A company whose principal role is to hold shares in other companies. It is also their parent company if it controls them.",
+          "ja": "他社の株式を保有することを主な役割とする「持株会社」。その会社を支配していれば、親会社にも当たる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A compound of parent and company. Parent is used figuratively for an entity from which another derives or on which it depends.",
+      "ja": "parent（親）と company（会社）を組み合わせた語。parent は、別の組織の母体や上位にあたる組織を比喩的に指す。"
+    },
+    "equivalents": {
+      "de": "Muttergesellschaft / Mutterunternehmen",
+      "it": "società madre / capogruppo",
+      "fr": "société mère",
+      "es": "empresa matriz / sociedad matriz"
+    },
+    "collocations": {
+      "en": [
+        "the parent company of a subsidiary",
+        "an immediate parent company",
+        "the ultimate parent company",
+        "a parent company and its subsidiaries",
+        "be controlled by the parent company",
+        "report to the parent company"
+      ],
+      "ja": [
+        "the parent company of a subsidiary — 子会社の親会社",
+        "an immediate parent company — 直接の親会社",
+        "the ultimate parent company — 最上位の親会社",
+        "a parent company and its subsidiaries — 親会社とその子会社",
+        "be controlled by the parent company — 親会社の支配下にある",
+        "report to the parent company — 親会社に報告する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The parent company set up a wholly owned subsidiary in Germany.",
+        "The Japanese subsidiary reports its quarterly results to its parent company.",
+        "The diagram shows the company’s immediate parent and its ultimate parent company."
+      ],
+      "ja": [
+        "The parent company set up a wholly owned subsidiary in Germany. — 親会社はドイツに完全子会社を設立した。",
+        "The Japanese subsidiary reports its quarterly results to its parent company. — 日本の子会社は四半期ごとの業績を親会社に報告する。",
+        "The diagram shows the company’s immediate parent and its ultimate parent company. — この図には、その会社の直接の親会社と最上位の親会社が示されている。"
+      ]
+    }
   }
 ]
