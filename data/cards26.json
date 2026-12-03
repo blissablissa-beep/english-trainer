@@ -4653,5 +4653,117 @@
         "I found the missing key under the table. — なくした鍵をテーブルの下で見つけた。"
       ]
     }
+  },
+  {
+    "id": "fishy",
+    "sid": "2026-02242",
+    "word": "fishy",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "informal"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "sound / seem / look fishy",
+        "something fishy about + noun",
+        "a fishy smell / taste"
+      ],
+      "comparative": "fishier",
+      "superlative": "fishiest"
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈfɪʃi/",
+        "uk": "/ˈfɪʃi/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "seeming suspicious or possibly dishonest",
+        "smelling or tasting like fish"
+      ],
+      "ja": [
+        "怪しい、うさんくさい、何か裏がありそうな",
+        "魚のようなにおい・味がする、魚臭い"
+      ]
+    },
+    "nuance": {
+      "en": "In informal speech, fishy often describes an explanation, deal, or detail that makes you suspect something is wrong. Something smells fishy can describe a literal odor or express suspicion. The context usually makes the meaning clear.",
+      "ja": "口語では、説明や取引、細部に引っかかりがあって「何か怪しい」と感じるときに使う。Something smells fishy. は実際に魚のにおいがする場合にも、何か裏がありそうな場合にも使え、文脈で意味が決まる。"
+    },
+    "minimal": {
+      "en": [
+        "The offer sounds fishy. I smell a rat.",
+        "There’s a fishy smell coming from the fridge. There’s something fishy about that invoice."
+      ],
+      "ja": [
+        "The offer sounds fishy. は「その話はうさんくさい」と話の印象を述べる。I smell a rat. は「何か裏がありそうだ」と話し手の疑いを口にする。",
+        "冷蔵庫から漂う fishy smell は「魚っぽいにおい」。請求書について something fishy と言えば「何か怪しいところがある」。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "suspicious",
+        "note": {
+          "en": "A broader, more neutral choice. A suspicious payment looks questionable, while a suspicious person may be distrustful or may arouse suspicion, depending on context.",
+          "ja": "「怪しい」「疑わしい」を表す幅広い語。a suspicious payment は不審な支払いで、a suspicious person は文脈によって疑り深い人にも不審な人にもなる。"
+        }
+      },
+      {
+        "word": "shady",
+        "note": {
+          "en": "An informal word that often suggests dishonesty or unethical behavior, as in a shady dealer.",
+          "ja": "不誠実さや後ろ暗さをにおわせる口語。a shady dealer は「うさんくさい業者」。"
+        }
+      },
+      {
+        "word": "questionable",
+        "note": {
+          "en": "Can express doubt about honesty, quality, accuracy, or judgment.",
+          "ja": "誠実さに加え、質・正確さ・判断などにも「疑問がある」と言える。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from fish and the adjective suffix -y. The figurative sense uses the idea of a suspicious smell to describe something that seems wrong.",
+      "ja": "fish（魚）に形容詞を作る接尾辞 -y が付いた形。比喩では、不審なにおいを感じることに重ねて「何か怪しい」を表す。"
+    },
+    "equivalents": {
+      "de": "verdächtig / nach Fisch riechend",
+      "it": "sospetto / che sa di pesce",
+      "fr": "louche / qui sent le poisson",
+      "es": "sospechoso / que huele a pescado"
+    },
+    "collocations": {
+      "en": [
+        "That sounds fishy.",
+        "something fishy about the deal",
+        "a fishy explanation",
+        "a fishy smell",
+        "a fishy aftertaste"
+      ],
+      "ja": [
+        "That sounds fishy. — それ、なんだかうさんくさいね。",
+        "something fishy about the deal — その取引のどこか怪しいところ",
+        "a fishy explanation — うさんくさい説明",
+        "a fishy smell — 魚っぽいにおい",
+        "a fishy aftertaste — 魚っぽい後味"
+      ]
+    },
+    "example": {
+      "en": [
+        "There’s something fishy about this invoice. The bank details don’t match the ones on the contract.",
+        "He said he’d never seen the document, but his explanation sounded fishy.",
+        "The sauce had a slightly fishy aftertaste."
+      ],
+      "ja": [
+        "There’s something fishy about this invoice. The bank details don’t match the ones on the contract. — この請求書、なんか怪しい。振込先が契約書に載っている口座と違う。",
+        "He said he’d never seen the document, but his explanation sounded fishy. — 彼はその書類を見たことがないと言ったけど、説明はどうもうさんくさかった。",
+        "The sauce had a slightly fishy aftertaste. — そのソースには少し魚っぽい後味があった。"
+      ]
+    }
   }
 ]
