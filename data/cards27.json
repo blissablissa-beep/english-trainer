@@ -500,5 +500,130 @@
         "My mind started to wander halfway through the meeting. — 会議の途中で、つい別のことを考え始めてしまった。"
       ]
     }
+  },
+  {
+    "id": "wonder",
+    "sid": "2026-02294",
+    "word": "wonder",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "verb / countable or uncountable noun",
+      "forms": [
+        "wonder",
+        "wonders",
+        "wondered",
+        "wondering"
+      ],
+      "patterns": [
+        "wonder if / whether + clause",
+        "wonder + wh-word + subject + verb",
+        "wonder about + noun",
+        "wonder at + noun",
+        "I was wondering if you could + verb",
+        "(It’s) no wonder (that) + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈwʌndɚ/",
+        "uk": "/ˈwʌndə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to ask yourself a question or be curious about something",
+        "to feel or express amazement or admiration",
+        "a feeling of amazement, or something that inspires it"
+      ],
+      "ja": [
+        "～かなと思う、～を不思議に思う",
+        "驚く、感嘆する",
+        "驚き、感嘆／驚くべきもの、驚異"
+      ]
+    },
+    "nuance": {
+      "en": "I wonder if introduces a question you have in mind. I was wondering if you could … softens a request. Use statement word order after a question word, as in I wonder where she is. No wonder means that something makes sense in light of what you know.",
+      "ja": "I wonder if ... は「～かな」と心に浮かんだ疑問を口にする形。I was wondering if you could ... は頼みごとを控えめに切り出す形。疑問詞の後ろは I wonder where she is. のように平叙文の語順。no wonder は、事情が分かって「どうりで」「～も無理はない」と言うときに使う。"
+    },
+    "minimal": {
+      "en": [
+        "Where is she? I wonder where she is.",
+        "I wonder if the shop is still open. We wandered through the old town."
+      ],
+      "ja": [
+        "直接尋ねるなら Where is she?。「彼女はどこにいるのかな」なら I wonder where she is. と、where の後ろに主語と動詞をこの順で置く。",
+        "店がまだ開いているか気になったなら wonder（母音は /ʌ/）。旧市街をぶらぶら歩いたなら wander（米 /ɑː/、英 /ɒ/）。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "be curious",
+        "note": {
+          "en": "Describes wanting to know more, with about or an embedded question.",
+          "ja": "もっと知りたいという気持ちを表す。be curious about や be curious to know などの形で使う。"
+        }
+      },
+      {
+        "word": "marvel at",
+        "note": {
+          "en": "Expresses strong amazement or admiration.",
+          "ja": "驚きや感嘆が強いときに使う。"
+        }
+      },
+      {
+        "word": "awe",
+        "note": {
+          "en": "Often suggests a deep sense of wonder at something powerful, beautiful, or vast.",
+          "ja": "圧倒的な力や美しさ、広大さなどに触れたときの深い感嘆や畏敬。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English wundor (noun) and wundrian (verb). The German noun Wunder is related.",
+      "ja": "名詞は古英語 wundor、動詞は wundrian に由来する。ドイツ語の名詞 Wunder は同系語。"
+    },
+    "equivalents": {
+      "de": "sich fragen / staunen / Wunder",
+      "it": "chiedersi / meravigliarsi / meraviglia",
+      "fr": "se demander / s’émerveiller / merveille",
+      "es": "preguntarse / maravillarse / maravilla"
+    },
+    "collocations": {
+      "en": [
+        "I wonder why ...",
+        "I was wondering if you could ...",
+        "a sense of wonder",
+        "the wonders of nature",
+        "No wonder!",
+        "work wonders"
+      ],
+      "ja": [
+        "I wonder why ... — なんで～なんだろう",
+        "I was wondering if you could ... — ～していただけないかと思いまして",
+        "a sense of wonder — 驚きや感嘆の気持ち",
+        "the wonders of nature — 自然の驚異",
+        "No wonder! — どうりで！",
+        "work wonders — 驚くほどの効果を上げる"
+      ]
+    },
+    "example": {
+      "en": [
+        "I wonder why the lights are still on.",
+        "I was wondering if you could send me the latest draft.",
+        "You took the first train? No wonder you’re tired.",
+        "The children stared in wonder as the first snowflakes fell."
+      ],
+      "ja": [
+        "I wonder why the lights are still on. — なんでまだ明かりがついてるんだろう。",
+        "I was wondering if you could send me the latest draft. — 最新版の草案を送っていただけないかと思いまして。",
+        "You took the first train? No wonder you’re tired. — 始発で来たの？ どうりで疲れてるわけだ。",
+        "The children stared in wonder as the first snowflakes fell. — 雪がちらちら降り始めると、子どもたちは目を丸くして見つめた。"
+      ]
+    }
   }
 ]
