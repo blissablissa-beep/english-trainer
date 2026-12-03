@@ -9527,5 +9527,115 @@
         "The kitten was a timorous little thing that hid whenever visitors came. — その子猫は怖がりで、来客があるたびに隠れてしまった。"
       ]
     }
+  },
+  {
+    "id": "agnostic-suffix",
+    "sid": "2026-02286",
+    "word": "-agnostic",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "technology"
+    ],
+    "grammar": {
+      "pos": "adjective used as the second element of a compound",
+      "patterns": [
+        "a/an + X-agnostic + noun",
+        "be + X-agnostic",
+        "remain + X-agnostic"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/æɡˈnɑːstɪk/",
+        "uk": "/æɡˈnɒstɪk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "independent of any one type of X, or designed to work with different types of X",
+        "without a fixed preference for a particular kind of X"
+      ],
+      "ja": [
+        "特定の～に依存しない、～を選ばない、複数の～に対応できる",
+        "特定の～にこだわらない、どの～を選ぶかに中立な"
+      ]
+    },
+    "nuance": {
+      "en": "In compounds such as platform-agnostic, X identifies the kind of system or option the design is independent of. Browser-agnostic usually means designed without relying on a specific browser, within the intended range of support. Vendor-agnostic can describe a design or a selection process that does not favor a particular supplier.",
+      "ja": "platform-agnostic のように、前に置く語が「何に依存しないか」を示す。browser-agnostic は、想定する対応範囲で、特定のブラウザーに依存しない設計を指す。vendor-agnostic は設計だけでなく、特定のベンダーを優遇しない選定方針にも使える。"
+    },
+    "minimal": {
+      "en": [
+        "The app is cross-platform: it has separate versions for iOS and Android. The sync protocol is platform-agnostic: it does not rely on either platform’s APIs.",
+        "The migration plan is vendor-agnostic. We chose a vendor-neutral consultant to evaluate the bids."
+      ],
+      "ja": [
+        "iOS版とAndroid版がそれぞれあって両方で使えるという話なら cross-platform。同期の仕組み自体がどちらのAPIにも依存しないという話なら platform-agnostic。",
+        "どのベンダーを選んでも進められる移行計画なら vendor-agnostic。入札を評価するとき、特定のベンダーに肩入れしないコンサルタントなら vendor-neutral が合う。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "-independent",
+        "note": {
+          "en": "Explicitly states independence, as in platform-independent.",
+          "ja": "platform-independent のように、特定のものに依存しないことを明示する。"
+        }
+      },
+      {
+        "word": "-neutral",
+        "note": {
+          "en": "Often highlights impartiality or the absence of a preference, as in vendor-neutral.",
+          "ja": "vendor-neutral のように、特定の選択肢に肩入れしないことを強調しやすい。"
+        }
+      },
+      {
+        "word": "cross-platform",
+        "note": {
+          "en": "Emphasizes use on multiple platforms. This may be achieved with a separate implementation for each platform.",
+          "ja": "複数のプラットフォームで使えることを強調する。環境ごとに別の実装を用意する場合にも使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The second element is the adjective agnostic, originally associated with uncertainty about what can be known, especially in religion. It is based on Greek agnōstos, “unknown” or “unknowable,” and developed a wider sense of taking no fixed position.",
+      "ja": "複合語の後半に形容詞 agnostic を置いた形。もとはとくに宗教で「不可知論の」という意味で、ギリシャ語 agnōstos（知られていない、知り得ない）に由来する。そこから、特定の立場や選択肢にこだわらない意味にも使われるようになった。"
+    },
+    "equivalents": {
+      "de": "plattformunabhängig / anbieterneutral",
+      "it": "indipendente dalla piattaforma / neutrale rispetto al fornitore",
+      "fr": "indépendant de la plateforme / neutre vis-à-vis des fournisseurs",
+      "es": "independiente de la plataforma / neutral respecto a los proveedores"
+    },
+    "collocations": {
+      "en": [
+        "platform-agnostic design",
+        "OS-agnostic software",
+        "a browser-agnostic web app",
+        "a vendor-agnostic approach",
+        "a model-agnostic evaluation method"
+      ],
+      "ja": [
+        "platform-agnostic design — プラットフォームに依存しない設計",
+        "OS-agnostic software — 特定のOSに依存しないソフトウェア",
+        "a browser-agnostic web app — 特定のブラウザーに依存しないウェブアプリ",
+        "a vendor-agnostic approach — 特定のベンダーに依存しない方針",
+        "a model-agnostic evaluation method — 特定のモデルに依存しない評価手法"
+      ]
+    },
+    "example": {
+      "en": [
+        "We kept the export format platform-agnostic so the same files could be opened on Windows, macOS, and Linux.",
+        "The web app is designed to be browser-agnostic and uses standard web APIs.",
+        "The evaluation method is model-agnostic: it scores the output without inspecting how the model produced it."
+      ],
+      "ja": [
+        "We kept the export format platform-agnostic so the same files could be opened on Windows, macOS, and Linux. — 同じファイルをWindows、macOS、Linuxで開けるように、書き出し形式を特定のプラットフォームに依存しないものにした。",
+        "The web app is designed to be browser-agnostic and uses standard web APIs. — そのウェブアプリは特定のブラウザーに依存しない設計で、標準のWeb APIを使っている。",
+        "The evaluation method is model-agnostic: it scores the output without inspecting how the model produced it. — その評価手法は特定のモデルに依存せず、モデルがどう出力を生成したかを調べずに、出力そのものを採点する。"
+      ]
+    }
   }
 ]
