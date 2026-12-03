@@ -8632,5 +8632,115 @@
         "Cash payments were once prevalent in the area, but most shops now accept cards. — この地域ではかつて現金払いが広く行われていたが、今ではほとんどの店でカードが使える。"
       ]
     }
+  },
+  {
+    "id": "widespread",
+    "sid": "2026-02278",
+    "word": "widespread",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "widespread + noun",
+        "be widespread across / throughout + place",
+        "become widespread",
+        "widespread support for + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈwaɪdspred/",
+        "uk": "/ˈwaɪdspred/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "existing or occurring across a large area or among many people or organizations"
+      ],
+      "ja": [
+        "広範囲に及んでいる、広く見られる、広く普及している"
+      ]
+    },
+    "nuance": {
+      "en": "Widespread emphasizes the extent or reach of something. It describes physical effects such as flooding and responses such as concern, support, or criticism. It can also describe adoption or use across many organizations or groups.",
+      "ja": "どこまで、どれほど多くの人や組織に及んでいるかに焦点がある。洪水や停電のような物理的な影響だけでなく、懸念・支持・批判などの反応にも使う。多くの組織で使われているものなら「広く普及した」と訳せる。"
+    },
+    "minimal": {
+      "en": [
+        "The storm caused widespread damage across the region. The practice is more prevalent among smaller companies.",
+        "Small delays are common on this route. The strike caused widespread delays across the network."
+      ],
+      "ja": [
+        "被害が地域全体に広く及んだなら widespread。特定の集団でその慣行がどれほど多く見られるかを比べるなら prevalent が合う。",
+        "その路線で小規模な遅れがよく起こるなら common。ストで路線網の広い範囲に遅れが出たなら widespread。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "prevalent",
+        "note": {
+          "en": "Often describes how common something is within a particular population, place, or period.",
+          "ja": "特定の集団・地域・時期にどれほど広く見られるかを述べるときによく使う。"
+        }
+      },
+      {
+        "word": "extensive",
+        "note": {
+          "en": "Emphasizes large scale, amount, or coverage, as in extensive damage or extensive research.",
+          "ja": "規模・量・範囲の大きさを強調する。extensive damage（大規模な被害）、extensive research（広範な調査）など。"
+        }
+      },
+      {
+        "word": "pervasive",
+        "note": {
+          "en": "Suggests something has penetrated many parts of a system or environment.",
+          "ja": "仕組みや環境の至る所に浸透している感じ。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from wide and spread, literally describing something spread over a wide area.",
+      "ja": "wide（広い）と spread（広がった）を組み合わせた語。"
+    },
+    "equivalents": {
+      "de": "weit verbreitet / weitreichend",
+      "it": "diffuso / esteso",
+      "fr": "répandu / généralisé",
+      "es": "generalizado / extendido"
+    },
+    "collocations": {
+      "en": [
+        "widespread damage",
+        "widespread power outages",
+        "widespread concern",
+        "widespread criticism",
+        "widespread support for the proposal",
+        "widespread adoption of the technology"
+      ],
+      "ja": [
+        "widespread damage — 広範囲に及ぶ被害",
+        "widespread power outages — 広範囲での停電",
+        "widespread concern — 広がる懸念",
+        "widespread criticism — 各方面からの批判",
+        "widespread support for the proposal — 提案への幅広い支持",
+        "widespread adoption of the technology — 技術の広範な普及"
+      ]
+    },
+    "example": {
+      "en": [
+        "The storm caused widespread power outages across the region.",
+        "There was widespread support for the proposal, even among people who rarely agreed.",
+        "Contactless payments became widespread within a few years."
+      ],
+      "ja": [
+        "The storm caused widespread power outages across the region. — 嵐のため、その地域の広い範囲で停電が起きた。",
+        "There was widespread support for the proposal, even among people who rarely agreed. — めったに意見が一致しない人たちの間でも、その提案には幅広い支持があった。",
+        "Contactless payments became widespread within a few years. — タッチ決済は数年のうちに広く普及した。"
+      ]
+    }
   }
 ]
