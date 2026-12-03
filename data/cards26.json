@@ -8964,5 +8964,118 @@
         "The committee was jealous of its independence and resisted outside pressure. — 委員会は自らの独立性を守ることにこだわり、外部からの圧力に抵抗した。"
       ]
     }
+  },
+  {
+    "id": "threat",
+    "sid": "2026-02281",
+    "word": "threat",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable / uncountable noun",
+      "patterns": [
+        "make a threat",
+        "a threat to + verb",
+        "the threat of + noun / -ing",
+        "pose a threat to + noun",
+        "be under threat"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/θret/",
+        "uk": "/θret/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a statement or sign that someone intends to do something harmful or unwelcome, sometimes to make another person do something",
+        "a person or thing that may cause harm, or the possibility that something harmful will happen"
+      ],
+      "ja": [
+        "脅し、威嚇。相手に何かをさせるために不利益をほのめかす場合もある",
+        "脅威、危険をもたらすもの、好ましくないことが起こるおそれ"
+      ]
+    },
+    "nuance": {
+      "en": "A threat to cancel an order suggests that someone is threatening to cancel it. The threat of cancellation is the possibility that it will be canceled. In a threat to wildlife, wildlife is what may be harmed. Under threat means at risk of harm, damage, or loss.",
+      "ja": "a threat to cancel an order は「注文を取り消すという脅し」、the threat of cancellation は「取り消しのおそれ」。a threat to wildlife のように to のあとに名詞が続くと、その名詞は危険にさらされる対象。under threat は、被害や消失などのおそれがある状態を表す。"
+    },
+    "minimal": {
+      "en": [
+        "The buyer threatened to cancel the order. The buyer warned us that a late delivery could disrupt production.",
+        "There’s a risk of flooding. Flooding poses a threat to the village."
+      ],
+      "ja": [
+        "買い手が注文を取り消すぞと言ったなら threaten。納品の遅れが生産に影響すると注意を促したなら warn。",
+        "洪水が起こる可能性に着目するなら a risk of flooding。洪水が村を危険にさらすと言うなら pose a threat to the village。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "risk",
+        "note": {
+          "en": "Often focuses on the chance of harm or loss, as in a high risk of delays.",
+          "ja": "a high risk of delays（遅延のおそれが大きい）のように、被害や損失が起こる可能性に焦点を当てる。"
+        }
+      },
+      {
+        "word": "danger",
+        "note": {
+          "en": "A broad word for the possibility of harm, or for something that can cause harm.",
+          "ja": "危害のおそれや、危害をもたらすものを広く指す。"
+        }
+      },
+      {
+        "word": "ultimatum",
+        "note": {
+          "en": "A final demand backed by a consequence if the other person refuses.",
+          "ja": "要求に応じなければ不利益があると告げる「最後通告」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English þrēat, which could mean pressure or coercion. The related modern verb is threaten.",
+      "ja": "古英語 þrēat（圧力、強制など）に由来する。現代英語の関連動詞は threaten（脅す、脅かす）。"
+    },
+    "equivalents": {
+      "de": "Drohung / Bedrohung",
+      "it": "minaccia",
+      "fr": "menace",
+      "es": "amenaza"
+    },
+    "collocations": {
+      "en": [
+        "make a threat",
+        "carry out a threat",
+        "pose a serious threat to",
+        "the threat of closure",
+        "come under threat",
+        "take a threat seriously"
+      ],
+      "ja": [
+        "make a threat — 脅しをかける",
+        "carry out a threat — 脅しを実行に移す",
+        "pose a serious threat to — ～に深刻な脅威をもたらす",
+        "the threat of closure — 閉鎖のおそれ",
+        "come under threat — 危機にさらされる",
+        "take a threat seriously — 脅威を深刻に受け止める"
+      ]
+    },
+    "example": {
+      "en": [
+        "The buyer’s threat to cancel the order made us reconsider the delivery schedule.",
+        "The loss of wetlands poses a serious threat to migratory birds.",
+        "The library is under threat of closure after a cut in funding."
+      ],
+      "ja": [
+        "The buyer’s threat to cancel the order made us reconsider the delivery schedule. — 注文を取り消すぞと買い手に言われ、ぼくたちは納品日程を見直した。",
+        "The loss of wetlands poses a serious threat to migratory birds. — 湿地の消失は渡り鳥にとって深刻な脅威だ。",
+        "The library is under threat of closure after a cut in funding. — 資金を削減され、その図書館は閉鎖の危機にさらされている。"
+      ]
+    }
   }
 ]
