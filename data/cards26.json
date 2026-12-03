@@ -7762,5 +7762,115 @@
         "That comment about her family was out of pocket. — 彼女の家族についてのあの発言は、さすがに一線を越えていた。"
       ]
     }
+  },
+  {
+    "id": "ineffectual",
+    "sid": "2026-02270",
+    "word": "ineffectual",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "an ineffectual attempt to + verb",
+        "prove ineffectual",
+        "be ineffectual in + -ing",
+        "an ineffectual leader"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌɪnɪˈfektʃuəl/",
+        "uk": "/ˌɪnɪˈfektʃuəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "failing to produce the intended result or having too little effect to make a difference",
+        "lacking the ability or authority to bring about results"
+      ],
+      "ja": [
+        "効果がない、実効性に乏しい",
+        "力不足の、物事を動かせない"
+      ]
+    },
+    "nuance": {
+      "en": "A somewhat formal and often critical word. An ineffectual attempt achieves little. An ineffectual leader does little to guide others or get things done, perhaps through indecision or lack of authority.",
+      "ja": "やや改まった語で、批判的な響きを帯びやすい。an ineffectual attempt は、ほとんど成果の出なかった試み。an ineffectual leader は、決断力や権限の不足などで、人をまとめたり物事を進めたりできない指導者を指す。"
+    },
+    "minimal": {
+      "en": [
+        "The new filter was ineffective at blocking spam. The chair made an ineffectual attempt to restore order.",
+        "The process is inefficient: it takes twice as long as necessary. The process is ineffectual: it fails to catch the errors it was designed to catch."
+      ],
+      "ja": [
+        "迷惑メールを遮断する効果がなかったなら ineffective が自然。議長が秩序を取り戻そうとしたもののほとんど効き目がなかったなら ineffectual が合う。",
+        "必要な時間の倍もかかるなら inefficient（非効率な）。検出すべき誤りを見つけられないなら ineffectual（実効性に乏しい）。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "ineffective",
+        "note": {
+          "en": "The more general word for something that fails to work as intended.",
+          "ja": "意図どおりの効果が得られないことを表す、より一般的な語。"
+        }
+      },
+      {
+        "word": "futile",
+        "note": {
+          "en": "Suggests that an effort is pointless because it has little or no chance of succeeding.",
+          "ja": "成功の見込みがほぼなく、やっても無駄だという響き。"
+        }
+      },
+      {
+        "word": "toothless",
+        "note": {
+          "en": "Often criticizes a rule or body that lacks the power to enforce its decisions.",
+          "ja": "規則や組織に強制力がなく、実効性を欠くことを批判するときによく使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from the negative prefix in- and effectual, meaning “producing the intended effect.”",
+      "ja": "否定の接頭辞 in- と effectual（意図した効果をもたらす）を組み合わせた形。"
+    },
+    "equivalents": {
+      "de": "wirkungslos / ineffektiv",
+      "it": "inefficace / inconcludente",
+      "fr": "inefficace / sans effet",
+      "es": "ineficaz / inoperante"
+    },
+    "collocations": {
+      "en": [
+        "an ineffectual attempt",
+        "an ineffectual response",
+        "an ineffectual leader",
+        "prove largely ineffectual",
+        "be ineffectual in preventing delays"
+      ],
+      "ja": [
+        "an ineffectual attempt — ほとんど効果のない試み",
+        "an ineffectual response — 実効性に乏しい対応",
+        "an ineffectual leader — 物事を動かせない指導者",
+        "prove largely ineffectual — ほとんど効果がないと分かる",
+        "be ineffectual in preventing delays — 遅延防止に効果がない"
+      ]
+    },
+    "example": {
+      "en": [
+        "The chair made an ineffectual attempt to restore order, but everyone kept talking.",
+        "The new guidelines proved largely ineffectual in preventing delays.",
+        "The board saw him as an ineffectual leader who kept postponing difficult decisions."
+      ],
+      "ja": [
+        "The chair made an ineffectual attempt to restore order, but everyone kept talking. — 議長は場を静めようとしたが効果はなく、みんな話し続けた。",
+        "The new guidelines proved largely ineffectual in preventing delays. — 新しい指針は遅延防止にほとんど効果がなかった。",
+        "The board saw him as an ineffectual leader who kept postponing difficult decisions. — 取締役会は、難しい判断を先送りし続ける彼を、物事を動かせない指導者だと見ていた。"
+      ]
+    }
   }
 ]
