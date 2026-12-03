@@ -8414,5 +8414,115 @@
         "The international application claims priority from an earlier Japanese patent application. — その国際出願は、先の日本特許出願に基づく優先権を主張している。"
       ]
     }
+  },
+  {
+    "id": "bound-for",
+    "sid": "2026-02276",
+    "word": "bound for",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "travel"
+    ],
+    "grammar": {
+      "pos": "adjective phrase",
+      "patterns": [
+        "be bound for + destination",
+        "a train / flight / ship bound for + place",
+        "head out + bound for + place"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈbaʊnd fər/",
+        "uk": "/ˈbaʊnd fə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "going to or scheduled to go to a particular place",
+        "heading toward a particular outcome, especially in figurative expressions"
+      ],
+      "ja": [
+        "～行きの、～に向かっている",
+        "～に向かっている、～という結果をたどりそうな"
+      ]
+    },
+    "nuance": {
+      "en": "Common when describing the destination of a train, ship, flight, or traveler. It can describe a scheduled destination even before departure. It also works figuratively in expressions like bound for trouble. The destination can go first in a hyphenated modifier, as in a Tokyo-bound train.",
+      "ja": "列車・船・飛行機・旅人の行き先を示すときによく使う。出発前でも、予定された行き先を表せる。bound for trouble のように、先々の結果を表す比喩にも使える。地名を先に出すなら a Tokyo-bound train のようにハイフンでつなぐ。"
+    },
+    "minimal": {
+      "en": [
+        "This train is bound for Tokyo. This train is bound to be late.",
+        "I’m heading to the station now. They boarded a train bound for the coast."
+      ],
+      "ja": [
+        "bound for Tokyo は「東京行き」。bound to be late は「きっと遅れる」で、to の後ろに動詞の原形が続く。",
+        "自分が今から駅に向かうなら heading to が日常的。海岸方面行きの列車を説明するなら bound for がよく合う。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "headed for",
+        "note": {
+          "en": "A more conversational option for movement toward a place or an outcome.",
+          "ja": "場所や結果に向かっていることを表す、より会話的な言い方。"
+        }
+      },
+      {
+        "word": "on the way to",
+        "note": {
+          "en": "Often used when a person or vehicle is already on the journey.",
+          "ja": "人や乗り物がすでに道中にあるときによく使う。"
+        }
+      },
+      {
+        "word": "destined for",
+        "note": {
+          "en": "Can indicate an intended destination, especially for shipments, or a future outcome regarded as likely or inevitable.",
+          "ja": "荷物などの送り先を示したり、起こりそうな、あるいは避けられない成り行きを示したりする。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The travel sense of bound comes from Middle English boun, “ready to go,” from Old Norse búinn, “ready” or “prepared.”",
+      "ja": "移動を表す bound は、中英語 boun（出立の準備ができた）を経て、古ノルド語 búinn（準備ができた）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "auf dem Weg nach / mit Ziel",
+      "it": "diretto a / diretto verso",
+      "fr": "à destination de / en route pour",
+      "es": "con destino a / rumbo a"
+    },
+    "collocations": {
+      "en": [
+        "a train bound for Tokyo",
+        "a flight bound for Zurich",
+        "a ship bound for Hamburg",
+        "bound for trouble",
+        "a Tokyo-bound train"
+      ],
+      "ja": [
+        "a train bound for Tokyo — 東京行きの列車",
+        "a flight bound for Zurich — チューリヒ行きの便",
+        "a ship bound for Hamburg — ハンブルク行きの船",
+        "bound for trouble — 面倒なことになりそうな",
+        "a Tokyo-bound train — 東京行きの列車"
+      ]
+    },
+    "example": {
+      "en": [
+        "We boarded a flight bound for Zurich just before noon.",
+        "Is this train bound for Ueno or does it stop short of Ueno?",
+        "Without a clear plan, the project was bound for trouble."
+      ],
+      "ja": [
+        "We boarded a flight bound for Zurich just before noon. — 正午少し前にチューリヒ行きの便に乗った。",
+        "Is this train bound for Ueno or does it stop short of Ueno? — この電車で上野まで行けますか？ それとも上野の手前が終点ですか？",
+        "Without a clear plan, the project was bound for trouble. — 明確な計画がなかったので、そのプロジェクトは面倒なことになりそうだった。"
+      ]
+    }
   }
 ]
