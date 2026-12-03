@@ -9419,5 +9419,113 @@
         "The novel’s narrator is a querulous man who finds fault with everything his neighbors do. — その小説の語り手は不平の多い男で、近所の人が何をしても文句をつける。"
       ]
     }
+  },
+  {
+    "id": "timorous",
+    "sid": "2026-02285",
+    "word": "timorous",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "adjective",
+      "literary"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "a timorous + person / animal",
+        "a timorous + voice / smile / knock",
+        "sound timorous"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈtɪmɚəs/",
+        "uk": "/ˈtɪmərəs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "easily frightened or lacking confidence because of fear",
+        "showing fear or timidity in the way someone speaks, moves, or acts"
+      ],
+      "ja": [
+        "怖がりの、気おくれしやすい",
+        "おずおずした、怖がってためらうような"
+      ]
+    },
+    "nuance": {
+      "en": "A literary adjective for a fearful disposition or signs of fear in someone’s behavior. A timorous voice suggests that the speaker sounds hesitant or afraid. Timid is the more usual word in everyday English and can describe the same behavior.",
+      "ja": "怖がりな性格や、言動ににじむおびえや気おくれを描写する文語的な語。a timorous voice と言うと、怖がったり気おくれしたりして、おずおずと話す声が浮かぶ。同じような場面でも日常英語では timid のほうが一般的。"
+    },
+    "minimal": {
+      "en": [
+        "The kitten was timid around strangers. A timorous knock broke the silence.",
+        "She gave a timorous reply, afraid of being laughed at. He gave a tentative answer because he hadn’t seen the figures yet."
+      ],
+      "ja": [
+        "知らない人の前で子猫がおどおどするなら日常的な timid が自然。静けさを破ったノックにおずおずとした様子がにじむ、と描写するなら timorous が合う。",
+        "笑われるのが怖くておずおずと答えたなら timorous。数字をまだ見ておらず自信のない答えを返したなら tentative が合う。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "timid",
+        "note": {
+          "en": "The usual word for a person or animal that is easily frightened or lacks confidence, and for behavior that shows it.",
+          "ja": "人や動物が怖がりだったり自信がなかったりすることや、それが態度に出ることを表す一般的な語。"
+        }
+      },
+      {
+        "word": "apprehensive",
+        "note": {
+          "en": "Focuses on anxiety about what might happen, as in apprehensive about the interview.",
+          "ja": "apprehensive about the interview（面接が不安）のように、この先に起こることへの不安に重点がある。"
+        }
+      },
+      {
+        "word": "tentative",
+        "note": {
+          "en": "Emphasizes hesitation or uncertainty. A tentative plan is one that may still change.",
+          "ja": "ためらいや不確かさに焦点がある。a tentative plan なら「暫定的な計画」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Medieval Latin timorosus, from Latin timor, “fear,” and timēre, “to fear.” Timid also goes back to timēre.",
+      "ja": "中世ラテン語 timorosus を経て、ラテン語 timor（恐れ）、timēre（恐れる）にさかのぼる。timid も同じ timēre に由来する。"
+    },
+    "equivalents": {
+      "de": "ängstlich / zaghaft",
+      "it": "timoroso / esitante",
+      "fr": "craintif / timoré",
+      "es": "temeroso / apocado"
+    },
+    "collocations": {
+      "en": [
+        "a timorous voice",
+        "a timorous smile",
+        "a timorous knock at the door",
+        "a timorous creature"
+      ],
+      "ja": [
+        "a timorous voice — おずおずとした声",
+        "a timorous smile — おずおずとした微笑み",
+        "a timorous knock at the door — おずおずとドアをたたく音",
+        "a timorous creature — 怖がりな生き物"
+      ]
+    },
+    "example": {
+      "en": [
+        "A timorous knock at the door broke the silence.",
+        "In a timorous voice, he asked whether he could stay a little longer.",
+        "The kitten was a timorous little thing that hid whenever visitors came."
+      ],
+      "ja": [
+        "A timorous knock at the door broke the silence. — おずおずとドアをたたく音が静けさを破った。",
+        "In a timorous voice, he asked whether he could stay a little longer. — 彼はもう少しここにいてもいいかと、おずおずと尋ねた。",
+        "The kitten was a timorous little thing that hid whenever visitors came. — その子猫は怖がりで、来客があるたびに隠れてしまった。"
+      ]
+    }
   }
 ]
