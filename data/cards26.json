@@ -4995,5 +4995,133 @@
         "The velvet looks darker when you brush it against the nap. — ベルベットは毛並みに逆らってなでると、色が濃く見える。"
       ]
     }
+  },
+  {
+    "id": "sleep",
+    "sid": "2026-02245",
+    "word": "sleep",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "verb (usually intransitive) / noun (usually uncountable)",
+      "forms": [
+        "sleep",
+        "sleeps",
+        "slept",
+        "sleeping"
+      ],
+      "patterns": [
+        "sleep for + duration",
+        "sleep well / badly",
+        "get some / enough sleep",
+        "a good night’s sleep",
+        "sleep + number of guests"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/sliːp/",
+        "uk": "/sliːp/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to be in the natural state of rest in which you are not awake",
+        "the state or time of being asleep",
+        "of accommodation, to have enough beds or sleeping space for a given number of people"
+      ],
+      "ja": [
+        "眠る、寝る",
+        "睡眠、眠り",
+        "宿泊施設などが、ある人数分の寝る場所を備える"
+      ]
+    },
+    "nuance": {
+      "en": "Sleep describes the state or duration of sleeping. Go to sleep and fall asleep refer to the start of sleep, while go to bed means getting into bed. As a noun, sleep is usually uncountable, as in enough sleep, but an expression like a good night’s sleep refers to a particular period.",
+      "ja": "sleep は眠っている状態やその長さを表す。go to sleep と fall asleep は眠りに入ること、go to bed は寝床に入ること。名詞は enough sleep のようにふつう不可算だが、a good night’s sleep のように特定のひと晩の眠りを表す言い方もある。"
+    },
+    "minimal": {
+      "en": [
+        "I went to bed at ten but didn’t fall asleep until midnight. I slept for six hours.",
+        "I need to get some sleep before work. I took a nap at lunchtime."
+      ],
+      "ja": [
+        "10時に寝床に入ったなら went to bed、深夜に寝ついたなら fell asleep。眠っていた時間は slept for six hours のように言う。",
+        "仕事の前に少しでも寝ておきたいなら get some sleep。昼休みにひと眠りしたなら took a nap。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "nap",
+        "note": {
+          "en": "A short sleep, usually during the day. As a verb, it means to sleep briefly.",
+          "ja": "日中などの短い仮眠。動詞なら「少し仮眠する」。"
+        }
+      },
+      {
+        "word": "doze",
+        "note": {
+          "en": "To sleep lightly. Doze off often suggests drifting into sleep unintentionally.",
+          "ja": "浅くうとうとする。doze off はつい眠りに落ちる感じ。"
+        }
+      },
+      {
+        "word": "rest",
+        "note": {
+          "en": "To stop working or moving and recover energy. You can rest while awake.",
+          "ja": "作業や運動をやめて休むこと。起きたままでも使える。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The verb comes from Old English slǣpan, and the noun from Old English slǣp. German schlafen and Schlaf are related.",
+      "ja": "動詞は古英語 slǣpan、名詞は古英語 slǣp に由来する。ドイツ語 schlafen と Schlaf は同系語。"
+    },
+    "equivalents": {
+      "de": "schlafen / Schlaf",
+      "it": "dormire / sonno",
+      "fr": "dormir / sommeil",
+      "es": "dormir / sueño"
+    },
+    "collocations": {
+      "en": [
+        "sleep through the night",
+        "sleep in",
+        "sleep soundly",
+        "get enough sleep",
+        "a good night’s sleep",
+        "lack of sleep",
+        "sleep on it",
+        "a cabin that sleeps four"
+      ],
+      "ja": [
+        "sleep through the night — 夜中に起きず朝まで寝る",
+        "sleep in — いつもより遅くまで寝る",
+        "sleep soundly — ぐっすり眠る",
+        "get enough sleep — 十分な睡眠を取る",
+        "a good night’s sleep — ひと晩の質のよい睡眠",
+        "lack of sleep — 睡眠不足",
+        "sleep on it — ひと晩考えてから決める",
+        "a cabin that sleeps four — ４人が泊まれるキャビン"
+      ]
+    },
+    "example": {
+      "en": [
+        "I went to bed early, but it took me an hour to fall asleep.",
+        "Try to get some sleep while the baby is napping.",
+        "I slept through my alarm and missed the first train.",
+        "The cabin sleeps four, but there’s only one bathroom."
+      ],
+      "ja": [
+        "I went to bed early, but it took me an hour to fall asleep. — 早めに寝床に入ったけど、寝つくのに１時間かかった。",
+        "Try to get some sleep while the baby is napping. — 赤ちゃんが昼寝している間に、少しでも寝ておきなよ。",
+        "I slept through my alarm and missed the first train. — 目覚ましに気づかず寝過ごして、始発に乗り遅れた。",
+        "The cabin sleeps four, but there’s only one bathroom. — そのキャビンは４人まで泊まれるけど、バスルームは一つだけだ。"
+      ]
+    }
   }
 ]
