@@ -3287,5 +3287,112 @@
         "The frame is made entirely of recycled aluminum. — フレームはすべて再生アルミニウムでできている。"
       ]
     }
+  },
+  {
+    "id": "solely",
+    "sid": "2026-02230",
+    "word": "solely",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adverb"
+    ],
+    "grammar": {
+      "pos": "adverb",
+      "patterns": [
+        "be based solely on + noun",
+        "rely solely on + noun",
+        "be solely responsible for + noun/-ing",
+        "solely for + purpose",
+        "solely because + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsoʊlli/",
+        "uk": "/ˈsəʊlli/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "only, with no other person, reason, source, or purpose involved"
+      ],
+      "ja": [
+        "～だけ、もっぱら、ただ～のみ。ほかの人・理由・根拠・目的などを含まないことを示す"
+      ]
+    },
+    "nuance": {
+      "en": "Solely emphasizes exclusivity and often sounds more formal than only. In based solely on price, price is the only basis. In solely responsible, one person or group alone bears the responsibility.",
+      "ja": "solely は対象を一つに限ることを強調し、only より改まった響きがある。based solely on price なら価格だけが判断の根拠。solely responsible なら、一人または一つの組織が単独で責任を負う。"
+    },
+    "minimal": {
+      "en": [
+        "Entirely different means completely different. Based solely on the evidence means the evidence is the only basis. In based entirely on the evidence, entirely can also convey exclusivity."
+      ],
+      "ja": [
+        "entirely different は「まったく異なる」と程度を示す。based solely on the evidence は「証拠だけに基づく」と根拠を限定する。based entirely on the evidence でも、根拠が証拠だけだという意味になりうる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "only",
+        "note": {
+          "en": "The everyday alternative. Its position helps show whether it limits a person, action, reason, or other part of the sentence.",
+          "ja": "日常的な言い方。置く位置によって、人・行為・理由など文のどの部分を限定するかが分かる。"
+        }
+      },
+      {
+        "word": "exclusively",
+        "note": {
+          "en": "Often emphasizes that access, availability, use, or attention is restricted to one group or purpose.",
+          "ja": "利用できる人、用途、対象などが一つに限られることを強調する場合によく使う。"
+        }
+      },
+      {
+        "word": "entirely",
+        "note": {
+          "en": "Often expresses complete extent. It can also exclude other sources or materials in phrases like made entirely of wood.",
+          "ja": "「完全に」と程度を表すことが多い。made entirely of wood のように、材料などを一つに限る意味にもなる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from sole, meaning “only” or “single,” and the adverb-forming suffix -ly.",
+      "ja": "sole（唯一の、単独の）に副詞を作る接尾辞 -ly が付いた形。"
+    },
+    "equivalents": {
+      "de": "ausschließlich / allein",
+      "it": "esclusivamente / soltanto",
+      "fr": "uniquement / exclusivement",
+      "es": "únicamente / exclusivamente"
+    },
+    "collocations": {
+      "en": [
+        "based solely on the evidence",
+        "rely solely on one source",
+        "solely responsible for the decision",
+        "solely for internal use",
+        "solely because of the cost"
+      ],
+      "ja": [
+        "based solely on the evidence — 証拠だけに基づく",
+        "rely solely on one source — 一つの情報源だけに頼る",
+        "solely responsible for the decision — その決定について単独で責任を負う",
+        "solely for internal use — 社内利用のみを目的とした",
+        "solely because of the cost — 費用だけが理由で"
+      ]
+    },
+    "example": {
+      "en": [
+        "We shouldn’t select a supplier based solely on price.",
+        "The information is provided solely for internal use.",
+        "The project manager is solely responsible for approving changes to the schedule."
+      ],
+      "ja": [
+        "We shouldn’t select a supplier based solely on price. — 価格だけで仕入れ先を選ぶべきではない。",
+        "The information is provided solely for internal use. — この情報は社内利用のみを目的として提供されている。",
+        "The project manager is solely responsible for approving changes to the schedule. — 日程変更を承認する責任は、プロジェクトマネージャー一人にある。"
+      ]
+    }
   }
 ]
