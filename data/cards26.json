@@ -9745,5 +9745,125 @@
         "There was a lot of rumormongering in the office before the reorganization was announced. — 組織再編が発表される前、職場ではいろいろなうわさが飛び交っていた。"
       ]
     }
+  },
+  {
+    "id": "emerge",
+    "sid": "2026-02288",
+    "word": "emerge",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "intransitive verb",
+      "forms": [
+        "emerge",
+        "emerges",
+        "emerged",
+        "emerging"
+      ],
+      "patterns": [
+        "emerge from + place / situation",
+        "emerge as + role / status",
+        "it emerged that + clause",
+        "details / evidence / a pattern emerge"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪˈmɝːdʒ/",
+        "uk": "/ɪˈmɜːdʒ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to come out of a place or become visible",
+        "to become known or clear",
+        "to begin to exist, develop, or become prominent"
+      ],
+      "ja": [
+        "（中や陰から）出てくる、姿を現す",
+        "明らかになる、判明する",
+        "現れ始める、台頭する"
+      ]
+    },
+    "nuance": {
+      "en": "Emerge often suggests a transition from being hidden, unknown, or unformed to being visible, known, or established. Emerge from gives the starting point, as in emerge from the tunnel or emerge from a crisis. Emerge as gives the role or status that becomes apparent.",
+      "ja": "隠れていたものが見えるようになったり、知られていなかった事実が明らかになったりする変化を表しやすい。emerge from の後ろには、トンネルや危機など、抜け出した場所や状況が来る。emerge as の後ろには、新たに得た立場や、はっきりしてきた役割が来る。"
+    },
+    "minimal": {
+      "en": [
+        "A figure appeared at the window. A figure emerged from the shadows.",
+        "A problem arose during testing. A pattern emerged as we reviewed the results."
+      ],
+      "ja": [
+        "窓辺に人影が現れたなら appeared。陰から人影が出てきたなら、その出どころを意識させる emerged が合う。",
+        "試験中に問題が生じたなら arose。結果を見直すうちに傾向が見えてきたなら emerged。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "appear",
+        "note": {
+          "en": "A broader word for coming into view. It can also mean seem, as in appear to be ready.",
+          "ja": "姿を現すことを広く表す。appear to be ready のように「～のように見える」の意味もある。"
+        }
+      },
+      {
+        "word": "surface",
+        "note": {
+          "en": "Often used for information, allegations, or other things that come to light after being hidden.",
+          "ja": "伏せられていた情報や疑惑などが表面化するときによく使う。"
+        }
+      },
+      {
+        "word": "come to light",
+        "note": {
+          "en": "Used for facts or information that become known, often through an investigation or a discovery.",
+          "ja": "調査や発見によって事実や情報が明るみに出るときに使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin ēmergere, “to rise out,” from ē- “out” and mergere “to dip or plunge.” Compare submerge, “to go or put under water.”",
+      "ja": "ラテン語 ēmergere（浮かび上がる）に由来する。ē-（外へ）と mergere（沈める、浸す）からなる。submerge（沈む、沈める）にも同じ語根がある。"
+    },
+    "equivalents": {
+      "de": "auftauchen / sich herausstellen / sich herausbilden",
+      "it": "emergere / venire alla luce",
+      "fr": "émerger / se révéler",
+      "es": "emerger / salir a la luz / surgir"
+    },
+    "collocations": {
+      "en": [
+        "emerge from the shadows",
+        "emerge from a crisis",
+        "new evidence emerges",
+        "a pattern begins to emerge",
+        "emerge as a leading candidate",
+        "an emerging technology"
+      ],
+      "ja": [
+        "emerge from the shadows — 陰から姿を現す",
+        "emerge from a crisis — 危機を脱する",
+        "new evidence emerges — 新たな証拠が明らかになる",
+        "a pattern begins to emerge — 傾向が見え始める",
+        "emerge as a leading candidate — 有力候補として浮上する",
+        "an emerging technology — 新興技術"
+      ]
+    },
+    "example": {
+      "en": [
+        "A cyclist emerged from the fog just ahead of us.",
+        "It later emerged that two of the invoices had been counted twice.",
+        "By the end of the interviews, she had emerged as the leading candidate."
+      ],
+      "ja": [
+        "A cyclist emerged from the fog just ahead of us. — すぐ前の霧の中から自転車に乗った人が姿を現した。",
+        "It later emerged that two of the invoices had been counted twice. — 請求書のうち２件が二重に計上されていたことが、あとで判明した。",
+        "By the end of the interviews, she had emerged as the leading candidate. — 面接がすべて終わるころには、彼女が最有力候補に浮上していた。"
+      ]
+    }
   }
 ]
