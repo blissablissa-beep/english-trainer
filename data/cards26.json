@@ -9637,5 +9637,113 @@
         "The evaluation method is model-agnostic: it scores the output without inspecting how the model produced it. — その評価手法は特定のモデルに依存せず、モデルがどう出力を生成したかを調べずに、出力そのものを採点する。"
       ]
     }
+  },
+  {
+    "id": "mongering-suffix",
+    "sid": "2026-02287",
+    "word": "-mongering",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "disapproving"
+    ],
+    "grammar": {
+      "pos": "compound-forming element, usually forming uncountable nouns",
+      "patterns": [
+        "X + -mongering",
+        "accuse someone of + X-mongering",
+        "X-mongering + noun (e.g. fearmongering rhetoric)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/mʌŋɡɚɪŋ/",
+        "uk": "/mʌŋɡərɪŋ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the active spreading, stirring up, or promotion of something, spoken of with disapproval"
+      ],
+      "ja": [
+        "～をあおること、～を触れ回ること、～を広めて利用すること。批判的な響きを伴う"
+      ]
+    },
+    "nuance": {
+      "en": "The first part tells you what is stirred up, spread, or promoted: fearmongering stirs up fear, rumormongering spreads rumors, and warmongering promotes war. The label can suggest a self-serving motive, such as attracting attention or gaining support. It does not by itself imply a financial motive. Many established compounds are written as one word, and some also have hyphenated spellings.",
+      "ja": "前に置く語で意味が決まる。fearmongering は恐怖をあおること、rumormongering はうわさを広めること、warmongering は戦争をあおること。注目や支持を集めるなど、私利のためにしていると批判する響きが出る場合もある。金銭目的かどうかは文脈で決まる。定着した語は続けて書くものが多く、fear-mongering のようにハイフン付きの表記もある。"
+    },
+    "minimal": {
+      "en": [
+        "The report warned residents about the flood risk. Critics accused the headline writer of fearmongering.",
+        "They condemned the speech as warmongering. They denounced the speaker as a warmonger."
+      ],
+      "ja": [
+        "洪水のおそれを住民に伝えて注意を促すなら warn。見出しが恐怖をあおっていると批判するなら accuse someone of fearmongering。",
+        "発言で戦争をあおる行為は warmongering。その行為をする人は a warmonger。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "stoking",
+        "note": {
+          "en": "Fits emotions or tensions, as in stoking fear or stoking divisions.",
+          "ja": "stoking fear（恐怖をあおる）のように、感情や対立をさらに強める場面に合う。"
+        }
+      },
+      {
+        "word": "peddling",
+        "note": {
+          "en": "Can suggest pushing dubious claims or spreading rumors, as in peddling misinformation.",
+          "ja": "peddling misinformation（誤情報を広める）のように、怪しい話を売り込むように広める響き。"
+        }
+      },
+      {
+        "word": "fomenting",
+        "note": {
+          "en": "A formal choice for actively encouraging unrest, hostility, or conflict.",
+          "ja": "騒乱や敵意、対立などをあおることを表す硬めの語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From monger, originally a dealer or seller, plus -ing. Fishmonger retains the literal trade sense, while fearmonger uses the idea of a dealer figuratively.",
+      "ja": "monger（商人、売り手）に -ing が付いた形。fishmonger（魚屋）には文字どおりの意味が残り、fearmonger（恐怖をあおる人）では比喩的に使われている。"
+    },
+    "equivalents": {
+      "de": "Angstmacherei / Kriegstreiberei",
+      "it": "allarmismo / bellicismo",
+      "fr": "alarmisme / incitation à la guerre",
+      "es": "alarmismo / incitación a la guerra"
+    },
+    "collocations": {
+      "en": [
+        "fearmongering / fear-mongering",
+        "warmongering",
+        "rumormongering",
+        "race-mongering",
+        "accuse someone of fearmongering"
+      ],
+      "ja": [
+        "fearmongering / fear-mongering — 恐怖をあおること",
+        "warmongering — 戦争をあおること",
+        "rumormongering — うわさをまき散らすこと",
+        "race-mongering — 人種をめぐる対立や不安をあおること",
+        "accuse someone of fearmongering — 恐怖をあおっていると人を批判する"
+      ]
+    },
+    "example": {
+      "en": [
+        "Critics accused the campaign of fearmongering after it exaggerated the risks.",
+        "The editorial condemned the speech as warmongering.",
+        "There was a lot of rumormongering in the office before the reorganization was announced."
+      ],
+      "ja": [
+        "Critics accused the campaign of fearmongering after it exaggerated the risks. — そのキャンペーンが危険性を誇張したため、批判する人たちは恐怖をあおっていると指摘した。",
+        "The editorial condemned the speech as warmongering. — その社説は、演説が戦争をあおるものだと非難した。",
+        "There was a lot of rumormongering in the office before the reorganization was announced. — 組織再編が発表される前、職場ではいろいろなうわさが飛び交っていた。"
+      ]
+    }
   }
 ]
