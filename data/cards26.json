@@ -9184,5 +9184,132 @@
         "The host seemed to take a ghoulish delight in describing the gruesome details. — 司会者は、むごたらしい細部を語ることを面白がっているようだった。"
       ]
     }
+  },
+  {
+    "id": "disturb",
+    "sid": "2026-02283",
+    "word": "disturb",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "disturb",
+        "disturbs",
+        "disturbed",
+        "disturbing"
+      ],
+      "patterns": [
+        "disturb + person / activity",
+        "be disturbed by + noun",
+        "be disturbed to hear / learn that + clause",
+        "without disturbing + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/dɪˈstɝːb/",
+        "uk": "/dɪˈstɜːb/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to interrupt someone’s sleep, concentration, or peace",
+        "to make someone feel worried, upset, or unsettled",
+        "to alter the position, condition, or balance of something"
+      ],
+      "ja": [
+        "人の眠りや集中を妨げる、邪魔をする",
+        "不安にさせる、心をかき乱す",
+        "動かす、かき乱す、状態や均衡を崩す"
+      ]
+    },
+    "nuance": {
+      "en": "Disturb someone often means interrupting their rest or concentration. Be disturbed by something can describe either an interruption or an emotional reaction, depending on the context. Disturb the soil or disturb a habitat means altering it or interfering with its normal state.",
+      "ja": "人を目的語にすると、休息や集中を邪魔する意味でよく使う。be disturbed by は、物音などで邪魔された場合にも、話や光景に心を乱された場合にも使える。disturb the soil や disturb a habitat は、土壌や生息環境の元の状態を乱すこと。"
+    },
+    "minimal": {
+      "en": [
+        "The noise disturbed the baby’s sleep. The phone call interrupted our meeting.",
+        "The findings disturbed her. The outage disrupted her work."
+      ],
+      "ja": [
+        "物音が赤ちゃんの眠りを妨げたなら disturb。電話で会議が中断したなら interrupt が自然。",
+        "調査結果に不安を覚えたなら disturb。停電で仕事の進行が乱れたなら disrupt。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "interrupt",
+        "note": {
+          "en": "Focuses on breaking the continuity of an activity or cutting in while someone is speaking.",
+          "ja": "活動を途中で中断させることや、人が話している途中で口を挟むことに重点がある。"
+        }
+      },
+      {
+        "word": "bother",
+        "note": {
+          "en": "A common conversational choice for inconveniencing or annoying someone, as in Sorry to bother you.",
+          "ja": "Sorry to bother you.（お邪魔してすみません）のように、人に手間をかけたり、わずらわせたりするときの一般的な口語。"
+        }
+      },
+      {
+        "word": "unsettle",
+        "note": {
+          "en": "Emphasizes making someone feel uneasy or less sure of themselves.",
+          "ja": "人を落ち着かなくさせたり、心の安定を揺るがせたりすることを強調する。"
+        }
+      },
+      {
+        "word": "disrupt",
+        "note": {
+          "en": "Emphasizes interference with the normal functioning of a process, service, or system.",
+          "ja": "作業、サービス、仕組みなどが普段どおりに進まなくなることに重点がある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French destorber, ultimately from Latin disturbāre, “to throw into disorder.”",
+      "ja": "古フランス語 destorber を経て、ラテン語 disturbāre（混乱させる）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "stören / beunruhigen / aufwühlen",
+      "it": "disturbare / turbare / alterare",
+      "fr": "déranger / troubler / perturber",
+      "es": "molestar / inquietar / alterar"
+    },
+    "collocations": {
+      "en": [
+        "disturb someone’s sleep",
+        "Sorry to disturb you.",
+        "Do Not Disturb",
+        "be deeply disturbed by what you hear",
+        "disturb the soil",
+        "disturb the peace"
+      ],
+      "ja": [
+        "disturb someone’s sleep — 人の眠りを妨げる",
+        "Sorry to disturb you. — お邪魔してすみません。",
+        "Do Not Disturb — 起こさないでください、入室をご遠慮ください",
+        "be deeply disturbed by what you hear — 耳にしたことに強い不安や動揺を覚える",
+        "disturb the soil — 土を掘り返すなどして元の状態を乱す",
+        "disturb the peace — 平穏を乱す"
+      ]
+    },
+    "example": {
+      "en": [
+        "I closed the door quietly so I wouldn’t disturb the baby.",
+        "I was disturbed by how casually the show treated the tragedy.",
+        "We stayed on the path to avoid disturbing the birds’ nesting sites."
+      ],
+      "ja": [
+        "I closed the door quietly so I wouldn’t disturb the baby. — 赤ちゃんを起こさないように、そっとドアを閉めた。",
+        "I was disturbed by how casually the show treated the tragedy. — 番組がその悲劇をあまりにも軽く扱っていて、心がざわついた。",
+        "We stayed on the path to avoid disturbing the birds’ nesting sites. — 鳥の営巣場所を荒らさないよう、道を外れずに歩いた。"
+      ]
+    }
   }
 ]
