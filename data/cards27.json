@@ -254,5 +254,132 @@
         "She made a wish before blowing out the candles. — 彼女はろうそくを吹き消す前に願い事をした。"
       ]
     }
+  },
+  {
+    "id": "hope",
+    "sid": "2026-02292",
+    "word": "hope",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "verb / countable or uncountable noun",
+      "forms": [
+        "hope",
+        "hopes",
+        "hoped",
+        "hoping"
+      ],
+      "patterns": [
+        "hope (that) + clause",
+        "hope to + verb",
+        "hope for + noun",
+        "I hope so. / I hope not.",
+        "there is hope of + -ing",
+        "in the hope of + -ing"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/hoʊp/",
+        "uk": "/həʊp/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to want something to happen or to be true and think it may happen or be true",
+        "a feeling that a good outcome is possible",
+        "something you want to happen, or a person or thing that offers a chance of success"
+      ],
+      "ja": [
+        "～だといいと思う、～を望む、期待する",
+        "希望、望み",
+        "望んでいること、頼みの綱"
+      ]
+    },
+    "nuance": {
+      "en": "Hope expresses a desired outcome that is still possible or whose truth is uncertain. It can refer to something that has already happened if you don’t know the outcome, as in I hope you got home safely. With hope to, the subject of hope is also the person doing the second action. Use a clause when specifying a different subject.",
+      "ja": "実現する可能性があることや、結果がまだ分からないことについて「そうだといいな」と思う気持ちを表す。I hope you got home safely. のように、結果を知らなければ過去の出来事にも使える。hope to では二つの動詞の主語が同じ。別の人が何かすることを望むなら I hope you can come. のように節を続ける。"
+    },
+    "minimal": {
+      "en": [
+        "I hope I can come tomorrow. I wish I could come tomorrow.",
+        "I hope to hear from her soon. I expect to hear from her by Friday.",
+        "I hope to finish by Friday. I hope we can finish by Friday. We’re hoping for good news."
+      ],
+      "ja": [
+        "明日行けるといいなと、可能性がまだあるなら hope。行けないと分かっていて「行けたらいいのに」と思うなら wish。",
+        "返事が早く来るといいなと思うなら hope。金曜までに来るだろうと見込んでいるなら expect。",
+        "自分が終えるなら hope to、チームが終えられるよう願うなら hope + 節。good news のように望む結果を名詞で言うなら hope for。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "wish",
+        "note": {
+          "en": "With a past form, often expresses a desire for reality to be different. It can also convey goodwill, as in Wish me luck.",
+          "ja": "過去形を伴うと、現実が違っていればという願いを表すことが多い。Wish me luck. のような祈願の表現にも使う。"
+        }
+      },
+      {
+        "word": "want",
+        "note": {
+          "en": "Expresses what you desire directly, as in I want to finish today. Hope also conveys uncertainty about the outcome.",
+          "ja": "I want to finish today. のように、したいことを直接表す。hope には結果がまだ分からないという含みもある。"
+        }
+      },
+      {
+        "word": "optimism",
+        "note": {
+          "en": "A generally positive outlook. Hope can focus on a single outcome, even when the chances are slim.",
+          "ja": "物事を良い方向に見る楽観的な姿勢。hope は、可能性が低くても特定の結果に望みを持つ場合にも使える。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English hopian (verb) and hopa (noun). Compare the related words hopeful and hopeless.",
+      "ja": "動詞は古英語 hopian、名詞は hopa に由来する。関連語に hopeful（希望を持った、見込みのある）と hopeless（望みのない）がある。"
+    },
+    "equivalents": {
+      "de": "hoffen / Hoffnung",
+      "it": "sperare / speranza",
+      "fr": "espérer / espoir",
+      "es": "esperar / esperanza"
+    },
+    "collocations": {
+      "en": [
+        "hope to hear from you soon",
+        "hope for the best",
+        "I hope so. / I hope not.",
+        "lose hope",
+        "a glimmer of hope",
+        "in the hope of finding an answer"
+      ],
+      "ja": [
+        "hope to hear from you soon — 早めに連絡が来るといいと思う",
+        "hope for the best — 最善の結果を願う",
+        "I hope so. / I hope not. — そうだといいね。／そうじゃないといいね。",
+        "lose hope — 希望を失う",
+        "a glimmer of hope — かすかな希望",
+        "in the hope of finding an answer — 答えを見つけられることを期待して"
+      ]
+    },
+    "example": {
+      "en": [
+        "I hope you got home safely.",
+        "We hope to send you the revised draft by Friday.",
+        "We’re hoping for clear skies on Saturday.",
+        "There’s still hope of finding the missing file."
+      ],
+      "ja": [
+        "I hope you got home safely. — 無事に家に着いているといいな。",
+        "We hope to send you the revised draft by Friday. — 金曜までに修正した草案をお送りできればと思っています。",
+        "We’re hoping for clear skies on Saturday. — 土曜は晴れるといいね。",
+        "There’s still hope of finding the missing file. — なくしたファイルが見つかる望みはまだある。"
+      ]
+    }
   }
 ]
