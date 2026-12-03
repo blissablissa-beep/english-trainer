@@ -5123,5 +5123,123 @@
         "The cabin sleeps four, but there’s only one bathroom. — そのキャビンは４人まで泊まれるけど、バスルームは一つだけだ。"
       ]
     }
+  },
+  {
+    "id": "cabin",
+    "sid": "2026-02246",
+    "word": "cabin",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "travel"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "patterns": [
+        "stay in / rent a cabin",
+        "a cabin in the woods",
+        "the aircraft cabin",
+        "a cabin on a ship"
+      ],
+      "plural": "cabins"
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈkæbɪn/",
+        "uk": "/ˈkæbɪn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a small, often simple building used for shelter or as a place to stay, especially in the countryside",
+        "the part of an aircraft where passengers sit",
+        "a private room on a ship or boat, especially one used for sleeping"
+      ],
+      "ja": [
+        "小屋、山小屋、宿泊用のキャビン",
+        "飛行機の客室",
+        "船室、船の個室"
+      ]
+    },
+    "nuance": {
+      "en": "A cabin in the woods is often small and wooden, though a vacation cabin can have modern comforts. On a plane, the cabin is the passenger area. On a ship, a cabin is typically an individual room, often with a bed.",
+      "ja": "森の cabin は小さな木造の小屋を思わせることが多いが、貸別荘タイプには設備の整ったものもある。飛行機では客席のある空間全体、船ではベッド付きの個室などを指すことが多い。"
+    },
+    "minimal": {
+      "en": [
+        "We booked a cabin by the lake. We put the garden tools in the shed.",
+        "The flight attendants checked the cabin. The pilot returned to the cockpit."
+      ],
+      "ja": [
+        "湖畔に泊まる小屋なら cabin。庭道具を入れておく物置なら shed。",
+        "客室乗務員が点検する客室は cabin。パイロットが戻る操縦室は cockpit。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "hut",
+        "note": {
+          "en": "Emphasizes a small, simple shelter. Some huts provide accommodation, such as mountain huts.",
+          "ja": "簡素な小屋という響き。mountain hut のように宿泊できる小屋にも使う。"
+        }
+      },
+      {
+        "word": "cottage",
+        "note": {
+          "en": "A small house, often in the countryside. It can suggest a more house-like dwelling or holiday rental.",
+          "ja": "田園などにある小さな家。住居らしい小住宅や貸別荘を指すことがある。"
+        }
+      },
+      {
+        "word": "stateroom",
+        "note": {
+          "en": "A passenger cabin on a ship, especially in cruise travel.",
+          "ja": "船の客室。特にクルーズ船の個室を指すときに使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French cabane, meaning a hut or small dwelling.",
+      "ja": "小屋や小さな住居を意味する古フランス語 cabane に由来する。"
+    },
+    "equivalents": {
+      "de": "Hütte / Flugzeugkabine / Schiffskabine",
+      "it": "baita / cabina",
+      "fr": "cabane / cabine",
+      "es": "cabaña / cabina / camarote"
+    },
+    "collocations": {
+      "en": [
+        "a log cabin",
+        "a cabin in the woods",
+        "rent a lakeside cabin",
+        "a cabin that sleeps four",
+        "cabin crew",
+        "cabin pressure",
+        "a cabin with a balcony"
+      ],
+      "ja": [
+        "a log cabin — 丸太小屋",
+        "a cabin in the woods — 森の中の小屋",
+        "rent a lakeside cabin — 湖畔のキャビンを借りる",
+        "a cabin that sleeps four — ４人が泊まれるキャビン",
+        "cabin crew — 客室乗務員",
+        "cabin pressure — 機内の客室気圧",
+        "a cabin with a balcony — バルコニー付きの船室"
+      ]
+    },
+    "example": {
+      "en": [
+        "The cabin sleeps four, but there’s only one bathroom.",
+        "The cabin crew dimmed the lights shortly after takeoff.",
+        "Our cabin on the ferry had two bunk beds."
+      ],
+      "ja": [
+        "The cabin sleeps four, but there’s only one bathroom. — そのキャビンは４人まで泊まれるけど、バスルームは一つだけだ。",
+        "The cabin crew dimmed the lights shortly after takeoff. — 離陸後まもなく、客室乗務員が機内の照明を落とした。",
+        "Our cabin on the ferry had two bunk beds. — フェリーの私たちの船室には二段ベッドが二つあった。"
+      ]
+    }
   }
 ]
