@@ -4329,5 +4329,110 @@
         "Hold your horses for a second. I haven’t even put my shoes on yet. — ちょっと待ってよ。まだ靴も履いてないんだから。"
       ]
     }
+  },
+  {
+    "id": "smell-a-rat",
+    "sid": "2026-02239",
+    "word": "smell a rat",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "idiom",
+      "informal"
+    ],
+    "grammar": {
+      "pos": "verb idiom",
+      "patterns": [
+        "I smell a rat.",
+        "start to smell a rat",
+        "smell a rat when + clause",
+        "smelled / smelt a rat"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌsmel ə ˈræt/",
+        "uk": "/ˌsmel ə ˈræt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to suspect that something is wrong, especially that someone is being dishonest or hiding something"
+      ],
+      "ja": [
+        "何か怪しいと感じる、何か裏がありそうだと疑う"
+      ]
+    },
+    "nuance": {
+      "en": "An informal expression for the moment when a detail makes you suspect a trick, a lie, or something being concealed. I smell a rat can stand on its own as a reaction. It expresses suspicion, often before you have proof.",
+      "ja": "説明や状況のどこかに引っかかり、だまされているのでは、何か隠されているのではと感じるときのくだけた言い方。I smell a rat. だけで「どうも怪しいぞ」と言える。まだ確証がない段階の疑いを表すことが多い。"
+    },
+    "minimal": {
+      "en": [
+        "Something feels off about this room. I smell a rat: someone has changed the figures since yesterday.",
+        "The offer sounds fishy. I smell a rat."
+      ],
+      "ja": [
+        "部屋の雰囲気に漠然と違和感があるなら Something feels off. 昨日から数字が書き換わっていて、誰かが意図的に変えたのではと疑うなら I smell a rat.",
+        "The offer sounds fishy. は「その話はうさんくさい」と話を評する言い方。I smell a rat. は「どうも裏がありそうだ」と自分の疑いを口にする言い方。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "something smells fishy",
+        "note": {
+          "en": "A similarly informal way to say a story, deal, or situation seems suspicious.",
+          "ja": "話や取引、状況が「何だかうさんくさい」と言う、同じくくだけた表現。"
+        }
+      },
+      {
+        "word": "suspect foul play",
+        "note": {
+          "en": "A more serious expression, often used when wrongdoing or criminal involvement is suspected.",
+          "ja": "不正や犯罪の関与を疑うときによく使う、より深刻な響きの表現。"
+        }
+      },
+      {
+        "word": "have a bad feeling about something",
+        "note": {
+          "en": "A wider expression of unease or foreboding that may concern an accident, a poor outcome, or dishonesty.",
+          "ja": "「嫌な予感がする」という、より幅広い表現。事故や悪い結果への予感にも使える。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The expression uses smelling a rat as a figurative image for sensing something hidden and unwelcome.",
+      "ja": "姿の見えないネズミの気配を嗅ぎつけるイメージを、表に出ていない不審な事情に気づくことに重ねた表現。"
+    },
+    "equivalents": {
+      "de": "Lunte riechen / Verdacht schöpfen",
+      "it": "sentire puzza di bruciato",
+      "fr": "sentir le coup fourré",
+      "es": "oler a chamusquina"
+    },
+    "collocations": {
+      "en": [
+        "I smell a rat.",
+        "start to smell a rat",
+        "smell a rat straight away"
+      ],
+      "ja": [
+        "I smell a rat. — どうも怪しいぞ。",
+        "start to smell a rat — 怪しいと思い始める",
+        "smell a rat straight away — すぐに何か裏があると気づく"
+      ]
+    },
+    "example": {
+      "en": [
+        "I started to smell a rat when the seller insisted on being paid outside the app.",
+        "The two witnesses used exactly the same words. I smell a rat.",
+        "She smelled a rat when the invoice showed a bank account she’d never seen before."
+      ],
+      "ja": [
+        "I started to smell a rat when the seller insisted on being paid outside the app. — 売り手がアプリを通さずに支払ってくれと言い張ったとき、何か怪しいと思い始めた。",
+        "The two witnesses used exactly the same words. I smell a rat. — 二人の証人が一言一句同じ言い回しを使っていた。何か裏がありそうだ。",
+        "She smelled a rat when the invoice showed a bank account she’d never seen before. — 請求書に見覚えのない銀行口座が記載されていたので、彼女は何かおかしいと感じた。"
+      ]
+    }
   }
 ]
