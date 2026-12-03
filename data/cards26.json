@@ -8294,5 +8294,125 @@
         "A rutilant strip of sky showed beneath the dark clouds. — 暗雲の下に、赤く輝く細長い空がのぞいていた。"
       ]
     }
+  },
+  {
+    "id": "priority",
+    "sid": "2026-02275",
+    "word": "priority",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "business",
+      "patent"
+    ],
+    "grammar": {
+      "pos": "countable / uncountable noun",
+      "plural": "priorities",
+      "patterns": [
+        "a priority for + person / organization",
+        "make something a priority",
+        "give priority to + noun / -ing",
+        "take priority over + noun",
+        "claim priority from + earlier application"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/praɪˈɔːrəti/",
+        "uk": "/praɪˈɒrəti/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "something regarded as especially important and needing attention before other things",
+        "precedence in importance, attention, or treatment",
+        "in patent contexts, priority claimed on the basis of an earlier application"
+      ],
+      "ja": [
+        "優先事項、先に取り組むべきこと",
+        "優先、優先扱い、優先順位",
+        "特許出願などで、先の出願に基づいて主張する優先権"
+      ]
+    },
+    "nuance": {
+      "en": "A priority is one thing that should come first or receive special attention. Give priority to something focuses on how it is treated, while take priority over something compares what comes first. In patent writing, priority is also used in expressions such as claim priority and priority date.",
+      "ja": "a priority は先に時間や労力を割くべき事柄。give priority to は「～を優先して扱う」、take priority over は「～より優先される」。特許実務では claim priority（優先権を主張する）や priority date（優先日）の形でも使う。"
+    },
+    "minimal": {
+      "en": [
+        "Reducing delays is a priority. Reducing delays is a goal for next year.",
+        "Urgent cases take priority over routine requests. The team prioritizes urgent cases."
+      ],
+      "ja": [
+        "priority なら遅延削減を優先して進めるという意味。goal なら来年に達成したい目標だという意味。",
+        "急ぎの案件が通常の依頼より優先されるなら take priority over。チームが急ぎの案件を優先するなら動詞 prioritize。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "precedence",
+        "note": {
+          "en": "A more formal word for coming first in rank, order, or treatment. Compare take precedence over.",
+          "ja": "順位や順序、扱いの面で先に来ることを表す改まった語。take precedence over は「～に優先する」。"
+        }
+      },
+      {
+        "word": "chief concern",
+        "note": {
+          "en": "Highlights what matters most or needs the most attention.",
+          "ja": "最も重要な関心事や、最も注意を要する事柄に焦点を当てる。"
+        }
+      },
+      {
+        "word": "goal",
+        "note": {
+          "en": "An outcome you want to achieve. A goal becomes a priority when you decide to give it special attention.",
+          "ja": "達成したい結果を指す。重点的に取り組むと決めた目標は priority にもなる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via French from Medieval Latin prioritas, formed from Latin prior, meaning “earlier” or “former.”",
+      "ja": "フランス語を経て中世ラテン語 prioritas に由来し、もとはラテン語 prior（先の、前の）。"
+    },
+    "equivalents": {
+      "de": "Priorität / Vorrang",
+      "it": "priorità / precedenza",
+      "fr": "priorité",
+      "es": "prioridad / precedencia"
+    },
+    "collocations": {
+      "en": [
+        "a top priority",
+        "set priorities",
+        "make safety a priority",
+        "give priority to urgent requests",
+        "take priority over other work",
+        "claim priority from an earlier application",
+        "priority date"
+      ],
+      "ja": [
+        "a top priority — 最優先事項",
+        "set priorities — 優先順位を決める",
+        "make safety a priority — 安全を優先する",
+        "give priority to urgent requests — 急ぎの依頼を優先して扱う",
+        "take priority over other work — ほかの仕事より優先される",
+        "claim priority from an earlier application — 先の出願に基づく優先権を主張する",
+        "priority date — 優先日"
+      ]
+    },
+    "example": {
+      "en": [
+        "Fixing the payment issue is our top priority.",
+        "Safety takes priority over speed.",
+        "The international application claims priority from an earlier Japanese patent application."
+      ],
+      "ja": [
+        "Fixing the payment issue is our top priority. — 決済の問題を解消することが、ぼくたちの最優先事項だ。",
+        "Safety takes priority over speed. — スピードより安全が優先される。",
+        "The international application claims priority from an earlier Japanese patent application. — その国際出願は、先の日本特許出願に基づく優先権を主張している。"
+      ]
+    }
   }
 ]
