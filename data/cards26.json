@@ -3620,5 +3620,144 @@
         "The report treats cost as a subsidiary issue. — その報告書では、費用を副次的な論点として扱っている。"
       ]
     }
+  },
+  {
+    "id": "branch",
+    "sid": "2026-02233",
+    "word": "branch",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb"
+    ],
+    "grammar": {
+      "pos": "countable noun / verb",
+      "patterns": [
+        "a branch of + tree / organization / field",
+        "open a branch in + place",
+        "branch off (from + noun)",
+        "branch out (into + noun)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/bræntʃ/",
+        "uk": "/brɑːntʃ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a part of a tree that grows out from its trunk or from a larger branch",
+        "a local office, shop, or division of a larger organization",
+        "a division of a subject, system, or government",
+        "to divide or extend in different directions"
+      ],
+      "ja": [
+        "木の枝",
+        "支店、支社、支部",
+        "分野、部門、部門に相当する統治機構",
+        "枝分かれする、分岐する"
+      ]
+    },
+    "nuance": {
+      "en": "A branch is part of something larger. A bank branch is a local office, a branch of linguistics is a field within linguistics, and a Git branch is a line of development. Branch off describes a route or part that diverges. Branch out into describes expanding into a new activity or area.",
+      "ja": "木の枝のように、大きなまとまりから分かれた一部分を表す。bank branch は銀行の支店、a branch of linguistics は言語学の一分野、Git の branch は開発の流れを分けたもの。branch off は道などが分岐すること、branch out into は新しい事業や活動に手を広げることをいう。"
+    },
+    "minimal": {
+      "en": [
+        "The company opened a branch in Berlin. The group set up a wholly owned subsidiary in Germany.",
+        "The path branches off to the left. The company is branching out into online education."
+      ],
+      "ja": [
+        "ベルリンに branch を開いたなら、同じ会社が現地に拠点を設けたということ。ドイツに wholly owned subsidiary を設立したなら、親会社が全額出資する別会社を作ったということ。",
+        "道が左へ分かれるなら branch off。会社がオンライン教育に事業を広げるなら branch out into。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "twig",
+        "note": {
+          "en": "A small, thin branch, often near the end of a larger one.",
+          "ja": "細く小さな枝。太い枝の先に伸びた小枝などを指す。"
+        }
+      },
+      {
+        "word": "branch office",
+        "note": {
+          "en": "An explicit term for a local office of a larger organization.",
+          "ja": "組織の現地事務所や支社を明示する言い方。"
+        }
+      },
+      {
+        "word": "outlet",
+        "note": {
+          "en": "Often used for a place where a company sells its products, especially in retail.",
+          "ja": "小売業などで、企業が商品を販売する店舗や販売拠点を指す。"
+        }
+      },
+      {
+        "word": "subfield",
+        "note": {
+          "en": "A specialized area within an academic discipline.",
+          "ja": "学問の中の専門分野を指す場合に使える。"
+        }
+      },
+      {
+        "word": "diverge",
+        "note": {
+          "en": "Similar to branch off when paths or lines separate and go in different directions.",
+          "ja": "道や線が異なる方向へ分かれるときの branch off に近い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French branche, “a branch of a tree.” The sense extended to parts of organizations, fields of study, and other things that divide into smaller units.",
+      "ja": "古フランス語 branche（木の枝）に由来する。木から伸びる枝のイメージが、組織の支部や学問の一分野などにも広がった。"
+    },
+    "equivalents": {
+      "de": "Ast / Filiale / Zweig / sich verzweigen",
+      "it": "ramo / filiale / diramarsi",
+      "fr": "branche / succursale / se ramifier",
+      "es": "rama / sucursal / ramificarse"
+    },
+    "collocations": {
+      "en": [
+        "a low-hanging branch",
+        "a local branch",
+        "open a branch",
+        "a branch of linguistics",
+        "the judicial branch",
+        "create a new branch",
+        "branch off from the main road",
+        "branch out into new markets"
+      ],
+      "ja": [
+        "a low-hanging branch — 低く垂れ下がった枝",
+        "a local branch — 地元の支店・支部",
+        "open a branch — 支店を開設する",
+        "a branch of linguistics — 言語学の一分野",
+        "the judicial branch — 司法部門",
+        "create a new branch — 新しいブランチを作る",
+        "branch off from the main road — 幹線道路から分岐する",
+        "branch out into new markets — 新しい市場に進出する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The company opened a branch in Berlin last year.",
+        "A heavy branch fell across the road during the storm.",
+        "Phonetics is a branch of linguistics that studies speech sounds.",
+        "A narrow path branches off from the main road near the bridge.",
+        "The publisher is branching out into audiobooks."
+      ],
+      "ja": [
+        "The company opened a branch in Berlin last year. — その会社は昨年、ベルリンに支社を開設した。",
+        "A heavy branch fell across the road during the storm. — 嵐で太い枝が落ち、道路をふさいだ。",
+        "Phonetics is a branch of linguistics that studies speech sounds. — 音声学は、言語音を研究する言語学の一分野だ。",
+        "A narrow path branches off from the main road near the bridge. — 橋の近くで、幹線道路から細い道が分かれている。",
+        "The publisher is branching out into audiobooks. — その出版社はオーディオブックにも事業を広げている。"
+      ]
+    }
   }
 ]
