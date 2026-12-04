@@ -1071,5 +1071,115 @@
         "The divisional application and its parent application were examined separately. — 分割出願とその親出願は別々に審査された。"
       ]
     }
+  },
+  {
+    "id": "descendant",
+    "sid": "2026-02299",
+    "word": "descendant",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "plural": "descendants",
+      "patterns": [
+        "a descendant of + person / group / earlier form",
+        "a direct descendant of + noun",
+        "descendants of + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/dɪˈsendənt/",
+        "uk": "/dɪˈsendənt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a person or animal descended from a particular ancestor or earlier group",
+        "something that developed from an earlier form, such as a language or a technology"
+      ],
+      "ja": [
+        "子孫、後代の個体",
+        "以前の形から発展したもの、～の系譜を引くもの"
+      ]
+    },
+    "nuance": {
+      "en": "A descendant comes later in a line of descent. A direct descendant is in the direct line, through a child, grandchild, or later generation. The word can also describe historical development, as when a language is a descendant of an earlier language.",
+      "ja": "ある祖先から続く系譜のうち、後の世代にあたる人や動物を指す。direct descendant は、子・孫などを通じて直接つながる「直系の子孫」。言語などにも使え、以前の形から発展してきたことを表す。"
+    },
+    "minimal": {
+      "en": [
+        "She is a descendant of the founder. The founder is one of her ancestors.",
+        "Spanish is a descendant of Latin. Spanish borrowed some words from Arabic."
+      ],
+      "ja": [
+        "彼女は創立者の子孫なので descendant。創立者は彼女の祖先なので ancestor。",
+        "スペイン語そのものがラテン語から発展した関係なら descendant。一部の単語をアラビア語から取り入れた関係なら borrow words from。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "offspring",
+        "note": {
+          "en": "Usually refers to someone’s children or an animal’s young, often in the immediate next generation.",
+          "ja": "ふつう人の子どもや動物の子を指し、親から一世代下に焦点がある。"
+        }
+      },
+      {
+        "word": "progeny",
+        "note": {
+          "en": "A formal word often used collectively for offspring or descendants.",
+          "ja": "子や子孫をまとめて指すことの多い硬めの語。"
+        }
+      },
+      {
+        "word": "successor",
+        "note": {
+          "en": "Refers to a person or thing that takes the place of an earlier one in a role or series.",
+          "ja": "役職やシリーズなどで、先の人や物に取って代わる「後任・後継」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From French descendant, from descendre, “to go down” or “to descend.” The English verb descend is related and is used in be descended from.",
+      "ja": "フランス語 descendant に由来し、もとは descendre（下る）。同系の英語の動詞 descend は be descended from（～の子孫である、～に由来する）の形で使える。"
+    },
+    "equivalents": {
+      "de": "Nachkomme / Nachfahr",
+      "it": "discendente",
+      "fr": "descendant",
+      "es": "descendiente"
+    },
+    "collocations": {
+      "en": [
+        "a direct descendant",
+        "the descendants of early settlers",
+        "living descendants",
+        "a descendant of Latin",
+        "a modern descendant of an earlier design"
+      ],
+      "ja": [
+        "a direct descendant — 直系の子孫",
+        "the descendants of early settlers — 初期入植者の子孫",
+        "living descendants — 現存する子孫",
+        "a descendant of Latin — ラテン語から発展した言語",
+        "a modern descendant of an earlier design — 以前の設計の系譜を引く現代のもの"
+      ]
+    },
+    "example": {
+      "en": [
+        "Some of the founder’s descendants still live in the town.",
+        "She is a direct descendant of the woman who built the house.",
+        "Italian is one of several languages that are descendants of Latin."
+      ],
+      "ja": [
+        "Some of the founder’s descendants still live in the town. — 創立者の子孫の何人かは今もその町に住んでいる。",
+        "She is a direct descendant of the woman who built the house. — 彼女はその家を建てた女性の直系の子孫だ。",
+        "Italian is one of several languages that are descendants of Latin. — イタリア語は、ラテン語から発展したいくつかの言語の一つだ。"
+      ]
+    }
   }
 ]
