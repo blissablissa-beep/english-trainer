@@ -964,5 +964,112 @@
         "If the two values are equal, their ratio is unity. — 二つの値が等しければ、その比は１になる。"
       ]
     }
+  },
+  {
+    "id": "divisional",
+    "sid": "2026-02298",
+    "word": "divisional",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "business",
+      "patent"
+    ],
+    "grammar": {
+      "pos": "adjective, usually before a noun",
+      "patterns": [
+        "divisional + manager / budget / headquarters",
+        "a divisional application",
+        "file a divisional application",
+        "file a divisional (patent shorthand)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/dɪˈvɪʒənəl/",
+        "uk": "/dɪˈvɪʒənəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "relating to a division of a company or other organization",
+        "in divisional application, describing a separate patent application derived from an earlier application"
+      ],
+      "ja": [
+        "部門の、事業部の、部門単位の",
+        "特許実務で、原出願から分けて別に出願することを表す。divisional application は「分割出願」"
+      ]
+    },
+    "nuance": {
+      "en": "In business, divisional describes something at the level of an organizational division, as in a divisional budget. In patent practice, a divisional application is a separate application based on subject matter disclosed in its parent application. Practitioners sometimes shorten it to a divisional.",
+      "ja": "組織については divisional budget（事業部予算）のように、部門単位のものを表す。特許実務では divisional application が「分割出願」、parent application がその「親出願（原出願）」に当たる。実務の会話では a divisional と略すこともある。"
+    },
+    "minimal": {
+      "en": [
+        "Each divisional manager prepares a budget. The two divisions launched a cross-divisional project.",
+        "We amended the claims in the parent application. We filed a divisional application for the second invention."
+      ],
+      "ja": [
+        "部門ごとの責任者なら divisional manager。複数の部門をまたぐプロジェクトなら cross-divisional project。",
+        "親出願の請求項を補正したなら amended the claims。もう一つの発明について出願を分けたなら filed a divisional application。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "departmental",
+        "note": {
+          "en": "Relates to a department. Which term fits depends on what the organization calls its units.",
+          "ja": "department（部署・部門）に関する語。どちらが自然かは、その組織が部門をどう呼ぶかによる。"
+        }
+      },
+      {
+        "word": "division-level",
+        "note": {
+          "en": "Explicitly indicates the organizational level at which something happens or is managed.",
+          "ja": "物事を実施・管理する階層が「部門レベル」であることを明示する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from division and the adjective suffix -al. Division belongs to the same word family as divide.",
+      "ja": "division（部門、分割）に形容詞を作る接尾辞 -al が付いた形。division は divide（分ける）と同じ語族。"
+    },
+    "equivalents": {
+      "de": "Sparten- / Teilanmeldung",
+      "it": "divisionale / domanda divisionale",
+      "fr": "de division / demande divisionnaire",
+      "es": "de división / solicitud divisional"
+    },
+    "collocations": {
+      "en": [
+        "a divisional manager",
+        "a divisional budget",
+        "divisional headquarters",
+        "a divisional application",
+        "file a divisional application",
+        "a divisional application based on a parent application"
+      ],
+      "ja": [
+        "a divisional manager — 事業部の責任者",
+        "a divisional budget — 事業部予算",
+        "divisional headquarters — 部門本部",
+        "a divisional application — 分割出願",
+        "file a divisional application — 分割出願を行う",
+        "a divisional application based on a parent application — 親出願に基づく分割出願"
+      ]
+    },
+    "example": {
+      "en": [
+        "Each divisional manager submits a budget before the end of the quarter.",
+        "The applicant filed a divisional application to pursue claims directed to the second invention.",
+        "The divisional application and its parent application were examined separately."
+      ],
+      "ja": [
+        "Each divisional manager submits a budget before the end of the quarter. — 各事業部の責任者は四半期末までに予算案を提出する。",
+        "The applicant filed a divisional application to pursue claims directed to the second invention. — 出願人は、二つ目の発明を対象とする請求項について権利化を図るため、分割出願を行った。",
+        "The divisional application and its parent application were examined separately. — 分割出願とその親出願は別々に審査された。"
+      ]
+    }
   }
 ]
