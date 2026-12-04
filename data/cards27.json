@@ -1298,5 +1298,116 @@
         "She joked that her adult offspring still called her whenever they needed help with the laundry. — 彼女は、子どもたちが大人になっても、洗濯で困るたびに電話してくるんだよと冗談を言った。"
       ]
     }
+  },
+  {
+    "id": "ancestor",
+    "sid": "2026-02301",
+    "word": "ancestor",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "plural": "ancestors",
+      "patterns": [
+        "an ancestor of + person / species / language",
+        "one of + possessive + ancestors",
+        "share a common ancestor",
+        "trace one’s ancestry back to + person / group"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈænsestɚ/",
+        "uk": "/ˈænsestə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a person from whom someone is descended, especially someone who lived several generations ago",
+        "an earlier organism, language, or other form from which a later one developed"
+      ],
+      "ja": [
+        "祖先、先祖",
+        "祖先にあたる生物、後の言語や製品などのもとになったもの"
+      ]
+    },
+    "nuance": {
+      "en": "Ancestor looks backward along a line of descent. In family history it often suggests someone several generations back. A common ancestor is an ancestor shared by two or more people or lineages. The word can also describe an earlier form from which a modern one developed.",
+      "ja": "血筋や系統をさかのぼった先にいる人や生物を指す。家系の話では何世代か前の人を思い浮かべることが多い。common ancestor は複数の人や系統が共有する「共通祖先」。現代の言語や製品などにつながる前の形にも使える。"
+    },
+    "minimal": {
+      "en": [
+        "The woman who built the house was her ancestor. She is a direct descendant of that woman.",
+        "Latin is an ancestor of Italian. Arabic influenced Spanish vocabulary."
+      ],
+      "ja": [
+        "その家を建てた女性は彼女の祖先なので ancestor。彼女はその女性から続く直系の子孫なので descendant。",
+        "イタリア語がラテン語から発展した関係なら ancestor。アラビア語がスペイン語の語彙に影響を与えた関係なら influence。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "forebear",
+        "note": {
+          "en": "Usually refers to a person from earlier generations, especially in family or cultural history.",
+          "ja": "家系や文化の歴史を語るときに使う、先の世代の人を指す語。"
+        }
+      },
+      {
+        "word": "progenitor",
+        "note": {
+          "en": "A formal term that can refer to a direct forebear or the originator of a line or tradition.",
+          "ja": "直系の祖先や、系統・伝統の始まりとなった人やものを指す硬めの語。"
+        }
+      },
+      {
+        "word": "precursor",
+        "note": {
+          "en": "Something earlier that anticipated or helped lead to a later development. It need not be in a direct line of descent.",
+          "ja": "後の発展を先取りしたり、そこにつながったりした「先駆け」。直接の系譜がある場合にも、影響にとどまる場合にも使える。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French ancestre, ultimately from Latin antecessor, a person who goes before.",
+      "ja": "古フランス語 ancestre を経て、ラテン語 antecessor（先に行く人）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "Vorfahr / Ahne",
+      "it": "antenato / avo",
+      "fr": "ancêtre",
+      "es": "antepasado / ancestro"
+    },
+    "collocations": {
+      "en": [
+        "a common ancestor",
+        "a direct ancestor",
+        "a distant ancestor",
+        "one of my ancestors",
+        "trace one’s ancestry back to a village"
+      ],
+      "ja": [
+        "a common ancestor — 共通祖先",
+        "a direct ancestor — 直系の祖先",
+        "a distant ancestor — 遠い祖先",
+        "one of my ancestors — ぼくの先祖の一人",
+        "trace one’s ancestry back to a village — 自分の家系をある村までたどる"
+      ]
+    },
+    "example": {
+      "en": [
+        "One of my ancestors ran an inn in this village.",
+        "The two families discovered that they shared a common ancestor.",
+        "Latin is an ancestor of Italian and several other Romance languages."
+      ],
+      "ja": [
+        "One of my ancestors ran an inn in this village. — ぼくの先祖の一人は、この村で宿屋を営んでいた。",
+        "The two families discovered that they shared a common ancestor. — 両家は、共通の先祖がいることを知った。",
+        "Latin is an ancestor of Italian and several other Romance languages. — ラテン語は、イタリア語やほかのいくつかのロマンス諸語のもとになった言語だ。"
+      ]
+    }
   }
 ]
