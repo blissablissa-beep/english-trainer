@@ -625,5 +625,120 @@
         "The children stared in wonder as the first snowflakes fell. — 雪がちらちら降り始めると、子どもたちは目を丸くして見つめた。"
       ]
     }
+  },
+  {
+    "id": "prevent",
+    "sid": "2026-02295",
+    "word": "prevent",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "prevent",
+        "prevents",
+        "prevented",
+        "preventing"
+      ],
+      "patterns": [
+        "prevent + event / problem",
+        "prevent + person / thing + from + -ing",
+        "be prevented from + -ing"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/prɪˈvent/",
+        "uk": "/prɪˈvent/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to stop something from happening",
+        "to stop someone or something from doing something"
+      ],
+      "ja": [
+        "～が起きるのを防ぐ、予防する",
+        "人や物が～するのを妨げる、～できないようにする"
+      ]
+    },
+    "nuance": {
+      "en": "Prevent can take the event itself as its object, as in prevent delays, or take a person or thing followed by from and an -ing form. The subject may be a deliberate safeguard or simply an obstacle. In British English, from can sometimes be dropped in active sentences. Keeping it works in both American and British English.",
+      "ja": "prevent delays のように防ぎたい出来事を直接続けることも、prevent A from doing の形で「Aが～するのを防ぐ」と言うこともできる。主語には意図的な対策のほか、悪天候のような障害も来る。イギリス英語では能動文の from を省くこともあるが、from を入れれば米英どちらでも使える。"
+    },
+    "minimal": {
+      "en": [
+        "We left early to avoid the traffic. The city changed the traffic lights to prevent congestion.",
+        "The guard stopped the machine. The safety switch prevented the machine from starting."
+      ],
+      "ja": [
+        "早く出て自分たちが渋滞を避けたなら avoid。信号を調整して渋滞そのものが起こらないようにしたなら prevent。",
+        "動いている機械を止めたなら stopped。機械が始動しないようにしたなら prevented the machine from starting。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "stop",
+        "note": {
+          "en": "Stop someone from doing something can mean blocking an action. Stop can also mean ending an action already underway.",
+          "ja": "stop someone from doing は行動を妨げるときに使える。stop にはすでに進行中の動作を止める意味もある。"
+        }
+      },
+      {
+        "word": "avert",
+        "note": {
+          "en": "A formal choice for preventing an impending bad outcome, as in avert a crisis.",
+          "ja": "avert a crisis（危機を回避する）のように、差し迫った悪い結果を防ぐときの硬めの語。"
+        }
+      },
+      {
+        "word": "preclude",
+        "note": {
+          "en": "A formal word for making a possibility or course of action impossible.",
+          "ja": "ある可能性や選択肢を排除し、実行できないようにすることを表す硬めの語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin praevenīre, “to come before,” from prae- (“before”) and venīre (“to come”). The modern sense suggests getting ahead of an event to stop it from happening.",
+      "ja": "ラテン語 praevenīre（先に来る）に由来する。prae-（前に）と venīre（来る）からなる。現代の「防ぐ」は、先回りして起こらないようにする意味。"
+    },
+    "equivalents": {
+      "de": "verhindern / jemanden daran hindern, etwas zu tun",
+      "it": "prevenire / impedire",
+      "fr": "prévenir / empêcher",
+      "es": "prevenir / impedir"
+    },
+    "collocations": {
+      "en": [
+        "prevent accidents",
+        "prevent delays",
+        "prevent damage",
+        "prevent the problem from recurring",
+        "be prevented from leaving"
+      ],
+      "ja": [
+        "prevent accidents — 事故を防ぐ",
+        "prevent delays — 遅延を防ぐ",
+        "prevent damage — 損傷を防ぐ",
+        "prevent the problem from recurring — 問題の再発を防ぐ",
+        "be prevented from leaving — その場を離れられなくなる"
+      ]
+    },
+    "example": {
+      "en": [
+        "Heavy snow prevented us from reaching the cabin.",
+        "Check the address before sending the package to prevent delivery delays.",
+        "We added a confirmation step to prevent the same mistake from happening again."
+      ],
+      "ja": [
+        "Heavy snow prevented us from reaching the cabin. — 大雪でキャビンまでたどり着けなかった。",
+        "Check the address before sending the package to prevent delivery delays. — 配達が遅れないよう、荷物を送る前に住所を確認してね。",
+        "We added a confirmation step to prevent the same mistake from happening again. — 同じミスが起きないように、確認の手順を一つ加えた。"
+      ]
+    }
   }
 ]
