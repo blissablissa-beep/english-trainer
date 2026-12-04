@@ -740,5 +740,115 @@
         "We added a confirmation step to prevent the same mistake from happening again. — 同じミスが起きないように、確認の手順を一つ加えた。"
       ]
     }
+  },
+  {
+    "id": "prevention",
+    "sid": "2026-02296",
+    "word": "prevention",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun",
+      "patterns": [
+        "prevention of + noun",
+        "noun + prevention",
+        "focus on prevention",
+        "prevention measures / strategy"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/prɪˈvenʃən/",
+        "uk": "/prɪˈvenʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the act or practice of stopping something harmful or unwanted from happening"
+      ],
+      "ja": [
+        "予防、防止、未然に防ぐこと"
+      ]
+    },
+    "nuance": {
+      "en": "Prevention can refer to efforts to stop an undesired event or to the goal of stopping it. In compounds such as accident prevention and fraud prevention, the first noun names what is being prevented. The same idea can often be expressed as the prevention of accidents or fraud.",
+      "ja": "望ましくない出来事を未然に防ぐ取り組みや、その目的を指す。accident prevention や fraud prevention では、前の名詞が防ぐ対象を表す。the prevention of accidents や the prevention of fraud とも言える。"
+    },
+    "minimal": {
+      "en": [
+        "The program focuses on accident prevention. The response plan explains what to do after an accident.",
+        "Our goal is to prevent fraud. We invest in fraud prevention."
+      ],
+      "ja": [
+        "事故が起きないようにする取り組みなら prevention。起きたあとにどう対処するかなら response。",
+        "「不正を防ぐ」と動作を表すなら動詞 prevent。「不正防止に投資する」と取り組みを名詞で示すなら fraud prevention。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "deterrence",
+        "note": {
+          "en": "Focuses on discouraging someone from acting, often by making the consequences clear.",
+          "ja": "行動を思いとどまらせる「抑止」。不利益や罰則を示す場合などに使う。"
+        }
+      },
+      {
+        "word": "avoidance",
+        "note": {
+          "en": "Often means keeping away from something or taking steps not to encounter it.",
+          "ja": "あるものを避けたり、それに遭わないようにしたりする「回避」。"
+        }
+      },
+      {
+        "word": "mitigation",
+        "note": {
+          "en": "Focuses on reducing the severity or impact of a problem. Prevention focuses on keeping the problem from occurring.",
+          "ja": "問題の深刻さや影響を小さくする「軽減」。prevention は問題を起こさないことに重点がある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Part of the same word family as prevent, from Latin praevenīre, “to come before.” Prevention is the corresponding noun.",
+      "ja": "prevent（防ぐ）と同じ語族の名詞。もとをたどるとラテン語 praevenīre（先に来る）に行き着く。"
+    },
+    "equivalents": {
+      "de": "Vorbeugung / Prävention / Verhinderung",
+      "it": "prevenzione",
+      "fr": "prévention",
+      "es": "prevención"
+    },
+    "collocations": {
+      "en": [
+        "accident prevention",
+        "fire prevention",
+        "fraud prevention",
+        "disease prevention",
+        "a prevention strategy",
+        "Prevention is better than cure."
+      ],
+      "ja": [
+        "accident prevention — 事故防止",
+        "fire prevention — 火災予防",
+        "fraud prevention — 不正防止",
+        "disease prevention — 疾病予防",
+        "a prevention strategy — 予防・防止のための方針",
+        "Prevention is better than cure. — 予防は治療に勝る。"
+      ]
+    },
+    "example": {
+      "en": [
+        "The company introduced new checks as part of its fraud prevention strategy.",
+        "The training focuses on the prevention of workplace accidents.",
+        "The guide covers both fire prevention and what to do if a fire breaks out."
+      ],
+      "ja": [
+        "The company introduced new checks as part of its fraud prevention strategy. — その会社は不正防止策の一環として、新たな確認手順を導入した。",
+        "The training focuses on the prevention of workplace accidents. — その研修は職場での事故防止に重点を置いている。",
+        "The guide covers both fire prevention and what to do if a fire breaks out. — そのガイドは、火災予防と、火災が起きたときの対処法の両方を扱っている。"
+      ]
+    }
   }
 ]
