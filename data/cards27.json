@@ -1986,5 +1986,130 @@
         "The farmer cuts the hay meadow in late summer. — 農家は夏の終わりに、干し草用の草地の草を刈る。"
       ]
     }
+  },
+  {
+    "id": "resolution",
+    "sid": "2026-02307",
+    "word": "resolution",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable / uncountable noun",
+      "plural": "resolutions",
+      "patterns": [
+        "make a resolution to + verb",
+        "pass / adopt a resolution",
+        "the resolution of + dispute / issue",
+        "reach a resolution",
+        "at a resolution of + pixel dimensions",
+        "with resolution"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌrezəˈluːʃən/",
+        "uk": "/ˌrezəˈluːʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a firm decision to do something, or firmness of purpose",
+        "a formal decision or statement adopted by a group or assembly",
+        "the process or result of settling a dispute or solving a problem",
+        "the level of detail that an image, display, or imaging system can represent or distinguish"
+      ],
+      "ja": [
+        "決意、誓い／意志の固さ",
+        "決議、決議文",
+        "問題や紛争の解決、決着",
+        "画像や表示などの解像度、細部を識別できる度合い"
+      ]
+    },
+    "nuance": {
+      "en": "A resolution to exercise is a personal commitment. A resolution passed by a board is a formal decision. The resolution of a dispute refers to settling it, while reach a resolution focuses on arriving at a solution or settlement. In imaging, high resolution means finer detail can be represented or distinguished.",
+      "ja": "a resolution to exercise は運動するという個人の決意。取締役会などが pass a resolution と言えば正式な決議を可決すること。the resolution of a dispute は紛争を解決すること、reach a resolution は解決や決着に至ること。画像などの high resolution は、より細かな部分まで表現・識別できることを指す。"
+    },
+    "minimal": {
+      "en": [
+        "I made a resolution to practice Spanish every day. I set a goal of finishing the course by June.",
+        "She remained resolute throughout the talks. The talks ended in a resolution of the dispute.",
+        "The board adopted a resolution. We increased the resolution of the image."
+      ],
+      "ja": [
+        "毎日スペイン語を練習すると決意したなら made a resolution。６月までにコースを修了するという達成目標を立てたなら set a goal。",
+        "交渉中も彼女の意志が揺らがなかったなら形容詞 resolute。交渉で紛争が解決したなら名詞 resolution。",
+        "取締役会が採択したのは決議。画像について上げたのは解像度。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "resolve",
+        "note": {
+          "en": "As a noun, emphasizes firmness of purpose, as in strengthen someone’s resolve.",
+          "ja": "名詞では意志の固さに焦点がある。strengthen someone’s resolve は「人の決意を固める」。"
+        }
+      },
+      {
+        "word": "settlement",
+        "note": {
+          "en": "Often refers to an agreement that ends a dispute, especially after negotiation.",
+          "ja": "特に交渉を経て紛争に決着をつける合意を指す。"
+        }
+      },
+      {
+        "word": "motion",
+        "note": {
+          "en": "A formal proposal put forward for consideration or a vote. An adopted motion may become a resolution.",
+          "ja": "審議や採決にかける正式な提案・動議。採択されると決議になる場合がある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin resolūtiō, from resolvere, meaning “to loosen” or “to undo.” Resolve and resolute belong to the same word family.",
+      "ja": "ラテン語 resolūtiō に由来し、もとは resolvere（ほどく、解きほぐす）。resolve（解決する、決意する）や resolute（断固とした）と同じ語族。"
+    },
+    "equivalents": {
+      "de": "Vorsatz / Beschluss / Beilegung / Auflösung",
+      "it": "proposito / delibera / risoluzione",
+      "fr": "résolution / règlement",
+      "es": "propósito / resolución"
+    },
+    "collocations": {
+      "en": [
+        "make a New Year’s resolution",
+        "keep a resolution",
+        "adopt a resolution",
+        "dispute resolution",
+        "reach a resolution",
+        "a high-resolution image",
+        "screen resolution"
+      ],
+      "ja": [
+        "make a New Year’s resolution — 新年の抱負を立てる",
+        "keep a resolution — 決意したことを守る",
+        "adopt a resolution — 決議を採択する",
+        "dispute resolution — 紛争解決",
+        "reach a resolution — 解決に至る",
+        "a high-resolution image — 高解像度の画像",
+        "screen resolution — 画面解像度"
+      ]
+    },
+    "example": {
+      "en": [
+        "My New Year’s resolution is to read a little in German every day.",
+        "The board adopted a resolution to publish the full report.",
+        "Both sides are working toward a resolution of the dispute.",
+        "Could you send me the image at a higher resolution?"
+      ],
+      "ja": [
+        "My New Year’s resolution is to read a little in German every day. — 新年の抱負は、毎日少しずつドイツ語で読書をすることだ。",
+        "The board adopted a resolution to publish the full report. — 取締役会は報告書の全文を公開する決議を採択した。",
+        "Both sides are working toward a resolution of the dispute. — 双方が紛争の解決に向けて取り組んでいる。",
+        "Could you send me the image at a higher resolution? — 画像をもう少し高い解像度で送ってもらえますか？"
+      ]
+    }
   }
 ]
