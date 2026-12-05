@@ -2913,5 +2913,114 @@
         "In many programming languages, a Boolean is a primitive type. — 多くのプログラミング言語では、真偽値を表す Boolean はプリミティブ型だ。"
       ]
     }
+  },
+  {
+    "id": "teleological",
+    "sid": "2026-02315",
+    "word": "teleological",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "adjective",
+      "philosophy",
+      "legal"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "a teleological explanation of + noun",
+        "a teleological account of + noun",
+        "a teleological interpretation of + provision / text"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌtiːliəˈlɑːdʒɪkəl/",
+        "uk": "/ˌtiːliəˈlɒdʒɪkəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "explaining something by reference to its purpose, function, or end",
+        "in legal interpretation, giving weight to the purpose of a provision or text"
+      ],
+      "ja": [
+        "目的論的な、目的や機能に着目して説明する",
+        "法解釈において、規定の趣旨・目的を重視する"
+      ]
+    },
+    "nuance": {
+      "en": "A teleological explanation asks what end or function something serves. A teleological interpretation of a legal provision considers what the provision is meant to achieve. The term can describe a way of explaining or interpreting something without implying a consciously intended purpose in every context.",
+      "ja": "teleological explanation は、何のためにあるか、どんな機能を果たすかに着目する説明。法解釈では、その規定が何を実現するために設けられたかを重視する。哲学などでは、意識的に設定された目的に限らず、機能や到達点に着目する場合にも使う。"
+    },
+    "minimal": {
+      "en": [
+        "A causal explanation asks what brought something about. A teleological explanation asks what purpose it serves.",
+        "A literal reading focuses on the wording. A teleological reading gives weight to the purpose of the provision."
+      ],
+      "ja": [
+        "「何がそれを引き起こしたか」を問うなら causal。「どんな目的を果たすか」を問うなら teleological。",
+        "文言に焦点を当てるなら literal reading。規定の趣旨・目的を重視するなら teleological reading。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "purposive",
+        "note": {
+          "en": "A close term in legal English, especially in purposive interpretation.",
+          "ja": "purposive interpretation（目的論的解釈）のように、法律英語で近い意味を持つ。"
+        }
+      },
+      {
+        "word": "functional",
+        "note": {
+          "en": "Focuses on the role something performs, as in a functional explanation.",
+          "ja": "functional explanation（機能に着目した説明）のように、何の役割を果たすかに重点がある。"
+        }
+      },
+      {
+        "word": "goal-directed",
+        "note": {
+          "en": "Describes behavior or a process directed toward an outcome.",
+          "ja": "一定の結果に向かう行動や過程を表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From teleology and the adjectival ending -ical. Teleology is built on Greek telos, “end” or “purpose,” and -logy.",
+      "ja": "teleology（目的論）の形容詞形。teleology はギリシャ語 telos（終わり、目的）と -logy（学、論）からなる。"
+    },
+    "equivalents": {
+      "de": "teleologisch",
+      "it": "teleologico",
+      "fr": "téléologique",
+      "es": "teleológico"
+    },
+    "collocations": {
+      "en": [
+        "a teleological explanation",
+        "a teleological argument",
+        "a teleological interpretation of a provision",
+        "interpret a provision teleologically"
+      ],
+      "ja": [
+        "a teleological explanation — 目的論的な説明",
+        "a teleological argument — 目的論的な論証",
+        "a teleological interpretation of a provision — 規定の目的論的解釈",
+        "interpret a provision teleologically — 規定を目的論的に解釈する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The distinction between causal and teleological explanations is central to the chapter.",
+        "The court adopted a teleological interpretation of the provision, emphasizing the purpose it was intended to serve.",
+        "A teleological account of the practice would ask what purpose it serves within the community."
+      ],
+      "ja": [
+        "The distinction between causal and teleological explanations is central to the chapter. — 因果的説明と目的論的説明の区別が、この章の中心だ。",
+        "The court adopted a teleological interpretation of the provision, emphasizing the purpose it was intended to serve. — 裁判所は、その規定が果たすべき目的を重視し、目的論的に解釈した。",
+        "A teleological account of the practice would ask what purpose it serves within the community. — その慣行を目的論的に説明するなら、共同体の中でどんな目的を果たしているかを問うことになる。"
+      ]
+    }
   }
 ]
