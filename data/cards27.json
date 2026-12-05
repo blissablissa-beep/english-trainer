@@ -2111,5 +2111,117 @@
         "Could you send me the image at a higher resolution? — 画像をもう少し高い解像度で送ってもらえますか？"
       ]
     }
+  },
+  {
+    "id": "authentic",
+    "sid": "2026-02308",
+    "word": "authentic",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "an authentic + document / work of art",
+        "authentic + cuisine / recipe",
+        "look / feel / sound authentic",
+        "be authentic in + context"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɑːˈθentɪk/",
+        "uk": "/ɔːˈθentɪk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "genuine and of the origin or authorship claimed",
+        "faithful to a tradition or true to the details of a place, period, or experience",
+        "sincere and true to one’s own feelings or values"
+      ],
+      "ja": [
+        "本物の、真正な",
+        "本場の、伝統に忠実な、実情に即した",
+        "偽りのない、飾らない、自分らしい"
+      ]
+    },
+    "nuance": {
+      "en": "An authentic signature is genuine. Authentic cuisine reflects the cooking traditions of a place or community. An authentic voice sounds true to the person speaking or writing. The context determines whether the focus is on origin, fidelity, or sincerity.",
+      "ja": "authentic signature なら実際に本人がした「真正な署名」。authentic cuisine なら地域や共同体の食文化に根ざした「本場の料理」。authentic voice なら話し手や書き手の個性が自然に出た「その人らしい語り口」。文脈に応じて、由来・再現の忠実さ・本人らしさのどれに焦点があるかが変わる。"
+    },
+    "minimal": {
+      "en": [
+        "The painting is authentic. The painting is still in its original frame.",
+        "The dialogue sounds authentic for the period. The actor gave a sincere apology."
+      ],
+      "ja": [
+        "絵が作者本人の作品なら authentic。額縁が制作当時のものなら original frame。",
+        "せりふが当時の話し方をよく再現しているなら authentic。俳優が心から謝ったなら sincere。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "genuine",
+        "note": {
+          "en": "Close when the question is whether an object is real or a feeling is sincere.",
+          "ja": "物が本物か、気持ちが本心かを述べるときの近い語。"
+        }
+      },
+      {
+        "word": "traditional",
+        "note": {
+          "en": "Emphasizes practices or methods passed down over time.",
+          "ja": "受け継がれてきた慣習や方法であることを強調する。"
+        }
+      },
+      {
+        "word": "true to life",
+        "note": {
+          "en": "Emphasizes how closely a depiction resembles real life.",
+          "ja": "描写が実際の生活や現実にどれほど忠実かを表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Ultimately from Greek authentikos, via Latin authenticus and French. Related English words include authenticity and authenticate.",
+      "ja": "フランス語とラテン語 authenticus を経て、ギリシャ語 authentikos にさかのぼる。関連語に authenticity（真正性、本物であること）と authenticate（本物であることを確認する、認証する）がある。"
+    },
+    "equivalents": {
+      "de": "echt / authentisch",
+      "it": "autentico / genuino",
+      "fr": "authentique",
+      "es": "auténtico / genuino"
+    },
+    "collocations": {
+      "en": [
+        "an authentic signature",
+        "verify that a document is authentic",
+        "authentic regional cuisine",
+        "an authentic portrayal of everyday life",
+        "an authentic voice"
+      ],
+      "ja": [
+        "an authentic signature — 真正な署名",
+        "verify that a document is authentic — 書類が本物だと確認する",
+        "authentic regional cuisine — 本場の郷土料理",
+        "an authentic portrayal of everyday life — 日常生活に即した描写",
+        "an authentic voice — その人らしい語り口"
+      ]
+    },
+    "example": {
+      "en": [
+        "The museum asked an expert to determine whether the painting was authentic.",
+        "The restaurant serves authentic Tuscan dishes made with recipes from the owner’s family.",
+        "Her essays feel authentic because she writes openly about her doubts."
+      ],
+      "ja": [
+        "The museum asked an expert to determine whether the painting was authentic. — 美術館は、その絵が本物かどうかを専門家に鑑定してもらった。",
+        "The restaurant serves authentic Tuscan dishes made with recipes from the owner’s family. — その店では、店主の家族に伝わるレシピで作った本場のトスカーナ料理を出している。",
+        "Her essays feel authentic because she writes openly about her doubts. — 自分の迷いも率直に書いているから、彼女のエッセイには飾らない本人らしさがある。"
+      ]
+    }
   }
 ]
