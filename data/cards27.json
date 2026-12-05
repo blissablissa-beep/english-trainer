@@ -2223,5 +2223,111 @@
         "Her essays feel authentic because she writes openly about her doubts. — 自分の迷いも率直に書いているから、彼女のエッセイには飾らない本人らしさがある。"
       ]
     }
+  },
+  {
+    "id": "even-as",
+    "sid": "2026-02309",
+    "word": "even as",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "conjunction"
+    ],
+    "grammar": {
+      "pos": "subordinating conjunction",
+      "patterns": [
+        "Even as + subject + verb, main clause",
+        "main clause + even as + subject + verb"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈiːvən əz/",
+        "uk": "/ˈiːvən əz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "at the very time that something else happens or is happening",
+        "while something else is happening, with the contrast between the two events emphasized"
+      ],
+      "ja": [
+        "まさに～しているときに、～するさなかに",
+        "～している一方で、～しているさなかにも"
+      ]
+    },
+    "nuance": {
+      "en": "Even as highlights two events happening at the same time. Sometimes the timing itself is striking. In other cases, the events contrast, as when sales rise while profits fall. The clause after even as presents what is happening in the background.",
+      "ja": "二つの出来事が同時に起きていることを強調する。「まさにそのとき」とタイミングが印象的な場合もあれば、売上が伸びているのに利益が減るように、同時進行する出来事の対照が際立つ場合もある。even as の節は背景で進んでいることを示す。"
+    },
+    "minimal": {
+      "en": [
+        "The phone rang as I reached for it. Even as I reached for the phone, it began to ring.",
+        "Profits fell even as sales rose. Profits fell even though sales had risen the year before.",
+        "She kept working even as the lights went out. She’ll keep working even if the lights go out."
+      ],
+      "ja": [
+        "as は二つの動作が同じころに起きたことを述べる。even as は「手を伸ばしたまさにそのとき」と、タイミングを強調する。",
+        "売上が伸びるさなかに利益が減ったなら even as。前年に売上が伸びていたにもかかわらず利益が減った、という譲歩を表すなら even though。",
+        "実際に明かりが消えるなかで作業を続けたなら even as。「たとえ消えても」と仮定するなら even if。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "just as",
+        "note": {
+          "en": "Highlights a precise moment, often when two things coincide.",
+          "ja": "二つの出来事が重なった「ちょうどそのとき」を強調する。"
+        }
+      },
+      {
+        "word": "while",
+        "note": {
+          "en": "A flexible choice for simultaneous events or contrast. It can sound more neutral.",
+          "ja": "同時進行にも対照にも使える、より中立的な表現。"
+        }
+      },
+      {
+        "word": "even though",
+        "note": {
+          "en": "Emphasizes concession. Its two clauses can refer to different times.",
+          "ja": "「～にもかかわらず」と譲歩を強調する。二つの節が異なる時点を指すこともできる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A combination of even, used for emphasis, and temporal as, meaning “while” or “when.”",
+      "ja": "強調の even と、時を表す as（～するとき、～する間）を組み合わせた表現。"
+    },
+    "equivalents": {
+      "de": "gerade als / während zugleich",
+      "it": "proprio mentre / anche mentre",
+      "fr": "au moment même où / alors même que",
+      "es": "justo cuando / aun mientras"
+    },
+    "collocations": {
+      "en": [
+        "even as I speak",
+        "even as we waited",
+        "even as demand was rising"
+      ],
+      "ja": [
+        "even as I speak — こうして話しているまさに今も",
+        "even as we waited — ぼくたちが待っているさなかにも",
+        "even as demand was rising — 需要が伸びている一方で"
+      ]
+    },
+    "example": {
+      "en": [
+        "Even as I reached for the phone, it began to ring.",
+        "Profits fell even as sales rose.",
+        "Even as the negotiations continued, both sides were preparing for the possibility of a breakdown."
+      ],
+      "ja": [
+        "Even as I reached for the phone, it began to ring. — 電話に手を伸ばしたまさにそのとき、呼び出し音が鳴り始めた。",
+        "Profits fell even as sales rose. — 売上が伸びていた一方で、利益は減った。",
+        "Even as the negotiations continued, both sides were preparing for the possibility of a breakdown. — 交渉が続くさなかにも、双方は決裂の可能性に備えていた。"
+      ]
+    }
   }
 ]
