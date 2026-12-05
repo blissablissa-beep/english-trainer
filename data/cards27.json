@@ -5256,5 +5256,133 @@
         "One of my shoelaces has come undone. — 靴ひもが片方ほどけている。"
       ]
     }
+  },
+  {
+    "id": "hostile",
+    "sid": "2026-02335",
+    "word": "hostile",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "be hostile to / toward(s) + person / group",
+        "be hostile to + idea / proposal",
+        "be openly / increasingly hostile",
+        "a hostile + reaction / environment / takeover",
+        "hostile forces"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈhɑːstəl/ or /ˈhɑːstaɪl/",
+        "uk": "/ˈhɒstaɪl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "showing strong dislike, antagonism, or unfriendliness",
+        "strongly opposed to an idea, proposal, or group",
+        "harsh, inhospitable, or difficult to live or work in",
+        "belonging to or acting as an enemy"
+      ],
+      "ja": [
+        "敵意のある、険悪な、強い反感を示す。",
+        "考えや提案、集団などに強く反対する。",
+        "環境などが過酷な、生活や活動が難しい。",
+        "敵の、敵対する。"
+      ]
+    },
+    "nuance": {
+      "en": "Hostile is stronger than unfriendly. It can suggest active antagonism, though with an idea or proposal it can simply mean strong opposition. A hostile environment can be physically harsh or socially intimidating. A hostile takeover is opposed by, or proceeds without the support of, the target company’s management or board.",
+      "ja": "unfriendly より強く、敵意や明確な反発を感じさせる。提案については「強く反対している」と訳せる。hostile environment は自然環境なら「過酷な環境」、職場などでは「威圧的で居づらい環境」。hostile takeover は、買収対象の経営陣や取締役会の支持を得ずに進める「敵対的買収」。"
+    },
+    "minimal": {
+      "en": [
+        "The audience was unfriendly. / The audience became openly hostile.",
+        "Several members were opposed to the proposal. / Several members were hostile to the proposal."
+      ],
+      "ja": [
+        "unfriendly は愛想が悪い、歓迎する様子がない。openly hostile は、敵意をあからさまに示したという意味。",
+        "opposed to は反対の立場を示す。hostile to は強い反発や拒否感までにじませる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "unfriendly",
+        "note": {
+          "en": "Describes a lack of warmth or friendliness and is generally milder.",
+          "ja": "親しみのなさやそっけなさを表し、ふつう hostile より弱い。"
+        }
+      },
+      {
+        "word": "antagonistic",
+        "note": {
+          "en": "Emphasizes active opposition or an adversarial attitude toward someone or something.",
+          "ja": "相手や方針に対して積極的に反発する、対立的な態度を強調する。"
+        }
+      },
+      {
+        "word": "aggressive",
+        "note": {
+          "en": "Emphasizes forceful, intimidating, or attacking behavior. It can also describe assertive pursuit of a goal.",
+          "ja": "強引な言動、威圧や攻撃に焦点がある。目標を積極的に追うという意味でも使える。"
+        }
+      },
+      {
+        "word": "inhospitable",
+        "note": {
+          "en": "Close to hostile when describing a place that is harsh or difficult to live in.",
+          "ja": "暮らしたり生き物が生息したりしにくい土地・気候を表す場合に近い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin hostilis, ‘of an enemy,’ from hostis, ‘enemy,’ via French. Hostility belongs to the same word family.",
+      "ja": "フランス語を経てラテン語 hostilis（敵の）に由来する。もとは hostis（敵）。名詞 hostility（敵意、敵対）も同系。"
+    },
+    "equivalents": {
+      "de": "feindselig / feindlich / lebensfeindlich",
+      "it": "ostile / inospitale",
+      "fr": "hostile / inhospitalier",
+      "es": "hostil / inhóspito"
+    },
+    "collocations": {
+      "en": [
+        "a hostile reaction",
+        "a hostile audience",
+        "be hostile to the proposal",
+        "an openly hostile attitude",
+        "a hostile work environment",
+        "a hostile climate",
+        "a hostile takeover",
+        "hostile forces"
+      ],
+      "ja": [
+        "a hostile reaction — 敵意や強い反発を示す反応",
+        "a hostile audience — 敵意をあらわにする聴衆",
+        "be hostile to the proposal — 提案に強く反対している",
+        "an openly hostile attitude — あからさまに敵意を示す態度",
+        "a hostile work environment — 威圧的で働きづらい職場環境",
+        "a hostile climate — 過酷な気候",
+        "a hostile takeover — 敵対的買収",
+        "hostile forces — 敵軍、敵対勢力"
+      ]
+    },
+    "example": {
+      "en": [
+        "Several board members were openly hostile to the proposal.",
+        "Few plants can survive in such a hostile environment.",
+        "The company rejected the bid, but the buyer pursued a hostile takeover."
+      ],
+      "ja": [
+        "Several board members were openly hostile to the proposal. — 取締役の何人かは、その提案にあからさまな反発を示した。",
+        "Few plants can survive in such a hostile environment. — これほど過酷な環境で生き延びられる植物はほとんどない。",
+        "The company rejected the bid, but the buyer pursued a hostile takeover. — その会社は買収提案を拒んだが、買い手は敵対的買収に乗り出した。"
+      ]
+    }
   }
 ]
