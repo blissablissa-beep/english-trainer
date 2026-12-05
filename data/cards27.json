@@ -5005,5 +5005,128 @@
         "Coffee slopped over the rim when the train pulled away. — 列車が動き出した拍子に、コーヒーがカップの縁からこぼれた。"
       ]
     }
+  },
+  {
+    "id": "unmake",
+    "sid": "2026-02333",
+    "word": "unmake",
+    "level": "C1",
+    "freq": "rare",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "unmake",
+        "unmakes",
+        "unmade",
+        "unmaking"
+      ],
+      "patterns": [
+        "unmake + noun",
+        "unmake what + subject + made / built",
+        "make and unmake + noun",
+        "the making and unmaking of + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ʌnˈmeɪk/",
+        "uk": "/ʌnˈmeɪk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to destroy or dismantle something that has been made or established",
+        "to strip someone of the position, power, or standing they have acquired"
+      ],
+      "ja": [
+        "作り上げたものを壊す、築かれた制度や秩序を解体する。",
+        "人を失脚させる、築き上げた地位や権力を奪う。"
+      ]
+    },
+    "nuance": {
+      "en": "Unmake often evokes the reversal of a process of making or building. In historical, political, or literary writing it can suggest the erosion of something that took time to establish. Undo is the usual verb for reversing a recent action, a software edit, or the effect of a mistake. The past tense and past participle are both unmade.",
+      "ja": "作り上げる過程を逆にたどるイメージがある。歴史・政治や文学の文脈では、時間をかけて築いた制度や地位などが崩れていく様子にも使う。直前の操作を取り消す、間違いの影響を取り除くといった場面では undo が普通。過去形・過去分詞はどちらも unmade。"
+    },
+    "minimal": {
+      "en": [
+        "She undid the last edit. / The reforms unmade the old order.",
+        "They destroyed the old building. / The scandal unmade the leader."
+      ],
+      "ja": [
+        "編集操作を一つ取り消すなら undo。改革で従来の秩序そのものが解体されたなら unmake が使える。",
+        "建物を物理的に壊したことは destroy で表せる。unmake the leader は、その人物が指導者として築いた地位や影響力を崩す意味。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "undo",
+        "note": {
+          "en": "Reverses an action or removes its effects. It is common in everyday and software contexts.",
+          "ja": "行為を取り消したり、その影響を取り除いたりする。日常やソフトウェアの操作でよく使う。"
+        }
+      },
+      {
+        "word": "dismantle",
+        "note": {
+          "en": "Highlights taking something apart, literally or figuratively, often piece by piece.",
+          "ja": "物理的な物や制度を、構成要素ごとに解体することに焦点がある。"
+        }
+      },
+      {
+        "word": "destroy",
+        "note": {
+          "en": "Focuses on severe damage or the end of something’s existence.",
+          "ja": "ひどく損なうことや、ものを破壊して存続できなくすることが中心。"
+        }
+      },
+      {
+        "word": "overthrow",
+        "note": {
+          "en": "Focuses on removing a ruler or government from power, typically by force.",
+          "ja": "とくに実力で支配者や政権を打倒することに焦点がある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from the reversative prefix un- and the verb make. Its past forms follow make → made.",
+      "ja": "「逆の動作をする」を表す接頭辞 un- と動詞 make の組み合わせ。過去形・過去分詞の unmade は make → made と同じ形の変化。"
+    },
+    "equivalents": {
+      "de": "rückgängig machen / zerschlagen / zu Fall bringen",
+      "it": "disfare / smantellare / far cadere",
+      "fr": "défaire / démanteler / faire tomber",
+      "es": "deshacer / desmantelar / hacer caer"
+    },
+    "collocations": {
+      "en": [
+        "unmake the old order",
+        "unmake an empire",
+        "unmake what others have built",
+        "make and unmake governments",
+        "the making and unmaking of a reputation"
+      ],
+      "ja": [
+        "unmake the old order — 旧秩序を解体する",
+        "unmake an empire — 帝国を崩壊させる",
+        "unmake what others have built — 他の人たちが築いたものを壊す",
+        "make and unmake governments — 政権を成立させたり倒したりする",
+        "the making and unmaking of a reputation — 評判が築かれ、崩れていく過程"
+      ]
+    },
+    "example": {
+      "en": [
+        "It took decades to build the alliance, but only a few months to unmake it.",
+        "The reforms gradually unmade the old political order.",
+        "The same party officials who had made him a leader could unmake him just as quickly."
+      ],
+      "ja": [
+        "It took decades to build the alliance, but only a few months to unmake it. — その同盟を築くには何十年もかかったが、崩すには数か月しかかからなかった。",
+        "The reforms gradually unmade the old political order. — 一連の改革は、旧来の政治秩序を徐々に解体した。",
+        "The same party officials who had made him a leader could unmake him just as quickly. — 彼を指導者に押し上げた党幹部たちは、同じくらいあっさり彼を失脚させることもできた。"
+      ]
+    }
   }
 ]
