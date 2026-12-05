@@ -3248,5 +3248,119 @@
         "These boots can take a lot of punishment on rocky trails. — このブーツは岩だらけの登山道で酷使してもよく持つ。"
       ]
     }
+  },
+  {
+    "id": "punish",
+    "sid": "2026-02318",
+    "word": "punish",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "punish",
+        "punishes",
+        "punished",
+        "punishing"
+      ],
+      "patterns": [
+        "punish + person + for + noun / -ing",
+        "be punished for + noun / -ing",
+        "punish + an offense",
+        "punish + opponent + for + mistake"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈpʌnɪʃ/",
+        "uk": "/ˈpʌnɪʃ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to impose a penalty on someone because they did something wrong, or to impose a penalty for an offense",
+        "to make someone suffer the consequences of a mistake or weakness, especially in a competition"
+      ],
+      "ja": [
+        "人を罰する、違反行為を処罰する",
+        "ミスや弱点につけ込んで相手に痛い代償を払わせる"
+      ]
+    },
+    "nuance": {
+      "en": "In punish someone for doing something, the object names who receives the punishment and for introduces the reason. In sports, punish a mistake means taking advantage of an error, often by scoring.",
+      "ja": "punish someone for doing something では、目的語が罰を受ける人、for の後ろが理由。スポーツで punish a mistake と言うと、相手のミスを突いて得点するなど、そのミスに代償を払わせること。"
+    },
+    "minimal": {
+      "en": [
+        "The coach warned him about his behavior. The club punished him for breaking the rules.",
+        "The club punished him for breaking the rules. His punishment was a one-match suspension."
+      ],
+      "ja": [
+        "振る舞いについて注意したなら warn。規則を破ったことに対して罰を科したなら punish。",
+        "罰を科す行為は動詞 punish。科された罰は名詞 punishment。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "penalize",
+        "note": {
+          "en": "Often refers to a specific penalty under a rule, such as a deduction of points.",
+          "ja": "規則に基づく減点など、具体的なペナルティーを科す場面でよく使う。"
+        }
+      },
+      {
+        "word": "discipline",
+        "note": {
+          "en": "In this sense, means taking corrective action in a school, workplace, or other organization.",
+          "ja": "学校や職場などで、規律違反に対して指導や懲戒を行う。"
+        }
+      },
+      {
+        "word": "fine",
+        "note": {
+          "en": "Specifically means requiring someone to pay money as a penalty.",
+          "ja": "罰として金銭の支払いを命じる、罰金を科す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via Old French punir, from Latin pūnīre, “to punish.” The related English noun is punishment.",
+      "ja": "古フランス語 punir を経て、ラテン語 pūnīre（罰する）にさかのぼる。対応する英語の名詞は punishment。"
+    },
+    "equivalents": {
+      "de": "bestrafen / ahnden",
+      "it": "punire",
+      "fr": "punir / sanctionner",
+      "es": "castigar / sancionar"
+    },
+    "collocations": {
+      "en": [
+        "punish someone for breaking the rules",
+        "be severely punished",
+        "punish an offense",
+        "punish a defensive mistake"
+      ],
+      "ja": [
+        "punish someone for breaking the rules — 規則を破ったことで人を罰する",
+        "be severely punished — 厳しく罰せられる",
+        "punish an offense — 違反行為を処罰する",
+        "punish a defensive mistake — 守備のミスを突く"
+      ]
+    },
+    "example": {
+      "en": [
+        "The club punished him for breaking the rules by suspending him for one match.",
+        "She felt she was being punished for speaking up.",
+        "The visitors punished a defensive mistake with a goal just before halftime."
+      ],
+      "ja": [
+        "The club punished him for breaking the rules by suspending him for one match. — クラブは規則を破った彼に、１試合の出場停止処分を科した。",
+        "She felt she was being punished for speaking up. — 彼女は、意見をはっきり言ったことで罰を受けているように感じた。",
+        "The visitors punished a defensive mistake with a goal just before halftime. — アウェーのチームは前半終了間際に、相手の守備のミスを突いてゴールを決めた。"
+      ]
+    }
   }
 ]
