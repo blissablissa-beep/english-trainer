@@ -2799,5 +2799,119 @@
         "She describes the village in luminous prose, bringing its everyday life into focus. — 彼女は明晰で美しい文章でその村を描き、そこでの日常を生き生きと浮かび上がらせている。"
       ]
     }
+  },
+  {
+    "id": "primitive",
+    "sid": "2026-02314",
+    "word": "primitive",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "noun",
+      "technology"
+    ],
+    "grammar": {
+      "pos": "adjective / countable noun in technical contexts",
+      "patterns": [
+        "primitive + tools / technology / conditions",
+        "a primitive form of + noun",
+        "a primitive type",
+        "a graphics primitive"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈprɪmətɪv/",
+        "uk": "/ˈprɪmɪtɪv/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "belonging to an early stage in the development of something",
+        "very basic or lacking modern features or refinement",
+        "a basic element used to build more complex structures, especially in computing"
+      ],
+      "ja": [
+        "原始的な、初期段階の",
+        "ごく簡素な、初歩的な、設備の乏しい",
+        "基本要素、プリミティブ。計算機分野などで複雑なものを組み立てる土台となる要素"
+      ]
+    },
+    "nuance": {
+      "en": "Primitive tools may be early tools in historical context, or rudimentary tools by modern standards. Primitive conditions usually suggests that basic facilities are limited. Applied to a people or culture, primitive can sound patronizing. In computing, primitive is a neutral label for a basic type or building block.",
+      "ja": "primitive tools は、歴史の話なら初期の道具、現代の基準で言うならごく簡素な道具。primitive conditions は基本的な設備も乏しい状況を指すことが多い。民族や文化に使うと見下した響きが出ることがある。コンピューター分野では基本型や基本要素を指す中立的な用語。"
+    },
+    "minimal": {
+      "en": [
+        "The prototype was primitive: it could display only one line of text. The final interface is simple: anyone can learn to use it in minutes.",
+        "The site contains early stone tools. The cabin has primitive facilities."
+      ],
+      "ja": [
+        "機能がごく初歩的な試作品には primitive。誰でもすぐ使えるように単純にした画面には simple。",
+        "年代の早い石器なら early stone tools。設備がごく簡素な小屋なら primitive facilities。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "rudimentary",
+        "note": {
+          "en": "Emphasizes that something has only the most basic features or is at an elementary stage.",
+          "ja": "最低限の機能しか備えていないことや、初歩の段階にあることを強調する。"
+        }
+      },
+      {
+        "word": "crude",
+        "note": {
+          "en": "Emphasizes rough construction, poor precision, or lack of refinement.",
+          "ja": "作りが粗い、精度が低い、洗練されていないことに重点がある。"
+        }
+      },
+      {
+        "word": "basic",
+        "note": {
+          "en": "A broad and often neutral word for something fundamental or consisting of essentials.",
+          "ja": "基本的なものや必要最低限のものを表す、幅広く中立的な語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin prīmitīvus, meaning “first” or “earliest,” related to prīmus, “first.”",
+      "ja": "ラテン語 prīmitīvus（最初の、最初期の）に由来する。prīmus（最初の）と同系。"
+    },
+    "equivalents": {
+      "de": "ursprünglich / primitiv / primitiver Datentyp",
+      "it": "primitivo / rudimentale / tipo primitivo",
+      "fr": "primitif / rudimentaire / type primitif",
+      "es": "primitivo / rudimentario / tipo primitivo"
+    },
+    "collocations": {
+      "en": [
+        "primitive stone tools",
+        "a primitive form of writing",
+        "primitive facilities",
+        "a primitive data type",
+        "a graphics primitive"
+      ],
+      "ja": [
+        "primitive stone tools — 初期の石器",
+        "a primitive form of writing — 初期の文字体系",
+        "primitive facilities — ごく簡素な設備",
+        "a primitive data type — 基本データ型、プリミティブ型",
+        "a graphics primitive — 基本図形、グラフィックス・プリミティブ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The museum displays primitive stone tools alongside later metal ones.",
+        "The cabin had primitive facilities: no running water and only a wood stove for heat.",
+        "In many programming languages, a Boolean is a primitive type."
+      ],
+      "ja": [
+        "The museum displays primitive stone tools alongside later metal ones. — その博物館では、初期の石器と後の時代の金属製の道具を並べて展示している。",
+        "The cabin had primitive facilities: no running water and only a wood stove for heat. — その小屋の設備はごく簡素で、水道はなく、暖房は薪ストーブだけだった。",
+        "In many programming languages, a Boolean is a primitive type. — 多くのプログラミング言語では、真偽値を表す Boolean はプリミティブ型だ。"
+      ]
+    }
   }
 ]
