@@ -5128,5 +5128,133 @@
         "The same party officials who had made him a leader could unmake him just as quickly. — 彼を指導者に押し上げた党幹部たちは、同じくらいあっさり彼を失脚させることもできた。"
       ]
     }
+  },
+  {
+    "id": "undo",
+    "sid": "2026-02334",
+    "word": "undo",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "undo",
+        "undoes",
+        "undid",
+        "undone",
+        "undoing"
+      ],
+      "patterns": [
+        "undo + change / edit / action",
+        "undo the damage (done to + noun)",
+        "undo + button / zip / knot",
+        "come undone"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ʌnˈduː/",
+        "uk": "/ʌnˈduː/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to reverse an action or remove its effects",
+        "to unfasten something that is tied, closed, or fastened"
+      ],
+      "ja": [
+        "操作や変更を取り消す。行為の影響を取り除く。",
+        "ボタンやファスナーを外す、結び目をほどく。"
+      ]
+    },
+    "nuance": {
+      "en": "In software, Undo reverses an action such as editing or deleting. Undo the damage means to remove or counteract harm that has already occurred. With a button, zip, or knot as its object, undo means to unfasten it. Come undone can mean that something becomes unfastened or, figuratively, that a plan falls apart.",
+      "ja": "アプリの Undo は「元に戻す」。undo the damage は、すでに生じた損害や悪影響を取り除く意味。ボタン・ファスナー・結び目を目的語にすると「外す」「ほどく」。come undone は、結び目などが自然にほどけることや、計画などが崩れることを表せる。"
+    },
+    "minimal": {
+      "en": [
+        "I undid the last edit. / The reforms unmade the old order.",
+        "She undid the top button of her coat. / The top button of her coat came undone."
+      ],
+      "ja": [
+        "直前の編集を元に戻すなら undo。築かれた秩序そのものを解体するなら unmake が使える。",
+        "undid は彼女が自分でコートの一番上のボタンを外したということ。came undone はボタンが外れたということ。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "reverse",
+        "note": {
+          "en": "Can describe changing a decision, trend, or process back in the opposite direction.",
+          "ja": "決定を覆す、傾向や進行を逆転させるなど、方向を反対に戻すことに焦点がある。"
+        }
+      },
+      {
+        "word": "revert",
+        "note": {
+          "en": "Often takes to when the point is to return to an earlier state or version, as in revert to the previous version.",
+          "ja": "以前の状態や版に戻ることに焦点がある。revert to the previous version のように to を伴うことが多い。"
+        }
+      },
+      {
+        "word": "unfasten",
+        "note": {
+          "en": "Refers specifically to releasing something that is secured, such as a belt or clasp.",
+          "ja": "ベルトや留め金など、固定されたものを外す意味に使う。"
+        }
+      },
+      {
+        "word": "untie",
+        "note": {
+          "en": "Refers specifically to loosening or removing a knot or releasing something tied with a cord.",
+          "ja": "結び目をほどいたり、ひもで結んだものを解いたりするときに使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from the reversative prefix un- and do. Its irregular forms follow do → did → done.",
+      "ja": "「逆の動作をする」を表す接頭辞 un- と do の組み合わせ。do → did → done と同じように、undo → undid → undone と変化する。"
+    },
+    "equivalents": {
+      "de": "rückgängig machen / öffnen / lösen",
+      "it": "annullare / slacciare / sciogliere",
+      "fr": "annuler / défaire",
+      "es": "deshacer / desabrochar / desatar"
+    },
+    "collocations": {
+      "en": [
+        "undo the last change",
+        "undo an accidental deletion",
+        "undo the damage",
+        "undo a seat belt",
+        "undo a knot",
+        "come undone"
+      ],
+      "ja": [
+        "undo the last change — 直前の変更を取り消す",
+        "undo an accidental deletion — 誤って削除したものを元に戻す",
+        "undo the damage — 生じた悪影響を取り除く",
+        "undo a seat belt — シートベルトを外す",
+        "undo a knot — 結び目をほどく",
+        "come undone — ほどける、外れる。比喩では、計画などが崩れる"
+      ]
+    },
+    "example": {
+      "en": [
+        "I deleted the wrong paragraph, so I clicked Undo.",
+        "A quick apology won’t undo the damage to their relationship.",
+        "She undid the top button of her coat before sitting down.",
+        "One of my shoelaces has come undone."
+      ],
+      "ja": [
+        "I deleted the wrong paragraph, so I clicked Undo. — 違う段落を消してしまったので、「元に戻す」をクリックした。",
+        "A quick apology won’t undo the damage to their relationship. — さっと謝っただけでは、二人の関係に生じた傷は消えない。",
+        "She undid the top button of her coat before sitting down. — 彼女は座る前にコートの一番上のボタンを外した。",
+        "One of my shoelaces has come undone. — 靴ひもが片方ほどけている。"
+      ]
+    }
   }
 ]
