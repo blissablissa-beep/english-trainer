@@ -2454,5 +2454,121 @@
         "I worked in sales for two years before moving into marketing. — マーケティングに移る前は、２年間営業の仕事をしていた。"
       ]
     }
+  },
+  {
+    "id": "rather",
+    "sid": "2026-02311",
+    "word": "rather",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "adverb"
+    ],
+    "grammar": {
+      "pos": "adverb",
+      "patterns": [
+        "rather + adjective / adverb",
+        "rather a + adjective + noun / a rather + adjective + noun",
+        "or rather + correction",
+        "would rather + bare infinitive",
+        "would rather + subject + past form",
+        "rather than + parallel alternative"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈræðɚ/",
+        "uk": "/ˈrɑːðə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to a noticeable degree, sometimes more than expected",
+        "used to correct or replace something just said",
+        "used to express a preference or present one option in place of another"
+      ],
+      "ja": [
+        "やや、かなり、思いのほか",
+        "むしろ、というより、正確に言うと",
+        "would rather で「～するほうがいい」、rather than で「～ではなく、～するよりも」"
+      ]
+    },
+    "nuance": {
+      "en": "Rather can soften a judgment or suggest surprise, depending on tone and context. Or rather introduces a correction. Use a bare infinitive when the same person has the preference and performs the action: I’d rather wait. With a different subject, the past form can express a present or future preference: I’d rather you waited until tomorrow.",
+      "ja": "程度を表す rather は、言い方をやわらげる場合も、予想外の程度を示す場合もある。or rather は直前の発言を言い直すときに使う。自分が待つほうがいいなら I’d rather wait. と動詞の原形を置く。相手に明日まで待ってほしいなら I’d rather you waited until tomorrow. と過去形を使える。"
+    },
+    "minimal": {
+      "en": [
+        "I’d rather wait. I’d prefer to wait.",
+        "The room is rather small. I booked the smaller room rather than the larger one."
+      ],
+      "ja": [
+        "「待つほうがいい」は、would rather の後ろなら原形 wait、would prefer の後ろなら to wait。",
+        "部屋の小ささの程度を表すなら rather small。大きい部屋より小さい部屋を選んだなら rather than。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "somewhat",
+        "note": {
+          "en": "A relatively neutral, slightly formal way to indicate a limited degree.",
+          "ja": "程度がいくらかあることを示す、中立的でやや改まった語。"
+        }
+      },
+      {
+        "word": "prefer",
+        "note": {
+          "en": "States a preference explicitly, as in I’d prefer to go earlier.",
+          "ja": "I’d prefer to go earlier. のように、どちらを好むかを動詞で示す。"
+        }
+      },
+      {
+        "word": "instead of",
+        "note": {
+          "en": "Typically followed by a noun or an -ing form, as in instead of driving.",
+          "ja": "instead of driving のように、後ろには名詞や -ing 形を置くことが多い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English hraþor, meaning “sooner,” the comparative of hraþe, meaning “quickly.” The idea of choosing one thing sooner than another developed into a way to express preference.",
+      "ja": "古英語 hraþe（速く）の比較級 hraþor（より早く）に由来する。あることを先に選ぶという考えから、好みを表す用法につながった。"
+    },
+    "equivalents": {
+      "de": "eher / ziemlich / lieber",
+      "it": "piuttosto / anzi",
+      "fr": "plutôt / ou plutôt",
+      "es": "más bien / bastante / preferiría"
+    },
+    "collocations": {
+      "en": [
+        "rather difficult",
+        "a rather awkward question",
+        "or rather",
+        "I’d rather not.",
+        "rather than wait"
+      ],
+      "ja": [
+        "rather difficult — やや難しい",
+        "a rather awkward question — ちょっと答えにくい質問",
+        "or rather — というより正確には",
+        "I’d rather not. — できれば遠慮したい。",
+        "rather than wait — 待つよりも"
+      ]
+    },
+    "example": {
+      "en": [
+        "The instructions were rather confusing at first.",
+        "Let’s meet on Tuesday. Or rather, Wednesday would work better for me.",
+        "I’d rather walk than wait another twenty minutes for the bus.",
+        "Rather than send another email, she called him directly."
+      ],
+      "ja": [
+        "The instructions were rather confusing at first. — その説明は最初、ちょっと分かりにくかった。",
+        "Let’s meet on Tuesday. Or rather, Wednesday would work better for me. — 火曜に会おう。というより、水曜のほうが都合がいいな。",
+        "I’d rather walk than wait another twenty minutes for the bus. — バスをあと20分待つくらいなら、歩くほうがいいな。",
+        "Rather than send another email, she called him directly. — 彼女はメールをもう一通送る代わりに、彼に直接電話した。"
+      ]
+    }
   }
 ]
