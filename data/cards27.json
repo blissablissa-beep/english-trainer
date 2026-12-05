@@ -3835,5 +3835,117 @@
         "The team struggled on offense in the first half but defended well. — チームは前半、攻撃に苦しんだが、守備は堅実だった。"
       ]
     }
+  },
+  {
+    "id": "throughout",
+    "sid": "2026-02323",
+    "word": "throughout",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "preposition",
+      "adverb"
+    ],
+    "grammar": {
+      "pos": "preposition / adverb",
+      "patterns": [
+        "throughout + period",
+        "throughout + place / group / text",
+        "remain + adjective + throughout"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/θruːˈaʊt/",
+        "uk": "/θruːˈaʊt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "for the entire period, or at points spread across it",
+        "in all or many parts of a place, group, or work",
+        "all the way through a period, event, or work already understood from context"
+      ],
+      "ja": [
+        "～の間ずっと、～の期間を通じて",
+        "～の至るところに、～の全体にわたって",
+        "終始、最初から最後まで、全体を通して"
+      ]
+    },
+    "nuance": {
+      "en": "Throughout emphasizes coverage across time or across different parts of something. A state can hold continuously throughout a period, while an event can recur at intervals throughout it. As an adverb it stands alone, as in She remained calm throughout.",
+      "ja": "時間や場所などの全体にわたる広がりを示す。状態なら期間中ずっと続くこと、出来事なら期間中に繰り返し起こることも表せる。文脈から何の間か分かれば、She remained calm throughout. のように副詞として単独でも使える。"
+    },
+    "minimal": {
+      "en": [
+        "It rained once during the night. It rained on and off throughout the night.",
+        "We walked through the museum. Signs were posted throughout the museum."
+      ],
+      "ja": [
+        "夜のある時点で一度降ったなら during。夜を通じて降ったりやんだりしたなら throughout。",
+        "博物館の中を通って歩いたなら through。館内のあちこちに案内が掲示されていたなら throughout。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "all through",
+        "note": {
+          "en": "A conversational alternative for the whole duration of an event or period.",
+          "ja": "出来事や期間の間ずっと続くことを表す、会話的な言い方。"
+        }
+      },
+      {
+        "word": "across",
+        "note": {
+          "en": "Often emphasizes distribution across locations or groups, as in across the region.",
+          "ja": "across the region（地域一帯に）のように、場所や集団にまたがる広がりを示す。"
+        }
+      },
+      {
+        "word": "from beginning to end",
+        "note": {
+          "en": "Emphasizes the full span of a story, event, or process.",
+          "ja": "物語や出来事、過程が始めから終わりまで続くことを明示する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A compound of through and out. It conveys extending through the whole of a period or area.",
+      "ja": "through（～を通って）と out を組み合わせた語。時間や場所の全体にわたる広がりを表す。"
+    },
+    "equivalents": {
+      "de": "während der ganzen Zeit / überall in",
+      "it": "per tutta la durata di / in tutto",
+      "fr": "tout au long de / partout dans",
+      "es": "a lo largo de / en todo"
+    },
+    "collocations": {
+      "en": [
+        "throughout the year",
+        "throughout the night",
+        "throughout the country",
+        "throughout the report",
+        "remain calm throughout"
+      ],
+      "ja": [
+        "throughout the year — 一年を通じて",
+        "throughout the night — 夜通し、夜の間ずっと",
+        "throughout the country — 全国各地で",
+        "throughout the report — 報告書の全体にわたって",
+        "remain calm throughout — 終始落ち着いている"
+      ]
+    },
+    "example": {
+      "en": [
+        "We received questions throughout the day.",
+        "Small bookstores are scattered throughout the city.",
+        "The interview lasted an hour, and she remained calm throughout."
+      ],
+      "ja": [
+        "We received questions throughout the day. — 一日を通じて、何度も質問が寄せられた。",
+        "Small bookstores are scattered throughout the city. — 街のあちこちに小さな書店が点在している。",
+        "The interview lasted an hour, and she remained calm throughout. — 面接は１時間続いたが、彼女は終始落ち着いていた。"
+      ]
+    }
   }
 ]
