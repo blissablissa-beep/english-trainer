@@ -5623,5 +5623,137 @@
         "This variety of lavender is grown for culinary purposes. — この品種のラベンダーは料理に使うために栽培されている。"
       ]
     }
+  },
+  {
+    "id": "diverge",
+    "sid": "2026-02338",
+    "word": "diverge",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "intransitive verb",
+      "forms": [
+        "diverge",
+        "diverges",
+        "diverged",
+        "diverging"
+      ],
+      "patterns": [
+        "two paths / views / trends diverge",
+        "diverge from + path / baseline / standard",
+        "diverge on + issue",
+        "diverge at + point",
+        "diverge to infinity (mathematics)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/daɪˈvɝːdʒ/",
+        "uk": "/daɪˈvɜːdʒ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to branch or go in different directions from a shared course or point",
+        "to differ or develop in different ways; to depart from a reference point or standard",
+        "of a sequence or series, to fail to converge to a finite limit (mathematics)"
+      ],
+      "ja": [
+        "道や線などが分岐する、別々の方向に進む。",
+        "意見が分かれる、傾向が別々の方向に進む、基準や当初の方針から離れる。",
+        "数列や級数が有限の極限に収束しない、発散する（数学）。"
+      ]
+    },
+    "nuance": {
+      "en": "Diverge can suggest a split from a common point or a growing difference over time. With opinions, it can also simply mark where views differ. Use diverge from to name the reference point, and diverge on to name the issue on which views differ. Converge is its usual opposite for paths and trends.",
+      "ja": "道や傾向については、同じ起点から分かれたり、時間とともに差が広がったりするイメージがある。意見については、単にある論点で見解が分かれている場合にも使える。基準や比較対象は diverge from、意見が分かれる論点は diverge on で示せる。道や傾向についての対義語は converge（合流する、一点に近づく）。"
+    },
+    "minimal": {
+      "en": [
+        "Their views differ on cost. / Their views diverge on how to fund the project.",
+        "The two paths diverge at the bridge. / The two paths converge at the bridge."
+      ],
+      "ja": [
+        "differ は違いがあることを広く表す。diverge は、見解がどの論点で分かれるかを示すのに使える。",
+        "diverge なら橋のところで道が分かれる。converge なら橋のところで別々の道が合流する。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "differ",
+        "note": {
+          "en": "The general verb for being unlike or holding another view.",
+          "ja": "異なっていることや、異なる意見を持つことを表す一般的な動詞。"
+        }
+      },
+      {
+        "word": "deviate",
+        "note": {
+          "en": "Often describes a departure from an intended route, plan, or norm.",
+          "ja": "予定した経路や計画、規範からそれることによく使う。"
+        }
+      },
+      {
+        "word": "branch off",
+        "note": {
+          "en": "Conveys one route or line splitting away from a main one.",
+          "ja": "道や線などが本線から枝分かれする様子を表す。"
+        }
+      },
+      {
+        "word": "fork",
+        "note": {
+          "en": "Often describes a single road or path dividing into two branches.",
+          "ja": "一本の道が二股に分かれる場面でよく使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Medieval Latin divergere, formed from di- ‘apart’ and Latin vergere ‘to incline or turn.’ Divergence is the related noun.",
+      "ja": "中世ラテン語 divergere に由来する。「離れて」を表す di- と vergere（傾く、向かう）からなる。名詞形は divergence。"
+    },
+    "equivalents": {
+      "de": "auseinandergehen / abweichen / divergieren",
+      "it": "divergere / discostarsi",
+      "fr": "diverger / s’écarter de",
+      "es": "divergir / apartarse de"
+    },
+    "collocations": {
+      "en": [
+        "paths diverge",
+        "opinions diverge",
+        "diverge sharply",
+        "diverge on a key issue",
+        "diverge from the original plan",
+        "prices and wages diverge",
+        "diverge to infinity"
+      ],
+      "ja": [
+        "paths diverge — 道が分岐する",
+        "opinions diverge — 意見が分かれる",
+        "diverge sharply — 大きく分かれる",
+        "diverge on a key issue — 重要な論点で意見が分かれる",
+        "diverge from the original plan — 当初の計画から離れる",
+        "prices and wages diverge — 物価と賃金が異なる動きを見せる",
+        "diverge to infinity — 無限大に発散する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The trail and the river follow the same valley before diverging near the bridge.",
+        "The two experts agree on the problem, but their views diverge on how to solve it.",
+        "After 2020, wages and rents began to diverge, with rents rising much faster.",
+        "The series 1 + 1 + 1 + ⋯ diverges to infinity."
+      ],
+      "ja": [
+        "The trail and the river follow the same valley before diverging near the bridge. — 遊歩道と川は同じ谷を通り、橋の近くで別々の方向へ向かう。",
+        "The two experts agree on the problem, but their views diverge on how to solve it. — 二人の専門家は問題の認識では一致しているが、解決方法については見解が分かれる。",
+        "After 2020, wages and rents began to diverge, with rents rising much faster. — 2020年以降、賃金と家賃は異なる動きを見せ始め、家賃のほうがはるかに速く上昇した。",
+        "The series 1 + 1 + 1 + ⋯ diverges to infinity. — 級数 1 + 1 + 1 + ⋯ は無限大に発散する。"
+      ]
+    }
   }
 ]
