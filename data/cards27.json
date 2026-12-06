@@ -5755,5 +5755,135 @@
         "The series 1 + 1 + 1 + ⋯ diverges to infinity. — 級数 1 + 1 + 1 + ⋯ は無限大に発散する。"
       ]
     }
+  },
+  {
+    "id": "converge",
+    "sid": "2026-02339",
+    "word": "converge",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "intransitive verb",
+      "forms": [
+        "converge",
+        "converges",
+        "converged",
+        "converging"
+      ],
+      "patterns": [
+        "roads / routes converge at + place",
+        "people converge on + place",
+        "views converge on + conclusion / solution",
+        "converge toward(s) + target",
+        "a sequence converges to + limit"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kənˈvɝːdʒ/",
+        "uk": "/kənˈvɜːdʒ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to come together at a point or move toward the same place from different directions",
+        "to become more similar or arrive at a shared conclusion",
+        "of a sequence, to approach a limit; of a series, to have partial sums that approach a limit (mathematics)"
+      ],
+      "ja": [
+        "道や線が一点で合流する、人々などが別々の方向から同じ場所に集まる。",
+        "意見や傾向が近づく、共通の結論に至る。",
+        "数列がある極限値に近づく、級数の部分和がある極限値に近づく。収束する（数学）。"
+      ]
+    },
+    "nuance": {
+      "en": "Converge emphasizes movement from different starting points toward a shared point, place, or outcome. Use at for the point where routes meet, on for a destination or conclusion that people or views come to, and to for a mathematical limit. When views converge, they may be moving closer without yet being identical. The opposite is diverge.",
+      "ja": "別々の出発点から共通の地点や結果に向かう動きに焦点がある。道が合流する地点は at、人々が集まる先や見解が落ち着く先は on、数学の極限値は to で示すことが多い。意見については、完全に一致する前の段階でも使える。対義語は diverge（分岐する、離れていく）。"
+    },
+    "minimal": {
+      "en": [
+        "The two paths converge at the bridge. / The two paths diverge at the bridge.",
+        "The researchers agree on the cause. / The researchers’ views are converging on a single explanation."
+      ],
+      "ja": [
+        "converge なら二本の道が橋のところで合流する。diverge なら橋のところで道が分かれる。",
+        "agree は原因について意見が一致している状態。are converging は、ばらばらだった見解が一つの説明に近づきつつあることを表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "meet",
+        "note": {
+          "en": "The everyday verb for coming together at a point, as in where two roads meet.",
+          "ja": "二本の道が交わるところ、のように、ある地点で出会うことを表す日常的な動詞。"
+        }
+      },
+      {
+        "word": "merge",
+        "note": {
+          "en": "Emphasizes becoming one route, entity, or system after coming together.",
+          "ja": "合流の結果として、道や組織、仕組みなどが一つになることに焦点がある。"
+        }
+      },
+      {
+        "word": "gather",
+        "note": {
+          "en": "Describes people coming together in a place. Converge often suggests arrival from several directions.",
+          "ja": "人々がある場所に集まることを表す。converge は各方面から集まる様子を描きやすい。"
+        }
+      },
+      {
+        "word": "align",
+        "note": {
+          "en": "Views, plans, or goals align when they are consistent with one another or point in the same direction.",
+          "ja": "考えや計画、目標の方向がそろっている、またはそろうことを表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Late Latin convergere, formed from con- ‘together’ and vergere ‘to incline or turn.’ Diverge shares the same Latin root. The related noun is convergence.",
+      "ja": "後期ラテン語 convergere に由来する。「共に」を表す con- と vergere（傾く、向かう）からなる。diverge も同じ語根を持つ。名詞形は convergence。"
+    },
+    "equivalents": {
+      "de": "zusammenlaufen / sich annähern / konvergieren",
+      "it": "convergere",
+      "fr": "converger",
+      "es": "converger"
+    },
+    "collocations": {
+      "en": [
+        "converge at a junction",
+        "converge on the city center",
+        "converge on a common solution",
+        "converge toward a common standard",
+        "the two trends converge",
+        "converge to zero"
+      ],
+      "ja": [
+        "converge at a junction — 分岐点で合流する",
+        "converge on the city center — 市の中心部に集まる",
+        "converge on a common solution — 共通の解決策にたどり着く",
+        "converge toward a common standard — 共通の基準に近づく",
+        "the two trends converge — 二つの傾向が近づく",
+        "converge to zero — ゼロに収束する"
+      ]
+    },
+    "example": {
+      "en": [
+        "Three hiking trails converge at the old stone bridge.",
+        "After several rounds of discussion, the teams’ views began to converge on a single solution.",
+        "Fans from across the country converged on the stadium before the final.",
+        "The sequence 1/n converges to zero as n tends to infinity."
+      ],
+      "ja": [
+        "Three hiking trails converge at the old stone bridge. — 三本のハイキングコースが古い石橋のところで合流する。",
+        "After several rounds of discussion, the teams’ views began to converge on a single solution. — 何度か議論を重ねるうちに、各チームの意見は一つの解決策にまとまり始めた。",
+        "Fans from across the country converged on the stadium before the final. — 決勝戦を前に、全国からファンがスタジアムに集まった。",
+        "The sequence 1/n converges to zero as n tends to infinity. — 数列 1/n は、n が無限大に近づくとゼロに収束する。"
+      ]
+    }
   }
 ]
