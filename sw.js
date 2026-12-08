@@ -61,26 +61,38 @@ self.addEventListener(
       return;
     }
 
-    event.respondWith(
-      fetch(event.request)
-        .then(response => {
-          const copy =
-            response.clone();
+    const request = event.request;
+    const url = new URL(request.url);
+    if (url.origin !== self.location.origin) {
+      return;
+    }
 
-          caches
-            .open(CACHE_NAME)
-            .then(cache => {
-              cache.put(
-                event.request,
-                copy
-              );
-            });
+    const response = fetch(request);
+    const isCardFile = /\/cards\d*\.json$/.test(url.pathname);
+    const cacheUpdate = response.then(async networkResponse => {
+      if (networkResponse.ok) {
+        const copy = networkResponse.clone();
+        const cache = await caches.open(CACHE_NAME);
+        await cache.put(request, copy);
+      }
+    }).catch(error => {
+      console.warn("Could not refresh the offline cache.", error);
+    });
 
-          return response;
-        })
-        .catch(() =>
-          caches.match(event.request)
-        )
-    );
+    event.waitUntil(cacheUpdate);
+    event.respondWith((async () => {
+      try {
+        const networkResponse = await response;
+        if (!isCardFile || (networkResponse.status < 500 && networkResponse.status !== 429)) {
+          return networkResponse;
+        }
+        const cached = await caches.match(request);
+        return cached?.ok ? cached : networkResponse;
+      } catch (error) {
+        const cached = await caches.match(request);
+        if (cached?.ok) return cached;
+        return new Response("Network unavailable", { status: 503 });
+      }
+    })());
   }
 );

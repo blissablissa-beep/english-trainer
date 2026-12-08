@@ -463,67 +463,86 @@ function validateCards(cards) {
 // Loading
 // ==================================================
 
-async function loadCards() {
-  let loadingFile = "未特定";
+async function fetchCardFile(file) {
+  const url = `${file}?v=${encodeURIComponent(CARDS_VERSION)}`;
 
-  try {
-    const files = CARD_FILES;
-
-    const allCards = [];
-
-    for (const file of files) {
-      loadingFile = file;
-
-      const response = await fetch(
-        `${file}?v=${encodeURIComponent(CARDS_VERSION)}`,
-        { cache: "no-store" }
-      );
-
-      if (!response.ok) {
-        throw new Error(`${file}: HTTP ${response.status}`);
-      }
-
-      const data = await response.json();
-
-      if (!Array.isArray(data)) {
-        throw new Error(`${file} is not a JSON array`);
-      }
-
-      allCards.push(...data);
+  for (const delay of [0, 300, 900]) {
+    if (delay) {
+      await new Promise(resolve => setTimeout(resolve, delay));
     }
 
-    const result = validateCards(allCards);
-
-    if (!result.ok) {
-      CARDS = [];
-
-      showError(
-        "カードデータに問題があります。\n\n" +
-        result.errors.map(error => `・${error}`).join("\n")
-      );
-      return;
+    let response;
+    try {
+      response = await fetch(url, { cache: "no-store" });
+    } catch (error) {
+      if (delay === 900) throw error;
+      continue;
     }
 
-    CARDS = allCards;
-    hideError();
-  } catch (error) {
-    console.error(error);
-    CARDS = [];
+    if (!response.ok) {
+      if (delay !== 900 && (response.status === 429 || response.status >= 500)) {
+        continue;
+      }
+      throw new Error(`HTTP ${response.status}`);
+    }
 
-    showError(
-      "カードデータを読み込めませんでした。\n\n" +
-      `処理中のファイル：${loadingFile}\n` +
-      `実際のエラー：${error?.message || String(error)}`
-    );
+    const data = await response.json();
+    if (!Array.isArray(data)) {
+      throw new Error("Expected a JSON array");
+    }
+    return data;
   }
 }
 
-function showError(message) {
+async function loadCards() {
+  const allCards = [];
+  const failures = [];
+
+  for (const file of CARD_FILES) {
+    try {
+      allCards.push(...await fetchCardFile(file));
+    } catch (error) {
+      console.error(file, error);
+      failures.push(`${file}: ${error?.message || String(error)}`);
+    }
+  }
+
+  const result = validateCards(allCards);
+  if (!result.ok) {
+    CARDS = [];
+    showError(
+      "カードデータに問題があります。\n\n" +
+      result.errors.map(error => `・${error}`).join("\n"),
+      true
+    );
+    return;
+  }
+
+  CARDS = allCards;
+  if (failures.length) {
+    const summary = allCards.length
+      ? "一部のカードデータを読み込めませんでした。読み込めたカードを表示しています。"
+      : "カードデータを読み込めませんでした。";
+    showError(`${summary}\n\n${failures.join("\n")}`, true);
+  } else {
+    hideError();
+  }
+}
+
+function showError(message, retry = false) {
   const element =
     document.getElementById("errorBox");
 
   element.innerHTML = escapeHtml(message)
     .replaceAll("\n", "<br>");
+
+  if (retry) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = getLanguage() === "en" ? "Retry" : "再読み込み";
+    button.addEventListener("click", () => window.location.reload());
+    element.append(document.createElement("br"), button);
+  }
 
   element.classList.remove("hidden");
 }
