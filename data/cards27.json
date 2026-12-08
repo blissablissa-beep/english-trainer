@@ -6618,5 +6618,124 @@
         "It was hard to hear what residents actually wanted amid the cacophony of competing political messages. — 相反する政治的なメッセージが飛び交い、住民が実際に何を望んでいるのか聞き取りにくかった。"
       ]
     }
+  },
+  {
+    "id": "assertion",
+    "sid": "2026-02346",
+    "word": "assertion",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable noun (statement) / usually uncountable noun (act of asserting)",
+      "plural": "assertions",
+      "patterns": [
+        "an assertion that + clause",
+        "make / challenge / support an assertion",
+        "the assertion of + rights / authority / independence"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈsɝːʃən/",
+        "uk": "/əˈsɜːʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a statement put forward firmly as true",
+        "the act of affirming or actively exercising a right, authority, or independence"
+      ],
+      "ja": [
+        "断言、事実だとしてはっきり述べられた主張。",
+        "権利・権限・独立性などをはっきり主張すること。文脈により権限の行使。"
+      ]
+    },
+    "nuance": {
+      "en": "Assertion emphasizes that the speaker presents something as true. The word itself leaves open whether evidence supports it. In the assertion of a right, the noun names the act of affirming or invoking that right.",
+      "ja": "ある内容を事実としてはっきり述べることに焦点がある。根拠の有無は文脈次第で、根拠がないと明示するなら an unsupported assertion や a mere assertion が使える。the assertion of a right では、権利を有すると主張したり、その権利を持ち出したりする行為を指す。"
+    },
+    "minimal": {
+      "en": [
+        "The report contains an assertion that the project is on schedule. / The report presents an argument that the schedule is realistic.",
+        "The agency issued a statement about the figures. / The agency made the assertion that the figures were accurate."
+      ],
+      "ja": [
+        "assertion は予定どおり進んでいるという主張。argument は日程が現実的だと結論づけるための論拠や筋道。",
+        "statement は数値について出した声明という広い言い方。assertion は数値が正確だと明言した内容に焦点がある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "claim",
+        "note": {
+          "en": "Broadly covers something presented as true, as well as demands or entitlements in other contexts.",
+          "ja": "真実だとして述べる主張を広く指し、別の文脈では請求や権利の意味もある。"
+        }
+      },
+      {
+        "word": "statement",
+        "note": {
+          "en": "A neutral word for something said or written, including an announcement or factual description.",
+          "ja": "発言や記述、発表などを広く表す中立的な語。"
+        }
+      },
+      {
+        "word": "allegation",
+        "note": {
+          "en": "Typically refers to an accusation of wrongdoing that has yet to be established.",
+          "ja": "ふつう、事実と確定していない不正行為などの申し立てを指す。"
+        }
+      },
+      {
+        "word": "argument",
+        "note": {
+          "en": "Often refers to a reason or line of reasoning offered in support of a position.",
+          "ja": "ある立場を支える理由や論理の筋道を指すことが多い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin assertio, based on asserere ‘to claim or affirm,’ also the source of assert.",
+      "ja": "ラテン語 assertio に由来する。もとは asserere（主張する、断言する）で、動詞 assert も同系。"
+    },
+    "equivalents": {
+      "de": "Behauptung / Geltendmachung",
+      "it": "affermazione / rivendicazione",
+      "fr": "affirmation / revendication",
+      "es": "afirmación / reivindicación"
+    },
+    "collocations": {
+      "en": [
+        "make an assertion",
+        "challenge an assertion",
+        "an unsupported assertion",
+        "a mere assertion",
+        "a categorical assertion",
+        "the assertion of a right"
+      ],
+      "ja": [
+        "make an assertion — 主張する、断言する",
+        "challenge an assertion — 主張に異議を唱える",
+        "an unsupported assertion — 根拠の示されていない主張",
+        "a mere assertion — 単なる断言",
+        "a categorical assertion — 断定的な主張",
+        "the assertion of a right — 権利の主張"
+      ]
+    },
+    "example": {
+      "en": [
+        "The report offers little evidence to support its assertion that the delay was unavoidable.",
+        "Her assertion that the two designs were identical was challenged at the meeting.",
+        "The letter was a clear assertion of the association’s independence."
+      ],
+      "ja": [
+        "The report offers little evidence to support its assertion that the delay was unavoidable. — 報告書は、遅延が避けられなかったという主張を裏づける証拠をほとんど示していない。",
+        "Her assertion that the two designs were identical was challenged at the meeting. — 二つのデザインは同一だという彼女の主張に、会議で異議が出た。",
+        "The letter was a clear assertion of the association’s independence. — その書簡は、協会が独立した立場にあることを明確に打ち出すものだった。"
+      ]
+    }
   }
 ]
