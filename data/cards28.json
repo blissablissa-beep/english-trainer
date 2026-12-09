@@ -1412,5 +1412,122 @@
         "The postmortem examination helped establish the cause of death. — 死後検査は死因の特定に役立った。"
       ]
     }
+  },
+  {
+    "id": "deadwood",
+    "sid": "2026-02388",
+    "word": "deadwood",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "patterns": [
+        "deadwood + in / on + place",
+        "remove / clear away deadwood",
+        "cut out / trim the deadwood",
+        "the deadwood in + draft / organization"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdedwʊd/",
+        "uk": "/ˈdedwʊd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "dead woody material, such as fallen branches or dead parts of a tree",
+        "people or things regarded as no longer useful or productive, especially unnecessary material in a text or redundant parts of an organization"
+      ],
+      "ja": [
+        "枯れ木、枯れ枝、朽ち木などの枯死した木質部分。",
+        "役に立たなくなったと見なされる人や物。文章の余分な部分や、組織で不要とされる部分など。"
+      ]
+    },
+    "nuance": {
+      "en": "The literal term is neutral: deadwood in a forest can provide habitat. Figuratively, deadwood expresses a judgment that something is no longer contributing and could be removed. Calling people deadwood is dismissive. In editing, cutting out deadwood means removing passages or details that add little.",
+      "ja": "文字どおりの用法は中立的で、森の枯れ木は生き物のすみかにもなる。比喩では、役目を果たさなくなり、取り除いてもよいと見なされるものを指す。人に使うと見下した響きが強い。文章で cut out the deadwood と言えば、文章にほとんど寄与しない箇所や細部を削ること。"
+    },
+    "minimal": {
+      "en": [
+        "Deadwood on the forest floor shelters insects. / The editor cut out the deadwood in the draft.",
+        "The department has a lot of red tape. / The review identified some deadwood in the department’s procedures."
+      ],
+      "ja": [
+        "前者は林床の枯れ木。後者は下書きから削れる余分な部分。",
+        "red tape は煩雑な手続きや規則。deadwood は手続きの中で役割を失い、削れると判断された部分。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "dead branches",
+        "note": {
+          "en": "A concrete phrase for branches that have died, one kind of deadwood.",
+          "ja": "枯れ枝を具体的に指す。deadwood に含まれるものの一つ。"
+        }
+      },
+      {
+        "word": "filler",
+        "note": {
+          "en": "Material that takes up space or time without adding much substance.",
+          "ja": "中身をほとんど増やさず、分量や時間を埋めるための素材。"
+        }
+      },
+      {
+        "word": "excess baggage",
+        "note": {
+          "en": "A figurative expression for what someone carries along unnecessarily, often with an emphasis on the burden it creates.",
+          "ja": "余分に抱えているものを指す比喩。負担になっていることに焦点が当たりやすい。"
+        }
+      },
+      {
+        "word": "redundant material",
+        "note": {
+          "en": "A neutral description of unnecessary material, often because it repeats something already covered.",
+          "ja": "不要な箇所を表す中立的な言い方。すでに述べたことと重複している場合にも使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A compound of dead and wood. The figurative sense compares unnecessary or inactive material with dead parts of a tree.",
+      "ja": "dead（死んだ、枯れた）と wood（木、木材）の複合語。比喩では、役割を失ったものを木の枯れた部分にたとえる。"
+    },
+    "equivalents": {
+      "de": "Totholz / überflüssiges Material",
+      "it": "legno morto / materiale superfluo",
+      "fr": "bois mort / éléments superflus",
+      "es": "madera muerta / elementos superfluos"
+    },
+    "collocations": {
+      "en": [
+        "deadwood on the forest floor",
+        "leave deadwood in place",
+        "remove deadwood from a tree",
+        "cut out the deadwood",
+        "the deadwood in a draft"
+      ],
+      "ja": [
+        "deadwood on the forest floor — 林床の枯れ木や枯れ枝",
+        "leave deadwood in place — 枯れ木をその場に残す",
+        "remove deadwood from a tree — 木の枯れ枝を取り除く",
+        "cut out the deadwood — 余分な部分を削る",
+        "the deadwood in a draft — 下書きの余分な部分"
+      ]
+    },
+    "example": {
+      "en": [
+        "The ranger left some deadwood on the forest floor for beetles and fungi.",
+        "The editor cut out the deadwood so the argument was easier to follow.",
+        "The review helped us clear away deadwood in the process, including approvals that served no purpose."
+      ],
+      "ja": [
+        "The ranger left some deadwood on the forest floor for beetles and fungi. — 森林管理員は、甲虫や菌類のために林床に枯れ木をいくらか残した。",
+        "The editor cut out the deadwood so the argument was easier to follow. — 編集者は余分な箇所を削り、議論の筋道を追いやすくした。",
+        "The review helped us clear away deadwood in the process, including approvals that served no purpose. — 見直しのおかげで、形だけになっていた承認手続きなど、工程の余分な部分を取り除けた。"
+      ]
+    }
   }
 ]
