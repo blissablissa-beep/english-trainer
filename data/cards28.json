@@ -2246,5 +2246,127 @@
         "The review praised the lead actor but called the dialogue insipid. — その評は主演俳優を褒めたが、せりふには面白みがないと評した。"
       ]
     }
+  },
+  {
+    "id": "bland",
+    "sid": "2026-02395",
+    "word": "bland",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "bland",
+        "blander",
+        "blandest"
+      ],
+      "patterns": [
+        "bland + food / soup / flavor",
+        "a bland + design / statement / response",
+        "taste / look / sound bland",
+        "too bland for + person / purpose"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/blænd/",
+        "uk": "/blænd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "having little flavor or seasoning; mild or uninteresting in taste",
+        "lacking distinctive character or excitement; so neutral or cautious as to be uninteresting"
+      ],
+      "ja": [
+        "味や香り、味つけの刺激が弱い。評価としては、味気ない、物足りない。",
+        "個性や面白みに欠ける。デザインや発言などが、無難すぎて印象に残らない。"
+      ]
+    },
+    "nuance": {
+      "en": "Bland is often criticism when fuller flavor or more character was expected. It can be neutral when mildness is intended, as in bland foods. A bland statement may use cautious, unremarkable language that says little. Insipid is more formal and more consistently disapproving.",
+      "ja": "味や個性を期待していた場面では、物足りないという批判になることが多い。bland foods（味つけや刺激の少ない食品）のように、刺激の弱さを中立的に表すこともある。a bland statement は、角が立たない表現が並び、具体的な中身が乏しい声明。insipid はより硬めで、批判の響きが出やすい。"
+    },
+    "minimal": {
+      "en": [
+        "The sauce was mild but flavorful. / The sauce was bland.",
+        "The statement was bland. / The play was insipid."
+      ],
+      "ja": [
+        "mild は刺激がおだやかでも、しっかりおいしい味に使える。bland は味に物足りなさがあるという評価。",
+        "bland は声明が無難で具体性に乏しいという響き。insipid は芝居に面白みがないという、やや硬めの批判。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "mild",
+        "note": {
+          "en": "Emphasizes low intensity and can describe a pleasant flavor.",
+          "ja": "刺激の弱さを表し、心地よい味にも使える。"
+        }
+      },
+      {
+        "word": "insipid",
+        "note": {
+          "en": "A more formal criticism of flavor or character that fails to engage.",
+          "ja": "味や個性が乏しく魅力がない、という硬めの批判。"
+        }
+      },
+      {
+        "word": "unremarkable",
+        "note": {
+          "en": "Describes something that gives little reason to notice or remember it.",
+          "ja": "特に目を引かず、記憶にも残りにくいことを表す。"
+        }
+      },
+      {
+        "word": "inoffensive",
+        "note": {
+          "en": "Highlights that something is unlikely to upset anyone, sometimes with faint praise.",
+          "ja": "人を不快にさせにくいことに焦点があり、控えめな褒め方になることもある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin blandus ‘mild, soothing, flattering.’ The modern senses include mildness of flavor and lack of distinctive character.",
+      "ja": "ラテン語 blandus（穏やかな、なだめるような、おだてる）に由来する。現代では、味の刺激が弱いことや、個性が乏しいことを表す。"
+    },
+    "equivalents": {
+      "de": "fade / nichtssagend",
+      "it": "insipido / scialbo",
+      "fr": "fade / sans relief",
+      "es": "soso / insulso"
+    },
+    "collocations": {
+      "en": [
+        "bland food",
+        "a bland sauce",
+        "a bland color scheme",
+        "a bland statement",
+        "taste a little bland"
+      ],
+      "ja": [
+        "bland food — 味つけの薄い食べ物、味気ない料理",
+        "a bland sauce — 風味の乏しいソース",
+        "a bland color scheme — 印象に残らない配色",
+        "a bland statement — 無難で中身に乏しい声明",
+        "taste a little bland — 少し味気なく感じられる"
+      ]
+    },
+    "example": {
+      "en": [
+        "The soup tasted bland, so I added a squeeze of lemon.",
+        "The redesign is tidy but bland. It could belong to any company.",
+        "The company issued a bland statement that gave no details about the delay."
+      ],
+      "ja": [
+        "The soup tasted bland, so I added a squeeze of lemon. — スープが少し味気なかったので、レモンをひと搾り加えた。",
+        "The redesign is tidy but bland. It could belong to any company. — 新しいデザインはすっきりしているけど無個性で、どこの会社のものでも通りそうだ。",
+        "The company issued a bland statement that gave no details about the delay. — その会社は無難な声明を出したが、遅れについて具体的なことは何も述べなかった。"
+      ]
+    }
   }
 ]
