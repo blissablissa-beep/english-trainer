@@ -1288,5 +1288,129 @@
         "The service opened with a reading about glad tidings. — 礼拝は、喜ばしい知らせについての朗読で始まった。"
       ]
     }
+  },
+  {
+    "id": "postmortem",
+    "sid": "2026-02387",
+    "word": "postmortem",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "countable noun / adjective",
+      "plural": "postmortems",
+      "variants": [
+        "post-mortem"
+      ],
+      "patterns": [
+        "a postmortem examination",
+        "conduct a postmortem on + incident / project",
+        "a postmortem of + event",
+        "a blameless postmortem"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌpoʊstˈmɔːrtəm/",
+        "uk": "/ˌpəʊstˈmɔːtəm/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "an examination of a body after death, especially to establish the cause of death",
+        "a review conducted after an incident, project, or event to understand what happened and learn from it; also the resulting report",
+        "taking place after death (adjective)"
+      ],
+      "ja": [
+        "死後の遺体の検査。特に死因などを調べるための死後検査・剖検。",
+        "障害やプロジェクト、出来事の経緯を整理し、教訓を得るための事後検証・振り返り。またはその報告書。",
+        "死後の、死後に行われる（形容詞）。"
+      ]
+    },
+    "nuance": {
+      "en": "In technical and business contexts, a postmortem often follows a failure or outage, and it can also follow a completed project. It looks back at what happened, why it happened, and what to improve. A blameless postmortem focuses on contributing conditions and improvements. A post-mortem is also a spelling of the noun and adjective.",
+      "ja": "技術や仕事の文脈では、障害や失敗の後によく使う。完了したプロジェクトの振り返りにも使える。何が起きたか、なぜ起きたか、何を改善するかを整理する。blameless postmortem は責任追及を避け、背景要因と改善策に焦点を当てる。post-mortem という綴りもある。"
+    },
+    "minimal": {
+      "en": [
+        "The team held a postmortem after the outage. / The team held a retrospective at the end of the sprint.",
+        "The postmortem examination helped establish the cause of death. / The novel was published posthumously."
+      ],
+      "ja": [
+        "postmortem は障害など特定の出来事の事後検証。retrospective はスプリントの終わりなど、定期的な振り返りにも使う。",
+        "postmortem examination は死後に行う検査。posthumously published は著者の死後に出版されたということ。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "autopsy",
+        "note": {
+          "en": "Refers specifically to a medical examination of a body after death.",
+          "ja": "遺体に対して行う医学的な死後検査、特に解剖を指す。"
+        }
+      },
+      {
+        "word": "retrospective",
+        "note": {
+          "en": "A meeting or review that looks back on a period of work, often held regularly.",
+          "ja": "ある期間の仕事を振り返る会やレビュー。定期的に行われることも多い。"
+        }
+      },
+      {
+        "word": "debrief",
+        "note": {
+          "en": "A discussion after an event to collect participants’ observations and lessons.",
+          "ja": "出来事の後で、参加者の見聞や教訓を共有するための話し合い。"
+        }
+      },
+      {
+        "word": "after-action review",
+        "note": {
+          "en": "A structured review of what happened, what was expected, and what to improve.",
+          "ja": "実際の経過、想定との違い、改善点を整理する事後レビュー。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin post mortem ‘after death,’ from post ‘after’ and mortem, the accusative of mors ‘death.’ The review sense extends the idea of examining something after it has ended.",
+      "ja": "ラテン語 post mortem（死後に）に由来する。post（〜の後に）と、mors（死）の対格 mortem からなる。事後検証の意味は、終わったものを後から調べるという発想から広がった。"
+    },
+    "equivalents": {
+      "de": "Obduktion / Nachbesprechung / postmortal",
+      "it": "autopsia / analisi a posteriori / post mortem",
+      "fr": "autopsie / bilan après incident / post mortem",
+      "es": "autopsia / análisis retrospectivo / post mortem"
+    },
+    "collocations": {
+      "en": [
+        "a postmortem examination",
+        "an incident postmortem",
+        "hold a postmortem",
+        "write a postmortem",
+        "a blameless postmortem"
+      ],
+      "ja": [
+        "a postmortem examination — 死後検査、剖検",
+        "an incident postmortem — 障害・インシデントの事後検証",
+        "hold a postmortem — 事後検証の会を開く",
+        "write a postmortem — 事後検証の報告書を書く",
+        "a blameless postmortem — 責任追及を目的としない事後検証"
+      ]
+    },
+    "example": {
+      "en": [
+        "The team held a postmortem after the outage and agreed on three changes to prevent a recurrence.",
+        "We published a postmortem explaining why the launch was delayed.",
+        "The postmortem examination helped establish the cause of death."
+      ],
+      "ja": [
+        "The team held a postmortem after the outage and agreed on three changes to prevent a recurrence. — 障害の後、チームは事後検証を行い、再発防止に向けた三つの変更で合意した。",
+        "We published a postmortem explaining why the launch was delayed. — 公開が遅れた理由を説明する事後検証レポートを公表した。",
+        "The postmortem examination helped establish the cause of death. — 死後検査は死因の特定に役立った。"
+      ]
+    }
   }
 ]
