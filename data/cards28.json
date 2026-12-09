@@ -3758,5 +3758,126 @@
         "The account describes the bestowal of gifts on visiting delegates. — その記録には、訪問した代表団に贈り物が授けられたことが記されている。"
       ]
     }
+  },
+  {
+    "id": "pertain",
+    "sid": "2026-02408",
+    "word": "pertain",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "formal"
+    ],
+    "grammar": {
+      "pos": "intransitive verb",
+      "forms": [
+        "pertain",
+        "pertains",
+        "pertained",
+        "pertaining"
+      ],
+      "patterns": [
+        "pertain to + subject / case / period",
+        "documents pertaining to + matter",
+        "rules that pertain to + activity"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/pɚˈteɪn/",
+        "uk": "/pəˈteɪn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to relate to or concern a particular subject, person, or matter",
+        "of a rule or provision, to apply to a particular class, situation, or activity"
+      ],
+      "ja": [
+        "特定の話題、人、事柄に関係する、〜に関する。",
+        "規則や規定などが、特定の対象・状況・活動に関わる、適用される。"
+      ]
+    },
+    "nuance": {
+      "en": "Pertain is formal and most often appears with to. Documents pertaining to the application means documents relating to the application. Pertaining to is a participial phrase that can replace that pertain to. If the point is whether a rule governs a particular case, apply to makes that meaning explicit.",
+      "ja": "改まった語で、通常は pertain to の形で使う。documents pertaining to the application は「その出願に関する文書」で、documents that pertain to the application とも言える。規則が具体的な事例に適用されることを明示するなら apply to が使いやすい。"
+    },
+    "minimal": {
+      "en": [
+        "These records pertain to the original application. / These records belong to the applicant.",
+        "The guidance pertains to online filings. / The fee applies to all online filings."
+      ],
+      "ja": [
+        "pertain to は記録が元の出願に関すること。belong to は記録が出願人の所有物であること。",
+        "前者はガイダンスがオンライン提出を扱うということ。後者はすべてのオンライン提出が手数料の対象になるということ。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "relate to",
+        "note": {
+          "en": "A common, neutral expression for having a connection with something.",
+          "ja": "何かと関係があることを表す、中立的で一般的な表現。"
+        }
+      },
+      {
+        "word": "concern",
+        "note": {
+          "en": "Takes the subject matter as its direct object, as in This section concerns deadlines.",
+          "ja": "対象を直接目的語に取る。This section concerns deadlines. なら「この節は期限を扱う」。"
+        }
+      },
+      {
+        "word": "apply to",
+        "note": {
+          "en": "Explicitly shows that a rule, condition, or principle covers a case.",
+          "ja": "規則・条件・原則などが事例に適用されることを明示する。"
+        }
+      },
+      {
+        "word": "be relevant to",
+        "note": {
+          "en": "Emphasizes that something matters to the question at hand.",
+          "ja": "目の前の論点を検討するうえで関係があることを強調する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via Old French from Latin pertinere ‘to reach to, relate to,’ formed from per- and tenere ‘to hold.’ Pertinent shares the same root.",
+      "ja": "古フランス語を経てラテン語 pertinere（及ぶ、関係する）に由来する。per- と tenere（保つ）からなり、pertinent（関連のある）も同系。"
+    },
+    "equivalents": {
+      "de": "sich auf etwas beziehen / etwas betreffen",
+      "it": "riguardare / riferirsi a",
+      "fr": "se rapporter à / concerner",
+      "es": "referirse a / atañer a"
+    },
+    "collocations": {
+      "en": [
+        "documents pertaining to the application",
+        "questions pertaining to the investigation",
+        "rules pertaining to disclosure",
+        "information pertaining to the case"
+      ],
+      "ja": [
+        "documents pertaining to the application — 出願に関する文書",
+        "questions pertaining to the investigation — 調査に関する質問",
+        "rules pertaining to disclosure — 開示に関する規則",
+        "information pertaining to the case — その件に関する情報"
+      ]
+    },
+    "example": {
+      "en": [
+        "Please send us any correspondence pertaining to the original patent application.",
+        "That question doesn’t pertain to the issue we’re discussing.",
+        "The final section pertains to the use of personal data."
+      ],
+      "ja": [
+        "Please send us any correspondence pertaining to the original patent application. — 当初の特許出願に関するやり取りがあれば、お送りください。",
+        "That question doesn’t pertain to the issue we’re discussing. — その質問は、いま議論している論点とは関係がない。",
+        "The final section pertains to the use of personal data. — 最後の節は個人データの利用を扱っている。"
+      ]
+    }
   }
 ]
