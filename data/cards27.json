@@ -8854,5 +8854,143 @@
         "They fasted during the day and broke their fast after sunset. — 彼らは日中は断食し、日没後に食事を取って断食を終えた。"
       ]
     }
+  },
+  {
+    "id": "prompt",
+    "sid": "2026-02364",
+    "word": "prompt",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "adjective",
+      "verb",
+      "noun",
+      "adverb"
+    ],
+    "grammar": {
+      "pos": "adjective / transitive verb / countable noun / adverb (after a clock time)",
+      "forms": [
+        "prompt",
+        "prompts",
+        "prompted",
+        "prompting"
+      ],
+      "plural": "prompts",
+      "patterns": [
+        "a prompt + reply / response",
+        "prompt + reaction",
+        "prompt + person + to-infinitive",
+        "prompt + person + for + input",
+        "at + time + prompt"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/prɑːmpt/",
+        "uk": "/prɒmpt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "done without delay; punctual",
+        "to cause or encourage an action or response; to cue someone or ask for input",
+        "a cue, question, or instruction that elicits a response, including input for a computer or AI model",
+        "exactly at the stated time (adverb)"
+      ],
+      "ja": [
+        "迅速な、遅れのない。人については時間を守る。",
+        "行動や反応を促す・引き起こす。せりふのきっかけを出す、入力を求める。",
+        "反応を促す合図・お題・指示。コンピューターやAIへの入力を促す表示や、AIに与える指示など。",
+        "指定の時刻ちょうどに（副詞）。"
+      ]
+    },
+    "nuance": {
+      "en": "A prompt response comes without delay. Quick can also describe an action that takes little time, and rapid often describes the rate of change. As a verb, prompt can describe an unintended cause: an error can prompt a review. A writing prompt gives you a starting point for writing; an AI prompt is input you give a model to guide its response.",
+      "ja": "a prompt response は待たせずに届く返答。quick は行為そのものが短時間で済む場合にも使い、rapid は変化の速さを表すことが多い。動詞では、誤りが見直しのきっかけになるような意図のない因果関係も表せる。writing prompt は作文のお題、AI prompt はAIの応答を導くために与える入力。"
+    },
+    "minimal": {
+      "en": [
+        "Thank you for your prompt reply. / I gave the report a quick read.",
+        "The findings prompted a review. / The director ordered a review."
+      ],
+      "ja": [
+        "prompt reply は返答までの待ち時間が短いこと。quick read は読むのに時間がかからないこと。",
+        "prompted は調査結果が見直しのきっかけになったこと。ordered は責任者が見直しを命じたこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "quick",
+        "note": {
+          "en": "Can describe either little delay or a short duration.",
+          "ja": "反応が早いことにも、所要時間が短いことにも使える。"
+        }
+      },
+      {
+        "word": "punctual",
+        "note": {
+          "en": "Emphasizes arriving or doing something at the agreed time.",
+          "ja": "約束の時刻を守ることに焦点がある。"
+        }
+      },
+      {
+        "word": "trigger",
+        "note": {
+          "en": "Often emphasizes setting a reaction or chain of events in motion.",
+          "ja": "反応や一連の出来事を引き起こすことを強調する。"
+        }
+      },
+      {
+        "word": "cue",
+        "note": {
+          "en": "A signal that tells someone when to speak or act.",
+          "ja": "話したり行動したりするタイミングを知らせる合図。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Ultimately from Latin promptus ‘ready, at hand,’ the past participle of promere ‘to bring forth.’",
+      "ja": "ラテン語 promptus（準備ができた、手元にある）にさかのぼる。これは promere（取り出す、表に出す）の過去分詞。"
+    },
+    "equivalents": {
+      "de": "umgehend / veranlassen / Impuls / Eingabeaufforderung",
+      "it": "pronto / indurre / spunto",
+      "fr": "rapide / inciter / consigne",
+      "es": "pronto / inducir / consigna"
+    },
+    "collocations": {
+      "en": [
+        "a prompt reply",
+        "prompt action",
+        "prompt a review",
+        "prompt someone to reconsider",
+        "a writing prompt",
+        "an AI prompt",
+        "at nine prompt"
+      ],
+      "ja": [
+        "a prompt reply — 迅速な返答",
+        "prompt action — 迅速な対応",
+        "prompt a review — 見直しのきっかけになる",
+        "prompt someone to reconsider — 再考を促す",
+        "a writing prompt — 作文のお題",
+        "an AI prompt — AIに与える指示・入力",
+        "at nine prompt — 9時ちょうどに"
+      ]
+    },
+    "example": {
+      "en": [
+        "Thank you for your prompt reply.",
+        "The discrepancy prompted us to check the original records.",
+        "The app will prompt you to enter your password.",
+        "The teacher gave us a writing prompt about an unexpected journey."
+      ],
+      "ja": [
+        "Thank you for your prompt reply. — すぐにお返事をいただき、ありがとうございます。",
+        "The discrepancy prompted us to check the original records. — その食い違いをきっかけに、私たちは元の記録を確認した。",
+        "The app will prompt you to enter your password. — アプリがパスワードの入力を求めます。",
+        "The teacher gave us a writing prompt about an unexpected journey. — 先生は、思いがけない旅をテーマにした作文のお題を出した。"
+      ]
+    }
   }
 ]
