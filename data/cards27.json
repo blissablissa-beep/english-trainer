@@ -8210,5 +8210,130 @@
         "The researchers are waiting for independent confirmation of their findings. — 研究者たちは、自分たちの結果が別の研究で裏づけられるのを待っている。"
       ]
     }
+  },
+  {
+    "id": "approve",
+    "sid": "2026-02359",
+    "word": "approve",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb (official acceptance) / intransitive verb, usually with of (favorable opinion)",
+      "forms": [
+        "approve",
+        "approves",
+        "approved",
+        "approving"
+      ],
+      "patterns": [
+        "approve + plan / budget / request",
+        "approve + something + for + use / release",
+        "approve of + noun / person / -ing",
+        "be approved by + authority"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈpruːv/",
+        "uk": "/əˈpruːv/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to officially accept or authorize a plan, request, or action",
+        "to have a favorable opinion of someone or something, or think a behavior is acceptable"
+      ],
+      "ja": [
+        "計画や申請などを正式に承認する、認可する。",
+        "人や考え、行動などをよいと認める、賛同する。通常 approve of。"
+      ]
+    },
+    "nuance": {
+      "en": "Approve a plan usually means to give it official acceptance. Approve of a plan means to think it is a good or acceptable idea. Approve of can also take an -ing form, as in approve of working remotely. The related noun approval covers both formal authorization and favorable opinion.",
+      "ja": "approve a plan は、通常、権限のある側が計画を正式に承認すること。approve of a plan は、その計画をよい、または妥当だと思うこと。approve of working remotely のように、of の後に動名詞も置ける。前のカードの approval は「承認」と「賛同」の両方を表せる。"
+    },
+    "minimal": {
+      "en": [
+        "The board approved the new policy. / The staff approved of the new policy.",
+        "Can you approve the booking? / Can you confirm the booking?"
+      ],
+      "ja": [
+        "取締役会は新方針を正式に承認した。職員は新方針に賛同した。",
+        "approve は予約の実行を認めること。confirm は予約を確定する、または予約が取れていることを確認すること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "authorize",
+        "note": {
+          "en": "Emphasizes formally giving permission or authority to act.",
+          "ja": "行為を正式に許可したり、実行の権限を与えたりする点が中心。"
+        }
+      },
+      {
+        "word": "accept",
+        "note": {
+          "en": "A broader term for agreeing to take or consider something satisfactory.",
+          "ja": "提示されたものを受け入れたり、妥当だと認めたりする幅広い表現。"
+        }
+      },
+      {
+        "word": "endorse",
+        "note": {
+          "en": "Often emphasizes actively or publicly expressing support.",
+          "ja": "積極的に支持を表明すること。公に支持する場合によく使う。"
+        }
+      },
+      {
+        "word": "agree with",
+        "note": {
+          "en": "Often describes sharing an opinion or agreeing with a decision.",
+          "ja": "意見が一致する、判断に賛成するという日常的な言い方。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via Old French aprover from Latin approbare ‘to approve,’ formed from ad- and probare ‘to test or judge good.’ The related noun is approval.",
+      "ja": "古フランス語 aprover を経て、ラテン語 approbare（よいと認める）に由来する。ad- と probare（試す、よいと認める）からなる。名詞形は approval。"
+    },
+    "equivalents": {
+      "de": "genehmigen / billigen",
+      "it": "approvare",
+      "fr": "approuver / autoriser",
+      "es": "aprobar / dar el visto bueno"
+    },
+    "collocations": {
+      "en": [
+        "approve a proposal",
+        "approve an application",
+        "approve the budget",
+        "be approved for use",
+        "approve of someone’s decision",
+        "not approve of doing something"
+      ],
+      "ja": [
+        "approve a proposal — 提案を承認する",
+        "approve an application — 申請を承認する",
+        "approve the budget — 予算を承認する",
+        "be approved for use — 使用が認められる",
+        "approve of someone’s decision — 人の判断に賛同する",
+        "not approve of doing something — ある行為をよいとは思わない"
+      ]
+    },
+    "example": {
+      "en": [
+        "The board approved the revised budget on Friday.",
+        "I approve of making the process simpler, but I’d like to see the details first.",
+        "Once your request has been approved, you’ll receive a confirmation email."
+      ],
+      "ja": [
+        "The board approved the revised budget on Friday. — 取締役会は金曜日に修正後の予算を承認した。",
+        "I approve of making the process simpler, but I’d like to see the details first. — 手続きを簡単にすることには賛成だけど、まず詳細を確認したい。",
+        "Once your request has been approved, you’ll receive a confirmation email. — 申請が承認されると、確認メールが届きます。"
+      ]
+    }
   }
 ]
