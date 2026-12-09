@@ -602,5 +602,116 @@
         "The port grew into a thriving emporium for traders from across the region. — その港は、各地の商人が集まる活気ある交易拠点へと発展した。"
       ]
     }
+  },
+  {
+    "id": "backwater",
+    "sid": "2026-02381",
+    "word": "backwater",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "plural": "backwaters",
+      "patterns": [
+        "a quiet backwater",
+        "a political / cultural / economic backwater",
+        "a backwater of + region / field",
+        "turn from a backwater into + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈbækwɔːtər/",
+        "uk": "/ˈbækwɔːtə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a quiet part of a river, or a stretch connected to it, where the current is weak or absent",
+        "a place or field that sees little activity or is regarded as peripheral to major developments"
+      ],
+      "ja": [
+        "川の本流から外れたり流れが弱まったりして、水がよどむ場所。",
+        "活動が少ない場所、主要な動きや発展から取り残されたと見なされる場所・分野。"
+      ]
+    },
+    "nuance": {
+      "en": "In figurative use, backwater often reflects the speaker’s judgment that a place or field has little influence or has been left behind. A quiet backwater can also sound appealing when the speaker values its calm. A place can be a cultural backwater without being geographically remote.",
+      "ja": "比喩では、その場所や分野の影響力が小さい、発展から取り残されているという話し手の評価がにじみやすい。a quiet backwater なら、静けさを好意的に描くこともある。cultural backwater は文化の動きから外れているという評価なので、地理的に遠い場所にも、中心地に近い場所にも使える。"
+    },
+    "minimal": {
+      "en": [
+        "It’s a remote village. / Some visitors dismiss it as a cultural backwater.",
+        "The boats were tied up in a quiet backwater. / The town was once a commercial backwater."
+      ],
+      "ja": [
+        "remote は地理的に離れていること。cultural backwater は文化的な動きが乏しいと見なされる場所。",
+        "前者は流れの穏やかな水域。後者は商業活動の乏しかった町を水のよどみにたとえている。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "out-of-the-way place",
+        "note": {
+          "en": "Emphasizes a location off the usual routes or away from busy areas.",
+          "ja": "よく通る経路やにぎやかな場所から外れた立地に焦点がある。"
+        }
+      },
+      {
+        "word": "backwoods",
+        "note": {
+          "en": "Refers to remote, often wooded countryside and sometimes carries a disparaging tone.",
+          "ja": "人里離れた、しばしば森林の多い田舎。見下した響きが出ることもある。"
+        }
+      },
+      {
+        "word": "back eddy",
+        "note": {
+          "en": "A current that circles back alongside the main flow.",
+          "ja": "本流の脇で逆向きに回り込む流れ、反流や渦。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A compound of back and water. The image of water outside the main current gave rise to the figurative use for places outside the main flow of activity.",
+      "ja": "back と water の複合語。本流から外れた水域のイメージから、主要な活動の流れから外れた場所を指す比喩が生まれた。"
+    },
+    "equivalents": {
+      "de": "Altwasser / abgelegener, unbedeutender Ort",
+      "it": "ansa tranquilla / luogo periferico",
+      "fr": "bras mort / coin à l’écart",
+      "es": "remanso / lugar apartado o marginal"
+    },
+    "collocations": {
+      "en": [
+        "a quiet backwater",
+        "a stagnant backwater",
+        "a cultural backwater",
+        "an economic backwater",
+        "a political backwater"
+      ],
+      "ja": [
+        "a quiet backwater — ひっそりした場所、流れの穏やかな水域",
+        "a stagnant backwater — 水のよどんだ場所、停滞した場所",
+        "a cultural backwater — 文化の動きから取り残された場所",
+        "an economic backwater — 経済活動の乏しい地域",
+        "a political backwater — 政治的な影響力に乏しい場所"
+      ]
+    },
+    "example": {
+      "en": [
+        "We paddled out of the main current and into a quiet backwater.",
+        "The railway transformed the town from a commercial backwater into a regional trading hub.",
+        "What critics once dismissed as a cultural backwater now hosts a thriving arts festival."
+      ],
+      "ja": [
+        "We paddled out of the main current and into a quiet backwater. — 本流を外れ、流れの穏やかな水域へと艇をこいだ。",
+        "The railway transformed the town from a commercial backwater into a regional trading hub. — 鉄道の開通で、商業活動の乏しかったその町は地域の交易拠点に変わった。",
+        "What critics once dismissed as a cultural backwater now hosts a thriving arts festival. — かつて批評家が文化の動きから取り残された場所と見くびっていた町で、今では盛況な芸術祭が開かれている。"
+      ]
+    }
   }
 ]
