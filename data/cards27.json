@@ -7241,5 +7241,134 @@
         "The restored hall looked splendid in the evening light. — 修復されたホールは夕方の光の中で見事な姿を見せていた。"
       ]
     }
+  },
+  {
+    "id": "shroud",
+    "sid": "2026-02351",
+    "word": "shroud",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb"
+    ],
+    "grammar": {
+      "pos": "countable noun / transitive verb",
+      "plural": "shrouds",
+      "forms": [
+        "shroud",
+        "shrouds",
+        "shrouded",
+        "shrouding"
+      ],
+      "patterns": [
+        "a shroud of + mist / secrecy",
+        "shroud + object + in + mist / mystery",
+        "be shrouded in + fog / secrecy",
+        "a shroud around + machine component"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ʃraʊd/",
+        "uk": "/ʃraʊd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a cloth used to wrap a dead body for burial",
+        "something that covers, conceals, or surrounds, such as a layer of mist or a protective casing",
+        "to cover or envelop something so that it is hard to see or understand"
+      ],
+      "ja": [
+        "死者の遺体を包む布、経帷子に相当する布。",
+        "覆いや包み隠すもの。霧の層や機械部品の保護カバーなど。",
+        "覆い隠す、すっぽり包む。比喩では事情などを分からなくする。"
+      ]
+    },
+    "nuance": {
+      "en": "The verb often suggests that something is enveloped and hard to see or discover. It is common in the passive: a valley can be shrouded in fog and the origins of a custom can be shrouded in mystery. The technical noun, as in fan shroud, is a neutral term for a casing around a part.",
+      "ja": "すっぽり覆われて、姿や事情が分かりにくいという響きがある。受け身がよく使われ、谷なら shrouded in fog（霧に包まれた）、風習の起源なら shrouded in mystery（謎に包まれた）。機械の fan shroud はファンの周囲を覆う部品を指す中立的な用語。"
+    },
+    "minimal": {
+      "en": [
+        "She covered the table with a cloth. / Mist shrouded the valley.",
+        "The origin of the custom is unclear. / The origin of the custom is shrouded in mystery."
+      ],
+      "ja": [
+        "cover は布をかけるなど「覆う」を広く表す。shroud は谷全体が霧に包まれ、見通せない様子を描く。",
+        "unclear は事情がはっきりしないという説明。shrouded in mystery は、手がかりが見えず謎に包まれているという描写。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "veil",
+        "note": {
+          "en": "Suggests a layer or barrier that hides or softens what is behind it, literally or figuratively.",
+          "ja": "背後のものを隠したりぼかしたりする覆いを連想させる。比喩にも使う。"
+        }
+      },
+      {
+        "word": "envelop",
+        "note": {
+          "en": "Highlights surrounding something completely, as with warmth, sound, or an embrace.",
+          "ja": "周囲をすっぽり包むことに焦点がある。温かさや音などにも使える。"
+        }
+      },
+      {
+        "word": "obscure",
+        "note": {
+          "en": "Focuses on making something hard to see or understand.",
+          "ja": "見えにくくする、理解しにくくするという結果に焦点がある。"
+        }
+      },
+      {
+        "word": "winding sheet",
+        "note": {
+          "en": "An older term specifically for a cloth wrapped around a body before burial.",
+          "ja": "埋葬前に遺体を包む布を指す古風な表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English scrūd ‘garment or covering.’ The modern burial sense developed from the older, broader meaning of a covering.",
+      "ja": "古英語 scrūd（衣服、覆い）に由来する。覆いを指す広い意味から、遺体を包む布の意味が発達した。"
+    },
+    "equivalents": {
+      "de": "Leichentuch / Hülle / verhüllen",
+      "it": "sudario / involucro / avvolgere",
+      "fr": "linceul / carénage / envelopper",
+      "es": "mortaja / cubierta / envolver"
+    },
+    "collocations": {
+      "en": [
+        "a burial shroud",
+        "a shroud of mist",
+        "a shroud of secrecy",
+        "be shrouded in fog",
+        "be shrouded in mystery",
+        "a fan shroud"
+      ],
+      "ja": [
+        "a burial shroud — 遺体を包む布",
+        "a shroud of mist — 一面を覆う霧",
+        "a shroud of secrecy — 秘密のベール",
+        "be shrouded in fog — 霧に包まれている",
+        "be shrouded in mystery — 謎に包まれている",
+        "a fan shroud — ファンの周囲を覆う部品"
+      ]
+    },
+    "example": {
+      "en": [
+        "By dawn, the valley was shrouded in mist.",
+        "The origins of the custom remain shrouded in mystery.",
+        "The body was wrapped in a plain linen shroud."
+      ],
+      "ja": [
+        "By dawn, the valley was shrouded in mist. — 夜明けには、谷は霧に包まれていた。",
+        "The origins of the custom remain shrouded in mystery. — その風習の起源は、今も謎に包まれている。",
+        "The body was wrapped in a plain linen shroud. — 遺体は飾り気のない麻布で包まれていた。"
+      ]
+    }
   }
 ]
