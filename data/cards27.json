@@ -9842,5 +9842,140 @@
         "We walked quickly to the station to catch the last train. — 終電に間に合うよう、駅まで足早に歩いた。"
       ]
     }
+  },
+  {
+    "id": "commit",
+    "sid": "2026-02372",
+    "word": "commit",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "transitive or intransitive verb / countable noun (version control)",
+      "forms": [
+        "commit",
+        "commits",
+        "committed",
+        "committing"
+      ],
+      "plural": "commits",
+      "patterns": [
+        "commit + crime / offence / error",
+        "commit to + noun / -ing",
+        "commit oneself to + noun / -ing",
+        "commit + resources + to + project",
+        "commit + changes",
+        "make a commit"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kəˈmɪt/",
+        "uk": "/kəˈmɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to do something wrong or illegal",
+        "to pledge to do something or dedicate resources to a purpose",
+        "to entrust or consign someone or something to a place or record",
+        "to record staged changes in version control, or the resulting record (noun)"
+      ],
+      "ja": [
+        "罪や違反を犯す、誤りを犯す。",
+        "〜すると約束する、取り組むと決める。資金や人員などを投入する。",
+        "人や物を委ねる。記憶や記録などに留める。",
+        "バージョン管理で変更をコミットする。また、その変更を記録したコミット（名詞）。"
+      ]
+    },
+    "nuance": {
+      "en": "Commit to often signals a firm decision or ongoing undertaking. In commit to doing something, to is a preposition. Commit can also take a to-infinitive in a pledge, as in The company committed to reduce emissions. In Git, a commit records staged changes in the local repository; pushing publishes commits to a remote.",
+      "ja": "commit to は、しっかり約束したり、継続して取り組むと決めたりする響きがある。commit to doing の to は前置詞。公約などでは The company committed to reduce emissions. のように不定詞も使われる。Git では commit でステージした変更をローカルに記録し、push でコミットをリモートに送る。"
+    },
+    "minimal": {
+      "en": [
+        "We plan to review the process. / We’ve committed to reviewing the process every quarter.",
+        "I committed the changes. / I pushed the commits."
+      ],
+      "ja": [
+        "plan は予定や意向。commit は定期的に実施すると約束したこと。",
+        "commit は変更を履歴に記録したこと。push はコミットをリモートへ送ったこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "pledge",
+        "note": {
+          "en": "Often describes a firm or public promise.",
+          "ja": "固い約束や公の誓約を表しやすい。"
+        }
+      },
+      {
+        "word": "undertake",
+        "note": {
+          "en": "Formal for taking on work or agreeing to do something.",
+          "ja": "仕事を引き受ける、実行を約束する硬めの表現。"
+        }
+      },
+      {
+        "word": "allocate",
+        "note": {
+          "en": "Focuses on assigning money, time, or resources for a purpose.",
+          "ja": "用途を決めて資金や時間などを配分すること。"
+        }
+      },
+      {
+        "word": "perpetrate",
+        "note": {
+          "en": "A formal word for carrying out a crime or harmful act.",
+          "ja": "犯罪や有害な行為を行う、硬めの語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Ultimately from Latin committere ‘to join, entrust, carry out,’ from com- and mittere ‘to send.’ Commitment is a related noun.",
+      "ja": "ラテン語 committere（結びつける、委ねる、行う）にさかのぼる。com- と mittere（送る）からなる。関連する名詞は commitment。"
+    },
+    "equivalents": {
+      "de": "begehen / sich verpflichten / bereitstellen",
+      "it": "commettere / impegnarsi / destinare",
+      "fr": "commettre / s’engager / consacrer",
+      "es": "cometer / comprometerse / destinar"
+    },
+    "collocations": {
+      "en": [
+        "commit a crime",
+        "commit fraud",
+        "commit to doing something",
+        "commit resources to a project",
+        "commit something to memory",
+        "commit the changes"
+      ],
+      "ja": [
+        "commit a crime — 罪を犯す",
+        "commit fraud — 詐欺を働く",
+        "commit to doing something — 〜すると約束する",
+        "commit resources to a project — 事業に資源を投入する",
+        "commit something to memory — 〜を記憶に留める",
+        "commit the changes — 変更をコミットする"
+      ]
+    },
+    "example": {
+      "en": [
+        "The team committed to reviewing the process every quarter.",
+        "The company committed more staff to the project.",
+        "The police found no evidence that she had committed a crime.",
+        "I committed the changes locally and pushed them after the tests passed."
+      ],
+      "ja": [
+        "The team committed to reviewing the process every quarter. — チームは四半期ごとに手順を見直すと約束した。",
+        "The company committed more staff to the project. — 会社はその事業に追加の人員を投入した。",
+        "The police found no evidence that she had committed a crime. — 警察は、彼女が犯罪を犯したことを示す証拠を見つけられなかった。",
+        "I committed the changes locally and pushed them after the tests passed. — 変更をローカルでコミットし、テストが通ってからプッシュした。"
+      ]
+    }
   }
 ]
