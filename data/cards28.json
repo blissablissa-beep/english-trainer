@@ -2016,5 +2016,114 @@
         "She gave him a deadpan look and said, ‘What could possibly go wrong?’ — 彼女は真顔で彼を見て、「いったい何がうまくいかないっていうの？」と言った。"
       ]
     }
+  },
+  {
+    "id": "zugzwang",
+    "sid": "2026-02393",
+    "word": "zugzwang",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "noun",
+      "chess"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun",
+      "patterns": [
+        "be in zugzwang",
+        "put + player + in zugzwang",
+        "a position of zugzwang",
+        "mutual zugzwang"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈzʌɡzwæŋ/ or /ˈzuːɡzwæŋ/",
+        "uk": "/ˈzʌɡzwæŋ/ or /ˈzuːɡzwæŋ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "in chess, a position in which the player to move would be better off if they could pass, because every legal move worsens their position",
+        "by analogy, a situation in which someone is compelled to act even though every available action puts them at a disadvantage"
+      ],
+      "ja": [
+        "チェスで、手番の側がパスできればまだ有利だが、合法手をどれ指しても形勢を悪くする局面。ツークツワンク。",
+        "比喩で、どの選択肢も不利なのに、何か行動を起こさざるを得ない状況。"
+      ]
+    },
+    "nuance": {
+      "en": "The obligation to move is central. A player in zugzwang has legal moves, but each makes the position worse. In stalemate, the player to move has no legal move and is not in check. In figurative English, in zugzwang is a chess metaphor. German unter Zugzwang stehen is often broader and can mean simply being under pressure to act.",
+      "ja": "核心は「手番なので指さなければならない」こと。ツークツワンクでは合法手があるが、どの手も形勢を悪くする。ステイルメイトでは、手番側は王手をかけられておらず、合法手が一つもない。英語の比喩はチェスの局面になぞらえる言い方。ドイツ語の unter Zugzwang stehen はより広く、単に「対応を迫られている」と言うときにも使える。"
+    },
+    "minimal": {
+      "en": [
+        "Black had no legal move and was not in check: stalemate. / Black had legal moves, but each would give up the draw: zugzwang.",
+        "The talks reached an impasse. / The deadline left the negotiators in zugzwang."
+      ],
+      "ja": [
+        "stalemate では王手がかかっておらず、合法手がない。zugzwang では指せる手があるが、この例ではどの手でも引き分けを保てない。",
+        "impasse は交渉が行き詰まった状態。zugzwang は期限で決断を迫られ、どの手を打っても不利になる状況。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "no-win situation",
+        "note": {
+          "en": "A broader phrase for a situation in which none of the choices leads to a good outcome.",
+          "ja": "どの選択肢でも望ましい結果にならない状況を広く指す。"
+        }
+      },
+      {
+        "word": "bind",
+        "note": {
+          "en": "An informal word for a difficult position with limited options.",
+          "ja": "選択肢の限られた困った状況を表すくだけた語。"
+        }
+      },
+      {
+        "word": "dilemma",
+        "note": {
+          "en": "A difficult choice between alternatives, often because each has a downside.",
+          "ja": "どれにも難点があるなど、選択肢の間で判断に悩む状況。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Borrowed from German Zugzwang, from Zug ‘move’ in chess and Zwang ‘compulsion.’",
+      "ja": "ドイツ語 Zugzwang の借用。チェスの Zug（一手）と Zwang（強制）からなる。"
+    },
+    "equivalents": {
+      "de": "Zugzwang",
+      "it": "zugzwang",
+      "fr": "zugzwang",
+      "es": "zugzwang"
+    },
+    "collocations": {
+      "en": [
+        "be in zugzwang",
+        "put Black in zugzwang",
+        "mutual zugzwang",
+        "a classic example of zugzwang"
+      ],
+      "ja": [
+        "be in zugzwang — ツークツワンクの局面にある",
+        "put Black in zugzwang — 黒をツークツワンクに追い込む",
+        "mutual zugzwang — どちらも自分が手番なら不利になる局面",
+        "a classic example of zugzwang — ツークツワンクの典型例"
+      ]
+    },
+    "example": {
+      "en": [
+        "Black was in zugzwang: any legal move would weaken the position.",
+        "The endgame illustrates mutual zugzwang: whichever side moves first loses.",
+        "With the deadline looming, the negotiators found themselves in zugzwang: making a concession would cost them support, and walking away would kill the deal."
+      ],
+      "ja": [
+        "Black was in zugzwang: any legal move would weaken the position. — 黒はツークツワンクだった。どの合法手を指しても形勢が悪くなる局面だった。",
+        "The endgame illustrates mutual zugzwang: whichever side moves first loses. — この終盤は相互ツークツワンクの例で、どちらも先に指した側が負ける。",
+        "With the deadline looming, the negotiators found themselves in zugzwang: making a concession would cost them support, and walking away would kill the deal. — 期限が迫るなか、交渉担当者はどの手を打っても不利な状況に追い込まれた。譲歩すれば支持を失い、交渉から降りれば合意が立ち消えになる。"
+      ]
+    }
   }
 ]
