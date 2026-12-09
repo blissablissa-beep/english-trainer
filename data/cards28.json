@@ -366,5 +366,126 @@
         "The outdated software hamstrung efforts to update the records. — 旧式のソフトウェアが、記録を更新する取り組みの大きな足かせになった。"
       ]
     }
+  },
+  {
+    "id": "stonewall",
+    "sid": "2026-02379",
+    "word": "stonewall",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive / intransitive verb",
+      "forms": [
+        "stonewall",
+        "stonewalls",
+        "stonewalled",
+        "stonewalling"
+      ],
+      "patterns": [
+        "stonewall + reporters / investigators",
+        "stonewall + an inquiry / a request",
+        "stonewall on + issue",
+        "be stonewalled by + person / organization"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈstoʊnwɔːl/",
+        "uk": "/ˈstəʊnwɔːl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to obstruct questions, requests, or an inquiry by refusing to answer or cooperate",
+        "to shut down communication by refusing to engage, especially in a disagreement"
+      ],
+      "ja": [
+        "答えたり協力したりするのを拒み、質問・要請・調査などをはねつける、進まなくする。",
+        "特に意見が対立したときに、だんまりを決め込むなどして話し合いを拒む。"
+      ]
+    },
+    "nuance": {
+      "en": "Stonewall often suggests a deliberate or sustained refusal to engage. It can involve silence, evasive replies, or a repeated refusal to provide information. Hamstring describes a severe constraint on someone’s ability to act. Stonewall describes the uncooperative behavior that blocks communication or progress.",
+      "ja": "stonewall は、相手が答えたり協力したりすることを意図的・継続的に拒む響きがある。黙るほか、はぐらかしたり、情報提供を繰り返し拒んだりする場合にも使う。前の hamstring は行動する力が大きく制限されること、stonewall は非協力的な態度で話や調査を進ませないことに焦点がある。"
+    },
+    "minimal": {
+      "en": [
+        "The agency delayed its reply. / The agency stonewalled the investigators.",
+        "The spokesperson dodged one question. / The spokesperson stonewalled throughout the interview."
+      ],
+      "ja": [
+        "delayed は返答が遅れたこと。stonewalled は調査担当者への回答や協力を拒んで、調査を進ませなかったこと。",
+        "dodged は一つの質問をかわしたこと。stonewalled はインタビューを通してまともに答えようとしなかったこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "obstruct",
+        "note": {
+          "en": "A broader verb for getting in the way of progress or action.",
+          "ja": "進行や行動を妨げること全般を指す。"
+        }
+      },
+      {
+        "word": "stall",
+        "note": {
+          "en": "Emphasizes delaying progress, often to gain time.",
+          "ja": "進行を遅らせることに焦点があり、時間稼ぎにも使う。"
+        }
+      },
+      {
+        "word": "evade",
+        "note": {
+          "en": "Emphasizes avoiding a question, duty, or issue.",
+          "ja": "質問・義務・問題を巧みに避けることが中心。"
+        }
+      },
+      {
+        "word": "refuse to cooperate",
+        "note": {
+          "en": "A direct description of declining to assist or participate.",
+          "ja": "協力や参加を拒むことを直接表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A compound of stone and wall. The figurative verb evokes an unyielding barrier.",
+      "ja": "stone（石）と wall（壁）を組み合わせた語。比喩では、働きかけても動かない石の壁を連想させる。"
+    },
+    "equivalents": {
+      "de": "mauern / die Zusammenarbeit verweigern",
+      "it": "fare ostruzionismo / rifiutarsi di rispondere",
+      "fr": "faire obstruction / refuser de répondre",
+      "es": "obstruir / negarse a responder"
+    },
+    "collocations": {
+      "en": [
+        "stonewall reporters",
+        "stonewall an inquiry",
+        "stonewall requests for records",
+        "be accused of stonewalling"
+      ],
+      "ja": [
+        "stonewall reporters — 記者の質問にまともに答えない",
+        "stonewall an inquiry — 協力を拒んで調査の進行を妨げる",
+        "stonewall requests for records — 記録の開示要請に応じようとしない",
+        "be accused of stonewalling — 回答や協力を拒んでいると批判される"
+      ]
+    },
+    "example": {
+      "en": [
+        "The agency stonewalled investigators for months by refusing to hand over the records.",
+        "When reporters asked who had approved the deal, the spokesperson stonewalled.",
+        "Whenever I bring up the budget, he stonewalls and changes the subject."
+      ],
+      "ja": [
+        "The agency stonewalled investigators for months by refusing to hand over the records. — その機関は何か月も記録の提出を拒み、調査の進行を妨げた。",
+        "When reporters asked who had approved the deal, the spokesperson stonewalled. — 誰がその取引を承認したのかと記者が尋ねても、広報担当者はまともに答えようとしなかった。",
+        "Whenever I bring up the budget, he stonewalls and changes the subject. — 予算の話を持ち出すたびに、彼は話し合いに応じず、話題を変えてしまう。"
+      ]
+    }
   }
 ]
