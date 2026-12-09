@@ -3188,5 +3188,119 @@
         "In the borderland between sleep and waking, the sound of rain became part of my dream. — 眠りと目覚めの境目で、雨音が夢の一部になった。"
       ]
     }
+  },
+  {
+    "id": "ersatz",
+    "sid": "2026-02403",
+    "word": "ersatz",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "adjective, usually before a noun",
+      "patterns": [
+        "ersatz + coffee / chocolate / leather",
+        "an ersatz + version of + noun",
+        "an ersatz sense of + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈerzɑːts/",
+        "uk": "/ˈeəzæts/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "made or used in place of something genuine, often regarded as inferior or artificial",
+        "imitating a feeling, experience, or quality in a way that seems inauthentic"
+      ],
+      "ja": [
+        "本物の代わりに作られた、あるいは用いられる。劣る代用品や人工的な模造品という含みが出やすい。",
+        "感情・体験・性質などが、うわべだけで本物らしさに欠ける。"
+      ]
+    },
+    "nuance": {
+      "en": "In English, ersatz usually conveys a critical judgment. It can refer to a substitute used when the original is scarce or expensive, or to an unconvincing imitation. The German noun Ersatz can neutrally mean a substitute or replacement, as in ein Ersatz für das defekte Teil.",
+      "ja": "英語ではふつう批判的な響きがある。本物が品薄だったり高価だったりして使う代用品にも、本物らしさのない模造にも使う。ドイツ語の名詞 Ersatz は、ein Ersatz für das defekte Teil（故障した部品の代替品）のように、中立的な「代わり」にも使える。"
+    },
+    "minimal": {
+      "en": [
+        "They served a coffee substitute. / They served ersatz coffee.",
+        "The jacket is made of synthetic leather. / The armchair was covered in cheap ersatz leather."
+      ],
+      "ja": [
+        "coffee substitute はコーヒーの代用品という中立的な説明。ersatz coffee は本物とは違う、物足りないといった含みが出やすい。",
+        "synthetic は素材が人工的に作られたこと。ersatz は本革の代用品としての見劣りをにじませる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "substitute",
+        "note": {
+          "en": "A broad, neutral word for something used in place of something else.",
+          "ja": "別のものの代わりに用いるものを広く指す中立的な語。"
+        }
+      },
+      {
+        "word": "imitation",
+        "note": {
+          "en": "Highlights that something is made to resemble the original.",
+          "ja": "本物や元の品に似せて作られたことに焦点がある。"
+        }
+      },
+      {
+        "word": "faux",
+        "note": {
+          "en": "Common in product descriptions such as faux fur, where it can sound neutral or stylish.",
+          "ja": "faux fur のような商品説明でよく使い、中立的、あるいはしゃれた響きもある。"
+        }
+      },
+      {
+        "word": "artificial",
+        "note": {
+          "en": "Emphasizes that something is made, contrived, or not naturally occurring.",
+          "ja": "人工的に作られたことや、わざとらしさに焦点がある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Borrowed from German Ersatz ‘substitute, replacement,’ related to ersetzen ‘to replace.’ English has developed a commonly disparaging adjective use.",
+      "ja": "ドイツ語 Ersatz（代用品、代わり）から借りた語で、動詞 ersetzen（取って代わる、置き換える）と関連する。英語では批判的な響きを帯びやすい形容詞として使われる。"
+    },
+    "equivalents": {
+      "de": "minderwertiger Ersatz / unecht",
+      "it": "surrogato / finto",
+      "fr": "ersatz / imitation bon marché",
+      "es": "sucedáneo / de imitación"
+    },
+    "collocations": {
+      "en": [
+        "ersatz coffee",
+        "ersatz leather",
+        "an ersatz version of the original",
+        "ersatz nostalgia"
+      ],
+      "ja": [
+        "ersatz coffee — 代用コーヒー",
+        "ersatz leather — 本革に似せた代用素材",
+        "an ersatz version of the original — 本物に似せた代用品",
+        "ersatz nostalgia — 作り物めいた郷愁"
+      ]
+    },
+    "example": {
+      "en": [
+        "When coffee was scarce, the café served ersatz coffee made from roasted grains.",
+        "The hotel’s ersatz marble looked convincing from across the lobby.",
+        "The reviewer called the film’s longing for the past ‘ersatz nostalgia.’"
+      ],
+      "ja": [
+        "When coffee was scarce, the café served ersatz coffee made from roasted grains. — コーヒーが品薄だった頃、そのカフェでは焙煎した穀物を使った代用コーヒーを出していた。",
+        "The hotel’s ersatz marble looked convincing from across the lobby. — ホテルの模造大理石は、ロビーの向こう側から見ると本物らしく見えた。",
+        "The reviewer called the film’s longing for the past ‘ersatz nostalgia.’ — 批評家は、映画に漂う過去への憧れを「作り物めいた郷愁」と評した。"
+      ]
+    }
   }
 ]
