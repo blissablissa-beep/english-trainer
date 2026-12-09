@@ -8085,5 +8085,130 @@
         "The schedule is subject to final approval. — 日程は最終承認を経て確定する。"
       ]
     }
+  },
+  {
+    "id": "confirmation",
+    "sid": "2026-02358",
+    "word": "confirmation",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable / uncountable noun",
+      "plural": "confirmations",
+      "patterns": [
+        "confirmation of + booking / receipt / findings",
+        "confirmation that + clause",
+        "get / await confirmation from + person / organization",
+        "send (someone) a confirmation",
+        "pending confirmation"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌkɑːnfɚˈmeɪʃən/",
+        "uk": "/ˌkɒnfəˈmeɪʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the act of establishing that something is true, or evidence that establishes it",
+        "the act of making an arrangement definite, or a message telling someone that it is definite",
+        "formal ratification of an appointment or decision",
+        "a Christian rite in several traditions, often associated with baptism or a public affirmation of faith"
+      ],
+      "ja": [
+        "事実の確認、確認するための証拠や裏づけ。",
+        "予約・予定などの確定、またはそれを知らせる確認通知。",
+        "任命や決定などの正式な承認・追認。",
+        "キリスト教の儀礼。教派により「堅信」「堅信礼」など。"
+      ]
+    },
+    "nuance": {
+      "en": "Confirmation often answers whether something is true, definite, or received. Approval often answers whether someone with authority has accepted or allowed it. The words can overlap in formal contexts: confirmation of an appointment can mean ratification. A confirmation email may confirm a booking, acknowledge receipt, or indicate that a transaction has gone through, depending on what the message says.",
+      "ja": "confirmation は、事実か、予定が確定したか、届いたかなどを確認すること。approval は、権限を持つ側が許可・承認したかを表すことが多い。正式な任命では confirmation が「承認」の意味を持つこともある。confirmation email は、文面に応じて予約確定・受領・取引完了などを知らせる確認メール。"
+    },
+    "minimal": {
+      "en": [
+        "We need approval to reserve the room. / We’re waiting for confirmation that the room is booked.",
+        "We received an acknowledgment of the request. / We received confirmation that the request had been approved."
+      ],
+      "ja": [
+        "approval は部屋を予約する許可。confirmation は部屋が予約済みだという確認。",
+        "acknowledgment は依頼を受け取ったという連絡。後者の confirmation は依頼が承認済みだと確かめる連絡。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "verification",
+        "note": {
+          "en": "Emphasizes checking facts, identities, or details against evidence or records.",
+          "ja": "事実・本人性・細部などを証拠や記録と照らし合わせて確かめること。"
+        }
+      },
+      {
+        "word": "acknowledgment",
+        "note": {
+          "en": "An acknowledgment of receipt says that something has arrived. Its contents or status may be addressed separately.",
+          "ja": "受領通知なら、届いたことを知らせる。内容の確認や処理状況は別途示されることがある。"
+        }
+      },
+      {
+        "word": "corroboration",
+        "note": {
+          "en": "Independent or additional evidence that supports an account or claim.",
+          "ja": "説明や主張を支える、別の情報源や追加の証拠による裏づけ。"
+        }
+      },
+      {
+        "word": "ratification",
+        "note": {
+          "en": "Formal acceptance that gives effect to an agreement or decision, often by a designated body.",
+          "ja": "所定の機関が合意や決定を正式に認め、効力を持たせること。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via French confirmation from Latin confirmatio, from confirmare ‘to strengthen, establish,’ based on firmus ‘firm.’ The related verb is confirm.",
+      "ja": "フランス語 confirmation を経て、ラテン語 confirmatio に由来する。もとは confirmare（強固にする、確かにする）で、firmus（堅い、確かな）と同系。動詞は confirm。"
+    },
+    "equivalents": {
+      "de": "Bestätigung / Firmung / Konfirmation",
+      "it": "conferma / cresima",
+      "fr": "confirmation",
+      "es": "confirmación"
+    },
+    "collocations": {
+      "en": [
+        "a booking confirmation",
+        "a confirmation email",
+        "a confirmation number",
+        "confirmation of receipt",
+        "await official confirmation",
+        "independent confirmation"
+      ],
+      "ja": [
+        "a booking confirmation — 予約確認、予約確定通知",
+        "a confirmation email — 確認メール",
+        "a confirmation number — 確認番号",
+        "confirmation of receipt — 受領確認",
+        "await official confirmation — 正式な発表・確認を待つ",
+        "independent confirmation — 独立した情報源による裏づけ"
+      ]
+    },
+    "example": {
+      "en": [
+        "I received a booking confirmation from the hotel within minutes.",
+        "Could you send us confirmation that you received the documents?",
+        "The researchers are waiting for independent confirmation of their findings."
+      ],
+      "ja": [
+        "I received a booking confirmation from the hotel within minutes. — 数分でホテルから予約確定の連絡が届いた。",
+        "Could you send us confirmation that you received the documents? — 書類を受領した旨をご連絡いただけますか。",
+        "The researchers are waiting for independent confirmation of their findings. — 研究者たちは、自分たちの結果が別の研究で裏づけられるのを待っている。"
+      ]
+    }
   }
 ]
