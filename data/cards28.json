@@ -3652,5 +3652,111 @@
         "The award bestowed new prestige on the small publishing house. — その賞のおかげで、小さな出版社の評価が一段と高まった。"
       ]
     }
+  },
+  {
+    "id": "bestowal",
+    "sid": "2026-02407",
+    "word": "bestowal",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "noun",
+      "formal"
+    ],
+    "grammar": {
+      "pos": "noun, usually uncountable",
+      "patterns": [
+        "the bestowal of + honor / title / gift",
+        "the bestowal of + honor + on / upon + recipient",
+        "mark / celebrate the bestowal of + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/bɪˈstoʊəl/",
+        "uk": "/bɪˈstəʊəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the act of giving a gift, honor, title, or similar distinction to someone"
+      ],
+      "ja": [
+        "贈り物、栄誉、称号などを授けること。授与、贈与。"
+      ]
+    },
+    "nuance": {
+      "en": "Bestowal is a formal action noun. In the bestowal of a title on someone, of introduces what is given and on or upon introduces the recipient. Bestowal highlights the act of giving. An award can name the prize itself, and an award ceremony names the event at which it is presented.",
+      "ja": "bestowal は「授ける」という行為を指す改まった名詞。the bestowal of a title on someone では、of の後に授けるもの、on や upon の後に受け取る人を置く。award は賞そのものを指せて、award ceremony は授与が行われる式典を指す。"
+    },
+    "minimal": {
+      "en": [
+        "The city bestowed the honor on the architect. / The bestowal of the honor on the architect took place at city hall.",
+        "The medal is on display. / The bestowal of the medal is described in the exhibition catalogue."
+      ],
+      "ja": [
+        "bestowed は市がその建築家に栄誉を授けたことを動詞で述べる。bestowal は授与という行為を名詞で述べる。",
+        "前者はメダルそのものが展示されていること。後者は授与の経緯が図録に記されていること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "conferral",
+        "note": {
+          "en": "A close formal equivalent, especially for degrees, titles, and honors.",
+          "ja": "学位・称号・栄誉などの正式な授与を表す、意味の近い語。"
+        }
+      },
+      {
+        "word": "presentation",
+        "note": {
+          "en": "Often highlights the actual handover of a gift or prize, sometimes at a ceremony.",
+          "ja": "贈り物や賞を実際に手渡す場面に焦点がある。式典での授与にも使う。"
+        }
+      },
+      {
+        "word": "granting",
+        "note": {
+          "en": "Common for permissions, rights, and requests formally allowed by an authority.",
+          "ja": "権限のある機関が許可や権利を与えたり、申請を認めたりする場合によく使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from bestow and the noun-forming suffix -al, which can name an action, as in approval.",
+      "ja": "動詞 bestow（授ける）と、approval と同じく行為を表す名詞を作る接尾辞 -al からなる。"
+    },
+    "equivalents": {
+      "de": "Verleihung / Überreichung",
+      "it": "conferimento / elargizione",
+      "fr": "attribution / remise",
+      "es": "otorgamiento / concesión"
+    },
+    "collocations": {
+      "en": [
+        "the bestowal of an honor",
+        "the bestowal of an honorary title",
+        "the bestowal of gifts",
+        "the bestowal of an honor upon a recipient"
+      ],
+      "ja": [
+        "the bestowal of an honor — 栄誉を授けること",
+        "the bestowal of an honorary title — 名誉称号の授与",
+        "the bestowal of gifts — 贈り物を贈ること",
+        "the bestowal of an honor upon a recipient — 受章者などに栄誉を授けること"
+      ]
+    },
+    "example": {
+      "en": [
+        "The ceremony marked the bestowal of an honorary degree on the novelist.",
+        "The exhibition traces the history of the medal, from its design to its bestowal.",
+        "The account describes the bestowal of gifts on visiting delegates."
+      ],
+      "ja": [
+        "The ceremony marked the bestowal of an honorary degree on the novelist. — その式典では、小説家に名誉学位が授与された。",
+        "The exhibition traces the history of the medal, from its design to its bestowal. — その展覧会は、デザインから授与に至るまで、そのメダルの歴史をたどっている。",
+        "The account describes the bestowal of gifts on visiting delegates. — その記録には、訪問した代表団に贈り物が授けられたことが記されている。"
+      ]
+    }
   }
 ]
