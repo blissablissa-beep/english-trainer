@@ -3532,5 +3532,125 @@
         "The new inductees reported for military training on Monday. — 新たに入隊した人たちは、月曜日に軍事訓練に出頭した。"
       ]
     }
+  },
+  {
+    "id": "bestow",
+    "sid": "2026-02406",
+    "word": "bestow",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "formal"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "bestow",
+        "bestows",
+        "bestowed",
+        "bestowing"
+      ],
+      "patterns": [
+        "bestow + honor / title / gift + on / upon + recipient",
+        "be bestowed on / upon + recipient"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/bɪˈstoʊ/",
+        "uk": "/bɪˈstəʊ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to give someone something, especially as an honor or gift",
+        "to confer a quality, status, or benefit on someone or something (figurative)"
+      ],
+      "ja": [
+        "人に名誉・称号・贈り物などを授ける、贈る。",
+        "人や物に性質・地位・恩恵などをもたらす、付与する（比喩）。"
+      ]
+    },
+    "nuance": {
+      "en": "Bestow is formal and can sound ceremonial, especially with an honor or title. In bestow A on B, A is what is given and B is the recipient. Upon has a more formal ring. Use induct someone into a hall of fame for formal admission and bestow an honor on someone for the honor given.",
+      "ja": "bestow は改まった語で、栄誉や称号については式典を思わせる響きがある。bestow A on B では A が授けるもの、B が受け取る相手。upon はより改まった響き。殿堂に正式に迎える行為は induct someone into a hall of fame、栄誉を授ける行為は bestow an honor on someone と表せる。"
+    },
+    "minimal": {
+      "en": [
+        "The committee awarded her a medal. / The committee bestowed an honor on her.",
+        "The society inducted her into its hall of fame. / The society bestowed a lifetime achievement award upon her."
+      ],
+      "ja": [
+        "award は賞を授与する一般的な動詞。bestow an honor は栄誉を授けるという改まった表現。",
+        "induct は殿堂に迎え入れること、bestow は功労賞を授けることに焦点がある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "confer",
+        "note": {
+          "en": "Close in formal contexts, especially with a title, degree, right, or distinction.",
+          "ja": "称号・学位・権利・栄誉などを正式に授ける意味で近い。"
+        }
+      },
+      {
+        "word": "award",
+        "note": {
+          "en": "Usually refers to officially giving a prize, medal, or other recognition.",
+          "ja": "賞・メダルなどを正式に授与するときによく使う。"
+        }
+      },
+      {
+        "word": "grant",
+        "note": {
+          "en": "Often refers to giving permission or a right, or formally agreeing to a request.",
+          "ja": "権限に基づいて許可や権利を与えたり、申請を認めたりする場合によく使う。"
+        }
+      },
+      {
+        "word": "give",
+        "note": {
+          "en": "The broad, everyday verb, including for ordinary presents.",
+          "ja": "普段の贈り物にも使える、幅広く日常的な動詞。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Middle English bistowen, formed from be- and stowen ‘to place.’",
+      "ja": "中英語 bistowen に由来する。接頭辞 be- と stowen（置く）からなる。"
+    },
+    "equivalents": {
+      "de": "verleihen / zuteilwerden lassen",
+      "it": "conferire / elargire",
+      "fr": "décerner / conférer",
+      "es": "otorgar / conferir"
+    },
+    "collocations": {
+      "en": [
+        "bestow an honor on someone",
+        "bestow a title upon someone",
+        "bestow a blessing on someone",
+        "the highest honor ever bestowed on a member"
+      ],
+      "ja": [
+        "bestow an honor on someone — 人に栄誉を授ける",
+        "bestow a title upon someone — 人に称号を授ける",
+        "bestow a blessing on someone — 人に祝福を授ける",
+        "the highest honor ever bestowed on a member — 会員に授けられた中で最高の栄誉"
+      ]
+    },
+    "example": {
+      "en": [
+        "The academy bestowed its highest honor on the composer.",
+        "An honorary title was bestowed upon her at the ceremony.",
+        "The award bestowed new prestige on the small publishing house."
+      ],
+      "ja": [
+        "The academy bestowed its highest honor on the composer. — アカデミーはその作曲家に最高の栄誉を授けた。",
+        "An honorary title was bestowed upon her at the ceremony. — 式典で彼女に名誉称号が授けられた。",
+        "The award bestowed new prestige on the small publishing house. — その賞のおかげで、小さな出版社の評価が一段と高まった。"
+      ]
+    }
   }
 ]
