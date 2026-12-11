@@ -7905,5 +7905,126 @@
         "I bumped into the table and knocked the lampshade askew. — テーブルにぶつかって、ランプシェードを傾けてしまった。"
       ]
     }
+  },
+  {
+    "id": "condone",
+    "sid": "2026-02442",
+    "word": "condone",
+    "level": "C2",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "condone",
+        "condones",
+        "condoned",
+        "condoning"
+      ],
+      "patterns": [
+        "condone + conduct / behavior / misconduct",
+        "condone + verb-ing",
+        "condone what + clause",
+        "refuse to / in no way condone + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kənˈdoʊn/",
+        "uk": "/kənˈdəʊn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to treat behavior that is considered wrong or unacceptable as acceptable, for example by overlooking it"
+      ],
+      "ja": [
+        "よくないとされる行為を容認する、大目に見る、黙認する。"
+      ]
+    },
+    "nuance": {
+      "en": "Often used critically or in a negative statement such as We do not condone cheating. Condone can describe tacit acceptance through inaction as well as explicit acceptance. Its object is usually the behavior or wrongdoing. Condemn expresses strong disapproval.",
+      "ja": "批判する文脈や We do not condone cheating のような否定文でよく使う。明示的な容認に加え、問題に気づきながら対応しないことで黙認する場合にも使える。目的語にはたいてい行為そのものが来る。似た綴りの condemn は「強く非難する」。"
+    },
+    "minimal": {
+      "en": [
+        "The board condemned the conduct. / The board appeared to condone the conduct.",
+        "I forgave her for lying. / I don’t condone lying."
+      ],
+      "ja": [
+        "condemned はその行為を非難したこと。condone は容認しているように見えたこと。",
+        "forgave はうそをついた彼女を許したこと。condone は、うそをつくという行為自体を容認するかどうかを表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "tolerate",
+        "note": {
+          "en": "A broader verb for putting up with something, even when one dislikes it.",
+          "ja": "好ましくないことでも我慢して受け入れる、という広い語。"
+        }
+      },
+      {
+        "word": "overlook",
+        "note": {
+          "en": "Can mean deliberately passing over a fault or simply failing to notice it.",
+          "ja": "過ちをあえて見逃す場合と、単に見落とす場合の両方に使える。"
+        }
+      },
+      {
+        "word": "turn a blind eye to",
+        "note": {
+          "en": "Stresses deliberately ignoring a problem one knows about.",
+          "ja": "問題を知りながら見て見ぬふりをすることを強調する。"
+        }
+      },
+      {
+        "word": "excuse",
+        "note": {
+          "en": "Can mean treating a particular fault as forgivable or offering a reason for it.",
+          "ja": "個別の過ちを許容したり、それを弁解したりする意味で使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin condonare ‘to give up, remit, or pardon,’ formed with con- and donare ‘to give as a gift.’ The modern sense often concerns tacitly accepting wrongdoing.",
+      "ja": "ラテン語 condonare（免除する、許す）に由来。con- と donare（贈る）からなる。現代英語では、問題のある行為を黙認する意味でよく使う。"
+    },
+    "equivalents": {
+      "de": "billigen / dulden",
+      "it": "tollerare / passar sopra a",
+      "fr": "cautionner / fermer les yeux sur",
+      "es": "tolerar / hacer la vista gorda ante"
+    },
+    "collocations": {
+      "en": [
+        "condone misconduct",
+        "condone cheating",
+        "condone such behavior",
+        "condone the use of violence",
+        "in no way condone"
+      ],
+      "ja": [
+        "condone misconduct — 不正行為を容認する",
+        "condone cheating — 不正を黙認する",
+        "condone such behavior — そのような行為を容認する",
+        "condone the use of violence — 暴力の行使を容認する",
+        "in no way condone — 決して容認しない"
+      ]
+    },
+    "example": {
+      "en": [
+        "I understand why she was angry, but I don’t condone what she said.",
+        "By ignoring repeated complaints, management appeared to condone the behavior.",
+        "The school made it clear that it would not condone cheating."
+      ],
+      "ja": [
+        "I understand why she was angry, but I don’t condone what she said. — 彼女が腹を立てた理由は分かるけど、あの発言を容認するつもりはない。",
+        "By ignoring repeated complaints, management appeared to condone the behavior. — 度重なる苦情を無視したため、経営陣はその行為を黙認しているように見えた。",
+        "The school made it clear that it would not condone cheating. — 学校は、不正行為を容認しないと明言した。"
+      ]
+    }
   }
 ]
