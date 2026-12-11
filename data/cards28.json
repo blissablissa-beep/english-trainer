@@ -7661,5 +7661,130 @@
         "He pulled the drawcord to cinch the bag shut. — 彼はひもを引いて袋の口をきゅっと閉めた。"
       ]
     }
+  },
+  {
+    "id": "hibernate",
+    "sid": "2026-02440",
+    "word": "hibernate",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "verb (usually intransitive)",
+      "forms": [
+        "hibernate",
+        "hibernates",
+        "hibernated",
+        "hibernating"
+      ],
+      "patterns": [
+        "hibernate during / through the winter",
+        "hibernate in + place",
+        "set a computer to hibernate",
+        "go into / come out of hibernation"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈhaɪbɚneɪt/",
+        "uk": "/ˈhaɪbəneɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to spend part of the year, typically winter, in a state of greatly reduced activity and metabolism",
+        "of a computer, to save its current session to storage and power down so it can resume later",
+        "informally, to stay indoors or withdraw from social activity for a while"
+      ],
+      "ja": [
+        "動物が冬眠する。通常は冬に、活動や代謝を大きく落とした状態で過ごす。",
+        "PCが休止状態に入る。作業状態をストレージに保存して電源を落とし、あとで再開できるようにする。",
+        "（くだけた比喩）しばらく家にこもって休む、人付き合いを控える。"
+      ]
+    },
+    "nuance": {
+      "en": "For animals, hibernate describes seasonal dormancy. In computing, hibernation typically saves the running session to persistent storage, while ordinary sleep usually keeps it in memory. In casual speech, someone who says they want to hibernate may simply want to stay home and rest.",
+      "ja": "動物については季節に応じた休眠を表す。PCでは、通常のスリープが作業状態をメモリ上に保つのに対し、休止状態では通常、ストレージに保存する。人がくだけた会話で I want to hibernate と言うと、家にこもってゆっくり休みたいという意味にもなる。"
+    },
+    "minimal": {
+      "en": [
+        "The bat sleeps during the day. / The bat hibernates through the winter.",
+        "The laptop went to sleep. / The laptop hibernated."
+      ],
+      "ja": [
+        "sleep は日中に眠ること。hibernate は冬の間、活動や代謝を大きく落として過ごすこと。",
+        "前者はスリープに入ったこと。後者は作業状態をストレージに保存する休止状態に入ったこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "go dormant",
+        "note": {
+          "en": "A broader expression for becoming inactive, used of plants, organisms, and things such as projects.",
+          "ja": "活動を休止することを広く表す。植物や生物のほか、活動が止まった計画などにも使える。"
+        }
+      },
+      {
+        "word": "overwinter",
+        "note": {
+          "en": "Means to survive or spend the winter in a particular place, with or without hibernation.",
+          "ja": "ある場所で冬を越すこと。冬眠する場合も、活動しながら越冬する場合もある。"
+        }
+      },
+      {
+        "word": "sleep",
+        "note": {
+          "en": "Refers to ordinary sleep in animals and to a separate low-power mode in computing.",
+          "ja": "動物については通常の睡眠を指す。PCではスリープという別の省電力モードを表す。"
+        }
+      },
+      {
+        "word": "hole up",
+        "note": {
+          "en": "An informal expression for staying somewhere secluded, often for a while.",
+          "ja": "しばらく人目につかない場所にこもることを表す口語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Ultimately from Latin hibernare ‘to spend the winter,’ related to hibernus ‘wintry.’ The noun is hibernation.",
+      "ja": "ラテン語 hibernare（冬を越す）に由来し、hibernus（冬の）と関係がある。名詞形は hibernation（冬眠、休止状態）。"
+    },
+    "equivalents": {
+      "de": "Winterschlaf halten / in den Ruhezustand wechseln",
+      "it": "andare in letargo / entrare in ibernazione",
+      "fr": "hiberner / se mettre en veille prolongée",
+      "es": "hibernar / entrar en hibernación"
+    },
+    "collocations": {
+      "en": [
+        "hibernate through the winter",
+        "hibernate underground",
+        "go into hibernation",
+        "come out of hibernation",
+        "set a laptop to hibernate"
+      ],
+      "ja": [
+        "hibernate through the winter — 冬の間ずっと冬眠する",
+        "hibernate underground — 地中で冬眠する",
+        "go into hibernation — 冬眠に入る、休止状態に入る",
+        "come out of hibernation — 冬眠から覚める",
+        "set a laptop to hibernate — ノートPCを休止状態に入るよう設定する"
+      ]
+    },
+    "example": {
+      "en": [
+        "Some bats hibernate in caves during the winter.",
+        "I set my laptop to hibernate when I close the lid.",
+        "After such a busy week, I just want to hibernate all weekend."
+      ],
+      "ja": [
+        "Some bats hibernate in caves during the winter. — 一部のコウモリは冬の間、洞窟で冬眠する。",
+        "I set my laptop to hibernate when I close the lid. — ふたを閉じると休止状態に入るよう、ノートPCを設定した。",
+        "After such a busy week, I just want to hibernate all weekend. — あんなに忙しい一週間だったから、週末はずっと家にこもって休みたい。"
+      ]
+    }
   }
 ]
