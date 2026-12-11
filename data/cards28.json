@@ -5696,5 +5696,141 @@
         "The association distanced itself from the chair’s remarks. — 協会は会長の発言を支持しない立場を示した。"
       ]
     }
+  },
+  {
+    "id": "say",
+    "sid": "2026-02424",
+    "word": "say",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "verb / singular noun (have a say)",
+      "forms": [
+        "say",
+        "says",
+        "said",
+        "saying"
+      ],
+      "patterns": [
+        "say + something + to + person",
+        "say (that) + clause",
+        "say + direct quotation",
+        "a sign / message says + text",
+        "let’s say + example",
+        "have a say in + noun / -ing"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/seɪ/",
+        "uk": "/seɪ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to express something in words or report what someone expressed",
+        "of a text, sign, or display, to give particular information",
+        "to suggest an example or rough number, often with say or let’s say",
+        "a chance or a right to influence a decision (noun, as in have a say)"
+      ],
+      "ja": [
+        "言葉で述べる、言う。誰かが述べたことを伝える。",
+        "文書、掲示、画面などに〜と書いてある、表示されている。",
+        "たとえば〜、仮に〜としよう。例やおおよその数字を挙げる。",
+        "決定について意見を述べる機会や関与する権利、発言権（名詞）。"
+      ]
+    },
+    "nuance": {
+      "en": "Say usually takes the words or message as its object, and the listener can be added with to. Tell commonly takes the listener directly, as in She told me the news. In instructions, tell someone to do something is the usual pattern. Although say is pronounced /seɪ/, says is /sez/ and said is /sed/.",
+      "ja": "say はふつう発言内容を目的語に取り、聞き手を示すなら to を使う。tell は She told me the news. のように聞き手を直接目的語に取ることが多い。人に〜するよう指示するなら tell someone to do something が自然。say は /seɪ/、says は /sez/、said は /sed/ と発音する。"
+    },
+    "minimal": {
+      "en": [
+        "She said she was leaving. / She told me she was leaving.",
+        "What did you say to Leo? / What did you tell Leo to do?"
+      ],
+      "ja": [
+        "said は彼女が帰ると言ったという内容を伝える。told me は、彼女がぼくにそう伝えたことも示す。",
+        "前者はレオに何と言ったかを聞く。後者はレオに何をするよう指示したかを聞く。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "tell",
+        "note": {
+          "en": "Often takes a person directly, as in tell me the news; also used in tell a story or tell the truth.",
+          "ja": "tell me the news のように聞き手を直接置くことが多い。tell a story（話をする）や tell the truth（本当のことを言う）にも使う。"
+        }
+      },
+      {
+        "word": "speak",
+        "note": {
+          "en": "Often emphasizes the act of talking, speaking a language, or addressing someone.",
+          "ja": "話す行為、ある言語を話せること、人に話しかけることなどに焦点がある。"
+        }
+      },
+      {
+        "word": "state",
+        "note": {
+          "en": "A more formal verb for expressing a fact, position, or requirement clearly.",
+          "ja": "事実や立場、要件を明確に述べる改まった語。"
+        }
+      },
+      {
+        "word": "mention",
+        "note": {
+          "en": "Suggests referring to something briefly or in passing.",
+          "ja": "何かに短く触れる、ついでに言及することを表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English secgan ‘to say, tell.’",
+      "ja": "古英語 secgan（言う、伝える）に由来する。"
+    },
+    "equivalents": {
+      "de": "sagen / lauten / Mitspracherecht",
+      "it": "dire / esserci scritto / voce in capitolo",
+      "fr": "dire / indiquer / avoir son mot à dire",
+      "es": "decir / indicar / tener voz"
+    },
+    "collocations": {
+      "en": [
+        "say hello to someone",
+        "say something out loud",
+        "say a few words",
+        "the sign says ‘Closed’",
+        "let’s say",
+        "have a say in a decision"
+      ],
+      "ja": [
+        "say hello to someone — 人にあいさつする",
+        "say something out loud — 何かを声に出して言う",
+        "say a few words — ひと言あいさつする",
+        "the sign says ‘Closed’ — 掲示に「閉店」と書いてある",
+        "let’s say — たとえば、仮に",
+        "have a say in a decision — 決定に意見を言える、決定に関与できる"
+      ]
+    },
+    "example": {
+      "en": [
+        "Did she say when the meeting would start?",
+        "What did you say to the client about the deadline?",
+        "The sign says the museum closes at five.",
+        "Let’s say we leave at eight. What time would we get there?",
+        "Everyone on the team should have a say in how we organize the work."
+      ],
+      "ja": [
+        "Did she say when the meeting would start? — 会議がいつ始まるか、彼女は言ってた？",
+        "What did you say to the client about the deadline? — 期限について、依頼人に何て言ったの？",
+        "The sign says the museum closes at five. — 掲示には、美術館は5時に閉まると書いてある。",
+        "Let’s say we leave at eight. What time would we get there? — 仮に8時に出るとしよう。何時に着くかな？",
+        "Everyone on the team should have a say in how we organize the work. — 仕事の進め方について、チームの全員が意見を言えるようにすべきだ。"
+      ]
+    }
   }
 ]
