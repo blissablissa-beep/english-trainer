@@ -5199,5 +5199,142 @@
         "In the story, the witch’s familiar is a black cat. — その物語では、魔女の使い魔は黒猫だ。"
       ]
     }
+  },
+  {
+    "id": "narrow",
+    "sid": "2026-02420",
+    "word": "narrow",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "adjective",
+      "verb"
+    ],
+    "grammar": {
+      "pos": "adjective / transitive or intransitive verb",
+      "forms": [
+        "narrow",
+        "narrower",
+        "narrowest",
+        "narrows",
+        "narrowed",
+        "narrowing"
+      ],
+      "patterns": [
+        "a narrow + street / opening / margin",
+        "a narrow range of + noun",
+        "narrow + gap / focus / scope",
+        "narrow + options + down to + number",
+        "by a narrow margin"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈnæroʊ/",
+        "uk": "/ˈnærəʊ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "measuring little from side to side",
+        "limited in range, scope, or outlook",
+        "achieved or avoided by a very small margin",
+        "to become or make something less wide, smaller in range, or smaller in difference"
+      ],
+      "ja": [
+        "幅が狭い、細い。",
+        "範囲が限られた、視野が狭い。",
+        "差がごく小さい、僅差の、ぎりぎりの。",
+        "幅や範囲を狭める・狭まる。差を縮める・縮まる。"
+      ]
+    },
+    "nuance": {
+      "en": "Narrow can describe physical width, limited scope, or a small margin. A narrow interpretation gives a term or rule a limited scope. A narrow victory is a win by a small margin. As a verb, narrow can be intransitive, as in the gap narrowed, or transitive, as in narrow the scope. Narrow down is especially common for reducing a set of possibilities.",
+      "ja": "物理的な幅のほか、範囲の限定や差の小ささを表せる。a narrow interpretation は用語や規則の適用範囲を限定する「狭い解釈」。a narrow victory は「僅差の勝利」。動詞は the gap narrowed（差が縮まった）のように自動詞でも、narrow the scope（範囲を狭める）のように他動詞でも使える。候補を減らすときは別カードの narrow down がよく使われる。"
+    },
+    "minimal": {
+      "en": [
+        "The lane is narrow. / The lane is short.",
+        "The gap narrowed. / The panel narrowed down the list of candidates."
+      ],
+      "ja": [
+        "narrow は道幅が狭いこと。short は道の長さが短いこと。",
+        "前者は差が縮まったこと。後者は委員会が候補者の数を絞ったこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "slim",
+        "note": {
+          "en": "Describes a small chance or margin, as in a slim majority or a slim chance.",
+          "ja": "a slim majority や a slim chance のように、差や可能性が小さい場合に使える。"
+        }
+      },
+      {
+        "word": "tight",
+        "note": {
+          "en": "Can describe a close race or a space where there is little room to move.",
+          "ja": "僅差の競争や、身動きする余裕が少ない空間を表せる。"
+        }
+      },
+      {
+        "word": "limited",
+        "note": {
+          "en": "Emphasizes restrictions on range, amount, or availability.",
+          "ja": "範囲・量・利用可能性が限られていることを強調する。"
+        }
+      },
+      {
+        "word": "reduce",
+        "note": {
+          "en": "A broad verb for making an amount, size, or level smaller.",
+          "ja": "量・大きさ・水準などを小さくすることを広く表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English nearu ‘narrow, confined.’",
+      "ja": "古英語 nearu（幅の狭い、窮屈な）に由来する。"
+    },
+    "equivalents": {
+      "de": "schmal / eng / verengen",
+      "it": "stretto / ristretto / restringere",
+      "fr": "étroit / restreint / rétrécir",
+      "es": "estrecho / limitado / estrechar"
+    },
+    "collocations": {
+      "en": [
+        "a narrow lane",
+        "a narrow range of options",
+        "a narrow interpretation",
+        "win by a narrow margin",
+        "a narrow escape",
+        "narrow the gap",
+        "narrow down the list"
+      ],
+      "ja": [
+        "a narrow lane — 細い路地",
+        "a narrow range of options — 限られた選択肢",
+        "a narrow interpretation — 狭い解釈、限定的な解釈",
+        "win by a narrow margin — 僅差で勝つ",
+        "a narrow escape — 間一髪で危険を逃れること",
+        "narrow the gap — 差を縮める",
+        "narrow down the list — 候補を絞り込む"
+      ]
+    },
+    "example": {
+      "en": [
+        "The lane narrows just before the bridge.",
+        "The proposal passed by a narrow margin.",
+        "The search results helped us narrow down the possible causes.",
+        "The report takes a narrow view of what counts as a public benefit."
+      ],
+      "ja": [
+        "The lane narrows just before the bridge. — 橋のすぐ手前で道幅が狭くなる。",
+        "The proposal passed by a narrow margin. — その提案は僅差で可決された。",
+        "The search results helped us narrow down the possible causes. — 検索結果を手がかりに、考えられる原因を絞り込めた。",
+        "The report takes a narrow view of what counts as a public benefit. — その報告書は、何を公共の利益とみなすかを狭く捉えている。"
+      ]
+    }
   }
 ]
