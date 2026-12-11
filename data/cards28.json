@@ -5336,5 +5336,117 @@
         "The report takes a narrow view of what counts as a public benefit. — その報告書は、何を公共の利益とみなすかを狭く捉えている。"
       ]
     }
+  },
+  {
+    "id": "exhaustion",
+    "sid": "2026-02421",
+    "word": "exhaustion",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun",
+      "patterns": [
+        "physical / mental exhaustion",
+        "from / with exhaustion",
+        "the exhaustion of + resources / remedies / rights",
+        "patent exhaustion"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪɡˈzɔːstʃən/",
+        "uk": "/ɪɡˈzɔːstʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a state of extreme physical or mental tiredness",
+        "the process or result of using something up completely",
+        "in law, the prior use of available remedies, or a limitation on the control of an item under IP rights after an authorized sale"
+      ],
+      "ja": [
+        "肉体的・精神的に疲れ果てた状態。疲労困憊。",
+        "資源などを使い果たすこと、枯渇。",
+        "法務では、利用できる救済手段を尽くすこと。知財では、正規の販売後、その製品に対する権利行使が一定範囲で制限される「消尽」。"
+      ]
+    },
+    "nuance": {
+      "en": "Exhaustion is stronger than ordinary tiredness. With resources, it suggests that the supply has been used up. Depletion can describe a supply that is merely dwindling. In patent law, exhaustion concerns control over the particular item sold, such as its resale or use. The scope depends on the applicable law.",
+      "ja": "tiredness より強く、気力や体力を使い果たした感じがある。資源については使い切ったことを表しやすい。depletion は残量が減っている段階にも使える。特許法の消尽は、販売された個々の製品の再販売や使用などに対する権利行使に関わる。具体的な範囲は適用法による。"
+    },
+    "minimal": {
+      "en": [
+        "She felt tired after work. / She could barely keep her eyes open from exhaustion.",
+        "The study tracks the depletion of groundwater. / The plan prepares for the exhaustion of the reservoir’s usable reserves."
+      ],
+      "ja": [
+        "tired は仕事の後に疲れを感じたこと。exhaustion は目を開けているのもつらいほど疲れ切った状態。",
+        "depletion は地下水が減っていく過程。exhaustion は利用可能な貯水が底をつくこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "fatigue",
+        "note": {
+          "en": "Often describes physical or mental tiredness, including tiredness that builds up or lingers.",
+          "ja": "次第にたまったり、長引いたりする肉体的・精神的な疲労にも使う。"
+        }
+      },
+      {
+        "word": "burnout",
+        "note": {
+          "en": "Often describes exhaustion and loss of motivation after prolonged stress, especially at work.",
+          "ja": "特に仕事で、長く続くストレスによる消耗や意欲の低下を表す。"
+        }
+      },
+      {
+        "word": "depletion",
+        "note": {
+          "en": "Highlights reduction in the amount available, which can be partial or complete.",
+          "ja": "使える量が減ることに焦点があり、部分的な減少にも完全な枯渇にも使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin exhaustio, based on exhaurire ‘to draw out, drain,’ from ex- ‘out’ and haurire ‘to draw up.’ Exhaust shares this root.",
+      "ja": "ラテン語 exhaustio に由来する。もとは exhaurire（くみ出す、空にする）で、ex-（外へ）と haurire（くみ上げる）からなる。exhaust も同系。"
+    },
+    "equivalents": {
+      "de": "Erschöpfung / Aufbrauch",
+      "it": "esaurimento / spossatezza",
+      "fr": "épuisement",
+      "es": "agotamiento"
+    },
+    "collocations": {
+      "en": [
+        "sheer exhaustion",
+        "physical and mental exhaustion",
+        "the exhaustion of natural resources",
+        "exhaustion of remedies",
+        "exhaustion of patent rights"
+      ],
+      "ja": [
+        "sheer exhaustion — へとへとの状態",
+        "physical and mental exhaustion — 肉体的・精神的な疲労困憊",
+        "the exhaustion of natural resources — 天然資源の枯渇",
+        "exhaustion of remedies — 救済手段を尽くすこと",
+        "exhaustion of patent rights — 特許権の消尽"
+      ]
+    },
+    "example": {
+      "en": [
+        "By the end of the move, we sat on the floor in sheer exhaustion.",
+        "The report warns of the eventual exhaustion of the region’s groundwater reserves.",
+        "The article discusses whether patent exhaustion applies to the resale of the device."
+      ],
+      "ja": [
+        "By the end of the move, we sat on the floor in sheer exhaustion. — 引っ越しが終わる頃には、ぼくらはへとへとで床に座り込んだ。",
+        "The report warns of the eventual exhaustion of the region’s groundwater reserves. — 報告書は、その地域の地下水がいずれ底をつくおそれがあると警告している。",
+        "The article discusses whether patent exhaustion applies to the resale of the device. — その記事は、その装置の再販売に特許権の消尽が適用されるかを論じている。"
+      ]
+    }
   }
 ]
