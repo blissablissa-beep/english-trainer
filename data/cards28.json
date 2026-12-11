@@ -6441,5 +6441,125 @@
         "The audit checked whether the migration had compromised data integrity. — 監査では、データ移行によってデータの完全性が損なわれていないかを確認した。"
       ]
     }
+  },
+  {
+    "id": "impasse",
+    "sid": "2026-02430",
+    "word": "impasse",
+    "level": "C2",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "impasse",
+        "impasses"
+      ],
+      "patterns": [
+        "reach / hit an impasse",
+        "be at an impasse",
+        "break the impasse",
+        "an impasse over + issue",
+        "an impasse in + talks / negotiations"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈɪmpæs/",
+        "uk": "/æmˈpæs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a situation in which it is difficult or impossible to make further progress"
+      ],
+      "ja": [
+        "行き詰まり、膠着状態。対立や解決策の不足などで、先に進めなくなった状況。"
+      ]
+    },
+    "nuance": {
+      "en": "Often used when talks stall because the parties cannot agree. It can also describe a project, discussion, or decision with no clear way forward. Reach an impasse marks the point when progress stops, while be at an impasse describes the resulting situation.",
+      "ja": "当事者間で合意できず交渉が止まった場面によく使う。解決策が見つからず、計画・議論・意思決定が先に進まない場合にも使える。reach an impasse は「行き詰まる」、be at an impasse は「行き詰まっている」。"
+    },
+    "minimal": {
+      "en": [
+        "The negotiations hit a snag. / The negotiations reached an impasse.",
+        "The talks reached an impasse. / The talks are now at an impasse."
+      ],
+      "ja": [
+        "hit a snag は途中で問題にぶつかったこと。reach an impasse はそのままでは先に進めない段階に至ったこと。",
+        "reached は行き詰まった時点を、are at は現在の膠着状態を表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "deadlock",
+        "note": {
+          "en": "Often interchangeable with impasse in negotiations. It tends to emphasize opposing sides blocking progress or a vote that cannot produce a decision.",
+          "ja": "交渉では impasse と置き換えられることが多い。双方が譲らず進まない状態や、採決で決着がつかない状態を特に表しやすい。"
+        }
+      },
+      {
+        "word": "stalemate",
+        "note": {
+          "en": "Suggests a contest or conflict in which neither side can gain a decisive advantage. It also has a specific meaning in chess.",
+          "ja": "争いや競争で、どちらも決定的な優位に立てない状態を表す。チェスでは「ステイルメイト」という固有の意味がある。"
+        }
+      },
+      {
+        "word": "standstill",
+        "note": {
+          "en": "Emphasizes that movement or activity has stopped, as with traffic or work.",
+          "ja": "交通や作業など、動きや活動そのものが止まっていることを強調する。"
+        }
+      },
+      {
+        "word": "dead end",
+        "note": {
+          "en": "Often suggests that a particular route, approach, or line of inquiry offers no way forward.",
+          "ja": "道筋・手法・調査の方向などをそのまま続けても先に進めないことを表しやすい。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Borrowed from French impasse ‘dead end,’ formed with im- ‘not’ and passe ‘passage.’ The figurative sense applies the idea of a blocked passage to a situation where progress stops.",
+      "ja": "フランス語 impasse（行き止まり）からの借用。否定の im- と passe（通り道）からなり、道を先へ進めないことから、交渉などの行き詰まりも表す。"
+    },
+    "equivalents": {
+      "de": "Sackgasse / festgefahrene Situation",
+      "it": "situazione di stallo / impasse",
+      "fr": "impasse",
+      "es": "punto muerto / estancamiento"
+    },
+    "collocations": {
+      "en": [
+        "reach an impasse",
+        "be at an impasse",
+        "break the impasse",
+        "an impasse over licensing fees",
+        "an impasse in negotiations"
+      ],
+      "ja": [
+        "reach an impasse — 行き詰まる",
+        "be at an impasse — 行き詰まっている",
+        "break the impasse — 行き詰まりを打開する",
+        "an impasse over licensing fees — ライセンス料をめぐる膠着",
+        "an impasse in negotiations — 交渉の行き詰まり"
+      ]
+    },
+    "example": {
+      "en": [
+        "The licensing negotiations reached an impasse over royalty rates.",
+        "A mediator was brought in to break the impasse.",
+        "The project is at an impasse because neither proposal meets all the requirements."
+      ],
+      "ja": [
+        "The licensing negotiations reached an impasse over royalty rates. — ライセンス交渉は、ロイヤルティ率をめぐって行き詰まった。",
+        "A mediator was brought in to break the impasse. — 膠着状態を打開するため、仲介者が呼ばれた。",
+        "The project is at an impasse because neither proposal meets all the requirements. — どちらの案もすべての要件を満たさず、プロジェクトは行き詰まっている。"
+      ]
+    }
   }
 ]
