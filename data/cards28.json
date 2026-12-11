@@ -7288,5 +7288,128 @@
         "The team will conduct further tests if deemed necessary. — 必要と判断された場合、チームは追加試験を行う。"
       ]
     }
+  },
+  {
+    "id": "turnout",
+    "sid": "2026-02437",
+    "word": "turnout",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "noun (countable or uncountable)",
+      "forms": [
+        "turnout",
+        "turnouts"
+      ],
+      "patterns": [
+        "voter turnout in + election",
+        "high / low turnout",
+        "a good / large turnout for + event",
+        "a turnout of + number / percentage"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈtɝːnaʊt/",
+        "uk": "/ˈtɜːnaʊt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the number or proportion of eligible voters who cast a ballot in an election",
+        "the number of people who show up for an event"
+      ],
+      "ja": [
+        "選挙の投票率、または投票者数。",
+        "イベントなどの人出、参加者数、来場者数。"
+      ]
+    },
+    "nuance": {
+      "en": "In election reporting, voter turnout is often expressed as a percentage. For events, a good turnout means that many people showed up, often relative to what was expected. The one-word noun turnout is related to the two-word verb turn out, meaning ‘show up.’ Turn out can also mean ‘prove to be’ or ‘end up in a particular way.’",
+      "ja": "選挙報道では voter turnout を百分率で示すことが多い。イベントで a good turnout と言うと、期待に照らして多くの人が集まったという意味。名詞は一語の turnout。二語の動詞 turn out には「集まる、足を運ぶ」のほか、「〜と分かる、結局〜になる」という別の意味もある。"
+    },
+    "minimal": {
+      "en": [
+        "There was a good turnout for the concert. / Many people turned out for the concert.",
+        "Turnout was low. / The event turned out well."
+      ],
+      "ja": [
+        "turnout は人出を指す名詞。turned out は人が足を運んだことを表す動詞。",
+        "Turnout was low は人出が少なかったこと。turned out well はイベントが結果的にうまくいったこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "attendance",
+        "note": {
+          "en": "Covers presence or the number present at an event, meeting, or class. It can also describe someone’s regular attendance.",
+          "ja": "出席や出席者数を広く指す。学校などへの日頃の出席状況にも使う。"
+        }
+      },
+      {
+        "word": "participation",
+        "note": {
+          "en": "Focuses on taking part and can include how actively people are involved.",
+          "ja": "参加することや、どれほど積極的に関わるかに焦点がある。"
+        }
+      },
+      {
+        "word": "crowd",
+        "note": {
+          "en": "Refers to the people gathered together, especially at a public event.",
+          "ja": "公開イベントなどに集まった人たち、群衆そのものを指す。"
+        }
+      },
+      {
+        "word": "voting rate",
+        "note": {
+          "en": "Refers specifically to the proportion who voted in an election context.",
+          "ja": "選挙の文脈で、投票した人の割合を指す表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from the phrasal verb turn out in the sense ‘come out to attend or take part.’ The noun names the number or proportion of people who do so.",
+      "ja": "「参加するために出てくる、足を運ぶ」という意味の句動詞 turn out に由来する。そのように集まった人の数や割合を表す名詞。"
+    },
+    "equivalents": {
+      "de": "Wahlbeteiligung / Besucherzahl",
+      "it": "affluenza (alle urne)",
+      "fr": "participation électorale / affluence",
+      "es": "participación electoral / asistencia"
+    },
+    "collocations": {
+      "en": [
+        "voter turnout",
+        "record turnout",
+        "low turnout at local elections",
+        "a good turnout for the event",
+        "a turnout of 300 people",
+        "boost turnout"
+      ],
+      "ja": [
+        "voter turnout — 投票率、投票者数",
+        "record turnout — 過去最高の投票率・参加者数",
+        "low turnout at local elections — 地方選挙での低い投票率",
+        "a good turnout for the event — イベントへの多くの参加",
+        "a turnout of 300 people — 300人の参加",
+        "boost turnout — 投票率・参加者数を増やす"
+      ]
+    },
+    "example": {
+      "en": [
+        "Voter turnout rose from 55 percent to 62 percent.",
+        "Despite the rain, there was a good turnout for the outdoor concert.",
+        "The organizers reported a turnout of more than 100 people at the workshop."
+      ],
+      "ja": [
+        "Voter turnout rose from 55 percent to 62 percent. — 投票率は55％から62％に上がった。",
+        "Despite the rain, there was a good turnout for the outdoor concert. — 雨にもかかわらず、野外コンサートには大勢の人が集まった。",
+        "The organizers reported a turnout of more than 100 people at the workshop. — 主催者の発表では、そのワークショップには100人を超える参加者が集まった。"
+      ]
+    }
   }
 ]
