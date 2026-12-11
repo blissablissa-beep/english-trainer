@@ -7164,5 +7164,129 @@
         "The novel traces how the ruler’s hubris leads to his downfall. — その小説は、支配者のおごりがいかに彼の破滅を招くかを描いている。"
       ]
     }
+  },
+  {
+    "id": "deem",
+    "sid": "2026-02436",
+    "word": "deem",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "deem",
+        "deems",
+        "deemed",
+        "deeming"
+      ],
+      "patterns": [
+        "deem + object + adjective / noun",
+        "deem + object + to be + complement",
+        "deem it + adjective + to + verb",
+        "be deemed to have + past participle",
+        "if deemed + adjective"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/diːm/",
+        "uk": "/diːm/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to judge or regard someone or something as having a particular quality or status",
+        "to treat a fact or status as established for the purposes of a rule or agreement"
+      ],
+      "ja": [
+        "人や物事をある性質・状態にあると判断する、〜と考える。",
+        "法令・規則・契約などの適用上、ある事実や状態を成立したものとみなす。"
+      ]
+    },
+    "nuance": {
+      "en": "A formal verb. Deem can express an assessment, as in deem a proposal acceptable. In rules and agreements, be deemed can prescribe how something is to be treated for a stated purpose. The immediate construction is often deem something necessary or deem something to be necessary.",
+      "ja": "改まった語。deem a proposal acceptable は「提案を受け入れられると判断する」。規則や契約で be deemed が使われると、ある目的のためにどう扱うかを定めることがある。deem something necessary と deem something to be necessary のどちらも使える。"
+    },
+    "minimal": {
+      "en": [
+        "The panel deemed the application incomplete. / The rules provide that an unsigned application is deemed withdrawn.",
+        "The director considered changing the deadline. / The director deemed a change necessary."
+      ],
+      "ja": [
+        "前者は審査側が申請を不完全だと判断したこと。後者は規則により署名のない申請を取り下げ扱いにすること。",
+        "consider changing は変更を検討すること。deem a change necessary は変更が必要だと判断すること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "consider",
+        "note": {
+          "en": "A broader verb that can mean either to regard something in a particular way or to think about an option.",
+          "ja": "「〜と考える」に加え、選択肢を「検討する」意味でも使う広い語。"
+        }
+      },
+      {
+        "word": "regard as",
+        "note": {
+          "en": "Expresses how someone views or classifies a person or thing. It normally uses as.",
+          "ja": "人や物をどう見たり位置づけたりするかを表す。通常は as を伴う。"
+        }
+      },
+      {
+        "word": "judge",
+        "note": {
+          "en": "Emphasizes reaching a conclusion based on an assessment.",
+          "ja": "評価を踏まえて結論を下すことを強調する。"
+        }
+      },
+      {
+        "word": "treat as",
+        "note": {
+          "en": "Emphasizes how something is handled in practice or under a rule.",
+          "ja": "実務や規則上、実際にどのように取り扱うかに重点がある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English dēman ‘to judge, decide,’ related to dōm ‘judgment, decree,’ the source of modern doom.",
+      "ja": "古英語 dēman（裁く、判断する）に由来し、dōm（判決、命令）と関係がある。現代英語の doom もこの dōm に由来する。"
+    },
+    "equivalents": {
+      "de": "als … ansehen / als … gelten",
+      "it": "ritenere / considerare",
+      "fr": "estimer / réputer",
+      "es": "considerar / tener por"
+    },
+    "collocations": {
+      "en": [
+        "deem it necessary to act",
+        "deem a proposal acceptable",
+        "if deemed appropriate",
+        "be deemed to have been withdrawn",
+        "be deemed received"
+      ],
+      "ja": [
+        "deem it necessary to act — 措置を取る必要があると判断する",
+        "deem a proposal acceptable — 提案を受け入れられると判断する",
+        "if deemed appropriate — 適切と判断された場合",
+        "be deemed to have been withdrawn — 取り下げられたものとみなされる",
+        "be deemed received — 受領されたものとみなされる"
+      ]
+    },
+    "example": {
+      "en": [
+        "The committee deemed the evidence insufficient.",
+        "Under the agreement, an email notice is deemed to have been received on the next business day.",
+        "The team will conduct further tests if deemed necessary."
+      ],
+      "ja": [
+        "The committee deemed the evidence insufficient. — 委員会は、証拠が不十分だと判断した。",
+        "Under the agreement, an email notice is deemed to have been received on the next business day. — その契約では、メールによる通知は翌営業日に受領されたものとみなされる。",
+        "The team will conduct further tests if deemed necessary. — 必要と判断された場合、チームは追加試験を行う。"
+      ]
+    }
   }
 ]
