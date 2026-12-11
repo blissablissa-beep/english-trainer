@@ -6074,5 +6074,128 @@
         "The political repercussions of the leak lasted for months. — その情報漏えいによる政治的な余波は数か月続いた。"
       ]
     }
+  },
+  {
+    "id": "elucidate",
+    "sid": "2026-02427",
+    "word": "elucidate",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "verb (usually transitive)",
+      "forms": [
+        "elucidate",
+        "elucidates",
+        "elucidated",
+        "elucidating"
+      ],
+      "patterns": [
+        "elucidate + noun",
+        "elucidate + how / why / what + clause",
+        "help elucidate + noun / clause",
+        "be fully elucidated"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪˈluːsədeɪt/",
+        "uk": "/ɪˈluːsɪdeɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to make a difficult subject clear by explaining it",
+        "to shed light on an unclear mechanism, cause, or relationship through investigation"
+      ],
+      "ja": [
+        "難しい事柄を分かりやすく説明する、明らかにする。",
+        "不明な仕組み・原因・関係を調べて明らかにする、解明する。"
+      ]
+    },
+    "nuance": {
+      "en": "A formal verb common in academic and technical writing. When the subject is a study, experiment, or evidence, it often means that the findings help explain how or why something happens.",
+      "ja": "論文や技術文書などで使われる改まった語。研究・実験・証拠が主語のときは、得られた知見によって物事の仕組みや原因が分かる、という意味で「解明する」「解明に役立つ」と訳しやすい。"
+    },
+    "minimal": {
+      "en": [
+        "She explained how to submit the form. / The report elucidates how the new rules interact with existing law.",
+        "The amendment clarified the wording. / The study elucidated the mechanism."
+      ],
+      "ja": [
+        "explain は提出手順の説明にも使える広い語。elucidate は新しい規則と既存法の複雑な関係を明らかにする文脈に合う。",
+        "clarify は文言の曖昧さを解消すること。elucidate は背後の仕組みを解き明かすこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "explain",
+        "note": {
+          "en": "The general verb for making something understandable, including ordinary instructions.",
+          "ja": "分かるように説明する一般的な語。日常の手順説明にも使う。"
+        }
+      },
+      {
+        "word": "clarify",
+        "note": {
+          "en": "Often focuses on removing ambiguity or correcting a misunderstanding.",
+          "ja": "曖昧さを解消したり、誤解を解いたりすることに焦点がある。"
+        }
+      },
+      {
+        "word": "shed light on",
+        "note": {
+          "en": "Often suggests that evidence or information improves understanding, sometimes only partly.",
+          "ja": "証拠や情報によって理解が深まることを表し、一部が明らかになった場合にも使える。"
+        }
+      },
+      {
+        "word": "expound",
+        "note": {
+          "en": "Emphasizes explaining a theory, idea, or argument systematically and in detail.",
+          "ja": "理論・考え・主張を筋道立てて詳しく説明することを強調する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Ultimately from Late Latin elucidare ‘to make light or clear,’ formed from ex- and lucidus ‘bright, clear.’ Lucid comes from the same Latin adjective.",
+      "ja": "後期ラテン語 elucidare（明るくする、明らかにする）に由来する。ex- と lucidus（明るい、明晰な）からなり、英語 lucid も同じラテン語の形容詞を語源とする。"
+    },
+    "equivalents": {
+      "de": "erläutern / aufklären",
+      "it": "chiarire / delucidare",
+      "fr": "éclaircir / élucider",
+      "es": "aclarar / elucidar"
+    },
+    "collocations": {
+      "en": [
+        "elucidate the mechanism",
+        "elucidate the relationship between A and B",
+        "elucidate the underlying causes",
+        "elucidate the scope of a provision",
+        "help elucidate how something works"
+      ],
+      "ja": [
+        "elucidate the mechanism — 仕組みを解明する",
+        "elucidate the relationship between A and B — AとBの関係を明らかにする",
+        "elucidate the underlying causes — 根本原因を解明する",
+        "elucidate the scope of a provision — 規定の適用範囲を明らかにする",
+        "help elucidate how something works — ある仕組みの解明に役立つ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The court’s judgment helped elucidate the scope of the exception.",
+        "Further experiments are needed to elucidate how the two proteins interact.",
+        "The author uses a simple example to elucidate an abstract concept."
+      ],
+      "ja": [
+        "The court’s judgment helped elucidate the scope of the exception. — その判決により、例外規定の適用範囲がより明確になった。",
+        "Further experiments are needed to elucidate how the two proteins interact. — その二つのタンパク質がどのように相互作用するかを解明するには、さらなる実験が必要だ。",
+        "The author uses a simple example to elucidate an abstract concept. — 著者は簡単な例を使って、抽象的な概念を分かりやすく説明している。"
+      ]
+    }
   }
 ]
