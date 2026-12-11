@@ -5071,5 +5071,133 @@
         "A faint bleat came from the barn. — 納屋からかすかにメェーという鳴き声が聞こえた。"
       ]
     }
+  },
+  {
+    "id": "familiar",
+    "sid": "2026-02419",
+    "word": "familiar",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "adjective",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "adjective / countable noun (folklore)",
+      "plural": "familiars",
+      "patterns": [
+        "be familiar with + topic / place / procedure",
+        "be familiar to + person / group",
+        "look / sound / feel familiar",
+        "a familiar + face / voice / sight",
+        "be overly familiar with + person"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/fəˈmɪljɚ/",
+        "uk": "/fəˈmɪliə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "recognized because it has been seen, heard, or experienced before",
+        "having some knowledge or experience of something (familiar with)",
+        "acting in an informal or intimate way, sometimes more so than is appropriate",
+        "in folklore, a spirit that serves a witch, often appearing as an animal (noun)"
+      ],
+      "ja": [
+        "以前に見たり聞いたりしたことがあり、見覚えや聞き覚えがある。なじみのある。",
+        "ある事柄を知っている、扱った経験がある（familiar with）。",
+        "親しげな、打ち解けた。度を越すと、なれなれしい。",
+        "民間伝承などで魔女に仕える使い魔。動物の姿をとることが多い（名詞）。"
+      ]
+    },
+    "nuance": {
+      "en": "With familiar with, the subject is the person who knows something. With familiar to, the subject is what that person recognizes. Familiar with can mean basic knowledge or experience. An expert knows a subject much more deeply. A familiar face can be someone you recognize without knowing their name.",
+      "ja": "familiar with では知っている人が主語。familiar to では、その人が見聞きして知っているものが主語。familiar with は基本を知っていたり、扱った経験があったりする程度でも使える。a familiar face は、名前を知らなくても見覚えのある顔を指せる。"
+    },
+    "minimal": {
+      "en": [
+        "I’m familiar with the procedure. / The procedure is familiar to me.",
+        "Her face looks familiar. / She’s a close friend of mine."
+      ],
+      "ja": [
+        "前者は知っている人を主語にし、後者はなじみのある手続きを主語にする。どちらも「その手続きは知っている」という意味。",
+        "looks familiar は顔に見覚えがあるということ。a close friend は親しい友人であること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "recognizable",
+        "note": {
+          "en": "Emphasizes that someone or something can be identified by its features.",
+          "ja": "外見や声などから、誰・何であるか分かることに焦点がある。"
+        }
+      },
+      {
+        "word": "acquainted with",
+        "note": {
+          "en": "A more formal way to describe some knowledge of something or having met someone.",
+          "ja": "ある事柄をある程度知っている、または人と面識があるという改まった表現。"
+        }
+      },
+      {
+        "word": "well-known",
+        "note": {
+          "en": "Often means known by many people. Familiar can be personal.",
+          "ja": "多くの人に知られているという意味でよく使う。familiar は自分だけが見聞きして知っている場合にも使える。"
+        }
+      },
+      {
+        "word": "overfamiliar",
+        "note": {
+          "en": "Explicitly criticizes a manner that is too informal or intimate.",
+          "ja": "距離が近すぎる、なれなれしい態度をはっきり批判する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via French from Latin familiaris ‘of the household, intimate,’ from familia ‘household.’",
+      "ja": "フランス語を経て、ラテン語 familiaris（家の、親しい）に由来する。もとは familia（家、家族や家の者たち）。"
+    },
+    "equivalents": {
+      "de": "vertraut / bekannt / sich mit etwas auskennen",
+      "it": "familiare / avere familiarità con",
+      "fr": "familier / bien connaître",
+      "es": "familiar / conocer bien"
+    },
+    "collocations": {
+      "en": [
+        "be familiar with the rules",
+        "be familiar to longtime readers",
+        "a familiar face",
+        "a familiar tune",
+        "sound vaguely familiar",
+        "make yourself familiar with the procedure"
+      ],
+      "ja": [
+        "be familiar with the rules — 規則を知っている",
+        "be familiar to longtime readers — 長年の読者にはなじみがある",
+        "a familiar face — 見覚えのある顔",
+        "a familiar tune — 聞き覚えのある曲",
+        "sound vaguely familiar — 何となく聞き覚えがある",
+        "make yourself familiar with the procedure — 手続きの流れをひととおり把握する"
+      ]
+    },
+    "example": {
+      "en": [
+        "Are you familiar with the filing procedure?",
+        "The name sounded familiar, but I couldn’t remember where I’d heard it.",
+        "The melody will be familiar to anyone who grew up watching the show.",
+        "In the story, the witch’s familiar is a black cat."
+      ],
+      "ja": [
+        "Are you familiar with the filing procedure? — その提出手続きはご存じですか？",
+        "The name sounded familiar, but I couldn’t remember where I’d heard it. — その名前には聞き覚えがあったけど、どこで聞いたか思い出せなかった。",
+        "The melody will be familiar to anyone who grew up watching the show. — その番組を見て育った人なら、誰でもその曲に聞き覚えがあるはずだ。",
+        "In the story, the witch’s familiar is a black cat. — その物語では、魔女の使い魔は黒猫だ。"
+      ]
+    }
   }
 ]
