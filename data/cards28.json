@@ -6685,5 +6685,126 @@
         "Floodwater undermined the bridge’s foundations. — 洪水で橋の基礎が下から洗掘された。"
       ]
     }
+  },
+  {
+    "id": "vestige",
+    "sid": "2026-02432",
+    "word": "vestige",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "vestige",
+        "vestiges"
+      ],
+      "patterns": [
+        "a vestige of + noun",
+        "the last vestige(s) of + noun",
+        "vestiges of + former system / tradition",
+        "not a vestige of + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈvestɪdʒ/",
+        "uk": "/ˈvestɪdʒ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a small surviving part or sign of something that once existed or was more widespread",
+        "a very small trace of a feeling or quality"
+      ],
+      "ja": [
+        "かつて存在したものや広く行われていたことの名残、痕跡、遺物。",
+        "感情や性質などの、ごくわずかな痕跡、かけら。"
+      ]
+    },
+    "nuance": {
+      "en": "A fairly formal word that often suggests that most of a former structure, practice, or institution has disappeared. It is often plural when discussing historical remnants. In expressions such as not a vestige of doubt, the singular emphasizes that even the slightest trace is absent.",
+      "ja": "やや改まった語で、かつての建造物・慣習・制度の大部分が消え、その一部や痕跡だけが残っている場面によく使う。歴史的な名残を指すときは複数形もよく使う。not a vestige of doubt のように単数形を否定すると「疑いのかけらもない」という強調になる。"
+    },
+    "minimal": {
+      "en": [
+        "The lab found traces of oil in the water. / The harbor still has vestiges of its industrial past.",
+        "A remnant of fabric lay on the table. / The stone arch is a vestige of the old station."
+      ],
+      "ja": [
+        "trace はごく少量の油の検出にも使える。vestige は港の工業地帯としての過去をしのばせる名残。",
+        "remnant は残り布のような余った部分も指せる。vestige はアーチが旧駅の存在を伝える名残であることに焦点がある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "trace",
+        "note": {
+          "en": "A broader word for a small amount, mark, or sign that can be detected.",
+          "ja": "検出できる少量の物質や、ごく小さな跡・兆候も含む広い語。"
+        }
+      },
+      {
+        "word": "remnant",
+        "note": {
+          "en": "Focuses on a part that remains after the rest has gone, been used, or been removed.",
+          "ja": "ほかの部分が失われたり使われたりしたあとに残った部分に焦点がある。"
+        }
+      },
+      {
+        "word": "relic",
+        "note": {
+          "en": "Often refers to a surviving object from the past, sometimes valued for its historical or religious significance.",
+          "ja": "過去から残る品を指すことが多く、歴史的・宗教的な価値を帯びる場合もある。"
+        }
+      },
+      {
+        "word": "survival",
+        "note": {
+          "en": "In the phrase a survival from an earlier era, it can refer to a practice or feature that has persisted.",
+          "ja": "a survival from an earlier era のように、以前の時代から存続している慣習や特徴を指すことがある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From French vestige, from Latin vestigium ‘footprint, trace.’ A footprint is a mark left behind after the person who made it has moved on.",
+      "ja": "フランス語 vestige を経て、ラテン語 vestigium（足跡、痕跡）に由来する。人が立ち去ったあとにも残る足跡のイメージ。"
+    },
+    "equivalents": {
+      "de": "Überrest / Spur",
+      "it": "vestigio / traccia",
+      "fr": "vestige / trace",
+      "es": "vestigio / rastro"
+    },
+    "collocations": {
+      "en": [
+        "the last vestiges of an old tradition",
+        "vestiges of a former empire",
+        "retain a vestige of its former character",
+        "erase every vestige of the old system",
+        "without a vestige of doubt"
+      ],
+      "ja": [
+        "the last vestiges of an old tradition — 古い伝統の最後の名残",
+        "vestiges of a former empire — かつての帝国の名残",
+        "retain a vestige of its former character — かつての面影をわずかに残す",
+        "erase every vestige of the old system — 旧制度の痕跡を一掃する",
+        "without a vestige of doubt — 疑いのかけらもなく"
+      ]
+    },
+    "example": {
+      "en": [
+        "The old stone gate is the last vestige of the city’s medieval walls.",
+        "Some vestiges of the old licensing system remain in the new rules.",
+        "By the end of the meeting, there was no vestige of his initial optimism."
+      ],
+      "ja": [
+        "The old stone gate is the last vestige of the city’s medieval walls. — その古い石造りの門は、中世の市壁の最後の名残だ。",
+        "Some vestiges of the old licensing system remain in the new rules. — 新しい規則にも、旧来のライセンス制度の名残がいくつか残っている。",
+        "By the end of the meeting, there was no vestige of his initial optimism. — 会議が終わるころには、当初の彼の楽観は跡形もなく消えていた。"
+      ]
+    }
   }
 ]
