@@ -6561,5 +6561,129 @@
         "The project is at an impasse because neither proposal meets all the requirements. — どちらの案もすべての要件を満たさず、プロジェクトは行き詰まっている。"
       ]
     }
+  },
+  {
+    "id": "undermine",
+    "sid": "2026-02431",
+    "word": "undermine",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "undermine",
+        "undermines",
+        "undermined",
+        "undermining"
+      ],
+      "patterns": [
+        "undermine + trust / confidence / credibility",
+        "undermine + efforts to + verb",
+        "be undermined by + evidence / actions"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌʌndɚˈmaɪn/",
+        "uk": "/ˌʌndəˈmaɪn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to weaken the basis, effectiveness, or credibility of something, often gradually or indirectly",
+        "to weaken a structure by removing or eroding the material beneath it"
+      ],
+      "ja": [
+        "信頼・権威・主張・取り組みなどを損なう、弱める。支えとなるものが崩れて弱まることを表し、徐々に、または間接的に起きる場合が多い。",
+        "構造物の下の土などを掘ったり侵食したりして、土台を弱める。"
+      ]
+    },
+    "nuance": {
+      "en": "Often suggests damage to something’s underlying support. Delays can undermine trust over time, while a single contradiction can undermine the credibility of an account immediately. The subject can be a person, an action, or a piece of evidence.",
+      "ja": "何かを支えている根拠や基盤を弱めるイメージ。遅延が積み重なって信頼が薄れる場合にも、ひとつの矛盾で説明の信用性が一気に落ちる場合にも使える。人の意図的な行動のほか、出来事や証拠も主語になる。"
+    },
+    "minimal": {
+      "en": [
+        "The lawyer challenged the witness’s account. / The conflicting records undermined the witness’s account.",
+        "The criticism weakened support for the plan. / The disclosure undermined trust in the people behind it."
+      ],
+      "ja": [
+        "challenge は説明に異議を唱えること。undermine は矛盾する記録によって説明の信用性が低下すること。",
+        "weaken は支持が弱まったこと。undermine は計画を支える人たちへの信頼そのものが損なわれたこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "weaken",
+        "note": {
+          "en": "A general verb for making something less strong or effective.",
+          "ja": "強さや効力を低下させることを幅広く表す。"
+        }
+      },
+      {
+        "word": "erode",
+        "note": {
+          "en": "Emphasizes gradual loss, often through repeated pressure or damage.",
+          "ja": "圧力や損傷が積み重なって、徐々に失われることを強調する。"
+        }
+      },
+      {
+        "word": "discredit",
+        "note": {
+          "en": "Focuses on making a person or claim lose credibility.",
+          "ja": "人や主張の信用を失わせることに焦点がある。"
+        }
+      },
+      {
+        "word": "sabotage",
+        "note": {
+          "en": "Usually implies deliberate acts intended to disrupt or ruin an effort.",
+          "ja": "取り組みを妨害したり台無しにしたりする意図的な行為を指すことが多い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From under and the verb mine ‘to dig.’ It originally referred to digging beneath something and weakening its foundations. The figurative sense applies the same idea to trust, arguments, and other kinds of support.",
+      "ja": "under（下に）と、動詞 mine（掘る）からなる。もとは下を掘って土台を弱めることを指し、そこから信頼や主張などの支えを弱める意味に広がった。"
+    },
+    "equivalents": {
+      "de": "untergraben / schwächen",
+      "it": "minare / indebolire",
+      "fr": "saper / affaiblir",
+      "es": "socavar / debilitar"
+    },
+    "collocations": {
+      "en": [
+        "undermine public trust",
+        "undermine someone’s authority",
+        "undermine the credibility of a witness",
+        "undermine an argument",
+        "undermine efforts to reach an agreement",
+        "undermine the foundations of a building"
+      ],
+      "ja": [
+        "undermine public trust — 国民の信頼を損なう",
+        "undermine someone’s authority — 人の権威を弱める",
+        "undermine the credibility of a witness — 証人の信用性を損なう",
+        "undermine an argument — 主張の説得力を弱める",
+        "undermine efforts to reach an agreement — 合意に向けた取り組みを損なう",
+        "undermine the foundations of a building — 建物の基礎を下から侵食する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The conflicting records undermined the credibility of the witness’s account.",
+        "Repeated delays undermined public trust in the project.",
+        "Floodwater undermined the bridge’s foundations."
+      ],
+      "ja": [
+        "The conflicting records undermined the credibility of the witness’s account. — 互いに矛盾する記録により、証人の説明の信用性が損なわれた。",
+        "Repeated delays undermined public trust in the project. — 遅延が繰り返されたことで、その事業に対する市民の信頼が損なわれた。",
+        "Floodwater undermined the bridge’s foundations. — 洪水で橋の基礎が下から洗掘された。"
+      ]
+    }
   }
 ]
