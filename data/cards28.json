@@ -6197,5 +6197,125 @@
         "The author uses a simple example to elucidate an abstract concept. — 著者は簡単な例を使って、抽象的な概念を分かりやすく説明している。"
       ]
     }
+  },
+  {
+    "id": "corroborate",
+    "sid": "2026-02428",
+    "word": "corroborate",
+    "level": "C2",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "corroborate",
+        "corroborates",
+        "corroborated",
+        "corroborating"
+      ],
+      "patterns": [
+        "corroborate + claim / account / findings",
+        "corroborate + noun + with + evidence",
+        "be corroborated by + evidence / source"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kəˈrɑːbəreɪt/",
+        "uk": "/kəˈrɒbəreɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to support a statement, account, or finding by providing additional evidence or information"
+      ],
+      "ja": [
+        "証言・説明・主張・調査結果などを、追加の証拠や別の情報源によって裏づける。"
+      ]
+    },
+    "nuance": {
+      "en": "A formal verb used in legal, journalistic, and scientific contexts. It emphasizes that another piece of evidence agrees with an existing account or finding and makes it more credible. The combined evidence may still leave some uncertainty.",
+      "ja": "法律・報道・研究で使われる改まった語。別の証拠や情報が既存の説明や調査結果と一致し、その信頼性を高めることに焦点がある。裏づけが得られても、不確実な点が残ることはある。"
+    },
+    "minimal": {
+      "en": [
+        "The airline confirmed the booking. / The footage corroborated the witness’s account.",
+        "Investigators verified the timestamp. / The timestamp corroborated the witness’s timeline."
+      ],
+      "ja": [
+        "confirm は予約が確定したことを知らせる場合にも使える。corroborate は映像という別の証拠が説明を裏づけること。",
+        "verify は時刻表示が正確かを検証すること。corroborate はその時刻表示が証人の説明した時系列を裏づけること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "confirm",
+        "note": {
+          "en": "A broader verb for establishing or formally stating that something is true, correct, or settled.",
+          "ja": "事実や正しさを確認するほか、予約などが確定したと知らせる場合にも使う。"
+        }
+      },
+      {
+        "word": "verify",
+        "note": {
+          "en": "Emphasizes checking the accuracy or truth of something.",
+          "ja": "正確さや真偽を実際に調べて確かめることを強調する。"
+        }
+      },
+      {
+        "word": "substantiate",
+        "note": {
+          "en": "Emphasizes providing a factual basis for a claim, allegation, or argument.",
+          "ja": "主張や申し立て、議論を支える具体的な根拠を示すことを強調する。"
+        }
+      },
+      {
+        "word": "bear out",
+        "note": {
+          "en": "Often used when evidence or later events support what someone said, expected, or predicted.",
+          "ja": "証拠や後の出来事が、発言・見通し・予測を裏づける場合によく使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin corroborare ‘to strengthen,’ formed from cor- (a form of com-) and roborare ‘to make strong,’ from robur ‘strength.’ Robust comes from the same Latin root.",
+      "ja": "ラテン語 corroborare（強くする）に由来。cor-（com- の変形）と、robur（強さ）に由来する roborare（強くする）からなる。robust も同じ語根を持つ。"
+    },
+    "equivalents": {
+      "de": "untermauern / durch Belege bestätigen",
+      "it": "corroborare / avvalorare",
+      "fr": "corroborer / étayer",
+      "es": "corroborar / respaldar con pruebas"
+    },
+    "collocations": {
+      "en": [
+        "corroborate a witness’s testimony",
+        "corroborate someone’s account",
+        "corroborate a claim with evidence",
+        "corroborate the findings",
+        "independently corroborate a report"
+      ],
+      "ja": [
+        "corroborate a witness’s testimony — 証人の証言を裏づける",
+        "corroborate someone’s account — 人の説明を裏づける",
+        "corroborate a claim with evidence — 主張を証拠で裏づける",
+        "corroborate the findings — 調査結果を裏づける",
+        "independently corroborate a report — 独立した情報源で報告を裏づける"
+      ]
+    },
+    "example": {
+      "en": [
+        "The security footage corroborated the witness’s account.",
+        "The researchers ran a second experiment to corroborate their initial findings.",
+        "The journalist could not corroborate the claim with an independent source."
+      ],
+      "ja": [
+        "The security footage corroborated the witness’s account. — 防犯カメラの映像は、目撃者の説明を裏づけた。",
+        "The researchers ran a second experiment to corroborate their initial findings. — 研究者たちは、最初の実験で得た知見を裏づけるため、二度目の実験を行った。",
+        "The journalist could not corroborate the claim with an independent source. — その記者は、独立した情報源からその主張の裏づけを取れなかった。"
+      ]
+    }
   }
 ]
