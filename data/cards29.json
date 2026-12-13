@@ -3054,5 +3054,123 @@
         "I used to notice his bright eyes first, and now I notice the little crow’s feet when he grins. — 前は彼の明るい目が真っ先に印象に残ったけど、今はにっこり笑ったときの目尻の小じわに目が行く。"
       ]
     }
+  },
+  {
+    "id": "en-passant",
+    "sid": "2026-02483",
+    "word": "en passant",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "adverb",
+      "chess"
+    ],
+    "grammar": {
+      "pos": "adverbial phrase; used before a noun in chess",
+      "forms": [
+        "en passant"
+      ],
+      "patterns": [
+        "capture / take a pawn en passant",
+        "an en passant capture",
+        "mention / note + something + en passant"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌɑːn pəˈsɑːnt/",
+        "uk": "/ɒn pæˈsɑːnt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "in chess, by capturing an adjacent opposing pawn that has just advanced two squares from its starting square, as though it had advanced one square",
+        "in passing or incidentally, especially when something is mentioned only briefly"
+      ],
+      "ja": [
+        "（チェス）アンパッサンで。相手のポーンが初手で２マス進んで自分のポーンの横に来た直後、その相手のポーンを１マスだけ進んだものとして取る。",
+        "（改まった表現）ついでに、話の途中でさらっと、付随的に。"
+      ]
+    },
+    "nuance": {
+      "en": "In chess, the capturing pawn moves diagonally forward to the square the other pawn passed over, and the other pawn is removed. The capture is available only on the very next move, and ordinary restrictions such as not leaving your king in check still apply. Outside chess, en passant is a French borrowing that sounds more literary or formal than in passing.",
+      "ja": "チェスでは、取る側のポーンを斜め前の、相手が通過したマスへ動かし、相手のポーンを盤上から除く。指せるのは相手が２マス進んだ直後の一手だけで、自分のキングを王手にさらす手が指せないなど通常の制約も適用される。チェス以外では in passing より文学的・改まった響きがある。"
+    },
+    "minimal": {
+      "en": [
+        "She captured the pawn en passant. / She took the pawn on the square it occupied.",
+        "He mentioned the fee change en passant. / He discussed the fee change in detail."
+      ],
+      "ja": [
+        "アンパッサンでは、相手のポーンが通過したマスに進んで取る。通常のポーンの取り方では、相手の駒がいるマスに進む。",
+        "en passant は手数料の変更にさらっと触れたこと。in detail は細かく論じたこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "in passing",
+        "note": {
+          "en": "The usual plain-English equivalent when something is said only briefly or incidentally.",
+          "ja": "何かにさらっと、話のついでに触れるときの一般的な表現。"
+        }
+      },
+      {
+        "word": "incidentally",
+        "note": {
+          "en": "Adds a point that is secondary to the main topic; it can also introduce a new aside.",
+          "ja": "本題に付随する点を添えたり、余談を切り出したりする。"
+        }
+      },
+      {
+        "word": "by the way",
+        "note": {
+          "en": "A conversational phrase for introducing a side point or changing the subject.",
+          "ja": "余談を切り出したり話題を変えたりするときの会話表現。"
+        }
+      },
+      {
+        "word": "as an aside",
+        "note": {
+          "en": "Means treating a comment as separate from or secondary to the main discussion.",
+          "ja": "コメントを本筋から少し離れた話、余談として述べる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Borrowed from French en passant, ‘in passing,’ from passer ‘to pass.’ In chess the name refers to capturing a pawn on the square it has just passed over.",
+      "ja": "フランス語 en passant（通りがかりに、ついでに）からの借用。passant は passer（通る）の現在分詞。チェスでは、相手のポーンが通過したマスに移動して取ることにちなむ。"
+    },
+    "equivalents": {
+      "de": "en passant / beiläufig",
+      "it": "en passant / di passaggio",
+      "fr": "en passant",
+      "es": "al paso / de pasada"
+    },
+    "collocations": {
+      "en": [
+        "capture a pawn en passant",
+        "an en passant capture",
+        "mention something en passant",
+        "note something en passant"
+      ],
+      "ja": [
+        "capture a pawn en passant — ポーンをアンパッサンで取る",
+        "an en passant capture — アンパッサンによる捕獲",
+        "mention something en passant — 何かにさらっと触れる",
+        "note something en passant — 何かをついでに指摘する"
+      ]
+    },
+    "example": {
+      "en": [
+        "After Black played ...d5 from d7, White’s pawn on e5 captured en passant and landed on d6.",
+        "You can’t wait a turn and then capture en passant.",
+        "The author notes en passant that the older edition omitted the appendix."
+      ],
+      "ja": [
+        "After Black played ...d5 from d7, White’s pawn on e5 captured en passant and landed on d6. — 黒がポーンを d7 から d5 に進めると、白は e5 のポーンでアンパッサンを行い、d6 に移動した。",
+        "You can’t wait a turn and then capture en passant. — 一手待ってからアンパッサンで取ることはできない。",
+        "The author notes en passant that the older edition omitted the appendix. — 著者は、旧版に付録が収録されていなかったことにもさらっと触れている。"
+      ]
+    }
   }
 ]
