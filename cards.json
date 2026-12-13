@@ -10770,7 +10770,12 @@
     "risk"
   ],
   "grammar": {
-    "pos": "adj"
+    "pos": "adj",
+    "patterns": [
+      "be / become / grow / get complacent",
+      "be complacent about + noun",
+      "be too complacent to + verb"
+    ]
   },
   "pronunciation": {
     "ipa": {
@@ -10849,8 +10854,8 @@
   "equivalents": {
     "de": "selbstzufrieden / selbstgefällig",
     "it": "compiaciuto / troppo sicuro di sé",
-    "fr": "complaisant / satisfait de soi",
-    "es": "complaciente / demasiado confiado"
+    "fr": "trop sûr de soi / satisfait de soi",
+    "es": "demasiado confiado / autocomplaciente"
   },
   "collocations": {
     "ja": [
@@ -10880,14 +10885,16 @@
       "We cannot afford to become complacent about safety. — 安全面について油断する余裕はない。",
       "His early success made him complacent. — 初期の成功によって彼は慢心してしまった。",
       "The government was accused of being complacent about the growing risk. — 政府は増大するリスクを軽視して油断していたと批判された。",
-      "A strong lead is no reason to grow complacent. — 大差でリードしているからといって、慢心してよい理由にはならない。"
+      "A strong lead is no reason to grow complacent. — 大差でリードしているからといって、慢心してよい理由にはならない。",
+      "We’ve had a strong year, but we can’t get complacent about renewals. — 今年は好調だったけど、更新手続では油断できない。"
     ],
     "en": [
       "The company became complacent after years of market dominance.",
       "We cannot afford to become complacent about safety.",
       "His early success made him complacent.",
       "The government was accused of being complacent about the growing risk.",
-      "A strong lead is no reason to grow complacent."
+      "A strong lead is no reason to grow complacent.",
+      "We’ve had a strong year, but we can’t get complacent about renewals."
     ]
   }
 },
