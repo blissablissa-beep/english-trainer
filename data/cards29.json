@@ -5638,5 +5638,127 @@
         "The draft was riddled with errors in the application numbers. — その草案は、出願番号の誤りだらけだった。"
       ]
     }
+  },
+  {
+    "id": "complain",
+    "sid": "2026-02505",
+    "word": "complain",
+    "level": "B1",
+    "freq": "common",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "verb (usually intransitive; also followed by a that-clause)",
+      "forms": [
+        "complain",
+        "complains",
+        "complained",
+        "complaining"
+      ],
+      "patterns": [
+        "complain about + noun / verb-ing",
+        "complain to + person / organization",
+        "complain to + person + about + problem",
+        "complain (that) + clause",
+        "complain of + symptom"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kəmˈpleɪn/",
+        "uk": "/kəmˈpleɪn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to express dissatisfaction or annoyance about something",
+        "to tell someone, especially a healthcare professional, about pain or other symptoms"
+      ],
+      "ja": [
+        "不満や苦情を言う、文句を言う。",
+        "（complain of の形で）痛みなどの症状を訴える。"
+      ]
+    },
+    "nuance": {
+      "en": "About introduces the subject of the complaint, and to introduces the recipient. Complain that states the actual problem. Complain of is common in descriptions of symptoms and does not imply that the person is being unreasonable. Make a complaint can suggest a more formal step. Can’t complain is a casual response meaning things are going fairly well.",
+      "ja": "about は不満の対象、to は伝える相手、that 節は訴えの中身を示す。complain of は症状を述べるときによく使う中立的な表現。make a complaint は正式に苦情を申し立てる場合にも使う。Can’t complain. は近況を聞かれたときの「まあ悪くないよ」。"
+    },
+    "minimal": {
+      "en": [
+        "She complained to the manager about the noise. / She complained that the room was too noisy.",
+        "He complained about the wait. / He complained of a headache."
+      ],
+      "ja": [
+        "前者は to で相手、about で対象を示す。後者は that 節で具体的に何が問題か述べる。",
+        "前者は待ち時間への不満。後者は頭痛の訴え。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "grumble",
+        "note": {
+          "en": "Express dissatisfaction, often quietly or in a habitual way.",
+          "ja": "ぶつぶつと不満を言う。"
+        }
+      },
+      {
+        "word": "object",
+        "note": {
+          "en": "Express opposition to a proposal, decision, or action.",
+          "ja": "提案や決定、行為に異議を唱える。"
+        }
+      },
+      {
+        "word": "protest",
+        "note": {
+          "en": "Express strong opposition, sometimes publicly.",
+          "ja": "反対の意思を強く示す。公に抗議する場合にも使う。"
+        }
+      },
+      {
+        "word": "report",
+        "note": {
+          "en": "State or give information about a problem or symptom in a neutral way.",
+          "ja": "問題や症状を中立的に報告する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French complaindre ‘to lament,’ ultimately from Late Latin complangere ‘to lament.’ Complaint is the related noun.",
+      "ja": "古フランス語 complaindre（嘆く）を経て、後期ラテン語 complangere（嘆く）にさかのぼる。名詞形は complaint。"
+    },
+    "equivalents": {
+      "de": "sich beschweren / über Schmerzen klagen",
+      "it": "lamentarsi / accusare un sintomo",
+      "fr": "se plaindre",
+      "es": "quejarse"
+    },
+    "collocations": {
+      "en": [
+        "complain about the delay",
+        "complain to customer service",
+        "complain of a headache",
+        "can’t complain"
+      ],
+      "ja": [
+        "complain about the delay — 遅れに不満を言う",
+        "complain to customer service — カスタマーサービスに苦情を伝える",
+        "complain of a headache — 頭痛を訴える",
+        "can’t complain — まあ悪くないよ"
+      ]
+    },
+    "example": {
+      "en": [
+        "Several customers complained to the company about the unexpected renewal fee.",
+        "She complained that the instructions didn’t explain how to upload the file.",
+        "The patient complained of a headache and dizziness."
+      ],
+      "ja": [
+        "Several customers complained to the company about the unexpected renewal fee. — 何人かの顧客が、予想外の更新料について会社に苦情を伝えた。",
+        "She complained that the instructions didn’t explain how to upload the file. — ファイルのアップロード方法が説明書に載っていない、と彼女は不満を言った。",
+        "The patient complained of a headache and dizziness. — 患者は頭痛とめまいを訴えた。"
+      ]
+    }
   }
 ]
