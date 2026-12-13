@@ -9421,5 +9421,126 @@
         "She stayed incommunicado until she had finished the manuscript. — 彼女は原稿を書き上げるまで、人との連絡を絶っていた。"
       ]
     }
+  },
+  {
+    "id": "walkover",
+    "sid": "2026-02454",
+    "word": "walkover",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "walkover",
+        "walkovers"
+      ],
+      "patterns": [
+        "win by walkover",
+        "get / receive a walkover",
+        "advance to + round + by walkover",
+        "be a walkover for + person / team"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈwɑːkˌoʊvɚ/",
+        "uk": "/ˈwɔːkˌəʊvə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a win or advancement without playing because an opponent withdraws or does not show up",
+        "a contest won very easily, or an easy victory"
+      ],
+      "ja": [
+        "相手の棄権や欠場で試合をせずに得る勝利。不戦勝。",
+        "きわめて簡単に勝った試合、楽勝。"
+      ]
+    },
+    "nuance": {
+      "en": "In a tennis draw, a walkover typically indicates that a player advanced when a scheduled match never started. If a player stops after play has begun, it is generally a retirement. A bye means advancing without a scheduled opponent in that round. In everyday commentary, a walkover can describe a contest that did take place and was won with little difficulty.",
+      "ja": "テニスの対戦表で walkover は、予定された試合が始まらずに勝ち上がったことを表すのが一般的。試合が始まったあとに続行できなくなった場合は、通常 retirement（途中棄権）。bye は、そのラウンドで対戦相手が割り当てられずに進むこと。日常の評では、実際に行われた試合が楽勝だった場合にも使う。"
+    },
+    "minimal": {
+      "en": [
+        "She got a walkover when her opponent withdrew. / She had a bye in the first round.",
+        "He advanced by walkover. / The final was a walkover for him."
+      ],
+      "ja": [
+        "walkover では予定されていた対戦相手が棄権した。bye では最初からそのラウンドに対戦相手が割り当てられなかった。",
+        "advanced by walkover は試合をせずに勝ち上がったこと。the final was a walkover は決勝が楽勝だったという意味でも使える。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "win by default",
+        "note": {
+          "en": "A win awarded under competition rules because the other side does not compete or is disqualified.",
+          "ja": "相手の欠場や失格などにより、競技規則に従って与えられる勝利。"
+        }
+      },
+      {
+        "word": "forfeit",
+        "note": {
+          "en": "Usually focuses on the side that gives up or loses the match, or the act of forfeiting.",
+          "ja": "試合を放棄して負ける側や、棄権・没収の行為そのものに焦点がある。"
+        }
+      },
+      {
+        "word": "easy win",
+        "note": {
+          "en": "An ordinary expression for a victory achieved without much difficulty.",
+          "ja": "大して苦労せずに得た勝利を指す日常的な表現。"
+        }
+      },
+      {
+        "word": "a cinch",
+        "note": {
+          "en": "An informal expression for something easy or nearly certain.",
+          "ja": "簡単なことや、ほぼ確実なことを指す口語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From walk over. In early sporting use, especially horse racing, a sole entrant could complete the course at a walk when there was no rival. The expression later also came to mean an easy victory.",
+      "ja": "walk over に由来。初期のスポーツ用法、とくに競馬では、出走馬が一頭だけならコースを歩いても完走できることから使われた。その後「楽勝」にも意味が広がった。"
+    },
+    "equivalents": {
+      "de": "kampfloser Sieg / leichter Sieg",
+      "it": "vittoria a tavolino / vittoria facile",
+      "fr": "victoire par forfait / victoire facile",
+      "es": "victoria por incomparecencia / victoria fácil"
+    },
+    "collocations": {
+      "en": [
+        "win by walkover",
+        "receive a walkover",
+        "advance to the semifinals by walkover",
+        "a walkover victory",
+        "expect the match to be a walkover"
+      ],
+      "ja": [
+        "win by walkover — 不戦勝を得る",
+        "receive a walkover — 不戦勝になる",
+        "advance to the semifinals by walkover — 不戦勝で準決勝に進む",
+        "a walkover victory — 不戦勝",
+        "expect the match to be a walkover — 楽勝になると見込む"
+      ]
+    },
+    "example": {
+      "en": [
+        "She advanced to the semifinals by walkover after her opponent withdrew before the match.",
+        "The first round looked like a walkover on paper, but we had to fight for every point.",
+        "The final was a walkover for the defending champions, who won 6–0."
+      ],
+      "ja": [
+        "She advanced to the semifinals by walkover after her opponent withdrew before the match. — 相手が試合前に棄権したため、彼女は不戦勝で準決勝に進んだ。",
+        "The first round looked like a walkover on paper, but we had to fight for every point. — 初戦は戦力を見る限り楽勝に思えたが、実際は一点一点を必死に取りにいく必要があった。",
+        "The final was a walkover for the defending champions, who won 6–0. — 前回王者にとって決勝は楽勝で、６対０で勝った。"
+      ]
+    }
   }
 ]
