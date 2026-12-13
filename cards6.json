@@ -3787,7 +3787,14 @@
       "past_participle": "taken into account",
       "gerund": "taking into account"
     },
-    "transitivity": "transitive"
+    "transitivity": "transitive",
+    "patterns": [
+      "take + noun phrase + into account",
+      "take + it / them + into account",
+      "take into account + long noun phrase / the fact that + clause",
+      "be taken into account",
+      "take account of + noun phrase (related expression)"
+    ]
   },
   "pronunciation": {
     "ipa": {
@@ -3808,8 +3815,8 @@
     ]
   },
   "nuance": {
-    "ja": "take into account は、ある要素を単に知っているだけでなく、判断・計画・評価に実際に反映させることを表す。consider より少し具体的で、『判断材料として組み込む』感覚がある。take something into account と take into account something の両方が可能だが、代名詞の場合は take it into account の語順が自然。",
-    "en": "Take into account means not merely noticing something but actively incorporating it into a decision, plan, judgment, or evaluation. It is slightly more concrete than consider because it suggests that the factor is actually included in the reasoning process."
+    "ja": "take into account は、ある要素を単に知っているだけでなく、判断・計画・評価に実際に反映させることを表す。consider より少し具体的で、『判断材料として組み込む』感覚がある。take something into account と take into account something の両方が可能だが、代名詞の場合は take it into account の語順が自然。 目的語が長いときは take into account the fact that ... の語順が使いやすい。take account of ... も「〜を考慮に入れる」という近い表現。",
+    "en": "Take into account means not merely noticing something but actively incorporating it into a decision, plan, judgment, or evaluation. It is slightly more concrete than consider because it suggests that the factor is actually included in the reasoning process. Put a pronoun before into account, as in take it into account. A long object often follows into account, as in take into account the fact that something changed. Take account of is a related expression."
   },
   "minimal": {
     "ja": [
@@ -3901,14 +3908,18 @@
       "The calculation takes inflation into account. — その計算ではインフレが考慮されている。",
       "You should take local conditions into account when planning the project. — そのプロジェクトを計画する際には現地の状況を考慮すべきだ。",
       "The policy fails to take regional differences into account. — その政策は地域差を考慮していない。",
-      "His experience was taken into account when the committee made its decision. — 委員会が決定を下す際、彼の経験も考慮された。"
+      "His experience was taken into account when the committee made its decision. — 委員会が決定を下す際、彼の経験も考慮された。",
+      "The translation may take another week. Did you take that into account when you set the filing date? — 翻訳にはあと１週間かかるかもしれない。出願日を決めるとき、その点は考慮した？",
+      "The schedule takes into account the fact that some documents need to be translated first. — その日程には、一部の書類を先に翻訳する必要があることが織り込まれている。"
     ],
     "en": [
       "We need to take all relevant factors into account before making a decision.",
       "The calculation takes inflation into account.",
       "You should take local conditions into account when planning the project.",
       "The policy fails to take regional differences into account.",
-      "His experience was taken into account when the committee made its decision."
+      "His experience was taken into account when the committee made its decision.",
+      "The translation may take another week. Did you take that into account when you set the filing date?",
+      "The schedule takes into account the fact that some documents need to be translated first."
     ]
   }
 },
