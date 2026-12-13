@@ -6277,5 +6277,121 @@
         "She made a fruitless attempt to recover the deleted draft. — 彼女は削除した草案を復元しようとしたが、うまくいかなかった。"
       ]
     }
+  },
+  {
+    "id": "futile",
+    "sid": "2026-02510",
+    "word": "futile",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "futile"
+      ],
+      "patterns": [
+        "a futile attempt / effort to + verb",
+        "It is / would be futile to + verb",
+        "prove futile",
+        "seem futile"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈfjuːtəl/",
+        "uk": "/ˈfjuːtaɪl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "unable or unlikely to produce the intended result; having no practical effect"
+      ],
+      "ja": [
+        "意図した結果が得られそうにない、やっても効果がない、無駄な。"
+      ]
+    },
+    "nuance": {
+      "en": "Futile often expresses the judgment that an effort cannot realistically succeed. It can be used prospectively, as in It would be futile to try again, or retrospectively, as in Our efforts proved futile. Fruitless more often looks at the absence of results. Pointless can also suggest a lack of any worthwhile purpose. The noun is futility.",
+      "ja": "futile は「やっても成功は望めない」という判断を表すことが多い。試す前に It would be futile to try again とも、結果を振り返って Our efforts proved futile とも言える。fruitless は成果がなかったことに焦点を当てやすい。pointless は目的自体に意味がない場合にも使う。名詞形は futility。"
+    },
+    "minimal": {
+      "en": [
+        "The search proved fruitless. / With the archive destroyed, it would be futile to search there again.",
+        "The discussion was pointless. / It was futile to try to change her mind."
+      ],
+      "ja": [
+        "fruitless は探した結果、見つからなかったこと。futile は資料館が失われ、もう一度探しても成果が見込めないこと。",
+        "pointless は話し合いに意味がなかったこと。futile は相手の考えを変えるという目的が達成できそうになかったこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "fruitless",
+        "note": {
+          "en": "Emphasizes that a search or effort yielded no useful result.",
+          "ja": "探索や努力が実を結ばなかったことに重点がある。"
+        }
+      },
+      {
+        "word": "pointless",
+        "note": {
+          "en": "Suggests an action lacks a worthwhile purpose or reason.",
+          "ja": "行為に意味のある目的や理由がないという含み。"
+        }
+      },
+      {
+        "word": "hopeless",
+        "note": {
+          "en": "Suggests there is no realistic hope of success or improvement.",
+          "ja": "成功や改善の見込みがないことを強調する。"
+        }
+      },
+      {
+        "word": "in vain",
+        "note": {
+          "en": "An adverbial phrase for doing something without achieving the intended result.",
+          "ja": "意図した結果が得られず、むなしく終わることを表す副詞句。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin futilis ‘leaky,’ also used figuratively for something of little worth. The English word now commonly describes efforts that are unlikely to work.",
+      "ja": "ラテン語 futilis（水などが漏れる）に由来し、ラテン語でも比喩的に「価値の乏しい」を表した。英語では、効果の見込めない努力などを形容する。"
+    },
+    "equivalents": {
+      "de": "vergeblich / aussichtslos",
+      "it": "vano / inutile",
+      "fr": "vain / inutile",
+      "es": "vano / inútil"
+    },
+    "collocations": {
+      "en": [
+        "a futile attempt",
+        "a futile effort to convince someone",
+        "prove futile",
+        "it would be futile to insist"
+      ],
+      "ja": [
+        "a futile attempt — 無駄な試み",
+        "a futile effort to convince someone — 人を説得しようとする徒労",
+        "prove futile — やっても効果がないと分かる",
+        "it would be futile to insist — 言い張っても無駄だろう"
+      ]
+    },
+    "example": {
+      "en": [
+        "Without any new evidence, it would be futile to make the same argument again.",
+        "Our efforts to recover the missing file proved futile.",
+        "She made a futile attempt to unlock the door with the wrong key."
+      ],
+      "ja": [
+        "Without any new evidence, it would be futile to make the same argument again. — 新しい証拠がないなら、同じ主張を繰り返しても無駄だろう。",
+        "Our efforts to recover the missing file proved futile. — 紛失したファイルを復元しようとしたが、徒労に終わった。",
+        "She made a futile attempt to unlock the door with the wrong key. — 彼女は違う鍵でドアを開けようとしたが、当然開かなかった。"
+      ]
+    }
   }
 ]
