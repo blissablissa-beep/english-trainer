@@ -8273,5 +8273,134 @@
         "I legit thought I’d missed the last train. — マジで終電を逃したと思った。"
       ]
     }
+  },
+  {
+    "id": "legitimate",
+    "sid": "2026-02445",
+    "word": "legitimate",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "adjective",
+      "verb"
+    ],
+    "grammar": {
+      "pos": "adjective; transitive verb (formal)",
+      "forms": [
+        "legitimate",
+        "more legitimate",
+        "most legitimate",
+        "legitimates",
+        "legitimated",
+        "legitimating"
+      ],
+      "patterns": [
+        "a legitimate + reason / concern / claim",
+        "be legitimate",
+        "legitimate + policy / decision / practice"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ləˈdʒɪtəmət/",
+        "uk": "/ləˈdʒɪtəmət/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "justified or reasonable",
+        "lawful or properly authorized",
+        "genuine or authentic",
+        "as a formal verb, to give something legal or social legitimacy"
+      ],
+      "ja": [
+        "正当な、もっともな。理由や懸念などに十分な根拠がある。",
+        "合法の、正式に認められた。",
+        "本物の、正規の。",
+        "（改まった動詞）何かに合法性や社会的な正当性を与える、正当なものとして認めさせる。"
+      ]
+    },
+    "nuance": {
+      "en": "A legitimate concern can be well-founded even when no legal issue is involved. For copies or businesses, legitimate can refer to authenticity, authorization, or lawful operation. Legit is the informal shortened adjective. The formal verb legitimate ends in /meɪt/, while the adjective ends in /mət/. Legitimacy is the related noun.",
+      "ja": "a legitimate concern は、法律の話でなくても「根拠のある、もっともな懸念」。製品や事業では「本物の」「正規の」「合法の」など、文脈に応じて訳す。形容詞の口語的な短縮形は legit。発音の語尾は形容詞が /mət/、改まった動詞が /meɪt/。関連する名詞は legitimacy（正当性、合法性）。"
+    },
+    "minimal": {
+      "en": [
+        "The fee is legal. / The customer raised a legitimate concern about the fee.",
+        "The decision was legitimate. / The hearing helped legitimate the decision."
+      ],
+      "ja": [
+        "legal は料金が法律に違反しないこと。legitimate concern は料金への懸念にもっともな理由があること。",
+        "前者の legitimate は「正当な」という形容詞。後者は「正当性を与える」という動詞。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "lawful",
+        "note": {
+          "en": "Focuses on conformity with the law or legal authorization.",
+          "ja": "法に沿っていることや、法律上認められていることに焦点がある。"
+        }
+      },
+      {
+        "word": "valid",
+        "note": {
+          "en": "Can mean well-founded, legally effective, or usable under the applicable conditions.",
+          "ja": "根拠がある、法的に有効、定められた条件下で使える、などの意味を持つ。"
+        }
+      },
+      {
+        "word": "genuine",
+        "note": {
+          "en": "Emphasizes authenticity or sincerity.",
+          "ja": "本物であることや、気持ちが偽りのないことを強調する。"
+        }
+      },
+      {
+        "word": "legitimize",
+        "note": {
+          "en": "A closely related verb meaning to make something lawful, accepted, or seen as justified.",
+          "ja": "何かを合法にしたり、正当なものとして受け入れられるようにしたりする、意味の近い動詞。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Medieval Latin legitimatus, the past participle of legitimare ‘to make lawful,’ from Latin legitimus ‘lawful,’ related to lex (genitive legis) ‘law.’",
+      "ja": "中世ラテン語 legitimare（合法にする）の過去分詞 legitimatus に由来。さらにラテン語 legitimus（法律にかなった）にさかのぼり、lex（法、属格 legis）と関係がある。"
+    },
+    "equivalents": {
+      "de": "legitim / rechtmäßig / berechtigt / legitimieren",
+      "it": "legittimo / legittimare",
+      "fr": "légitime / légitimer",
+      "es": "legítimo / legitimar"
+    },
+    "collocations": {
+      "en": [
+        "a legitimate concern",
+        "a legitimate claim",
+        "a legitimate business",
+        "a legitimate copy of the software",
+        "legitimate the use of power"
+      ],
+      "ja": [
+        "a legitimate concern — もっともな懸念",
+        "a legitimate claim — 正当な請求・主張",
+        "a legitimate business — 合法的な事業",
+        "a legitimate copy of the software — ソフトウェアの正規コピー",
+        "legitimate the use of power — 権力の行使に正当性を与える"
+      ]
+    },
+    "example": {
+      "en": [
+        "The licensee raised a legitimate concern about how the royalty would be calculated.",
+        "Check that you are downloading a legitimate copy of the software.",
+        "The government used the consultation process to legitimate its decision."
+      ],
+      "ja": [
+        "The licensee raised a legitimate concern about how the royalty would be calculated. — ライセンシーは、ロイヤルティの算定方法についてもっともな懸念を示した。",
+        "Check that you are downloading a legitimate copy of the software. — ダウンロードしようとしているソフトウェアが正規のものか確認して。",
+        "The government used the consultation process to legitimate its decision. — 政府は協議の手続きを使い、自らの決定に正当性を与えようとした。"
+      ]
+    }
   }
 ]
