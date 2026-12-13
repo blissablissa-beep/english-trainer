@@ -5894,5 +5894,125 @@
         "The goat butted the gate with its head. — ヤギが門を頭で突いた。"
       ]
     }
+  },
+  {
+    "id": "insofar",
+    "sid": "2026-02507",
+    "word": "insofar",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adverb",
+      "conjunction"
+    ],
+    "grammar": {
+      "pos": "adverb, chiefly in the conjunction insofar as",
+      "forms": [
+        "insofar",
+        "insofar as",
+        "in so far as"
+      ],
+      "patterns": [
+        "insofar as + clause",
+        "only insofar as + clause",
+        "apply / agree + insofar as + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌɪnsəˈfɑːr/",
+        "uk": "/ˌɪnsəˈfɑː/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "in insofar as, to the extent that, or within the limits in which something is true or applies",
+        "in some contexts, in the respect that or because a stated fact supports a particular point"
+      ],
+      "ja": [
+        "insofar as の形で「〜する範囲で、〜する限り」。主張や規定が当てはまる範囲を示す。",
+        "文脈によっては「〜という点で」。ある事実がどの点で主張を支えるかを示す。"
+      ]
+    },
+    "nuance": {
+      "en": "Insofar as is common in formal writing when a statement is qualified. Only insofar as makes the limit explicit. As long as often introduces a condition or a duration, while insofar as often marks the extent to which something applies. Insofar as is pronounced /ˌɪnsəˈfɑːr əz/ in both US and UK English, with linking r in the UK form.",
+      "ja": "改まった文章で、述べたことに当てはまる範囲を限定するときに使う。only insofar as は「〜する範囲に限って」。as long as は条件や期間を表すことが多く、insofar as は適用範囲や程度を示すことが多い。句全体の発音は /ˌɪnsəˈfɑːr əz/。英国発音でも次の as が母音で始まるため r がつながる。"
+    },
+    "minimal": {
+      "en": [
+        "The rule applies only insofar as it affects existing licenses. / We can proceed as long as both parties agree.",
+        "I agree insofar as the evidence supports your conclusion. / I agree because the evidence supports your conclusion."
+      ],
+      "ja": [
+        "前者は規則の適用範囲。後者は進めるための条件。",
+        "前者は証拠が支える範囲で賛成するという限定。後者は賛成する理由。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "to the extent that",
+        "note": {
+          "en": "The closest general equivalent for setting the scope or degree of a statement.",
+          "ja": "主張の範囲や程度を示す、最も近い言い換え。"
+        }
+      },
+      {
+        "word": "in that",
+        "note": {
+          "en": "Identifies the particular respect in which a statement is true.",
+          "ja": "述べた内容がどの点で当てはまるかを示す。"
+        }
+      },
+      {
+        "word": "as far as",
+        "note": {
+          "en": "Used to limit a statement to a topic or to what someone knows.",
+          "ja": "話題や知っている範囲に発言を限るときに使う。"
+        }
+      },
+      {
+        "word": "as long as",
+        "note": {
+          "en": "Often means provided that, or for the whole time that.",
+          "ja": "「〜という条件で」や「〜している間ずっと」を表すことが多い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A joining of in so far. Far is used figuratively for extent, not just distance.",
+      "ja": "in so far を一語にした形。far は物理的な距離から転じて、範囲や程度を表す。"
+    },
+    "equivalents": {
+      "de": "insofern als / soweit",
+      "it": "nella misura in cui",
+      "fr": "dans la mesure où",
+      "es": "en la medida en que"
+    },
+    "collocations": {
+      "en": [
+        "only insofar as necessary",
+        "insofar as the evidence allows",
+        "insofar as it applies",
+        "agree insofar as + clause"
+      ],
+      "ja": [
+        "only insofar as necessary — 必要な範囲に限って",
+        "insofar as the evidence allows — 証拠から言える範囲で",
+        "insofar as it applies — 適用される限りにおいて",
+        "agree insofar as + clause — 〜する限りにおいて同意する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The clause applies only insofar as it concerns existing licenses.",
+        "I agree with the conclusion insofar as it is supported by the experimental data.",
+        "The analogy is useful insofar as it shows why both sides need clear deadlines."
+      ],
+      "ja": [
+        "The clause applies only insofar as it concerns existing licenses. — その条項は、既存のライセンスに関わる範囲に限って適用される。",
+        "I agree with the conclusion insofar as it is supported by the experimental data. — 実験データに裏づけられている範囲で、その結論に同意する。",
+        "The analogy is useful insofar as it shows why both sides need clear deadlines. — そのたとえは、双方に明確な期限が必要な理由を示すという点で役に立つ。"
+      ]
+    }
   }
 ]
