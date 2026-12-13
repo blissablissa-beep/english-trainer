@@ -1435,5 +1435,122 @@
         "The children galloped around the garden on their hobbyhorses. — 子どもたちは棒の先に馬の頭がついたおもちゃにまたがって、庭を駆け回った。"
       ]
     }
+  },
+  {
+    "id": "otiose",
+    "sid": "2026-02470",
+    "word": "otiose",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "adjective (formal)",
+      "forms": [
+        "otiose"
+      ],
+      "patterns": [
+        "an otiose + phrase / distinction / provision",
+        "render + noun + otiose",
+        "be / seem otiose"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈoʊtiˌoʊs/",
+        "uk": "/ˈəʊtiˌəʊs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "serving no useful purpose; adding nothing of practical value",
+        "idle or indolent (rare)"
+      ],
+      "ja": [
+        "有用な役割を果たさない、あっても意味がない、無用な。",
+        "（まれ）何もせずにいる、怠惰な。"
+      ]
+    },
+    "nuance": {
+      "en": "In formal criticism, otiose suggests that a remark, distinction, or provision does no useful work. In legal or editorial contexts, render a phrase otiose means making it serve no independent purpose under a particular reading. Redundant often points to duplication; otiose can also apply to something irrelevant or ineffective without duplication.",
+      "ja": "改まった批評では、発言・区別・規定などが何の役にも立っていないことを表す。法律や編集の文脈で render a phrase otiose と言えば、その解釈だと文言が独自の役割を持たなくなる、という意味。redundant は重複を指すことが多く、otiose は重複がなくても、無関係だったり効き目がなかったりして意味をなさないものに使える。"
+    },
+    "minimal": {
+      "en": [
+        "The second sentence is redundant because it repeats the first. / The distinction is otiose because it changes nothing in practice.",
+        "Their attempt to reopen the talks was futile. / The added wording was otiose under that interpretation."
+      ],
+      "ja": [
+        "redundant は前の文の繰り返しで余分なこと。otiose は区別を設けても実務上何も変わらないこと。",
+        "futile は交渉再開を試みても成功の見込みがなかったこと。otiose はその解釈のもとで追加の文言が独自の働きをしないこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "redundant",
+        "note": {
+          "en": "Often describes something unnecessary because another part already does the same job.",
+          "ja": "ほかの部分が同じ役割を果たしていて、付け加える必要がないこと。"
+        }
+      },
+      {
+        "word": "superfluous",
+        "note": {
+          "en": "Emphasizes that there is more than is needed.",
+          "ja": "必要な分を超えて余分であることを強調する。"
+        }
+      },
+      {
+        "word": "pointless",
+        "note": {
+          "en": "An everyday word for something with no useful purpose or good reason.",
+          "ja": "有用な目的や理由が見当たらないことを表す日常語。"
+        }
+      },
+      {
+        "word": "futile",
+        "note": {
+          "en": "Suggests that an effort or action cannot achieve the intended result.",
+          "ja": "努力や行為が意図した結果につながらないことを表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin ōtiōsus ‘at leisure, unoccupied,’ from ōtium ‘leisure, free time.’ English uses it chiefly of something that serves no useful purpose.",
+      "ja": "ラテン語 ōtiōsus（暇な、仕事をしていない）に由来し、そのもとは ōtium（余暇）。英語では主に「有用な役割を果たさない」という意味で使う。"
+    },
+    "equivalents": {
+      "de": "überflüssig / zwecklos",
+      "it": "ozioso / superfluo",
+      "fr": "oiseux / superflu",
+      "es": "ocioso / superfluo"
+    },
+    "collocations": {
+      "en": [
+        "an otiose distinction",
+        "otiose wording",
+        "render a provision otiose",
+        "an otiose remark"
+      ],
+      "ja": [
+        "an otiose distinction — 設けても意味のない区別",
+        "otiose wording — 役割のない余分な文言",
+        "render a provision otiose — 規定を無意味にする",
+        "an otiose remark — 何の役にも立たない発言"
+      ]
+    },
+    "example": {
+      "en": [
+        "On that interpretation, the words ‘without prior notice’ would be otiose.",
+        "The distinction is otiose if both categories are subject to exactly the same rules.",
+        "The editor cut an otiose paragraph that did nothing to advance the argument."
+      ],
+      "ja": [
+        "On that interpretation, the words ‘without prior notice’ would be otiose. — その解釈だと、「事前の通知なしに」という文言は独自の意味を持たなくなる。",
+        "The distinction is otiose if both categories are subject to exactly the same rules. — どちらの区分にもまったく同じ規則が適用されるなら、わざわざ区別する意味がない。",
+        "The editor cut an otiose paragraph that did nothing to advance the argument. — 編集者は、議論を少しも前に進めない無用な段落を削った。"
+      ]
+    }
   }
 ]
