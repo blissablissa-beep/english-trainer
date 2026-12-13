@@ -3645,5 +3645,126 @@
         "We review the filing checklist every year to guard against complacency. — 慣れによる油断を防ぐため、毎年、出願手続のチェックリストを見直している。"
       ]
     }
+  },
+  {
+    "id": "intoxication",
+    "sid": "2026-02488",
+    "word": "intoxication",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun",
+      "forms": [
+        "intoxication"
+      ],
+      "patterns": [
+        "signs of intoxication",
+        "intoxication with / from + substance",
+        "the intoxication of + success / victory"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˌtɑːksɪˈkeɪʃən/",
+        "uk": "/ɪnˌtɒksɪˈkeɪʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the state of being drunk or having one’s mental or physical functioning impaired by a drug",
+        "poisoning or other harmful effects caused by exposure to a substance (technical use)",
+        "a feeling of intense excitement or exhilaration (figurative)"
+      ],
+      "ja": [
+        "酒による酩酊、または薬物によって判断や体の動きなどが妨げられた状態。",
+        "（専門用語）ある物質にさらされたことで起きる中毒。",
+        "（比喩）強い興奮、陶酔。"
+      ]
+    },
+    "nuance": {
+      "en": "Intoxication is more formal than drunkenness and can refer to drugs as well as alcohol. In medical or technical writing, a named substance can indicate poisoning, as in carbon monoxide intoxication. In ordinary usage, alcohol intoxication describes being affected by alcohol, while alcohol poisoning usually points to a dangerous acute condition. In the intoxication of victory, it is figurative.",
+      "ja": "drunkenness より改まった語で、酒だけでなく薬物による状態も指す。専門文書では carbon monoxide intoxication（一酸化炭素中毒）のように、原因物質を添えて「中毒」を表せる。日常的な用法では、alcohol intoxication は酒の影響を受けた状態を指し、alcohol poisoning はふつう危険な急性アルコール中毒を指す。the intoxication of victory は「勝利の陶酔」という比喩。"
+    },
+    "minimal": {
+      "en": [
+        "The report noted signs of intoxication. / The report identified carbon monoxide poisoning.",
+        "He felt the intoxication of victory. / He felt satisfied with the result."
+      ],
+      "ja": [
+        "signs of intoxication は酒や薬物の影響を示す兆候。後者は原因を特定して一酸化炭素中毒と述べている。",
+        "intoxication は勝利に酔いしれるほどの高揚感。satisfied は結果への満足。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "drunkenness",
+        "note": {
+          "en": "The state of being drunk from alcohol.",
+          "ja": "酒に酔っている状態。"
+        }
+      },
+      {
+        "word": "inebriation",
+        "note": {
+          "en": "A formal term for drunkenness.",
+          "ja": "酩酊を表す改まった語。"
+        }
+      },
+      {
+        "word": "poisoning",
+        "note": {
+          "en": "Emphasizes harmful effects of a substance.",
+          "ja": "物質による有害な作用を表す「中毒」。"
+        }
+      },
+      {
+        "word": "euphoria",
+        "note": {
+          "en": "An intense feeling of happiness or excitement.",
+          "ja": "強い幸福感や高揚感。比喩的な intoxication に近い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Medieval Latin intoxicatio ‘poisoning,’ from intoxicare ‘to poison.’ The sense of drunkenness developed later. Intoxicate and intoxicating belong to the same word family.",
+      "ja": "中世ラテン語 intoxicare（毒を与える）からできた intoxicatio（中毒）に由来。後に酩酊の意味が生じた。intoxicate（酔わせる）や intoxicating（酔わせるような、うっとりさせる）も同じ語族。"
+    },
+    "equivalents": {
+      "de": "Rausch / Vergiftung",
+      "it": "ebbrezza / intossicazione / ebbrezza del successo",
+      "fr": "ivresse / intoxication",
+      "es": "embriaguez / intoxicación / euforia"
+    },
+    "collocations": {
+      "en": [
+        "signs of intoxication",
+        "alcohol intoxication",
+        "drug intoxication",
+        "carbon monoxide intoxication",
+        "the intoxication of victory"
+      ],
+      "ja": [
+        "signs of intoxication — 酩酊の兆候",
+        "alcohol intoxication — アルコールによる酩酊",
+        "drug intoxication — 薬物による酩酊・中毒",
+        "carbon monoxide intoxication — 一酸化炭素中毒",
+        "the intoxication of victory — 勝利の陶酔"
+      ]
+    },
+    "example": {
+      "en": [
+        "The report noted signs of intoxication but did not identify the substance involved.",
+        "The article describes a case of carbon monoxide intoxication.",
+        "In the first intoxication of victory, the team forgot how close it had come to losing."
+      ],
+      "ja": [
+        "The report noted signs of intoxication but did not identify the substance involved. — 報告書には酒や薬物の影響を示す兆候が記されていたが、原因物質は特定されていなかった。",
+        "The article describes a case of carbon monoxide intoxication. — その論文は一酸化炭素中毒の症例を報告している。",
+        "In the first intoxication of victory, the team forgot how close it had come to losing. — 勝利の陶酔のなか、チームは負ける寸前だったことを忘れた。"
+      ]
+    }
   }
 ]
