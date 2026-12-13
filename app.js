@@ -92,7 +92,7 @@ const UI = {
     shuffle: "Shuffle",
 
     searchPlaceholder:
-      "Search (e.g. thrive / flourish / gedeihen / prosperar)",
+      "Search (e.g. thrive / 繁栄 / gedeihen / prosperar)",
 
     meaning: "Meaning",
     nuance: "Nuance and usage",
@@ -297,7 +297,7 @@ function highlight(value) {
   const source = String(value);
   const query = QUERY.trim();
 
-  if (query.length < 2) {
+  if (query.length < 2 && !/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(query)) {
     return escapeHtml(source);
   }
 
@@ -642,55 +642,80 @@ function flattenLocalized(value) {
     .flatMap(normalizeText);
 }
 
-function cardSearchText(card) {
-  const synonyms =
-    Array.isArray(card.synonyms)
-      ? card.synonyms.flatMap(item => [
-          item.word,
-          ...flattenLocalized(item.note)
-        ])
-      : [];
+const searchFieldsCache = new WeakMap();
+const searchWordCollator = new Intl.Collator("en", { sensitivity: "base" });
 
-  return [
-    card.word,
-    card.level,
-    card.freq,
-
-    ...(card.tags || []),
-
-    card.pronunciation?.ipa?.us,
-    card.pronunciation?.ipa?.uk,
-
-    ...flattenLocalized(card.meaning),
-    ...flattenLocalized(card.nuance),
-    ...flattenLocalized(card.minimal),
-    ...flattenLocalized(card.etymology),
-    ...flattenLocalized(card.collocations),
-    ...flattenLocalized(card.example),
-
-    ...synonyms,
-
-    card.equivalents?.de,
-    card.equivalents?.it,
-    card.equivalents?.fr,
-    card.equivalents?.es
-  ]
-    .filter(Boolean)
-    .join(" ")
-    .toLowerCase();
+function normalizeSearch(value) {
+  return String(value ?? "").trim().normalize("NFC").toLowerCase();
 }
 
-function filterCards(cards) {
-  const query =
-    QUERY.trim().toLowerCase();
+function cardSearchFields(card) {
+  const cached = searchFieldsCache.get(card);
+  if (cached) return cached;
 
-  if (!query) {
-    return cards;
-  }
+  const meanings = flattenLocalized(card.meaning).map(normalizeSearch);
+  const fields = {
+    word: normalizeSearch(card.word),
+    identifiers: [card.id, card.sid].map(normalizeSearch),
+    meanings,
+    // A single line can contain several short glosses.
+    glosses: meanings.flatMap(value =>
+      value.split(/[、。；;／/\n]+/u).map(part => part.trim()).filter(Boolean)
+    ),
+    equivalents: Object.values(card.equivalents || {}).flatMap(normalizeText)
+      .map(normalizeSearch),
+    other: [
+      card.level,
+      card.freq,
+      card.grammar?.pos,
+      ...(card.tags || []),
+      card.pronunciation?.ipa?.us,
+      card.pronunciation?.ipa?.uk,
+      ...flattenLocalized(card.nuance),
+      ...flattenLocalized(card.minimal),
+      ...flattenLocalized(card.etymology),
+      ...flattenLocalized(card.collocations),
+      ...flattenLocalized(card.example),
+      ...(Array.isArray(card.synonyms) ? card.synonyms.flatMap(item => [
+        item.word,
+        ...flattenLocalized(item.note)
+      ]) : [])
+    ].filter(Boolean).map(normalizeSearch)
+  };
 
-  return cards.filter(card =>
-    cardSearchText(card).includes(query)
-  );
+  searchFieldsCache.set(card, fields);
+  return fields;
+}
+
+function searchRank(card, query) {
+  const { word, identifiers, meanings, glosses, equivalents, other } =
+    cardSearchFields(card);
+
+  if (word === query || identifiers.includes(query)) return 0;
+  if (glosses.includes(query) || meanings.includes(query) || equivalents.includes(query)) return 1;
+  if (word.startsWith(query)) return 2;
+  if (word.includes(query)) return 3;
+  if (meanings.some(value => value.startsWith(query))) return 4;
+  if (glosses.some(value => value.startsWith(query))) return 5;
+  if (meanings.some(value => value.includes(query))) return 6;
+  if (equivalents.some(value => value.includes(query))) return 7;
+  if (identifiers.some(value => value.includes(query)) ||
+      other.some(value => value.includes(query))) return 8;
+  return -1;
+}
+
+function rankSearchResults(cards) {
+  const query = normalizeSearch(QUERY);
+  if (!query) return cards;
+
+  return cards
+    .map(card => ({ card, rank: searchRank(card, query) }))
+    .filter(result => result.rank >= 0)
+    .sort((left, right) =>
+      left.rank - right.rank ||
+      searchWordCollator.compare(left.card.word, right.card.word)
+    )
+    .map(result => result.card);
 }
 
 // ==================================================
@@ -796,41 +821,16 @@ function dictionaryMatches(card) {
     return false;
   }
 
-  const query =
-    QUERY.trim().toLowerCase();
-
-  if (!query) {
-    return true;
-  }
-
-  return [
-    card.word,
-    card.id,
-    card.sid,
-    card.level,
-    card.grammar?.pos,
-    ...(card.tags || [])
-  ]
-    .filter(Boolean)
-    .some(value =>
-      String(value)
-        .toLowerCase()
-        .includes(query)
-    );
+  return true;
 }
 
 function dictionaryCards() {
-  return CARDS
-    .filter(dictionaryMatches)
-    .sort((left, right) =>
-      String(left.word || "").localeCompare(
-        String(right.word || ""),
-        "en",
-        {
-          sensitivity: "base"
-        }
-      )
-    );
+  const cards = CARDS.filter(dictionaryMatches);
+  if (QUERY) return rankSearchResults(cards);
+
+  return cards.sort((left, right) =>
+    searchWordCollator.compare(left.word, right.word)
+  );
 }
 
 function filterOption(
@@ -1738,7 +1738,7 @@ function renderWordIndex(list) {
 
       button.className = "word-link";
       button.type = "button";
-      button.textContent = card.word;
+      button.innerHTML = highlight(card.word);
 
       button.addEventListener(
         "click",
@@ -1796,7 +1796,7 @@ function renderWordIndex(list) {
 }
 
 function renderToday(list) {
-  let cards = filterCards(CARDS);
+  let cards = CARDS;
 
   if (getBookmarkOnly()) {
     const bookmarks =
@@ -1808,46 +1808,7 @@ function renderToday(list) {
   }
 
   if (QUERY) {
-    const needle =
-      QUERY.trim().toLowerCase();
-
-    /*
-     * 検索結果で完全一致を先頭へ置く。
-     * 詳細カードは最大20枚に制限する。
-     */
-    cards = [...cards]
-      .sort((a, b) => {
-        const aWord = String(
-          a.word || ""
-        )
-          .trim()
-          .toLowerCase();
-
-        const bWord = String(
-          b.word || ""
-        )
-          .trim()
-          .toLowerCase();
-
-        const aExact =
-          aWord === needle;
-
-        const bExact =
-          bWord === needle;
-
-        if (aExact && !bExact) {
-          return -1;
-        }
-
-        if (!aExact && bExact) {
-          return 1;
-        }
-
-        return aWord.localeCompare(
-          bWord
-        );
-      })
-      .slice(0, SEARCH_CARD_LIMIT);
+    cards = rankSearchResults(cards).slice(0, SEARCH_CARD_LIMIT);
   } else {
     cards = seededShuffle(
       cards,
@@ -2078,18 +2039,24 @@ const searchInput =
     "searchInput"
   );
 
-searchInput.addEventListener(
-  "input",
-  () => {
-    QUERY =
-      searchInput.value.trim();
+function updateSearchQuery() {
+  const query = searchInput.value.trim();
+  if (query === QUERY) return;
 
-    WORDS_LIMIT =
-      WORDS_PAGE_SIZE;
-
-    render();
+  if (getView() === "words" && getOpenCardId()) {
+    setOpenCardId("");
   }
-);
+
+  QUERY = query;
+  WORDS_LIMIT = WORDS_PAGE_SIZE;
+  render();
+}
+
+searchInput.addEventListener("input", event => {
+  if (!event.isComposing) updateSearchQuery();
+});
+
+searchInput.addEventListener("compositionend", updateSearchQuery);
 
 document.getElementById(
   "clearButton"
@@ -2097,12 +2064,7 @@ document.getElementById(
   "click",
   () => {
     searchInput.value = "";
-    QUERY = "";
-
-    WORDS_LIMIT =
-      WORDS_PAGE_SIZE;
-
-    render();
+    updateSearchQuery();
     searchInput.focus();
   }
 );
