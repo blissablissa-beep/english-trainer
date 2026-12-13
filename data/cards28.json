@@ -8797,5 +8797,129 @@
         "Thank you for your support during the transition. — 移行期間中にご支援いただき、ありがとうございます。"
       ]
     }
+  },
+  {
+    "id": "assistance",
+    "sid": "2026-02449",
+    "word": "assistance",
+    "level": "B1",
+    "freq": "common",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "assistance"
+      ],
+      "patterns": [
+        "ask for / request assistance",
+        "offer / provide assistance to + person",
+        "assistance with + task / problem",
+        "assistance in + verb-ing",
+        "with the assistance of + person / organization",
+        "be of assistance"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈsɪstəns/",
+        "uk": "/əˈsɪstəns/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "help given to someone with a task, problem, or need",
+        "help provided through a service or program, for example technical or financial help"
+      ],
+      "ja": [
+        "作業や問題を抱えている人への手助け、援助。",
+        "窓口や制度などを通じた支援。技術支援や資金援助など。"
+      ]
+    },
+    "nuance": {
+      "en": "Assistance is more formal than help and often appears in requests, notices, and descriptions of services. It frequently points to practical help with a need or task, while support can also refer to ongoing backing, encouragement, or approval. Assistance is uncountable: use some assistance, not an assistance. The related verb is assist.",
+      "ja": "help より改まった語で、依頼文や案内、支援サービスの説明によく使う。assistance は困りごとや作業への具体的な手助けを指すことが多く、support は継続的な支えや励まし、方針への支持まで表せる。不可算なので「いくらかの手助け」は some assistance。対応する動詞は assist。"
+    },
+    "minimal": {
+      "en": [
+        "Can you help me with this form? / Could you provide assistance with this form?",
+        "Thank you for your assistance with the filing. / Thank you for your support throughout the project."
+      ],
+      "ja": [
+        "どちらも書類作成の手助けを頼む表現。help を使う前者は日常的で、assistance を使う後者は改まっている。",
+        "assistance は出願手続への具体的な手助け。support はプロジェクト全体を通じた支え。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "help",
+        "note": {
+          "en": "The usual everyday word for practical or other help.",
+          "ja": "手助け全般を表す日常的な語。"
+        }
+      },
+      {
+        "word": "support",
+        "note": {
+          "en": "Can include practical help, long-term backing, encouragement, or approval.",
+          "ja": "具体的な援助のほか、継続的な後押しや励まし、支持も含む。"
+        }
+      },
+      {
+        "word": "aid",
+        "note": {
+          "en": "Often refers to material, financial, or emergency help, especially through organizations or governments.",
+          "ja": "特に組織・政府などが提供する物資、資金、緊急援助を指すことが多い。"
+        }
+      },
+      {
+        "word": "guidance",
+        "note": {
+          "en": "Focuses on advice or direction that helps someone decide what to do.",
+          "ja": "どう進めればよいかを教える助言や指導に焦点がある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via Old French assistance, with roots in Latin assistere ‘to stand by or attend,’ formed from ad- ‘to, near’ and sistere ‘to take a stand.’",
+      "ja": "古フランス語 assistance を経て、ラテン語 assistere（そばに立つ、付き添う）にさかのぼる。ad-（〜の方へ、そばに）と sistere（立つ）からなる。"
+    },
+    "equivalents": {
+      "de": "Hilfe / Unterstützung",
+      "it": "assistenza / aiuto",
+      "fr": "aide / assistance",
+      "es": "ayuda / asistencia"
+    },
+    "collocations": {
+      "en": [
+        "request assistance",
+        "provide technical assistance",
+        "financial assistance",
+        "assistance with an application",
+        "with the assistance of an interpreter",
+        "be of assistance"
+      ],
+      "ja": [
+        "request assistance — 支援を求める",
+        "provide technical assistance — 技術的な支援を提供する",
+        "financial assistance — 資金援助",
+        "assistance with an application — 申請の手助け",
+        "with the assistance of an interpreter — 通訳の助けを借りて",
+        "be of assistance — 役に立つ、力になる"
+      ]
+    },
+    "example": {
+      "en": [
+        "Please contact the help desk if you need assistance with your online filing.",
+        "The program provides financial assistance to small businesses.",
+        "With the assistance of an interpreter, both sides were able to explain their positions clearly."
+      ],
+      "ja": [
+        "Please contact the help desk if you need assistance with your online filing. — オンライン出願でお困りの場合は、ヘルプデスクまでお問い合わせください。",
+        "The program provides financial assistance to small businesses. — その制度は中小企業に資金援助を行う。",
+        "With the assistance of an interpreter, both sides were able to explain their positions clearly. — 通訳の助けを借りて、双方が自分たちの立場を明確に説明できた。"
+      ]
+    }
   }
 ]
