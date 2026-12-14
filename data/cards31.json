@@ -792,5 +792,132 @@
         "The rescue team called for reinforcements to help search the area. — 救助隊は、その一帯の捜索を手伝う応援要員を要請した。"
       ]
     }
+  },
+  {
+    "id": "oppression",
+    "sid": "2026-02551",
+    "word": "oppression",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun",
+      "forms": [
+        "oppression"
+      ],
+      "patterns": [
+        "oppression of + group",
+        "oppression by + authority / group",
+        "oppression under + regime",
+        "fight against / resist oppression",
+        "a sense of oppression"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈpreʃ.ən/",
+        "uk": "/əˈpreʃ.ən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "unjust or cruel treatment or control by people or institutions with power, especially when it persists over time",
+        "(less common) a heavy feeling of discomfort, anxiety, or constraint"
+      ],
+      "ja": [
+        "権力を持つ側が人々を不当に扱い、自由や権利を奪うこと。抑圧、圧政。特に継続する支配や扱いを指す。",
+        "（比較的まれ）重苦しさ、圧迫感、息苦しさ。"
+      ]
+    },
+    "nuance": {
+      "en": "Oppression often draws attention to an unequal relationship of power and the conditions it creates. Discrimination can be a means of oppression. Repression often describes authorities forcibly restricting dissent, and it also has a psychological sense. Suppression has a wider range and can refer to preventing information from spreading or holding back a laugh. Compare oppressive, the adjective for harsh control or stifling conditions.",
+      "ja": "oppression は、力の不均衡と、それによって人々が置かれる状態に焦点を当てることが多い。discrimination（差別）は抑圧の手段になりうる。repression は当局による反対意見の弾圧をよく指し、心理学では「抑圧」の意味もある。suppression は情報の拡散を防ぐことや笑いをこらえることにも使える。同族の形容詞 oppressive は、厳しい支配にも息苦しい環境にも使う。"
+    },
+    "minimal": {
+      "en": [
+        "They documented decades of oppression. / They documented the repression of peaceful dissent.",
+        "The findings exposed the oppression of workers. / The findings exposed the suppression of safety reports."
+      ],
+      "ja": [
+        "前者は長年にわたる不当な支配や扱いに、後者は平和的な異議申し立てを弾圧したことに焦点を当てる。",
+        "前者が明るみに出したのは労働者への抑圧、後者が明るみに出したのは安全報告書のもみ消し。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "repression",
+        "note": {
+          "en": "Forceful restriction of dissent or freedom, especially by authorities.",
+          "ja": "特に当局による反対意見や自由の弾圧。"
+        }
+      },
+      {
+        "word": "persecution",
+        "note": {
+          "en": "Persistent mistreatment directed at people for their identity or beliefs.",
+          "ja": "属性や信条を理由に人々を執拗に苦しめること。迫害。"
+        }
+      },
+      {
+        "word": "subjugation",
+        "note": {
+          "en": "Bringing people under another group’s control or keeping them in submission.",
+          "ja": "人々を支配下に置き、従属させること。"
+        }
+      },
+      {
+        "word": "tyranny",
+        "note": {
+          "en": "Cruel or arbitrary rule, or a system characterized by such rule.",
+          "ja": "残酷・恣意的な統治やその体制。専制、圧政。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin oppressio, from opprimere ‘to press down, overwhelm,’ built from ob- and premere ‘to press.’ Pressing down gives a concrete image for keeping people under control.",
+      "ja": "ラテン語 oppressio に由来し、opprimere（押しつぶす、圧倒する）にさかのぼる。ob- と premere（押す）から成り、「上から押さえつける」というイメージが人々を抑圧する意味につながる。"
+    },
+    "equivalents": {
+      "de": "die Unterdrückung",
+      "it": "l’oppressione",
+      "fr": "l’oppression",
+      "es": "la opresión"
+    },
+    "collocations": {
+      "en": [
+        "systemic oppression",
+        "racial oppression",
+        "political oppression",
+        "the oppression of minorities",
+        "a system of oppression",
+        "resist oppression",
+        "flee oppression",
+        "a sense of oppression"
+      ],
+      "ja": [
+        "systemic oppression — 社会の仕組みに組み込まれた抑圧",
+        "racial oppression — 人種に基づく抑圧",
+        "political oppression — 政治的抑圧",
+        "the oppression of minorities — 少数派への抑圧",
+        "a system of oppression — 抑圧の体制",
+        "resist oppression — 抑圧に抵抗する",
+        "flee oppression — 抑圧から逃れる",
+        "a sense of oppression — 重苦しさ、圧迫感"
+      ]
+    },
+    "example": {
+      "en": [
+        "The novel follows a family living under political oppression.",
+        "The exhibit traces how discriminatory laws helped sustain a system of oppression.",
+        "The low ceiling and sealed windows gave the room a sense of oppression."
+      ],
+      "ja": [
+        "The novel follows a family living under political oppression. — その小説は、政治的抑圧のもとで暮らす一家を描いている。",
+        "The exhibit traces how discriminatory laws helped sustain a system of oppression. — その展示は、差別的な法律が抑圧の体制を支えてきた経緯をたどる。",
+        "The low ceiling and sealed windows gave the room a sense of oppression. — 低い天井と開かない窓のせいで、部屋には圧迫感があった。"
+      ]
+    }
   }
 ]
