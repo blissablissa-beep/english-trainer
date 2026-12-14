@@ -9248,5 +9248,125 @@
         "Click the arrow to collapse the section. — 矢印をクリックすると、セクションを折りたためる。"
       ]
     }
+  },
+  {
+    "id": "bankrupt",
+    "sid": "2026-02535",
+    "word": "bankrupt",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "adjective",
+      "verb",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "adjective; transitive verb; countable noun (person)",
+      "forms": [
+        "bankrupt",
+        "bankrupts",
+        "bankrupted",
+        "bankrupting"
+      ],
+      "patterns": [
+        "go / become bankrupt",
+        "be declared bankrupt",
+        "bankrupt + person / company",
+        "be bankrupt of + quality"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈbæŋkrʌpt/",
+        "uk": "/ˈbæŋkrʌpt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "unable to pay one’s debts; in formal contexts, having the legal status of bankruptcy",
+        "as a verb, to cause a person or company to become bankrupt or suffer financial ruin",
+        "as a noun, a person who has been declared bankrupt",
+        "figuratively, completely lacking a quality or value, as in morally bankrupt"
+      ],
+      "ja": [
+        "債務を支払えない、破産した。改まった文脈では破産の法的地位にあること。",
+        "（動詞）人や企業を破産させる、経済的に破綻させる。",
+        "（名詞）破産者。",
+        "（比喩）価値や資質が完全に失われた。morally bankrupt は「道徳的に破綻した」。"
+      ]
+    },
+    "nuance": {
+      "en": "In go bankrupt, bankrupt is an adjective and the expression describes financial failure. File for bankruptcy describes the step of making a formal application. The verb bankrupt takes an object: rising costs bankrupted the firm. Broke is informal and can simply mean having no money available at the moment.",
+      "ja": "go bankrupt の bankrupt は形容詞で、経済的な破綻を表す。file for bankruptcy は破産を申し立てること。動詞 bankrupt は目的語を取り、rising costs bankrupted the firm なら「費用の増加がその会社を破綻させた」。口語の broke は、単に今手持ちのお金がない場合にも使う。"
+    },
+    "minimal": {
+      "en": [
+        "The retailer went bankrupt. / The retailer filed for bankruptcy.",
+        "The company went bankrupt. / Rising costs bankrupted the company."
+      ],
+      "ja": [
+        "go bankrupt は経済的に破綻したこと。file for bankruptcy は正式に申立てをしたこと。",
+        "前者では会社が主語で、bankrupt は形容詞。後者では原因となった費用の増加が主語で、bankrupted は他動詞。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "insolvent",
+        "note": {
+          "en": "Describes an inability to meet financial obligations under the relevant test or circumstances.",
+          "ja": "一定の基準や状況のもとで債務を履行できない、支払不能の。"
+        }
+      },
+      {
+        "word": "broke",
+        "note": {
+          "en": "An informal word for having little or no money available.",
+          "ja": "手持ちのお金がほとんど、あるいはまったくないという口語。"
+        }
+      },
+      {
+        "word": "ruin financially",
+        "note": {
+          "en": "A broad paraphrase for the verb bankrupt.",
+          "ja": "動詞 bankrupt の広い言い換え。経済的に破綻させる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Ultimately from Italian banca rotta, literally ‘broken bench,’ with banca referring to a money dealer’s bench or counter. The related noun is bankruptcy.",
+      "ja": "イタリア語 banca rotta（直訳は「壊れた台」）にさかのぼる。banca は両替商などの取引台を指した。関連する名詞は bankruptcy。"
+    },
+    "equivalents": {
+      "de": "bankrott / in den Ruin treiben",
+      "it": "fallito / mandare in bancarotta",
+      "fr": "en faillite / ruiner",
+      "es": "en quiebra / llevar a la quiebra"
+    },
+    "collocations": {
+      "en": [
+        "go bankrupt",
+        "be declared bankrupt",
+        "bankrupt a business",
+        "morally bankrupt"
+      ],
+      "ja": [
+        "go bankrupt — 破産する、経営が破綻する",
+        "be declared bankrupt — 破産宣告を受ける",
+        "bankrupt a business — 事業を破綻させる",
+        "morally bankrupt — 道徳的に破綻した"
+      ]
+    },
+    "example": {
+      "en": [
+        "Several small suppliers went bankrupt after losing their biggest customer.",
+        "The cost of the repairs nearly bankrupted the business.",
+        "She described the policy as morally bankrupt."
+      ],
+      "ja": [
+        "Several small suppliers went bankrupt after losing their biggest customer. — 最大の取引先を失い、小規模な仕入先が何社か経営破綻した。",
+        "The cost of the repairs nearly bankrupted the business. — 修繕費がかさみ、その事業は破綻しかけた。",
+        "She described the policy as morally bankrupt. — 彼女はその方針を道徳的に破綻していると評した。"
+      ]
+    }
   }
 ]
