@@ -7795,5 +7795,126 @@
         "The speech promised to save the company, transform the industry, and fix the office printer. The last item was a deliberate anticlimax. — そのスピーチは、会社を救い、業界を変革し、オフィスのプリンターを直すと約束した。最後の項目は、わざと拍子抜けさせるためのものだった。"
       ]
     }
+  },
+  {
+    "id": "tumor",
+    "sid": "2026-02523",
+    "word": "tumor",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable noun (medicine)",
+      "forms": [
+        "tumor",
+        "tumors",
+        "tumour (British spelling)",
+        "tumours (British plural)"
+      ],
+      "patterns": [
+        "a benign / malignant tumor",
+        "a tumor in + part of the body",
+        "detect / remove a tumor",
+        "a tumor grows / shrinks"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈtuːmɚ/",
+        "uk": "/ˈtjuːmə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "an abnormal mass of tissue formed by the growth or accumulation of cells, which may be benign or malignant"
+      ],
+      "ja": [
+        "腫瘍（しゅよう）。細胞の増殖や蓄積によってできた組織のかたまりで、良性のものと悪性のものがある。"
+      ]
+    },
+    "nuance": {
+      "en": "Tumor includes both benign tumors and malignant tumors. Cancer refers to malignant disease. Mass is broader and can describe a finding on a scan before its nature is known. The usual British spelling is tumour.",
+      "ja": "tumor は良性腫瘍と悪性腫瘍の両方を含む。cancer は悪性の病気を指す。mass はより広い語で、性質がまだ分からない画像上のかたまりにも使える。英国では通常 tumour と書く。"
+    },
+    "minimal": {
+      "en": [
+        "The scan showed a mass. / The report identified it as a benign tumor.",
+        "The doctor discussed a benign tumor. / The doctor discussed a malignant tumor."
+      ],
+      "ja": [
+        "mass は画像に写ったかたまりを広く表す。benign tumor はそれが良性腫瘍だと述べている。",
+        "benign は良性、malignant は悪性を表す。どちらにも tumor が使える。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "neoplasm",
+        "note": {
+          "en": "A medical term for an abnormal growth of tissue.",
+          "ja": "組織の異常な増殖を指す医学用語。新生物、腫瘍。"
+        }
+      },
+      {
+        "word": "mass",
+        "note": {
+          "en": "A broader word for a lump or an abnormal area seen on examination or imaging.",
+          "ja": "診察や画像検査で見つかるかたまりや異常部位を広く指す。"
+        }
+      },
+      {
+        "word": "lump",
+        "note": {
+          "en": "An everyday word for a noticeable bump or lump of tissue.",
+          "ja": "触れたり目で見たりして気づく「しこり」を表す日常語。"
+        }
+      },
+      {
+        "word": "lesion",
+        "note": {
+          "en": "A broad medical term for an abnormal area of tissue.",
+          "ja": "異常のある組織や部位を広く指す医学用語。病変。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin tumor ‘swelling,’ from tumēre ‘to swell.’",
+      "ja": "ラテン語 tumor（腫れ）に由来し、そのもとは tumēre（腫れる）。"
+    },
+    "equivalents": {
+      "de": "Tumor / Geschwulst",
+      "it": "tumore",
+      "fr": "tumeur",
+      "es": "tumor"
+    },
+    "collocations": {
+      "en": [
+        "a benign tumor",
+        "a malignant tumor",
+        "a solid tumor",
+        "remove a tumor",
+        "tumor growth"
+      ],
+      "ja": [
+        "a benign tumor — 良性腫瘍",
+        "a malignant tumor — 悪性腫瘍",
+        "a solid tumor — 固形腫瘍",
+        "remove a tumor — 腫瘍を切除する",
+        "tumor growth — 腫瘍の増殖"
+      ]
+    },
+    "example": {
+      "en": [
+        "The pathology report confirmed that the tumor was benign.",
+        "The chapter explains the difference between benign and malignant tumors.",
+        "The surgeon removed the tumor during the operation."
+      ],
+      "ja": [
+        "The pathology report confirmed that the tumor was benign. — 病理報告書で、その腫瘍は良性だと確認された。",
+        "The chapter explains the difference between benign and malignant tumors. — その章では、良性腫瘍と悪性腫瘍の違いを説明している。",
+        "The surgeon removed the tumor during the operation. — 外科医は手術でその腫瘍を切除した。"
+      ]
+    }
   }
 ]
