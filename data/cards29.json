@@ -8854,5 +8854,133 @@
         "The extra fee largely neutralized the benefit of the discount. — 追加料金で、割引のメリットはほぼ打ち消された。"
       ]
     }
+  },
+  {
+    "id": "cancel",
+    "sid": "2026-02532",
+    "word": "cancel",
+    "level": "A2",
+    "freq": "common",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive or intransitive verb",
+      "forms": [
+        "cancel",
+        "cancels",
+        "canceled / cancelled",
+        "canceling / cancelling"
+      ],
+      "patterns": [
+        "cancel + meeting / reservation / order",
+        "cancel + subscription / contract",
+        "cancel at the last minute",
+        "cancel + effect + out",
+        "two effects cancel each other out"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈkænsəl/",
+        "uk": "/ˈkænsəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to call off an event or arrangement or withdraw a reservation or order",
+        "to end an agreement or subscription, invalidate a document, or stop an operation before it finishes",
+        "in cancel out, to offset or eliminate the effect of something",
+        "informally, to withdraw support from a public figure or organization after conduct regarded as objectionable"
+      ],
+      "ja": [
+        "予定や催しを取りやめる。予約や注文を取り消す。",
+        "契約・購読などを解約する。書類などを無効にする。操作を途中で中止する。",
+        "cancel out の形で、作用を打ち消す、相殺する。",
+        "（口語）問題視された言動を受けて、公人や組織への支持をやめる。"
+      ]
+    },
+    "nuance": {
+      "en": "Cancel a meeting means calling off that arrangement. Postpone makes the intention to hold it later explicit. Cancel a subscription ends it or stops its renewal, depending on the service. Cancel out often describes opposing effects wiping each other out, while neutralize can describe making one effect ineffective. The usual American spelling is canceled and canceling; British English typically doubles the l. The standard noun spelling is cancellation.",
+      "ja": "cancel a meeting はその予定を取りやめること。postpone は後日行うつもりで延期することを明示する。購読の cancel は、サービスによって解約や自動更新の停止を表す。cancel out は反対方向の作用が打ち消し合うときによく使い、neutralize はある作用を効かなくする場合にも使える。通常、米式では canceled / canceling、英式では cancelled / cancelling。名詞の標準的な綴りは cancellation。"
+    },
+    "minimal": {
+      "en": [
+        "They canceled the meeting. / They postponed the meeting until Friday.",
+        "The discount and the booking fee cancel each other out. / The filter neutralizes the odor."
+      ],
+      "ja": [
+        "前者は会議の予定を取りやめたこと。後者は金曜に延期したこと。",
+        "cancel out は値引きと手数料が相殺されること。neutralize はフィルターで臭いを打ち消すこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "call off",
+        "note": {
+          "en": "A close equivalent for canceling a scheduled event.",
+          "ja": "予定していた催しなどを取りやめる。"
+        }
+      },
+      {
+        "word": "postpone",
+        "note": {
+          "en": "Move an event to a later time or date.",
+          "ja": "催しを後の時刻や日程に延期する。"
+        }
+      },
+      {
+        "word": "terminate",
+        "note": {
+          "en": "Formally bring an agreement, service, or process to an end.",
+          "ja": "契約、サービス、手続などを正式に終了する。"
+        }
+      },
+      {
+        "word": "offset",
+        "note": {
+          "en": "Counterbalance a cost or effect, sometimes only in part.",
+          "ja": "費用や影響を相殺する。一部だけ相殺する場合にも使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via French canceler from Latin cancellare, associated with crossing out writing with lattice-like lines. The sense developed from striking out text to making something ineffective or calling it off.",
+      "ja": "フランス語 canceler を経てラテン語 cancellare に由来。文字に格子状の線を引いて消すことから、無効にしたり取りやめたりする意味に広がった。"
+    },
+    "equivalents": {
+      "de": "absagen / stornieren / kündigen / aufheben",
+      "it": "annullare / disdire / compensarsi",
+      "fr": "annuler / résilier / se compenser",
+      "es": "cancelar / anular / compensarse"
+    },
+    "collocations": {
+      "en": [
+        "cancel a reservation",
+        "cancel a meeting",
+        "cancel a subscription",
+        "cancel at the last minute",
+        "cancel each other out"
+      ],
+      "ja": [
+        "cancel a reservation — 予約を取り消す",
+        "cancel a meeting — 会議を取りやめる",
+        "cancel a subscription — 購読やサブスクリプションを解約する",
+        "cancel at the last minute — 直前にキャンセルする",
+        "cancel each other out — 互いに打ち消し合う"
+      ]
+    },
+    "example": {
+      "en": [
+        "We had to cancel the meeting because neither client could attend.",
+        "I canceled my subscription before it renewed.",
+        "The discount and the extra fee almost cancel each other out."
+      ],
+      "ja": [
+        "We had to cancel the meeting because neither client could attend. — 依頼人が二人とも出席できなかったので、会議を取りやめることになった。",
+        "I canceled my subscription before it renewed. — 自動更新される前に、サブスクリプションを解約した。",
+        "The discount and the extra fee almost cancel each other out. — 値引きと追加料金がほぼ相殺される。"
+      ]
+    }
   }
 ]
