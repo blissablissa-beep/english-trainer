@@ -9606,5 +9606,134 @@
         "The program helps young people navigate the transition from adolescence to adulthood. — そのプログラムは、若者が青年期から成人期へ移行するのを支援する。"
       ]
     }
+  },
+  {
+    "id": "discourse",
+    "sid": "2026-02538",
+    "word": "discourse",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb"
+    ],
+    "grammar": {
+      "pos": "noun (usually uncountable; countable for a specific talk, text, or body of discourse); intransitive verb (formal)",
+      "forms": [
+        "discourse",
+        "discourses",
+        "discoursed",
+        "discoursing"
+      ],
+      "patterns": [
+        "public / political / academic discourse",
+        "discourse about / on + topic",
+        "a discourse on + subject",
+        "discourse analysis",
+        "discourse on / upon + topic (verb)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdɪskɔːrs/",
+        "uk": "/ˈdɪskɔːs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "serious spoken or written communication about a subject, or the characteristic way a group or society talks and writes about it",
+        "in linguistics, spoken or written language in use, studied in context, often across sentences or turns",
+        "a formal talk or written treatment of a subject",
+        "as a formal verb, to speak or write at length about a subject"
+      ],
+      "ja": [
+        "ある主題について交わされる議論や発言・文章。また、社会や集団で定着した物事の語り方。言説。",
+        "（言語学）文脈の中で使われる話し言葉や書き言葉。複数の文や会話のやり取りにわたる「談話」。",
+        "ある主題を論じる改まった講演や論考。",
+        "（改まった動詞）ある主題について詳しく語る、論じる。"
+      ]
+    },
+    "nuance": {
+      "en": "A discussion can be a single exchange at a meeting. Public discourse often refers to a wider or ongoing exchange and can include how a subject is framed. In linguistics, discourse can be ordinary conversation or written text in context. The noun is stressed on the first syllable. The less common verb is pronounced /dɪsˈkɔːrs/ in US English and /dɪsˈkɔːs/ in UK English.",
+      "ja": "discussion は会議での一回の話し合いにも使う。public discourse はより広く継続する公の議論を指し、ある主題がどんな枠組みで語られるかも含むことがある。言語学の discourse は日常会話や文章にも使う。名詞は第１音節に強勢があり、用例の少ない動詞は第２音節に強勢がある。"
+    },
+    "minimal": {
+      "en": [
+        "We had a discussion about AI at the meeting. / The report examines how AI is portrayed in public discourse.",
+        "She studies the grammar of individual sentences. / She studies how speakers signal disagreement in discourse."
+      ],
+      "ja": [
+        "discussion は会議での一回の話し合い。public discourse は世の中でAIがどう語られているかという広い議論や言説。",
+        "前者は個々の文の文法を分析すること。後者は実際の談話で話し手がどのように異議を示すかを分析すること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "discussion",
+        "note": {
+          "en": "An exchange of views or a treatment of a topic, often in a specific setting or text.",
+          "ja": "ある場や文章での意見交換・検討を指す一般語。"
+        }
+      },
+      {
+        "word": "debate",
+        "note": {
+          "en": "Usually emphasizes disagreement or competing positions.",
+          "ja": "意見の対立や競合する立場を強調することが多い。"
+        }
+      },
+      {
+        "word": "dialogue",
+        "note": {
+          "en": "Often highlights a two-way exchange or the speech of characters.",
+          "ja": "双方向の対話や、登場人物が交わす台詞に焦点がある。"
+        }
+      },
+      {
+        "word": "treatment",
+        "note": {
+          "en": "In writing or speech, the way a particular subject is dealt with.",
+          "ja": "文章や講演などで、ある主題をどう扱うかを表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via French discours from Latin discursus ‘a running about,’ from discurrere ‘to run to and fro.’ In later Latin the word also came to mean conversation or reasoning.",
+      "ja": "フランス語 discours を経て、ラテン語 discursus（走り回ること）に由来する。もとの動詞は discurrere（あちこち走る）。後代のラテン語では会話や推論の意味にも使われた。"
+    },
+    "equivalents": {
+      "de": "Diskurs / Rede",
+      "it": "discorso",
+      "fr": "discours",
+      "es": "discurso"
+    },
+    "collocations": {
+      "en": [
+        "public discourse",
+        "political discourse",
+        "discourse analysis",
+        "a discourse on education",
+        "shape public discourse"
+      ],
+      "ja": [
+        "public discourse — 公の議論・言説",
+        "political discourse — 政治的言説",
+        "discourse analysis — 談話分析・言説分析",
+        "a discourse on education — 教育を論じた講演や論考",
+        "shape public discourse — 世の中の議論や語り方を形づくる"
+      ]
+    },
+    "example": {
+      "en": [
+        "The article explores how the language of innovation shapes public discourse about patents.",
+        "The researchers used discourse analysis to study how speakers signaled disagreement without interrupting.",
+        "The lecturer discoursed at length on the role of memory in fiction."
+      ],
+      "ja": [
+        "The article explores how the language of innovation shapes public discourse about patents. — その記事は、イノベーションをめぐる言葉づかいが、特許についての公の議論をどう形づくるかを探っている。",
+        "The researchers used discourse analysis to study how speakers signaled disagreement without interrupting. — 研究者たちは談話分析を用いて、話し手が相手の話を遮らずにどう異議を示したかを調べた。",
+        "The lecturer discoursed at length on the role of memory in fiction. — 講演者は、小説における記憶の役割について長く論じた。"
+      ]
+    }
   }
 ]
