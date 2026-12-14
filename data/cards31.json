@@ -315,5 +315,244 @@
         "Superintendent Patel briefed reporters outside the police station. — パテル警視は警察署の外で記者団に状況を説明した。"
       ]
     }
+  },
+  {
+    "id": "resign",
+    "sid": "2026-02547",
+    "word": "resign",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "verb (intransitive or transitive)",
+      "forms": [
+        "resign",
+        "resigns",
+        "resigned",
+        "resigning"
+      ],
+      "patterns": [
+        "resign from + job / organization",
+        "resign as + role",
+        "resign one’s post / seat",
+        "resign oneself to + noun / -ing"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/rɪˈzaɪn/",
+        "uk": "/rɪˈzaɪn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to formally leave a job, office, or position",
+        "resign oneself to something: to accept an unwelcome situation that one thinks cannot be changed",
+        "(chess) to concede the game"
+      ],
+      "ja": [
+        "仕事や役職を正式に辞める。辞職する、辞任する。",
+        "resign oneself to ～：変えられそうにない不本意な状況を受け入れる、仕方がないと諦める。",
+        "（チェス）投了する。"
+      ]
+    },
+    "nuance": {
+      "en": "Use ‘resign as chair’ for the role and ‘resign from the board’ for the body you are leaving. ‘Quit’ is common in conversation, and ‘step down’ often appears in announcements about leadership positions. In ‘resign oneself to waiting,’ to is a preposition and takes an -ing form.",
+      "ja": "役職なら resign as chair、離れる組織なら resign from the board。会話では quit がよく使われ、指導的な役職を退く発表では step down もよく出る。resign oneself to waiting の to は前置詞なので、動詞は -ing 形にする。"
+    },
+    "minimal": {
+      "en": [
+        "She resigned as chair. / She resigned from the board.",
+        "He resigned in July. / He re-signed with the club in July.",
+        "I resigned from the committee. / I resigned myself to waiting for a decision."
+      ],
+      "ja": [
+        "前者は議長職を辞めたこと、後者は理事会を去ったこと。",
+        "resign /rɪˈzaɪn/ は辞任する。re-sign /ˌriːˈsaɪn/ は再契約する。ハイフンと /z/・/s/ の違いに注意。",
+        "前者は委員会を辞めた。後者は決定を待つしかないと腹をくくった。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "step down",
+        "note": {
+          "en": "Leave a position of authority or responsibility.",
+          "ja": "責任や権限のある役職を退く。"
+        }
+      },
+      {
+        "word": "quit",
+        "note": {
+          "en": "A common conversational word for leaving a job or stopping an activity.",
+          "ja": "仕事を辞める、活動をやめるときに使う日常語。"
+        }
+      },
+      {
+        "word": "concede",
+        "note": {
+          "en": "In games, acknowledge defeat and give up the contest.",
+          "ja": "勝負で負けを認める。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin resignare, ‘to unseal’ or ‘cancel,’ through French. The later senses include relinquishing an office and giving oneself over to what must be accepted.",
+      "ja": "ラテン語 resignare（封を解く、取り消す）に由来し、フランス語を経て英語に入った。役職を手放す意味や、避けがたい状況を受け入れる意味に発展した。"
+    },
+    "equivalents": {
+      "de": "zurücktreten / kündigen / sich mit etwas abfinden",
+      "it": "dimettersi / rassegnarsi a",
+      "fr": "démissionner / se résigner à",
+      "es": "dimitir / renunciar al cargo / resignarse a"
+    },
+    "collocations": {
+      "en": [
+        "resign with immediate effect",
+        "resign as CEO",
+        "resign from the board",
+        "resign one’s seat",
+        "resign oneself to the fact that …",
+        "resign the game"
+      ],
+      "ja": [
+        "resign with immediate effect — 即時に辞任する",
+        "resign as CEO — CEOを辞任する",
+        "resign from the board — 取締役会を去る",
+        "resign one’s seat — 議席を辞する",
+        "resign oneself to the fact that … — …という事実を受け入れる",
+        "resign the game — 投了する"
+      ]
+    },
+    "example": {
+      "en": [
+        "She resigned as chair but remained on the board.",
+        "We resigned ourselves to spending the night at the airport.",
+        "Black resigned after losing the queen."
+      ],
+      "ja": [
+        "She resigned as chair but remained on the board. — 彼女は議長を辞任したが、理事会には残った。",
+        "We resigned ourselves to spending the night at the airport. — ぼくたちは、空港で一晩過ごすしかないと腹をくくった。",
+        "Black resigned after losing the queen. — 黒はクイーンを失ったあと投了した。"
+      ]
+    }
+  },
+  {
+    "id": "resignation",
+    "sid": "2026-02548",
+    "word": "resignation",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable or uncountable noun",
+      "forms": [
+        "resignation",
+        "resignations"
+      ],
+      "patterns": [
+        "submit / tender one’s resignation",
+        "accept someone’s resignation",
+        "a letter of resignation",
+        "with resignation",
+        "a sigh of resignation"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌrez.ɪɡˈneɪ.ʃən/",
+        "uk": "/ˌrez.ɪɡˈneɪ.ʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the act of formally leaving a job or office, or a formal notice that one is leaving",
+        "quiet acceptance of an unwelcome situation that seems impossible to change"
+      ],
+      "ja": [
+        "辞任・辞職。また、その意思を伝える正式な申し出。",
+        "仕方がないと受け入れる気持ち。諦め、諦観。"
+      ]
+    },
+    "nuance": {
+      "en": "In ‘hand in your resignation,’ resignation means formal notice of departure. ‘Tender your resignation’ is more formal than ‘hand in your resignation.’ The attitude sense is usually uncountable, as in ‘with resignation.’ Notice the pronounced /ɡ/ and stress on /neɪ/ in resignation.",
+      "ja": "hand in your resignation は辞表を出すこと。tender your resignation はより改まった言い方。心情を表す「諦め」は通常不可算で、with resignation（諦めた様子で）の形でよく出る。resignation では /ɡ/ を発音し、/neɪ/ に主強勢が来る。"
+    },
+    "minimal": {
+      "en": [
+        "The director announced her resignation. / The director accepted the decision with resignation.",
+        "He handed in his resignation. / He received a notice of dismissal."
+      ],
+      "ja": [
+        "前者は辞任を発表した。後者は仕方がないと決定を受け入れた。",
+        "前者は本人が辞職を申し出た。後者は雇用主から解雇通知を受け取った。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "departure",
+        "note": {
+          "en": "A broader term for leaving, with the reason left open.",
+          "ja": "退任や離職を広く表し、理由は文脈による。"
+        }
+      },
+      {
+        "word": "acceptance",
+        "note": {
+          "en": "A broader term that can also describe a willing or positive response.",
+          "ja": "受容を広く表し、納得や前向きな受け入れにも使える。"
+        }
+      },
+      {
+        "word": "acquiescence",
+        "note": {
+          "en": "Formal word for agreeing or submitting without protest, often to another person’s decision.",
+          "ja": "人の決定などに異議を唱えず従うことを指す改まった語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin resignatio via French, in the same family as resign. The noun retains a pronounced /ɡ/ where the verb resign has a silent g.",
+      "ja": "ラテン語 resignatio に由来し、フランス語を経た resign の同族語。動詞 resign の g は黙字だが、名詞 resignation では /ɡ/ を発音する。"
+    },
+    "equivalents": {
+      "de": "der Rücktritt / die Kündigung / die Resignation",
+      "it": "le dimissioni / la rassegnazione",
+      "fr": "la démission / la résignation",
+      "es": "la dimisión / la renuncia / la resignación"
+    },
+    "collocations": {
+      "en": [
+        "hand in one’s resignation",
+        "tender one’s resignation",
+        "accept someone’s resignation",
+        "call for someone’s resignation",
+        "a letter of resignation",
+        "with a sigh of resignation"
+      ],
+      "ja": [
+        "hand in one’s resignation — 辞表を出す",
+        "tender one’s resignation — 正式に辞任を申し出る",
+        "accept someone’s resignation — 辞任の申し出を受理する",
+        "call for someone’s resignation — 辞任を求める",
+        "a letter of resignation — 辞表、辞職届",
+        "with a sigh of resignation — 諦めのため息をついて"
+      ]
+    },
+    "example": {
+      "en": [
+        "The board accepted her resignation, effective at the end of the month.",
+        "Several employees handed in their resignations after the merger.",
+        "With a sigh of resignation, he joined the back of the queue again."
+      ],
+      "ja": [
+        "The board accepted her resignation, effective at the end of the month. — 取締役会は、月末付の彼女の辞任を受理した。",
+        "Several employees handed in their resignations after the merger. — 合併後、何人かの社員が辞表を出した。",
+        "With a sigh of resignation, he joined the back of the queue again. — 彼は諦めのため息をつき、また列の最後尾に並んだ。"
+      ]
+    }
   }
 ]
