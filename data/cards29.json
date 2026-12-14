@@ -9735,5 +9735,124 @@
         "The lecturer discoursed at length on the role of memory in fiction. — 講演者は、小説における記憶の役割について長く論じた。"
       ]
     }
+  },
+  {
+    "id": "predecessor",
+    "sid": "2026-02539",
+    "word": "predecessor",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "predecessor",
+        "predecessors"
+      ],
+      "patterns": [
+        "my / her / its predecessor",
+        "the predecessor to + model / system",
+        "someone’s immediate predecessor",
+        "succeed / replace + one’s predecessor"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈpredəsesɚ/",
+        "uk": "/ˈpriːdɪˌsesə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "someone who held a particular position before the current holder or another person",
+        "an earlier model, system, or organization that was replaced by a later one"
+      ],
+      "ja": [
+        "ある役職や立場を、現在の担当者などより前に務めた人。前任者。",
+        "後の製品・制度・組織などに取って代わられたもの。前モデル、前身。"
+      ]
+    },
+    "nuance": {
+      "en": "Predecessor is relative to a particular person or thing in a sequence. A predecessor may have held the role at any earlier point; immediate predecessor specifies the one directly before. Former describes someone who previously held a role. Successor looks in the other direction, to the person or thing that follows.",
+      "ja": "誰や何を基準にして前なのかが大事な語。predecessor はその役職を以前務めた人を指せて、直前の一人を明示するなら immediate predecessor。former は「以前その役職にあった」という形容詞。successor は後に続く「後任者・後継」を指す。"
+    },
+    "minimal": {
+      "en": [
+        "Maya met a former director of the museum. / Maya met her predecessor as director of the museum.",
+        "The new model is lighter than its predecessor. / Its successor will use a different battery."
+      ],
+      "ja": [
+        "former director は以前の館長。her predecessor はマヤより前に同じ役職を務めた人。",
+        "predecessor はその新型機より前の機種。successor はその次の後継機。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "previous holder",
+        "note": {
+          "en": "A plain expression for someone who held a position before another person.",
+          "ja": "ある役職を前に務めていた人、という平易な言い方。"
+        }
+      },
+      {
+        "word": "forerunner",
+        "note": {
+          "en": "Something earlier that anticipated or helped lead to a later development.",
+          "ja": "後の発展を先取りしたり、そのきっかけになったりした先駆け。"
+        }
+      },
+      {
+        "word": "precursor",
+        "note": {
+          "en": "A person, thing, or development that came before and paved the way for something later.",
+          "ja": "後のものに先行し、その下地となった人・物・出来事。"
+        }
+      },
+      {
+        "word": "earlier model",
+        "note": {
+          "en": "A previous version of a product. It can be any earlier version.",
+          "ja": "製品の以前のモデル。直前の機種に限らず使える。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French predecesseor and Late Latin praedecessor ‘one who has gone before,’ from prae ‘before’ and decessor ‘a departing official.’",
+      "ja": "古フランス語 predecesseor と後期ラテン語 praedecessor（先に去った人）に由来する。prae（前に）と decessor（退任する役人）からなる。"
+    },
+    "equivalents": {
+      "de": "Vorgänger / Vorgängermodell",
+      "it": "predecessore / modello precedente",
+      "fr": "prédécesseur / modèle précédent",
+      "es": "predecesor / modelo anterior"
+    },
+    "collocations": {
+      "en": [
+        "someone’s immediate predecessor",
+        "inherit a policy from one’s predecessor",
+        "unlike its predecessor",
+        "the predecessor to the current system"
+      ],
+      "ja": [
+        "someone’s immediate predecessor — ある人の直前の前任者",
+        "inherit a policy from one’s predecessor — 前任者から方針を引き継ぐ",
+        "unlike its predecessor — 前モデルと違って",
+        "the predecessor to the current system — 現行制度の前身"
+      ]
+    },
+    "example": {
+      "en": [
+        "The new director kept the fee structure introduced by her predecessor.",
+        "The new model is lighter than its predecessor and lasts longer on a single charge.",
+        "The printed register was the predecessor to today’s online database."
+      ],
+      "ja": [
+        "The new director kept the fee structure introduced by her predecessor. — 新任の所長は、前任者が導入した料金体系を維持した。",
+        "The new model is lighter than its predecessor and lasts longer on a single charge. — 新型機は前モデルより軽く、一度の充電でより長く使える。",
+        "The printed register was the predecessor to today’s online database. — その冊子体の台帳は、現在のオンラインデータベースの前身だった。"
+      ]
+    }
   }
 ]
