@@ -919,5 +919,125 @@
         "The low ceiling and sealed windows gave the room a sense of oppression. — 低い天井と開かない窓のせいで、部屋には圧迫感があった。"
       ]
     }
+  },
+  {
+    "id": "oppress",
+    "sid": "2026-02552",
+    "word": "oppress",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "oppress",
+        "oppresses",
+        "oppressed",
+        "oppressing"
+      ],
+      "patterns": [
+        "oppress + people / group",
+        "be oppressed by + authority / system",
+        "feel oppressed by + heat / atmosphere",
+        "the oppressed"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈpres/",
+        "uk": "/əˈpres/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to use power to treat people cruelly or unjustly, often by restricting their freedom or rights over time",
+        "(less common, often literary) to weigh heavily on someone or make them feel stifled or distressed"
+      ],
+      "ja": [
+        "力を持つ側が人々を不当に扱い、自由や権利を奪う。抑圧する、虐げる。",
+        "（比較的まれで、文学的に響くことが多い）人に重くのしかかる。息苦しさや重圧を感じさせる。"
+      ]
+    },
+    "nuance": {
+      "en": "In its social sense, oppress focuses on the people subjected to unjust power. Repress often takes dissent or a feeling as its object, while suppress can take a protest, information, or a laugh. ‘The oppressed’ refers collectively to people who are subjected to oppression. In the figurative sense, ‘feel oppressed by the heat’ describes a stifling sensation.",
+      "ja": "社会的な意味では、不当な力を受ける人や集団が oppress の目的語になりやすい。repress は反対意見や感情、suppress は抗議・情報・笑いなどを目的語に取る。the oppressed は「抑圧されている人々」。feel oppressed by the heat は「暑さで息苦しさを感じる」という比喩的な用法。"
+    },
+    "minimal": {
+      "en": [
+        "The regime oppressed its critics for years. / The regime suppressed the report.",
+        "The law oppressed minority communities. / She repressed her anger.",
+        "The villagers were oppressed by the authorities. / She felt oppressed by the still, humid air."
+      ],
+      "ja": [
+        "前者は政権が批判する人々を長年にわたり抑圧した。後者は政権が報告書の公表を阻んだ。",
+        "前者の oppress は人々への不当な支配。後者の repress は怒りを内に抑え込むこと。",
+        "前者は当局による抑圧。後者は動かない湿った空気に息苦しさを覚えたという比喩。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "subjugate",
+        "note": {
+          "en": "Bring a people or territory under control and force submission.",
+          "ja": "人々や領土を支配下に置き、従属させる。"
+        }
+      },
+      {
+        "word": "persecute",
+        "note": {
+          "en": "Persistently mistreat people because of their identity, beliefs, or views.",
+          "ja": "属性・信条・意見などを理由に人々を迫害する。"
+        }
+      },
+      {
+        "word": "weigh on",
+        "note": {
+          "en": "Cause worry or make someone feel burdened, close to the figurative sense of oppress.",
+          "ja": "心配や重圧を感じさせる。oppress の比喩的用法に近い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin opprimere, ‘to press down, crush, or overwhelm,’ from ob- and premere ‘to press.’ Oppression is the noun and oppressive is the adjective.",
+      "ja": "ラテン語 opprimere（押さえつける、押しつぶす、圧倒する）に由来。ob- と premere（押す）から成る。同族の名詞は oppression、形容詞は oppressive。"
+    },
+    "equivalents": {
+      "de": "unterdrücken / bedrücken",
+      "it": "opprimere",
+      "fr": "opprimer / accabler",
+      "es": "oprimir / agobiar"
+    },
+    "collocations": {
+      "en": [
+        "oppress minorities",
+        "oppress workers",
+        "oppress political opponents",
+        "oppress people through discriminatory laws",
+        "be oppressed by those in power",
+        "feel oppressed by the heat"
+      ],
+      "ja": [
+        "oppress minorities — 少数派を抑圧する",
+        "oppress workers — 労働者を虐げる",
+        "oppress political opponents — 政敵を抑圧する",
+        "oppress people through discriminatory laws — 差別的な法律で人々を抑圧する",
+        "be oppressed by those in power — 権力を握る者に抑圧される",
+        "feel oppressed by the heat — 暑さで息苦しさを感じる"
+      ]
+    },
+    "example": {
+      "en": [
+        "For decades, discriminatory laws were used to oppress minority communities.",
+        "The novel tells the story from the perspective of those oppressed by the regime.",
+        "She felt oppressed by the thick, motionless air in the room."
+      ],
+      "ja": [
+        "For decades, discriminatory laws were used to oppress minority communities. — 何十年にもわたり、差別的な法律が少数派の人々を抑圧するために使われた。",
+        "The novel tells the story from the perspective of those oppressed by the regime. — その小説は、政権に抑圧された人々の視点から物語を描いている。",
+        "She felt oppressed by the thick, motionless air in the room. — 部屋にこもった重い空気に、彼女は息苦しさを覚えた。"
+      ]
+    }
   }
 ]
