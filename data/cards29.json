@@ -7422,5 +7422,132 @@
         "The article took her remarks out of context and made them sound like an endorsement. — その記事は彼女の発言を文脈から切り取って、支持を表明したかのように見せた。"
       ]
     }
+  },
+  {
+    "id": "remark",
+    "sid": "2026-02520",
+    "word": "remark",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "verb"
+    ],
+    "grammar": {
+      "pos": "countable noun; verb (typically followed by on, a that-clause, or a direct quotation)",
+      "forms": [
+        "remark",
+        "remarks",
+        "remarked",
+        "remarking"
+      ],
+      "patterns": [
+        "make a remark about + noun",
+        "opening / closing remarks",
+        "remark on / upon + noun",
+        "remark (that) + clause",
+        "‘…,’ + subject + remarked"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/rɪˈmɑːrk/",
+        "uk": "/rɪˈmɑːk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a spoken or written comment, often a brief observation or reaction",
+        "in the plural, short prepared comments delivered at an event",
+        "to make a comment or say something by way of observation"
+      ],
+      "ja": [
+        "発言、ひと言、所見。気づいたことや感想を短く述べたものを指すことが多い。",
+        "（複数形）式典や会議などで述べる短い挨拶や話。",
+        "（動詞）〜と述べる、〜についてひと言コメントする。"
+      ]
+    },
+    "nuance": {
+      "en": "A remark is often a particular utterance, as in a casual remark. Comment is broader and covers written feedback and online responses. In narration, remarked can sound more deliberate or formal than said. A chair’s opening remarks may be prepared and last several minutes. To re-mark an exam is to grade it again, a separate use of re- and mark.",
+      "ja": "a casual remark（何気ないひと言）のように、remark は具体的な一つの発言を指しやすい。comment は書面での意見やネット上の返信にも使える広い語。語りのなかで remarked は said よりやや改まって聞こえる。司会者などの opening remarks（開会の挨拶）は、原稿を用意して数分話すこともある。試験を re-mark する場合は「採点し直す」で、re- と mark を組み合わせた別の用法。"
+    },
+    "minimal": {
+      "en": [
+        "Her offhand remark made us laugh. / I left three comments on the draft.",
+        "She mentioned the delay. / She remarked that the delay was becoming a pattern."
+      ],
+      "ja": [
+        "remark は何気なく口にしたひと言。comments は草稿に書き込んだ意見や指摘。",
+        "mention は遅れに触れたこと。remark は遅れが繰り返されているという所見を述べたこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "comment",
+        "note": {
+          "en": "A broad word for a spoken or written response, opinion, or observation.",
+          "ja": "口頭や書面での反応・意見・所見を広く指す。"
+        }
+      },
+      {
+        "word": "observation",
+        "note": {
+          "en": "Often emphasizes something noticed and then pointed out.",
+          "ja": "気づいたことを指摘するという含みがある。"
+        }
+      },
+      {
+        "word": "aside",
+        "note": {
+          "en": "A short comment made in passing or intended for only some listeners.",
+          "ja": "本筋から外れて添えるひと言や、限られた相手に向けたつぶやき。"
+        }
+      },
+      {
+        "word": "note",
+        "note": {
+          "en": "As a verb, can mean to draw attention to a fact or detail.",
+          "ja": "動詞では、ある事実や細部に注意を向ける、指摘するという意味。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Modeled on French remarquer ‘to mark, note, or notice,’ from re- and marquer ‘to mark.’ The English sense of commenting grew out of drawing attention to something one had noticed.",
+      "ja": "フランス語 remarquer（印をつける、気づく）をもとにした語。re- と marquer（印をつける）からなり、気づいた点を言葉にして指摘する意味に発展した。"
+    },
+    "equivalents": {
+      "de": "Bemerkung / bemerken",
+      "it": "osservazione / osservare",
+      "fr": "remarque / faire remarquer",
+      "es": "comentario / comentar"
+    },
+    "collocations": {
+      "en": [
+        "make an offhand remark",
+        "a disparaging remark",
+        "opening remarks",
+        "quote a remark out of context",
+        "remark on a similarity"
+      ],
+      "ja": [
+        "make an offhand remark — 何気なくひと言言う",
+        "a disparaging remark — 人をけなす発言",
+        "opening remarks — 開会の挨拶",
+        "quote a remark out of context — 発言を文脈から切り離して引用する",
+        "remark on a similarity — 共通点を指摘する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The article quoted her remark out of context.",
+        "In his opening remarks, the chair thanked both teams for their work.",
+        "She remarked that the two applications used almost identical wording."
+      ],
+      "ja": [
+        "The article quoted her remark out of context. — その記事は、彼女の発言を文脈から切り離して引用した。",
+        "In his opening remarks, the chair thanked both teams for their work. — 冒頭の挨拶で、議長は両チームの尽力に感謝した。",
+        "She remarked that the two applications used almost identical wording. — 彼女は二つの出願で使われている文言がほぼ同じだと指摘した。"
+      ]
+    }
   }
 ]
