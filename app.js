@@ -156,7 +156,8 @@ const CARD_FILES = [
   "./data/cards26.json",
   "./data/cards27.json",
   "./data/cards28.json",
-  "./data/cards29.json"
+  "./data/cards29.json",
+  "./data/cards30.json"
 ];
 
 const WORDS_PAGE_SIZE = 120;
