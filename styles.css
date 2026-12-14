@@ -494,3 +494,4 @@ footer {
       repeat(2, minmax(0, 1fr));
   }
 }
+.grade-box{display:flex;gap:8px;align-items:center;margin:10px 0;flex-wrap:wrap}.grades{display:flex;gap:6px}.grade{padding:6px 10px;border-radius:999px;border:1px solid #888;background:transparent;color:inherit}.grade.active{background:#2563eb;color:#fff}.grade-badge{font-size:.75em;opacity:.75}

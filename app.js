@@ -12,7 +12,8 @@ const STORAGE = {
   bookmarks: "et_bookmarks",
   bookmarkOnly: "et_bookmark_only",
   theme: "et_theme",
-  seed: "et_seed"
+  seed: "et_seed",
+  progress: "et_progress"
 };
 
 const UI = {
@@ -171,6 +172,10 @@ let WORDS_LIMIT = WORDS_PAGE_SIZE;
 let LEVEL_FILTER = "";
 let POS_FILTER = "";
 let TAG_FILTER = "";
+let GRADE_FILTER = "";
+let SORT_MODE = "alpha";
+const GRADE_ORDER = { again: 0, hard: 1, good: 2, known: 3 };
+const GRADE_LABELS = { again: "もう一度", hard: "難しい", good: "理解", known: "定着", unrated: "未評価" };
 
 // ==================================================
 // Basic utilities
@@ -631,6 +636,9 @@ function updateBookmarkButton(visibleCount) {
     : `☆ ${total}`;
 }
 
+function loadProgress(){try{const v=JSON.parse(localStorage.getItem(STORAGE.progress)||"{}");return v&&typeof v==="object"?v:{}}catch{return{}}}
+function gradeOf(card){return loadProgress()[card.id]?.grade||null}
+function setGrade(id,grade){const p=loadProgress();const days={again:0,hard:1,good:4,known:14}[grade];p[id]={grade,due:Date.now()+days*86400000};localStorage.setItem(STORAGE.progress,JSON.stringify(p))}
 // ==================================================
 // Search
 // ==================================================
@@ -822,6 +830,8 @@ function dictionaryMatches(card) {
   ) {
     return false;
   }
+  if (GRADE_FILTER === "unrated" && gradeOf(card)) return false;
+  if (GRADE_FILTER && GRADE_FILTER !== "unrated" && gradeOf(card) !== GRADE_FILTER) return false;
 
   return true;
 }
@@ -830,9 +840,13 @@ function dictionaryCards() {
   const cards = CARDS.filter(dictionaryMatches);
   if (QUERY) return rankSearchResults(cards);
 
-  return cards.sort((left, right) =>
-    searchWordCollator.compare(left.word, right.word)
-  );
+  return cards.sort((left, right) => {
+    if (SORT_MODE === "grade") {
+      const d = (GRADE_ORDER[gradeOf(left)] ?? 4) - (GRADE_ORDER[gradeOf(right)] ?? 4);
+      if (d) return d;
+    }
+    return searchWordCollator.compare(left.word, right.word);
+  });
 }
 
 function filterOption(
@@ -967,6 +981,14 @@ function renderDictionaryFilters(container) {
           )
           .join("")}
       </select>
+      <select id="gradeFilter" aria-label="理解度">
+        ${filterOption("", "理解度すべて", GRADE_FILTER)}
+        ${["unrated","again","hard","good","known"].map(g=>filterOption(g,GRADE_LABELS[g],GRADE_FILTER)).join("")}
+      </select>
+      <select id="sortMode" aria-label="並び順">
+        ${filterOption("alpha","ABC順",SORT_MODE)}
+        ${filterOption("grade","理解度順",SORT_MODE)}
+      </select>
     </div>
   `;
 
@@ -1001,6 +1023,8 @@ function renderDictionaryFilters(container) {
       }
     );
 
+  container.querySelector("#gradeFilter").addEventListener("change",e=>{GRADE_FILTER=e.target.value;resetPage()});
+  container.querySelector("#sortMode").addEventListener("change",e=>{SORT_MODE=e.target.value;resetPage()});
   container
     .querySelector("#tagFilter")
     .addEventListener(
@@ -1570,6 +1594,7 @@ function renderCard(card) {
 
     </div>
 
+    <div class="grade-box"><span>理解度</span><div class="grades">${["again","hard","good","known"].map(g=>`<button class="grade ${gradeOf(card)===g?"active":""}" type="button" data-grade="${g}">${GRADE_LABELS[g]}</button>`).join("")}</div></div>
     ${renderTextBlock(
       text("meaning"),
       card.meaning?.[language]
@@ -1644,6 +1669,7 @@ function renderCard(card) {
     }
   );
 
+  element.querySelectorAll("[data-grade]").forEach(b=>b.addEventListener("click",()=>{setGrade(card.id,b.dataset.grade);element.querySelectorAll("[data-grade]").forEach(x=>x.classList.toggle("active",x===b))}));
   return element;
 }
 
@@ -1740,7 +1766,7 @@ function renderWordIndex(list) {
 
       button.className = "word-link";
       button.type = "button";
-      button.innerHTML = highlight(card.word);
+      button.innerHTML = highlight(card.word) + (gradeOf(card) ? ` <span class="grade-badge">${GRADE_LABELS[gradeOf(card)]}</span>` : "");
 
       button.addEventListener(
         "click",
