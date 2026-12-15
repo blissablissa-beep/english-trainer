@@ -6662,5 +6662,117 @@
         "The researchers used satellite images to track the rate of deforestation. — 研究者たちは衛星画像を使って森林減少のペースを追跡した。"
       ]
     }
+  },
+  {
+    "id": "pollution",
+    "sid": "2026-02599",
+    "word": "pollution",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "environment"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "pollution"
+      ],
+      "patterns": [
+        "air / water / soil pollution",
+        "pollution from + source",
+        "pollution levels",
+        "reduce / tackle pollution",
+        "a type of pollution"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/pəˈluː.ʃən/",
+        "uk": "/pəˈluː.ʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "harmful contamination of the environment by substances such as chemicals, smoke, or waste",
+        "harmful or disruptive effects of excessive noise or artificial light"
+      ],
+      "ja": [
+        "化学物質・煙・廃棄物などによる環境汚染。公害。",
+        "過剰な騒音や人工光による環境への悪影響。騒音公害、光害。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Pollution’ is normally uncountable. ‘A pollutant’ is a countable noun for a substance that causes pollution. ‘Emissions’ refers to what a source releases or to the amount released, whereas ‘pollution’ focuses on the environmental problem. ‘Contamination’ is common when emphasizing that an unwanted substance has entered a particular material, sample, or area.",
+      "ja": "pollution は通常不可算。汚染の原因となる物質を一つずつ数えるなら可算名詞の pollutant を使う。emissions は発生源から出た物質や排出量に、pollution は環境に生じる汚染に焦点がある。contamination は、特定の物質・試料・場所に望ましくないものが混入したことを強調するときによく使う。"
+    },
+    "minimal": {
+      "en": [
+        "The city monitors air pollution. / The city measures emissions from buses.",
+        "The tests found several pollutants in the river. / The report described widespread water pollution."
+      ],
+      "ja": [
+        "前者は市内の大気汚染を監視する。後者はバスを発生源とする排出量を測る。",
+        "pollutants は検出された個々の汚染物質。pollution は広範囲に及ぶ水質汚染。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "contamination",
+        "note": {
+          "en": "The presence or introduction of an unwanted or harmful substance, often in a specific sample or material.",
+          "ja": "特定の試料や物質などに望ましくないものが混入すること。"
+        }
+      },
+      {
+        "word": "environmental degradation",
+        "note": {
+          "en": "A broader term for deterioration of the environment, including forms of damage beyond pollution.",
+          "ja": "環境の劣化。汚染のほか、さまざまな環境の悪化を含む。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin pollutio, from polluere ‘to soil or defile.’ The related English verb is pollute, and a pollutant is something that causes pollution.",
+      "ja": "ラテン語 pollutio に由来し、polluere（汚す）にさかのぼる。英語では pollute が「汚染する」、pollutant が「汚染物質」。"
+    },
+    "equivalents": {
+      "de": "die Umweltverschmutzung / die Verschmutzung",
+      "it": "l’inquinamento",
+      "fr": "la pollution",
+      "es": "la contaminación"
+    },
+    "collocations": {
+      "en": [
+        "air pollution",
+        "water pollution",
+        "plastic pollution",
+        "noise pollution",
+        "light pollution",
+        "reduce pollution",
+        "pollution levels"
+      ],
+      "ja": [
+        "air pollution — 大気汚染",
+        "water pollution — 水質汚染",
+        "plastic pollution — プラスチック汚染",
+        "noise pollution — 騒音公害",
+        "light pollution — 光害",
+        "reduce pollution — 汚染を減らす",
+        "pollution levels — 汚染の程度、汚染濃度"
+      ]
+    },
+    "example": {
+      "en": [
+        "The city is replacing older buses to reduce air pollution along busy roads.",
+        "The survey examined how plastic pollution affects wildlife along the coast.",
+        "Residents complained about noise pollution from the new road."
+      ],
+      "ja": [
+        "The city is replacing older buses to reduce air pollution along busy roads. — 市は交通量の多い道路沿いの大気汚染を減らすため、古いバスを入れ替えている。",
+        "The survey examined how plastic pollution affects wildlife along the coast. — 調査は、プラスチック汚染が沿岸の野生生物にどう影響するかを調べた。",
+        "Residents complained about noise pollution from the new road. — 住民は新しい道路からの騒音公害について苦情を申し立てた。"
+      ]
+    }
   }
 ]
