@@ -9150,5 +9150,130 @@
         "In the seminar, we discussed what Graeber meant by a ‘bullshit job.’ — ゼミでは、グレーバーが「ブルシット・ジョブ」という言葉で何を指したのかを議論した。"
       ]
     }
+  },
+  {
+    "id": "dispel",
+    "sid": "2026-02621",
+    "word": "dispel",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "dispel",
+        "dispels",
+        "dispelled",
+        "dispelling"
+      ],
+      "patterns": [
+        "dispel + fears / doubts / rumours / myths",
+        "dispel doubts about + noun / -ing",
+        "help (to) dispel + noun",
+        "do little to dispel + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/dɪˈspel/",
+        "uk": "/dɪˈspel/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to make a fear, doubt, mistaken belief, or similar feeling or idea go away",
+        "to drive away something such as darkness or mist, especially in descriptive writing"
+      ],
+      "ja": [
+        "不安・疑念・誤解・うわさなどを払拭する、取り除く。",
+        "（描写で）闇や霧などを追い払う。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Dispel’ often takes an unwanted feeling or belief as its object. ‘Dispel doubts’ means removing uncertainty; ‘dispel a myth’ means correcting a widely held false belief. ‘Debunk’ focuses on showing that a claim is false, while ‘dispel’ focuses on making the belief or feeling go away. With ‘do little to dispel,’ the doubt or fear largely remains.",
+      "ja": "不安や誤解など、なくしたい気持ちや考えを目的語に取ることが多い。dispel doubts は疑念を晴らすこと、dispel a myth は広まった誤解を解くこと。debunk は主張が誤りだと示すことに、dispel はその思い込みや不安を取り除くことに焦点がある。do little to dispel なら、払拭する効果はほとんどなかったという意味。"
+    },
+    "minimal": {
+      "en": [
+        "The manager addressed our concerns. / The manager’s explanation dispelled our concerns.",
+        "The article debunked the claim. / The article dispelled readers’ doubts.",
+        "The wind dispersed the smoke. / The explanation dispelled the confusion."
+      ],
+      "ja": [
+        "address は懸念を取り上げて対処したこと。dispel は説明によって懸念が解消したこと。",
+        "debunk は主張の誤りを示した。dispel は読者の疑念を晴らした。",
+        "disperse は煙などが散らばる・散らすこと。dispel は説明で混乱が解消したこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "clear up",
+        "note": {
+          "en": "A conversational alternative for resolving confusion or a misunderstanding.",
+          "ja": "混乱や誤解を解く、より日常的な表現。"
+        }
+      },
+      {
+        "word": "allay",
+        "note": {
+          "en": "Reduce or calm fears and concerns.",
+          "ja": "不安や懸念を和らげる。"
+        }
+      },
+      {
+        "word": "debunk",
+        "note": {
+          "en": "Show that a claim, myth, or idea is false.",
+          "ja": "主張や俗説が誤りだと示す。"
+        }
+      },
+      {
+        "word": "disperse",
+        "note": {
+          "en": "Scatter or spread things such as smoke, mist, or a crowd.",
+          "ja": "煙や霧、人だかりなどを散らす、または散る。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin dispellere ‘to drive apart,’ from dis- ‘apart’ and pellere ‘to drive.’ The final l doubles in dispelled and dispelling.",
+      "ja": "ラテン語 dispellere（追い散らす）に由来。dis-（離れて）＋ pellere（追いやる）。dispelled と dispelling では語末の l を重ねる。"
+    },
+    "equivalents": {
+      "de": "zerstreuen / ausräumen",
+      "it": "dissipare / sfatare",
+      "fr": "dissiper / démentir",
+      "es": "disipar / desmentir"
+    },
+    "collocations": {
+      "en": [
+        "dispel doubts",
+        "dispel fears",
+        "dispel a myth",
+        "dispel rumours",
+        "do little to dispel concerns"
+      ],
+      "ja": [
+        "dispel doubts — 疑念を払拭する",
+        "dispel fears — 不安を取り除く",
+        "dispel a myth — 広まった誤解を解く",
+        "dispel rumours — うわさを打ち消す",
+        "do little to dispel concerns — 懸念の払拭にはほとんど役立たない"
+      ]
+    },
+    "example": {
+      "en": [
+        "The demonstration helped dispel doubts about whether the new feature would work offline.",
+        "The exhibition aims to dispel the myth that medieval books were all written in Latin.",
+        "The brief statement did little to dispel concerns about the delay."
+      ],
+      "ja": [
+        "The demonstration helped dispel doubts about whether the new feature would work offline. — その実演で、新機能がオフラインでも動くのかという疑念が薄れた。",
+        "The exhibition aims to dispel the myth that medieval books were all written in Latin. — その展示は、中世の本はすべてラテン語で書かれていたという誤解を解くことを目指している。",
+        "The brief statement did little to dispel concerns about the delay. — 短い声明を出したものの、遅れに対する懸念はほとんど払拭できなかった。"
+      ]
+    }
   }
 ]
