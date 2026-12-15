@@ -2266,5 +2266,142 @@
         "I accidentally deleted the folder, but I was able to restore it from a backup. — うっかりフォルダを削除したけれど、バックアップから復元できた。"
       ]
     }
+  },
+  {
+    "id": "mock",
+    "sid": "2026-02563",
+    "word": "mock",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "adjective",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "usually transitive verb; adjective before a noun; countable noun",
+      "forms": [
+        "mock",
+        "mocks",
+        "mocked",
+        "mocking"
+      ],
+      "patterns": [
+        "mock someone for + noun / -ing",
+        "be mocked for + noun / -ing",
+        "mock + exam / interview / trial",
+        "sit / take one’s mocks (UK)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/mɑːk/",
+        "uk": "/mɒk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(verb) to make someone or something seem silly or unworthy of respect, sometimes by imitating them",
+        "(adjective) made to resemble something real, especially for practice, display, or imitation",
+        "(noun, UK education, often plural) a practice exam taken before the real one",
+        "(software testing, noun or verb) a test double used to imitate a dependency and typically check how it is called, or the act of substituting one"
+      ],
+      "ja": [
+        "（動詞）人や物事をあざ笑う、ばかにする。まねをしてからかうこともある。",
+        "（形容詞）模擬の、練習用の、見せかけの。本物に似せたものに使う。",
+        "（名詞、英・教育、複数形が多い）本番前の模擬試験。",
+        "（ソフトウェアテスト、名詞・動詞）依存先の振る舞いを模し、呼び出し方などを検証する代用品。また、その代用品に置き換えること。"
+      ]
+    },
+    "nuance": {
+      "en": "As a verb, mock often sounds more contemptuous than tease. Mimic focuses on imitation, which can be neutral. In ‘mock exam’ or ‘mock interview,’ mock means that the real situation is being rehearsed. In ‘mock surprise,’ it means the surprise is put on, often playfully. In British schools, ‘my mocks’ commonly means my practice exams.",
+      "ja": "動詞の mock は tease（からかう）より嘲笑や軽蔑が強く響きやすい。mimic はまねをすることに重点があり、中立的にも使える。mock exam や mock interview では本番を想定した練習、mock surprise ではしばしば冗談で驚いたふりをすることを表す。英国の学校で my mocks と言えば、自分が受ける模擬試験のこと。"
+    },
+    "minimal": {
+      "en": [
+        "She mimicked his accent perfectly. / She mocked his accent in front of the class.",
+        "We did a mock interview first. / We mocked the candidate’s answers.",
+        "He raised his eyebrows in mock surprise. / He raised his eyebrows in genuine surprise."
+      ],
+      "ja": [
+        "mimic は口調をそっくりまねたこと。mock はクラスの前でその口調をばかにしたこと。",
+        "前者では模擬面接をした。後者では候補者の答えをあざ笑った。同じ mock でも前者は形容詞、後者は動詞。",
+        "前者は驚いたふり、後者は本当に驚いた反応。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "ridicule",
+        "note": {
+          "en": "Make someone or something an object of scorn or laughter.",
+          "ja": "人や物事を嘲笑の的にする。"
+        }
+      },
+      {
+        "word": "tease",
+        "note": {
+          "en": "Make fun of someone in a way that can be playful or hurtful.",
+          "ja": "冗談半分または悪意をもって人をからかう。"
+        }
+      },
+      {
+        "word": "mimic",
+        "note": {
+          "en": "Copy someone’s voice, manner, or movements.",
+          "ja": "声・話し方・動作などをまねる。"
+        }
+      },
+      {
+        "word": "simulated",
+        "note": {
+          "en": "Made to reproduce features of a real situation.",
+          "ja": "実際の状況の特徴を再現した、模擬の。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The verb comes from Old French mocquer ‘to jeer or deride.’ The earlier origin is uncertain. The idea of imitation also appears in the adjective, as in ‘mock exam.’",
+      "ja": "動詞は古フランス語 mocquer（あざ笑う、からかう）に由来。それ以前の語源は不明。「まねる」という意味合いは mock exam などの形容詞用法にもつながる。"
+    },
+    "equivalents": {
+      "de": "verspotten / sich über jemanden lustig machen / die Probeprüfung",
+      "it": "deridere / prendere in giro / la simulazione d’esame",
+      "fr": "se moquer de / l’examen blanc",
+      "es": "burlarse de / el simulacro de examen"
+    },
+    "collocations": {
+      "en": [
+        "mock someone’s accent",
+        "be mocked for making a mistake",
+        "a mock exam",
+        "a mock interview",
+        "a mock trial",
+        "in mock surprise",
+        "mock an API call"
+      ],
+      "ja": [
+        "mock someone’s accent — 人の話し方をばかにする",
+        "be mocked for making a mistake — ミスをしてばかにされる",
+        "a mock exam — 模擬試験",
+        "a mock interview — 模擬面接",
+        "a mock trial — 模擬裁判",
+        "in mock surprise — 驚いたふりをして",
+        "mock an API call — テストでAPI呼び出しを模擬する"
+      ]
+    },
+    "example": {
+      "en": [
+        "Some classmates mocked him for getting the answer wrong.",
+        "I took a mock exam to see whether I could finish within the time limit.",
+        "‘You finished the last slice?’ she asked in mock horror.",
+        "In the unit test, we mocked the email service so no messages would actually be sent."
+      ],
+      "ja": [
+        "Some classmates mocked him for getting the answer wrong. — 答えを間違えたことで、何人かのクラスメイトが彼をばかにした。",
+        "I took a mock exam to see whether I could finish within the time limit. — 制限時間内に解き終えられるか確かめるため、模擬試験を受けた。",
+        "‘You finished the last slice?’ she asked in mock horror. — 「最後の一切れまで食べちゃったの？」と、彼女はわざと大げさに驚いてみせた。",
+        "In the unit test, we mocked the email service so no messages would actually be sent. — 単体テストではメール送信サービスをモックに置き換えて、実際にはメールが送信されないようにした。"
+      ]
+    }
   }
 ]
