@@ -1412,5 +1412,122 @@
         "We thought the demo was foolproof, but we came a cropper when the microphone stopped working. — デモは万全だと思っていたけど、マイクが故障して大失敗した。"
       ]
     }
+  },
+  {
+    "id": "whats-the-word",
+    "sid": "2026-02556",
+    "word": "what’s the word?",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "expression",
+      "informal",
+      "conversation"
+    ],
+    "grammar": {
+      "pos": "fixed question; interrogative phrase",
+      "forms": [
+        "What’s the word?",
+        "What's the word?",
+        "What is the word?"
+      ],
+      "patterns": [
+        "What’s the word on + topic?",
+        "Any word on + topic?",
+        "What’s the word for + thing / idea?",
+        "What’s the word for + thing + in + language?"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/wɑts ðə ˈwɝːd/",
+        "uk": "/wɒts ðə ˈwɜːd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(informal) what news, update, or decision have you heard about the matter we’re interested in?",
+        "what word or expression names this thing or conveys what I’m trying to say?"
+      ],
+      "ja": [
+        "（口語）何か進展あった？ どうなった？ 何て話になってる？",
+        "（語を尋ねたり、思い出そうとしたりして）何て言うんだっけ？ 何という言葉を使うの？"
+      ]
+    },
+    "nuance": {
+      "en": "‘What’s the word?’ can ask for an update when both speakers know the topic. Add ‘on’ to name the topic: ‘What’s the word on the launch?’ ‘Any word on the launch?’ asks whether any news has come in. Use ‘for’ to ask what something is called. A pause and a restart can signal that you’re looking for the right word as you speak.",
+      "ja": "話題が共有されていれば What’s the word? だけで「何か進展あった？」。話題を明示するなら on を使う。Any word on …? は「…について何か連絡や情報が入った？」。物や概念を何と呼ぶか聞くときは for を使う。発話の途中でいったん止めて What’s the word? と言うと、ぴったりの語を探していると伝わる。"
+    },
+    "minimal": {
+      "en": [
+        "What’s the word on the new policy? / What’s the word for this tool?",
+        "Any word on the application? / What’s the word on the application?"
+      ],
+      "ja": [
+        "on は話題についての最新情報、for は物や概念を表す語を尋ねる。",
+        "前者は「申請について何か連絡あった？」と知らせの有無を聞く。後者は「申請、どうなった？」と状況や聞いている内容を尋ねる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "Any updates?",
+        "note": {
+          "en": "A direct, informal way to ask whether anything has changed or whether there is new information.",
+          "ja": "進展や新情報があるかを直接聞くくだけた表現。"
+        }
+      },
+      {
+        "word": "Have you heard anything?",
+        "note": {
+          "en": "Asks whether the listener has received or picked up any news.",
+          "ja": "相手の耳に何か情報が入ったかを尋ねる。"
+        }
+      },
+      {
+        "word": "What’s it called?",
+        "note": {
+          "en": "Asks for the name of an object, place, or other thing.",
+          "ja": "物や場所などの名前を尋ねる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "What’s is the contraction of ‘what is.’ The update sense draws on word meaning ‘news or a message,’ as in ‘We haven’t had word yet.’ The naming sense uses word in its ordinary lexical meaning.",
+      "ja": "what’s は what is の短縮形。進展を聞く用法では、We haven’t had word yet.（まだ知らせは来ていない）の word と同じく「知らせ、連絡」。名称を聞く用法では word は文字どおり「単語、言葉」。"
+    },
+    "equivalents": {
+      "de": "Gibt es was Neues? / Wie nennt man das?",
+      "it": "Ci sono novità? / Come si dice?",
+      "fr": "Quoi de neuf à ce sujet ? / Comment ça s’appelle ?",
+      "es": "¿Hay novedades? / ¿Cómo se dice?"
+    },
+    "collocations": {
+      "en": [
+        "What’s the word on the launch?",
+        "What’s the word from head office?",
+        "Any word yet?",
+        "What’s the word for this in English?"
+      ],
+      "ja": [
+        "What’s the word on the launch? — 公開について何か進展あった？",
+        "What’s the word from head office? — 本社から何て連絡が来てる？",
+        "Any word yet? — もう何か知らせは来た？",
+        "What’s the word for this in English? — これ、英語で何て言うの？"
+      ]
+    },
+    "example": {
+      "en": [
+        "What’s the word on Friday’s meeting? Are we still on?",
+        "She just got back from the budget meeting. What’s the word?",
+        "The ending was almost … what’s the word? Bittersweet.",
+        "What’s the word for the little plastic tip on a shoelace?"
+      ],
+      "ja": [
+        "What’s the word on Friday’s meeting? Are we still on? — 金曜の会議、どうなった？ まだ予定どおり？",
+        "She just got back from the budget meeting. What’s the word? — 彼女、予算会議から戻ったばかりだよ。で、どうなった？",
+        "The ending was almost … what’s the word? Bittersweet. — あの結末は、なんて言うんだろう……ほろ苦かった。",
+        "What’s the word for the little plastic tip on a shoelace? — 靴ひもの先に付いてる小さなプラスチックの部分って、何て言うんだっけ？"
+      ]
+    }
   }
 ]
