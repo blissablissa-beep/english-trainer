@@ -7110,5 +7110,109 @@
         "‘Do you have any medical conditions?’ ‘Yes, I have high blood pressure.’ — 「何か持病はありますか？」「はい、高血圧です」"
       ]
     }
+  },
+  {
+    "id": "hypotension",
+    "sid": "2026-02603",
+    "word": "hypotension",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "health",
+      "medicine"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "hypotension"
+      ],
+      "patterns": [
+        "develop / experience hypotension",
+        "be diagnosed with + type of hypotension",
+        "an episode of hypotension",
+        "hypotension on standing"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌhaɪ.poʊˈten.ʃən/",
+        "uk": "/ˌhaɪ.pəʊˈten.ʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "abnormally low blood pressure"
+      ],
+      "ja": [
+        "血圧が通常より低い状態。低血圧。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Hypotension’ is the medical term; ‘low blood pressure’ is usual in everyday conversation. Hypotension can describe a documented episode as well as a recurring condition. ‘Orthostatic hypotension,’ also called ‘postural hypotension,’ refers to a drop in blood pressure upon standing. A ‘drop in blood pressure’ simply describes a fall from an earlier level.",
+      "ja": "hypotension は医学用語で、日常会話では low blood pressure が自然。繰り返す状態だけでなく、一時的な低血圧にも使える。orthostatic hypotension は postural hypotension とも言い、立ち上がったときに血圧が下がる「起立性低血圧」。a drop in blood pressure は、それまでの値より血圧が下がったことを述べる表現。"
+    },
+    "minimal": {
+      "en": [
+        "Her blood pressure dropped. / She developed hypotension.",
+        "The report mentions hypotension. / The report mentions hypertension."
+      ],
+      "ja": [
+        "前者は血圧が下がったという変化。後者は血圧が低すぎる状態になったこと。",
+        "hypotension は低血圧、hypertension は高血圧。接頭辞 hypo- と hyper- で意味が逆になる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "low blood pressure",
+        "note": {
+          "en": "The ordinary-language equivalent of hypotension.",
+          "ja": "hypotension に当たる日常的な「低血圧」。"
+        }
+      },
+      {
+        "word": "a drop in blood pressure",
+        "note": {
+          "en": "A related phrase describing a decrease from an earlier reading.",
+          "ja": "以前の値から血圧が下がることを表す関連表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Hypo- ‘below normal’ + tension, here referring to pressure. Compare hyper- ‘above normal’ in hypertension.",
+      "ja": "hypo-（基準を下回る）＋ tension（ここでは圧力）。hypertension の hyper- は「基準を上回る」。"
+    },
+    "equivalents": {
+      "de": "der niedrige Blutdruck / die Hypotonie",
+      "it": "l’ipotensione",
+      "fr": "l’hypotension",
+      "es": "la hipotensión"
+    },
+    "collocations": {
+      "en": [
+        "orthostatic hypotension",
+        "postural hypotension",
+        "an episode of hypotension",
+        "symptomatic hypotension"
+      ],
+      "ja": [
+        "orthostatic hypotension — 起立性低血圧",
+        "postural hypotension — 起立性低血圧、体位性低血圧",
+        "an episode of hypotension — 低血圧になった一時期",
+        "symptomatic hypotension — 症状を伴う低血圧"
+      ]
+    },
+    "example": {
+      "en": [
+        "The nurse recorded a brief episode of hypotension after the procedure.",
+        "The clinician checked her blood pressure while she was seated and after she stood up to assess for orthostatic hypotension.",
+        "‘Do you have high blood pressure?’ ‘No, my blood pressure tends to be low.’"
+      ],
+      "ja": [
+        "The nurse recorded a brief episode of hypotension after the procedure. — 看護師は処置後に一時的な低血圧があったことを記録した。",
+        "The clinician checked her blood pressure while she was seated and after she stood up to assess for orthostatic hypotension. — 医療者は起立性低血圧の有無を調べるため、座っているときと立ち上がったあとに彼女の血圧を測った。",
+        "‘Do you have high blood pressure?’ ‘No, my blood pressure tends to be low.’ — 「高血圧ですか？」「いいえ、血圧は低めです」"
+      ]
+    }
   }
 ]
