@@ -4214,5 +4214,257 @@
         "Thanks for giving me a hand with the dishes tonight. — 今夜はお皿洗いを手伝ってくれてありがとう。"
       ]
     }
+  },
+  {
+    "id": "transit",
+    "sid": "2026-02578",
+    "word": "transit",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb",
+      "travel",
+      "logistics"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun; intransitive or transitive verb",
+      "forms": [
+        "transit",
+        "transits",
+        "transited",
+        "transiting"
+      ],
+      "patterns": [
+        "public / mass transit",
+        "transit through + place",
+        "transit a canal",
+        "in transit",
+        "the transit of + planet"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈtræn.zɪt/",
+        "uk": "/ˈtræn.zɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(noun) the movement or transport of people or goods from one place to another, or passage through an intermediate place",
+        "(noun, especially North American) a public transport system",
+        "(verb) to pass through or across a place on the way to a destination",
+        "(countable noun, astronomy) the passage of a smaller-looking celestial body across the face of another as seen by an observer"
+      ],
+      "ja": [
+        "（名詞）人や物の移動・輸送。途中の場所を経由すること、通過。",
+        "（名詞、主に北米）バスや鉄道などの公共交通、公共交通機関。",
+        "（動詞）目的地への途中である場所を通過する、経由する。",
+        "（可算名詞、天文）観測者から見て、見かけの小さい天体が別の天体の前面を横切る現象。天体の通過。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Public transit’ is common in North America; ‘public transport’ is the usual British equivalent. In logistics, ‘transit time’ is the time spent getting a shipment from one point to another. ‘Transit through an airport’ emphasizes passing through it en route, while ‘transfer at an airport’ emphasizes changing flights. ‘Transit’ is usually uncountable for transportation; ‘a transit of Venus’ names a particular astronomical event.",
+      "ja": "public transit は北米でよく使う「公共交通」。英国では public transport が一般的。物流の transit time はある地点から別の地点までの輸送にかかる時間。transit through an airport は経由地として空港を通ること、transfer at an airport はその空港で便を乗り継ぐことに焦点がある。交通・輸送の transit は通常不可算で、a transit of Venus は個々の金星の太陽面通過を指す可算用法。"
+    },
+    "minimal": {
+      "en": [
+        "We used public transit to get around. / We transferred to a different bus downtown.",
+        "The goods were held up in transit. / The goods were held up before dispatch."
+      ],
+      "ja": [
+        "public transit は移動に公共交通機関を利用したこと。transferred は中心街で別のバスに乗り換えたこと。",
+        "前者では輸送途中で、後者では発送前に荷物が滞った。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "transportation",
+        "note": {
+          "en": "The general US word for moving people or goods or for the available means of travel.",
+          "ja": "人や物の輸送、または移動手段を広く指す米語。"
+        }
+      },
+      {
+        "word": "public transport",
+        "note": {
+          "en": "The usual British equivalent of North American public transit.",
+          "ja": "北米の public transit に当たる、英国で一般的な表現。"
+        }
+      },
+      {
+        "word": "passage",
+        "note": {
+          "en": "The act of going through or across a place.",
+          "ja": "ある地点や区域を通ること。通過。"
+        }
+      },
+      {
+        "word": "pass through",
+        "note": {
+          "en": "An everyday verb phrase for going through somewhere on the way elsewhere.",
+          "ja": "目的地への途中である場所を通る、という日常表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin transitus ‘passage,’ from transire ‘to go across or pass through,’ built from trans- ‘across’ and ire ‘to go.’",
+      "ja": "ラテン語 transitus（通過）に由来し、transire（横切る、通り抜ける）にさかのぼる。trans-（横切って）＋ ire（行く）。"
+    },
+    "equivalents": {
+      "de": "der Transit / die Durchreise / der öffentliche Nahverkehr",
+      "it": "il transito / il trasporto pubblico",
+      "fr": "le transit / les transports en commun",
+      "es": "el tránsito / el transporte público"
+    },
+    "collocations": {
+      "en": [
+        "public transit network",
+        "mass transit",
+        "transit time",
+        "transit passengers",
+        "transit through an airport",
+        "the transit of Venus"
+      ],
+      "ja": [
+        "public transit network — 公共交通網",
+        "mass transit — 大量輸送を担う公共交通機関",
+        "transit time — 輸送所要時間",
+        "transit passengers — 乗り継ぎ・通過旅客",
+        "transit through an airport — 空港を経由する",
+        "the transit of Venus — 金星の太陽面通過"
+      ]
+    },
+    "example": {
+      "en": [
+        "The city is expanding its public transit network to serve the new neighbourhood.",
+        "The shorter route cut transit time by two days.",
+        "We transited through Singapore on our way to Sydney."
+      ],
+      "ja": [
+        "The city is expanding its public transit network to serve the new neighbourhood. — 市は新しい住宅地区にも交通手段を提供するため、公共交通網を拡張している。",
+        "The shorter route cut transit time by two days. — より短い経路に切り替えたことで、輸送時間が2日短くなった。",
+        "We transited through Singapore on our way to Sydney. — シドニーへ向かう途中でシンガポールを経由した。"
+      ]
+    }
+  },
+  {
+    "id": "in-transit",
+    "sid": "2026-02579",
+    "word": "in transit",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "phrase",
+      "logistics",
+      "travel"
+    ],
+    "grammar": {
+      "pos": "fixed prepositional phrase",
+      "forms": [
+        "in transit"
+      ],
+      "patterns": [
+        "be / still be in transit",
+        "while in transit",
+        "be lost / damaged / delayed in transit",
+        "goods / passengers / data in transit"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪn ˈtræn.zɪt/",
+        "uk": "/ɪn ˈtræn.zɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "being transported between places, or during transportation",
+        "on the way somewhere, especially while passing through an intermediate point",
+        "(computing) being transmitted over a network or between systems"
+      ],
+      "ja": [
+        "（荷物などが）輸送中で、輸送の途中で。",
+        "（人が）移動中で、経由地や乗り継ぎの途中で。",
+        "（IT）データがネットワークやシステム間で送信されている途中で。通信中の。"
+      ]
+    },
+    "nuance": {
+      "en": "‘In transit’ describes the stage between sending and arrival. In parcel tracking it is broader than ‘out for delivery,’ which normally refers to the final delivery stage. ‘In transit’ can describe a shipment still passing through the carrier’s network. For people, ‘on the way’ is more conversational. In data contexts, ‘in transit’ is commonly paired with ‘at rest,’ referring to data being transmitted and data being stored, respectively.",
+      "ja": "発送から到着までの途中を表す。荷物追跡の in transit（輸送中）は、通常は最終配達の段階を指す out for delivery（配達中）より範囲が広く、配送網の途中にある荷物にも使う。人の移動を日常的に言うなら on the way が自然な場合も多い。ITでは data in transit（送信中のデータ）と data at rest（保存中のデータ）が対になる。"
+    },
+    "minimal": {
+      "en": [
+        "The order has been dispatched. / The order is in transit.",
+        "The parcel is in transit. / The parcel is out for delivery.",
+        "The data is encrypted in transit. / The data is encrypted at rest."
+      ],
+      "ja": [
+        "dispatched は発送したという出来事を表し、in transit は届くまでの途中という状態を表す。",
+        "前者は輸送途中。後者は通常、届け先へ向かう最終配達の段階。",
+        "前者はデータを送信中に暗号化し、後者は保存している状態で暗号化する。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "on the way",
+        "note": {
+          "en": "A conversational expression for someone or something heading to a destination.",
+          "ja": "目的地に向かう途中だと言う日常表現。"
+        }
+      },
+      {
+        "word": "en route",
+        "note": {
+          "en": "Means on the way to a destination and can take ‘to + destination.’",
+          "ja": "目的地への途中で。en route to ～ の形で行き先を示せる。"
+        }
+      },
+      {
+        "word": "being transported",
+        "note": {
+          "en": "An explicit paraphrase for goods or people undergoing transport.",
+          "ja": "荷物や人が輸送されている最中という意味を明示する言い方。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "In + transit ‘passage or movement.’ In marks the state or stage of being on the way, as in ‘in progress.’ The expression normally has no article.",
+      "ja": "in ＋ transit（通過、移動）。in progress（進行中）と同じように、in はその状態や段階の途中にあることを示す。通常は冠詞を入れず in transit と言う。"
+    },
+    "equivalents": {
+      "de": "unterwegs / auf dem Transport",
+      "it": "in transito / durante il trasporto",
+      "fr": "en transit / pendant le transport",
+      "es": "en tránsito / durante el transporte"
+    },
+    "collocations": {
+      "en": [
+        "still in transit",
+        "lost in transit",
+        "damaged in transit",
+        "passengers in transit",
+        "data in transit"
+      ],
+      "ja": [
+        "still in transit — まだ輸送中",
+        "lost in transit — 輸送中に紛失した",
+        "damaged in transit — 輸送中に破損した",
+        "passengers in transit — 乗り継ぎ・経由中の旅客",
+        "data in transit — 送信中のデータ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The tracking page says the parcel is still in transit.",
+        "One of the boxes was damaged in transit.",
+        "I was in transit between flights when your message came through."
+      ],
+      "ja": [
+        "The tracking page says the parcel is still in transit. — 追跡ページでは、荷物はまだ輸送中と表示されている。",
+        "One of the boxes was damaged in transit. — 箱の一つが輸送中に破損した。",
+        "I was in transit between flights when your message came through. — メッセージが届いたとき、ちょうど飛行機の乗り継ぎ途中だった。"
+      ]
+    }
   }
 ]
