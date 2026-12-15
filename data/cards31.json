@@ -5999,5 +5999,211 @@
         "A cold winter in one region can occur even as global warming continues. — 地球温暖化が続いていても、ある地域で寒い冬になることはある。"
       ]
     }
+  },
+  {
+    "id": "fossil-fuel",
+    "sid": "2026-02593",
+    "word": "fossil fuel",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "energy",
+      "climate"
+    ],
+    "grammar": {
+      "pos": "countable noun, often plural",
+      "forms": [
+        "fossil fuel",
+        "fossil fuels"
+      ],
+      "patterns": [
+        "burn fossil fuels",
+        "rely on fossil fuels",
+        "phase out fossil fuels",
+        "fossil fuel + use / consumption"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈfɑː.səl ˌfuː.əl/",
+        "uk": "/ˈfɒs.əl ˌfjʊəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a fuel such as coal, oil, or natural gas, formed from ancient organic matter over geological time"
+      ],
+      "ja": [
+        "石炭・石油・天然ガスなど、古い生物由来の有機物から長い地質学的時間をかけてできた燃料。化石燃料。"
+      ]
+    },
+    "nuance": {
+      "en": "Use ‘a fossil fuel’ to classify one fuel and ‘fossil fuels’ for the category in general. ‘Fossil fuel use’ describes the use of those fuels, while ‘fossil fuel emissions’ refers to releases associated with their use or production. Burning fossil fuels releases carbon dioxide.",
+      "ja": "種類を一つ挙げるときは a fossil fuel、化石燃料全般を指すときは複数形の fossil fuels がよく使われる。fossil fuel use は化石燃料の使用、fossil fuel emissions はその使用や生産に伴う排出を指す。化石燃料を燃やすと二酸化炭素が出る。"
+    },
+    "minimal": {
+      "en": [
+        "Natural gas is a fossil fuel. / Carbon dioxide is a greenhouse gas.",
+        "The plant burns fossil fuels. / The plant emits greenhouse gases."
+      ],
+      "ja": [
+        "天然ガスは燃料の分類、二酸化炭素は温室効果に寄与する気体の分類。",
+        "burn は燃料を燃やすこと、emit は気体を排出すること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "non-renewable fuel",
+        "note": {
+          "en": "A broader term for fuel that is not replenished on human timescales.",
+          "ja": "人間の時間尺度では補充されない燃料を広く指す。"
+        }
+      },
+      {
+        "word": "coal, oil, and natural gas",
+        "note": {
+          "en": "The main examples of fossil fuels.",
+          "ja": "化石燃料の代表例。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Fossil + fuel. ‘Fossil’ points to the fuel’s origin in ancient organic matter.",
+      "ja": "fossil（化石の）＋ fuel（燃料）。fossil は古い生物由来の有機物からできたという成り立ちを示す。"
+    },
+    "equivalents": {
+      "de": "der fossile Brennstoff",
+      "it": "il combustibile fossile",
+      "fr": "le combustible fossile",
+      "es": "el combustible fósil"
+    },
+    "collocations": {
+      "en": [
+        "burn fossil fuels",
+        "rely on fossil fuels",
+        "phase out fossil fuels",
+        "fossil fuel consumption"
+      ],
+      "ja": [
+        "burn fossil fuels — 化石燃料を燃やす",
+        "rely on fossil fuels — 化石燃料に依存する",
+        "phase out fossil fuels — 化石燃料の使用を段階的に廃止する",
+        "fossil fuel consumption — 化石燃料の消費"
+      ]
+    },
+    "example": {
+      "en": [
+        "The country plans to reduce its reliance on fossil fuels.",
+        "Burning fossil fuels to generate electricity releases carbon dioxide."
+      ],
+      "ja": [
+        "The country plans to reduce its reliance on fossil fuels. — その国は化石燃料への依存を減らす計画だ。",
+        "Burning fossil fuels to generate electricity releases carbon dioxide. — 発電のために化石燃料を燃やすと、二酸化炭素が排出される。"
+      ]
+    }
+  },
+  {
+    "id": "greenhouse-gas",
+    "sid": "2026-02594",
+    "word": "greenhouse gas",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "climate",
+      "science"
+    ],
+    "grammar": {
+      "pos": "countable noun, often plural",
+      "forms": [
+        "greenhouse gas",
+        "greenhouse gases"
+      ],
+      "patterns": [
+        "emit / release greenhouse gases",
+        "greenhouse gas emissions",
+        "reduce greenhouse gas emissions",
+        "the concentration of greenhouse gases"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈɡriːn.haʊs ˌɡæs/",
+        "uk": "/ˈɡriːn.haʊs ˌɡæs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a gas, such as carbon dioxide or methane, that absorbs and re-emits infrared radiation and contributes to the greenhouse effect"
+      ],
+      "ja": [
+        "二酸化炭素やメタンなど、赤外線を吸収して再放射し、温室効果に寄与する気体。温室効果ガス。"
+      ]
+    },
+    "nuance": {
+      "en": "Use ‘greenhouse gases’ for the gases themselves and ‘greenhouse gas emissions’ for their release or the amount released. In ‘greenhouse gas emissions,’ gas is singular because it modifies emissions. ‘Carbon dioxide emissions’ specifies one greenhouse gas.",
+      "ja": "greenhouse gases は気体そのもの。greenhouse gas emissions は温室効果ガスの排出や排出量。greenhouse gas emissions では greenhouse gas が emissions を修飾するので、gas は単数形。carbon dioxide emissions と言えば二酸化炭素に対象を絞る。"
+    },
+    "minimal": {
+      "en": [
+        "Methane is a greenhouse gas. / Methane contributes to the greenhouse effect.",
+        "The report tracks greenhouse gas emissions. / The report tracks atmospheric greenhouse gas concentrations."
+      ],
+      "ja": [
+        "前者はメタンが何の種類の気体かを述べる。後者はメタンがどの現象に寄与するかを述べる。",
+        "前者は排出量、後者は大気中に存在するガスの濃度を追跡している。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "heat-trapping gas",
+        "note": {
+          "en": "A plain-language alternative often used when explaining climate science.",
+          "ja": "気候科学の説明で使う平易な言い換え。"
+        }
+      },
+      {
+        "word": "GHG",
+        "note": {
+          "en": "An abbreviation for greenhouse gas, often seen in reports as ‘GHG emissions.’",
+          "ja": "greenhouse gas の略。報告書などでは GHG emissions と書くことがある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Greenhouse + gas. The name refers to the gas’s role in the greenhouse effect.",
+      "ja": "greenhouse（温室）＋ gas（気体）。温室効果に寄与する気体という意味。"
+    },
+    "equivalents": {
+      "de": "das Treibhausgas",
+      "it": "il gas serra",
+      "fr": "le gaz à effet de serre",
+      "es": "el gas de efecto invernadero"
+    },
+    "collocations": {
+      "en": [
+        "emit greenhouse gases",
+        "greenhouse gas emissions",
+        "reduce greenhouse gas emissions",
+        "atmospheric greenhouse gas concentrations"
+      ],
+      "ja": [
+        "emit greenhouse gases — 温室効果ガスを排出する",
+        "greenhouse gas emissions — 温室効果ガスの排出・排出量",
+        "reduce greenhouse gas emissions — 温室効果ガスの排出量を減らす",
+        "atmospheric greenhouse gas concentrations — 大気中の温室効果ガス濃度"
+      ]
+    },
+    "example": {
+      "en": [
+        "Carbon dioxide and methane are both greenhouse gases.",
+        "The city publishes an annual report on its greenhouse gas emissions."
+      ],
+      "ja": [
+        "Carbon dioxide and methane are both greenhouse gases. — 二酸化炭素もメタンも温室効果ガスだ。",
+        "The city publishes an annual report on its greenhouse gas emissions. — 市は温室効果ガス排出量に関する報告書を毎年公表している。"
+      ]
+    }
   }
 ]
