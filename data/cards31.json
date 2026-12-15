@@ -2517,5 +2517,134 @@
         "I’m committed to practising Spanish every day, even if it’s only for ten minutes. — たとえ10分だけでも、毎日スペイン語を練習すると決めている。"
       ]
     }
+  },
+  {
+    "id": "set-forth",
+    "sid": "2026-02565",
+    "word": "set forth",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "phrasal verb",
+      "formal",
+      "legal English",
+      "literary"
+    ],
+    "grammar": {
+      "pos": "phrasal verb (transitive or intransitive, depending on sense)",
+      "forms": [
+        "set forth",
+        "sets forth",
+        "setting forth"
+      ],
+      "patterns": [
+        "set forth + terms / requirements / arguments",
+        "the terms set forth in + document / provision",
+        "as set forth in + document / section",
+        "set forth on + journey / expedition"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/set ˈfɔːrθ/",
+        "uk": "/set ˈfɔːθ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(formal, transitive) to state or explain facts, reasons, terms, or requirements, especially in a document",
+        "(literary, intransitive) to begin a journey"
+      ],
+      "ja": [
+        "（改まった他動詞用法）事実・理由・条件・要件などを明示する、記載する、説明する。",
+        "（文学的な自動詞用法）出発する、旅に出る。"
+      ]
+    },
+    "nuance": {
+      "en": "In legal and other formal writing, ‘set forth’ points to where terms, requirements, or information are stated. ‘The terms set forth in Schedule A’ means ‘the terms that are set forth in Schedule A.’ In a report or speech, ‘set forth an argument’ means to present it in an organized way. In the departure sense, ‘set forth’ has a literary tone; ‘set off’ is common in everyday speech.",
+      "ja": "契約書などでは条件・要件・情報がどこに示されているかを表す。the terms set forth in Schedule A の set forth は過去分詞で、the terms that are set forth in Schedule A（別紙Aに定める条件）と同じ構造。報告書や発言で set forth an argument と言えば、論旨を整理して述べること。出発の意味では文学的な響きがあり、日常では set off がよく使われる。"
+    },
+    "minimal": {
+      "en": [
+        "The report sets forth the committee’s reasons. / The report summarizes the committee’s reasons.",
+        "The agreement sets forth the repayment terms. / The agreement refers to the repayment terms in a separate document.",
+        "The explorers set forth at dawn. / We set off for the airport at dawn."
+      ],
+      "ja": [
+        "set forth は委員会の理由を明示する。summarize は理由を要約する。",
+        "前者では返済条件が契約書に記載されている。後者では契約書が、別の文書にある返済条件に言及している。",
+        "どちらも夜明けに出発したことを表す。set forth は物語調、set off は日常的な響き。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "set out",
+        "note": {
+          "en": "Can introduce the content of a document or present a plan or an argument in an organized way.",
+          "ja": "文書の内容を示したり、計画や論旨を整理して述べたりする。"
+        }
+      },
+      {
+        "word": "state",
+        "note": {
+          "en": "Say or write something clearly or explicitly.",
+          "ja": "はっきり述べる、明記する。"
+        }
+      },
+      {
+        "word": "stipulate",
+        "note": {
+          "en": "Specify something as a condition or requirement.",
+          "ja": "条件や要件として定める。"
+        }
+      },
+      {
+        "word": "set off",
+        "note": {
+          "en": "Begin a journey; the ordinary conversational alternative in the travel sense.",
+          "ja": "出発する。旅立つ意味での日常的な言い方。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Set + forth (‘forward’ or ‘out’). In the travel sense, forth suggests moving onward; in the formal sense, it helps convey putting something before a reader or audience.",
+      "ja": "set ＋ forth（前へ、外へ）。旅立つ用法では先へ進むこと、改まった用法では内容を読み手や聞き手の前に示すことが語感の手がかりになる。"
+    },
+    "equivalents": {
+      "de": "darlegen / festlegen / aufbrechen",
+      "it": "esporre / stabilire / mettersi in viaggio",
+      "fr": "exposer / énoncer / se mettre en route",
+      "es": "exponer / establecer / ponerse en camino"
+    },
+    "collocations": {
+      "en": [
+        "set forth the terms of an agreement",
+        "set forth the reasons for a decision",
+        "set forth an argument",
+        "the requirements set forth in Section 4",
+        "as set forth in Schedule A",
+        "set forth on a journey"
+      ],
+      "ja": [
+        "set forth the terms of an agreement — 契約の条件を定める",
+        "set forth the reasons for a decision — 判断の理由を明示する",
+        "set forth an argument — 論旨を整理して述べる",
+        "the requirements set forth in Section 4 — 第4条に定める要件",
+        "as set forth in Schedule A — 別紙Aに記載されているとおり",
+        "set forth on a journey — 旅に出る"
+      ]
+    },
+    "example": {
+      "en": [
+        "The supplier must meet the requirements set forth in Section 4.",
+        "The report sets forth the reasons for the committee’s recommendation.",
+        "At first light, they set forth on the final leg of their journey."
+      ],
+      "ja": [
+        "The supplier must meet the requirements set forth in Section 4. — 供給者は第4条に定める要件を満たさなければならない。",
+        "The report sets forth the reasons for the committee’s recommendation. — 報告書は委員会がその勧告を行った理由を明示している。",
+        "At first light, they set forth on the final leg of their journey. — 夜が明けると、彼らは旅の最後の行程へと出発した。"
+      ]
+    }
   }
 ]
