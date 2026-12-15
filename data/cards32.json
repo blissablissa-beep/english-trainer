@@ -112,5 +112,232 @@
         "The original timetable proved impractical once we factored in travel time. — 移動時間も考慮すると、当初の日程には無理があると分かった。"
       ]
     }
+  },
+  {
+    "id": "spook",
+    "sid": "2026-02630",
+    "word": "spook",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "noun",
+      "informal"
+    ],
+    "grammar": {
+      "pos": "transitive or intransitive verb; countable noun",
+      "forms": [
+        "spook",
+        "spooks",
+        "spooked",
+        "spooking"
+      ],
+      "patterns": [
+        "spook + person / animal / investors",
+        "get spooked by + noun",
+        "a horse spooks at + noun",
+        "a spook / spooks"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/spuːk/",
+        "uk": "/spuːk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(verb) to frighten, startle, or make someone or an animal nervous; also to react suddenly in fright",
+        "(noun, informal) a ghost",
+        "(noun, chiefly US slang) a spy or intelligence agent"
+      ],
+      "ja": [
+        "（動詞）人や動物をびくっとさせる、おびえさせる。不安にさせる。自動詞では、急におびえる。",
+        "（名詞、口語）幽霊、お化け。",
+        "（名詞、主に米語の俗語）スパイ、諜報員。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Spook’ can describe a sudden frightened reaction, as when a horse hears a bang, or nervousness that prompts people to change course, as in ‘spook investors.’ ‘Startle’ emphasizes sudden surprise. ‘Spooked’ describes the person or animal’s reaction; ‘spooky’ describes what seems eerie. The noun has also been used as a racist slur against Black people; the ghost and spy senses depend on context.",
+      "ja": "spook は、大きな音に馬がおびえるような急な反応にも、spook investors（投資家を不安にさせる）のように行動を変えかねない不安にも使う。startle は驚きの急さに焦点がある。spooked はおびえた側、spooky は不気味に感じられるものを表す。名詞には黒人に対する差別語としての用法もあり、幽霊・スパイの意味は文脈で判断する。"
+    },
+    "minimal": {
+      "en": [
+        "The sudden noise spooked the horse. / The horse spooked at the sudden noise.",
+        "The sound spooked me. / The sound was spooky."
+      ],
+      "ja": [
+        "前者は音を主語にして「馬をおびえさせた」。後者は馬を主語にして「音におびえた」。",
+        "前者は音を聞いて実際にびくっとしたこと。後者は音が不気味に聞こえたこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "startle",
+        "note": {
+          "en": "Make someone react suddenly with surprise or fright.",
+          "ja": "急にびくっとさせる。"
+        }
+      },
+      {
+        "word": "unnerve",
+        "note": {
+          "en": "Make someone lose confidence or feel uneasy.",
+          "ja": "人を不安にさせ、落ち着きを失わせる。"
+        }
+      },
+      {
+        "word": "ghost",
+        "note": {
+          "en": "The ordinary word for the spirit of a dead person.",
+          "ja": "幽霊を指す一般的な語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Dutch spook ‘ghost,’ from Middle Dutch spooc. The verb developed senses connected with haunting and frightening.",
+      "ja": "オランダ語 spook（幽霊）に由来し、中期オランダ語 spooc にさかのぼる。動詞では、幽霊が出ることや、人を怖がらせることを表すようになった。"
+    },
+    "equivalents": {
+      "de": "erschrecken / verunsichern / das Gespenst",
+      "it": "spaventare / il fantasma",
+      "fr": "effrayer / le fantôme",
+      "es": "asustar / el fantasma"
+    },
+    "collocations": {
+      "en": [
+        "spook a horse",
+        "spook investors",
+        "get spooked by a loud noise"
+      ],
+      "ja": [
+        "spook a horse — 馬をおびえさせる",
+        "spook investors — 投資家を不安にさせる",
+        "get spooked by a loud noise — 大きな音にびくっとする"
+      ]
+    },
+    "example": {
+      "en": [
+        "A firework went off nearby and spooked the horse.",
+        "The unexpected announcement spooked investors.",
+        "The children dressed up as spooks for Halloween."
+      ],
+      "ja": [
+        "A firework went off nearby and spooked the horse. — 近くで花火が鳴り、馬がびくっとした。",
+        "The unexpected announcement spooked investors. — 予想外の発表に投資家は不安を覚えた。",
+        "The children dressed up as spooks for Halloween. — 子どもたちはハロウィーンにお化けの仮装をした。"
+      ]
+    }
+  },
+  {
+    "id": "spooky",
+    "sid": "2026-02631",
+    "word": "spooky",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "informal"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "spooky",
+        "spookier",
+        "spookiest"
+      ],
+      "patterns": [
+        "a spooky + place / sound / coincidence",
+        "look / sound / feel spooky",
+        "get spooky after dark"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈspuː.ki/",
+        "uk": "/ˈspuː.ki/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "strange and frightening or unsettling, often in a way that suggests ghosts or something unexplained"
+      ],
+      "ja": [
+        "不気味な、ぞくっとするような。幽霊や説明のつかない何かを連想させることがある。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Spooky’ often describes an atmosphere, sound, or uncanny coincidence. It can have a playful tone, especially in Halloween contexts. ‘Scary’ is broader and can describe ordinary danger. ‘Eerie’ often suits a strange stillness or silence. A place can be spooky without anyone claiming it is haunted.",
+      "ja": "spooky は雰囲気や音、妙な偶然などの不気味さを表す。ハロウィーンの話なら、怖さを楽しむ響きにもなる。scary はもっと広く、身の危険にも使える。eerie は異様な静けさなどによく合う。a spooky house は不気味に感じられる家で、a haunted house は幽霊が出るとされる家。"
+    },
+    "minimal": {
+      "en": [
+        "It was spooky walking through the empty station at night. / It was scary when the car skidded on the ice.",
+        "The old house looked spooky. / I got spooked when the door slammed."
+      ],
+      "ja": [
+        "前者は夜の無人駅の不気味さ。後者は車が滑って身の危険を感じた怖さ。",
+        "前者は家の見た目や雰囲気を表す。後者はドアが勢いよく閉まったときの自分の反応。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "eerie",
+        "note": {
+          "en": "Strange in a way that makes you uneasy, often quietly so.",
+          "ja": "静かで異様な感じなどが不安を誘う、不気味な。"
+        }
+      },
+      {
+        "word": "creepy",
+        "note": {
+          "en": "Informal for something that makes you uneasy or uncomfortable; can also describe a person’s behavior.",
+          "ja": "ぞっとする、気味が悪い。人の振る舞いにも使える口語。"
+        }
+      },
+      {
+        "word": "scary",
+        "note": {
+          "en": "A broad everyday word for things that cause fear.",
+          "ja": "怖いものを広く指せる日常語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Spook ‘ghost’ + the adjective suffix -y. The adjective also describes eerie things that are not explicitly connected with ghosts.",
+      "ja": "spook（幽霊）＋形容詞を作る接尾辞 -y。幽霊に直接関係しない不気味さにも使う。"
+    },
+    "equivalents": {
+      "de": "unheimlich / gruselig",
+      "it": "inquietante / spettrale",
+      "fr": "étrange et inquiétant / effrayant",
+      "es": "inquietante / espeluznante"
+    },
+    "collocations": {
+      "en": [
+        "a spooky atmosphere",
+        "a spooky story",
+        "a spooky coincidence",
+        "a spooky sound"
+      ],
+      "ja": [
+        "a spooky atmosphere — 不気味な雰囲気",
+        "a spooky story — ぞくっとする話",
+        "a spooky coincidence — 不気味なほどの偶然",
+        "a spooky sound — 不気味な音"
+      ]
+    },
+    "example": {
+      "en": [
+        "The empty station felt spooky after the last train had left.",
+        "We both dreamed about the same place on the same night. That’s a spooky coincidence.",
+        "The children wanted to hear a spooky story before bed."
+      ],
+      "ja": [
+        "The empty station felt spooky after the last train had left. — 終電が出たあとの無人の駅は、なんだか不気味だった。",
+        "We both dreamed about the same place on the same night. That’s a spooky coincidence. — ぼくらは同じ夜に同じ場所の夢を見た。不気味な偶然だね。",
+        "The children wanted to hear a spooky story before bed. — 子どもたちは寝る前に、ちょっとぞくっとする話を聞きたがった。"
+      ]
+    }
   }
 ]
