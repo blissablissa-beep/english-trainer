@@ -6323,5 +6323,118 @@
         "The sensor records the emission of light from the sample. — センサーは試料からの光の放出を記録する。"
       ]
     }
+  },
+  {
+    "id": "renewable-energy",
+    "sid": "2026-02596",
+    "word": "renewable energy",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "energy",
+      "climate"
+    ],
+    "grammar": {
+      "pos": "uncountable noun phrase",
+      "forms": [
+        "renewable energy"
+      ],
+      "patterns": [
+        "generate / use renewable energy",
+        "invest in renewable energy",
+        "switch to renewable energy",
+        "renewable energy sources"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/rɪˌnuː.ə.bəl ˈen.ɚ.dʒi/",
+        "uk": "/rɪˌnjuː.ə.bəl ˈen.ə.dʒi/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "energy obtained from naturally replenished sources such as sunlight, wind, moving water, or geothermal heat"
+      ],
+      "ja": [
+        "太陽光・風・水の流れ・地熱など、自然に補充される資源から得られるエネルギー。再生可能エネルギー。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Renewable’ concerns how the source is replenished. ‘Low-carbon’ concerns greenhouse gas emissions, and ‘clean energy’ often refers broadly to low-emission energy, with definitions varying by context. For instance, nuclear power can be described as low-carbon, while its uranium fuel is non-renewable. Use ‘renewable energy’ for energy in general and ‘renewables’ as a plural shorthand for renewable sources or technologies.",
+      "ja": "renewable は資源が補充されるかに注目する語。low-carbon は温室効果ガスの排出量に注目し、clean energy は排出の少ないエネルギーを広く指すことがある。clean の範囲は文脈による。例えば原子力は低炭素とされるが、燃料のウランは非再生資源。エネルギー全般は不可算の renewable energy、電源や技術をまとめて指す略称には複数形の renewables が使える。"
+    },
+    "minimal": {
+      "en": [
+        "Wind power is a source of renewable energy. / Coal is a fossil fuel.",
+        "The company buys renewable electricity. / The company uses renewable energy for electricity and heating."
+      ],
+      "ja": [
+        "風力は再生可能エネルギーの供給源。石炭は化石燃料。",
+        "renewable electricity は電力に限定する。renewable energy は電力や暖房用の熱などを含められる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "renewables",
+        "note": {
+          "en": "A common plural shorthand for renewable energy sources or technologies.",
+          "ja": "再生可能エネルギー源や関連技術をまとめて指す略称。"
+        }
+      },
+      {
+        "word": "clean energy",
+        "note": {
+          "en": "A related term commonly used for energy with relatively low emissions. Its scope varies by context.",
+          "ja": "低排出のエネルギーを指す関連語。対象範囲は文脈による。"
+        }
+      },
+      {
+        "word": "renewable power",
+        "note": {
+          "en": "A related phrase often used for electricity generated from renewable sources.",
+          "ja": "再生可能な資源を使った発電や電力を指すことが多い表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Renewable is renew + -able. Here renew means to replenish a resource. Energy refers to the energy obtained from that resource.",
+      "ja": "renewable は renew（補充する、回復させる）＋ -able（できる）。energy はその資源から得られるエネルギーを指す。"
+    },
+    "equivalents": {
+      "de": "die erneuerbare Energie / erneuerbare Energien",
+      "it": "l’energia rinnovabile",
+      "fr": "l’énergie renouvelable",
+      "es": "la energía renovable"
+    },
+    "collocations": {
+      "en": [
+        "renewable energy sources",
+        "generate electricity from renewables",
+        "invest in renewable energy",
+        "switch to renewable energy",
+        "expand renewable energy capacity"
+      ],
+      "ja": [
+        "renewable energy sources — 再生可能エネルギー源",
+        "generate electricity from renewables — 再生可能エネルギー源で発電する",
+        "invest in renewable energy — 再生可能エネルギーに投資する",
+        "switch to renewable energy — 再生可能エネルギーに切り替える",
+        "expand renewable energy capacity — 再生可能エネルギーの供給能力を拡大する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The island now gets most of its electricity from renewable sources such as wind and solar.",
+        "The city is investing in renewable energy to reduce its reliance on fossil fuels.",
+        "The company switched to renewable electricity for its offices, but it still uses gas for heating."
+      ],
+      "ja": [
+        "The island now gets most of its electricity from renewable sources such as wind and solar. — その島では今、電力の大半を風力や太陽光などの再生可能エネルギー源でまかなっている。",
+        "The city is investing in renewable energy to reduce its reliance on fossil fuels. — 市は化石燃料への依存を減らすため、再生可能エネルギーに投資している。",
+        "The company switched to renewable electricity for its offices, but it still uses gas for heating. — その会社はオフィスの電力を再生可能エネルギー由来に切り替えたが、暖房にはまだガスを使っている。"
+      ]
+    }
   }
 ]
