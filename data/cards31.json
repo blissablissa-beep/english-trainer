@@ -3295,5 +3295,145 @@
         "I forgot to clock out before I left. — 職場を出る前に退勤の打刻をするのを忘れた。"
       ]
     }
+  },
+  {
+    "id": "dispatch",
+    "sid": "2026-02571",
+    "word": "dispatch",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "noun",
+      "logistics",
+      "journalism"
+    ],
+    "grammar": {
+      "pos": "transitive verb; countable or uncountable noun",
+      "forms": [
+        "dispatch",
+        "dispatches",
+        "dispatched",
+        "dispatching",
+        "despatch (also UK)"
+      ],
+      "patterns": [
+        "dispatch A to + destination",
+        "be dispatched from + origin",
+        "ready for dispatch",
+        "a dispatch from + place / correspondent",
+        "with dispatch"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/dɪˈspætʃ/",
+        "uk": "/dɪˈspætʃ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(verb) to send goods, a message, people, or a vehicle to a destination for a particular purpose",
+        "(verb) to deal with, finish, or defeat something or someone quickly",
+        "(verb, formal or literary) to kill",
+        "(uncountable noun) the act of sending goods or people; in ‘with dispatch,’ speed and efficiency",
+        "(countable noun) a report from a correspondent or an official message sent from one place to another"
+      ],
+      "ja": [
+        "（動詞）品物や連絡を発送・送信する。人員や車両を目的地に派遣する、出動させる。",
+        "（動詞）仕事などを手早く片づける、相手を短時間で退ける。",
+        "（動詞、改まった・文学的な用法）殺す、始末する。",
+        "（不可算名詞）発送・派遣。with dispatch では「手際よく、速やかに」。",
+        "（可算名詞）特派員などから届く現地報告、特電。官公庁などが送る公的な通信、公電。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Dispatch’ is a more formal or operational choice than ‘send.’ For an order, dispatch refers to sending it out; delivery refers to getting it to the recipient. In an emergency-service context, ‘dispatch an ambulance’ means send it in response to a call. A journalist’s ‘dispatch from …’ is a report filed from a location. ‘Despatch’ is an alternative spelling found in British English.",
+      "ja": "send よりも改まった響きがあり、物流や緊急対応など、業務として送り出す場面で使いやすい。荷物の dispatch は「発送」、delivery は受取人のもとへの「配達」。dispatch an ambulance は通報に応じて救急車を出動させること。記者が現地から送った記事は a dispatch from …。英国では despatch という綴りもある。"
+    },
+    "minimal": {
+      "en": [
+        "Your order has been dispatched. / Your order has been delivered.",
+        "The hospital dispatched a medical team. / The hospital deployed a medical team at the shelter.",
+        "The supplies are ready for dispatch. / I read a dispatch from the island."
+      ],
+      "ja": [
+        "前者は出荷元から発送済み。後者は受取先に配達済み。",
+        "dispatch は医療チームを送り出したこと。deploy は医療チームを避難所に配置し、活動できる状態にしたこと。",
+        "前者の dispatch は不可算で発送という行為。後者の a dispatch は可算で、島から届いた現地報告1本。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "send",
+        "note": {
+          "en": "The general everyday verb for causing someone or something to go somewhere.",
+          "ja": "人や物を送ることを広く表す日常語。"
+        }
+      },
+      {
+        "word": "ship",
+        "note": {
+          "en": "Send goods to a destination, by whatever means of transport.",
+          "ja": "商品などを出荷・発送する。船便に限らない。"
+        }
+      },
+      {
+        "word": "deploy",
+        "note": {
+          "en": "Put people or resources in position for use.",
+          "ja": "人員や資源を活動に使えるよう配置する。"
+        }
+      },
+      {
+        "word": "report",
+        "note": {
+          "en": "A broad term for a written or spoken account of events.",
+          "ja": "出来事についての報告を広く指す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Borrowed in the early 16th century from Spanish despachar or Italian dispacciare. The earlier history of the word is uncertain.",
+      "ja": "16世紀初頭に、スペイン語 despachar またはイタリア語 dispacciare から英語に入った。それ以前の詳しい由来は不明。"
+    },
+    "equivalents": {
+      "de": "versenden / entsenden / die Depesche",
+      "it": "spedire / inviare / il dispaccio",
+      "fr": "expédier / dépêcher / la dépêche",
+      "es": "despachar / enviar / el despacho"
+    },
+    "collocations": {
+      "en": [
+        "dispatch an order",
+        "ready for immediate dispatch",
+        "dispatch a technician",
+        "dispatch an ambulance",
+        "a dispatch from a foreign correspondent",
+        "dispatch a task quickly"
+      ],
+      "ja": [
+        "dispatch an order — 注文品を発送する",
+        "ready for immediate dispatch — すぐに発送できる",
+        "dispatch a technician — 技術者を派遣する",
+        "dispatch an ambulance — 救急車を出動させる",
+        "a dispatch from a foreign correspondent — 海外特派員からの現地報告",
+        "dispatch a task quickly — 作業を手早く片づける"
+      ]
+    },
+    "example": {
+      "en": [
+        "Your order was dispatched this morning and should arrive tomorrow.",
+        "The utility company dispatched a technician to inspect the meter.",
+        "Her first dispatch from the island described how residents were coping with the blackout.",
+        "The committee dispatched the remaining business before lunch."
+      ],
+      "ja": [
+        "Your order was dispatched this morning and should arrive tomorrow. — ご注文の商品は今朝発送され、明日到着する見込みです。",
+        "The utility company dispatched a technician to inspect the meter. — 公益事業会社は、メーターの点検に技術者を派遣した。",
+        "Her first dispatch from the island described how residents were coping with the blackout. — 島からの最初の現地報告で、彼女は住民が停電にどう対処しているかを伝えた。",
+        "The committee dispatched the remaining business before lunch. — 委員会は昼食前に残りの案件を手早く片づけた。"
+      ]
+    }
   }
 ]
