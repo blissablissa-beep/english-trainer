@@ -2130,5 +2130,141 @@
         "The wetland restoration project has brought several bird species back to the area. — 湿地の再生事業によって、数種の鳥がその地域に戻ってきた。"
       ]
     }
+  },
+  {
+    "id": "restore",
+    "sid": "2026-02562",
+    "word": "restore",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "restore",
+        "restores",
+        "restored",
+        "restoring"
+      ],
+      "patterns": [
+        "restore + object / service / right",
+        "restore A to its former condition",
+        "restore A to B",
+        "restore A from a backup",
+        "restore confidence in + person / system"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/rɪˈstɔːr/",
+        "uk": "/rɪˈstɔː/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to return something damaged or altered to an earlier or original condition",
+        "to bring back a service, right, condition, or feeling that was lost or interrupted",
+        "to bring files, settings, or a system back from a saved copy or to a previous state"
+      ],
+      "ja": [
+        "傷んだものや変化したものを、以前の状態や本来の姿に戻す。修復する、復元する。",
+        "失われたり中断したりしたサービス・権利・状態・感情などを取り戻す。復旧させる、回復する、復活させる。",
+        "保存データを使ってファイル・設定・システムを復元する、以前の状態に戻す。"
+      ]
+    },
+    "nuance": {
+      "en": "Restore focuses on bringing back a former condition, function, or level. Repair focuses on fixing damage or a fault. After a storm, crews may repair a cable in order to restore power. In computing, ‘restore from a backup’ names the source, while ‘restore to factory settings’ names the state you return to. The related noun is restoration.",
+      "ja": "restore は以前の状態・機能・水準を取り戻すことに重点があり、repair は壊れた箇所や故障を直すことに重点がある。嵐のあとなら、ケーブルを repair して電力供給を restore する。ITでは restore from a backup の from が復元元、restore to factory settings の to が戻す先の状態を示す。同族の名詞は restoration。"
+    },
+    "minimal": {
+      "en": [
+        "The crew repaired the cable. / The crew restored power to the village.",
+        "We renovated the lobby to make it more accessible. / We restored the lobby to its original appearance.",
+        "I backed up the files before the update. / I restored the files from the backup."
+      ],
+      "ja": [
+        "repair の対象は壊れたケーブル。restore の対象は中断していた電力供給。",
+        "renovate はロビーを使いやすく改修したこと。restore はロビーを当初の姿に戻したこと。",
+        "back up は更新前にファイルのコピーを保存すること。restore は保存しておいたコピーからファイルを戻すこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "repair",
+        "note": {
+          "en": "Fix damage or a malfunction.",
+          "ja": "破損や故障を直す。"
+        }
+      },
+      {
+        "word": "reinstate",
+        "note": {
+          "en": "Formally return someone to a position or put a rule or right back into effect.",
+          "ja": "人を元の地位に戻す、制度や権利を正式に復活させる。"
+        }
+      },
+      {
+        "word": "recover",
+        "note": {
+          "en": "Regain something lost, or return to a normal state. In computing, it can involve retrieving data even without a backup.",
+          "ja": "失ったものを取り戻す、正常な状態に戻る。ITではバックアップがなくてもデータを救出する意味で使える。"
+        }
+      },
+      {
+        "word": "reestablish",
+        "note": {
+          "en": "Set up again something that formerly existed, such as contact or diplomatic relations.",
+          "ja": "連絡や外交関係など、かつて存在したものを再び確立する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French restorer, from Latin restaurare ‘to renew or rebuild.’ Restoration is the corresponding noun.",
+      "ja": "古フランス語 restorer を経て、ラテン語 restaurare（新たにする、再建する）に由来。対応する名詞は restoration。"
+    },
+    "equivalents": {
+      "de": "wiederherstellen / restaurieren",
+      "it": "ripristinare / restaurare",
+      "fr": "rétablir / restaurer",
+      "es": "restablecer / restaurar"
+    },
+    "collocations": {
+      "en": [
+        "restore a painting",
+        "restore a building to its former condition",
+        "restore power",
+        "restore public confidence",
+        "restore order",
+        "restore voting rights",
+        "restore files from a backup",
+        "restore factory settings"
+      ],
+      "ja": [
+        "restore a painting — 絵画を修復する",
+        "restore a building to its former condition — 建物を以前の状態に戻す",
+        "restore power — 電力供給を復旧させる",
+        "restore public confidence — 世間の信頼を回復する",
+        "restore order — 秩序を回復する",
+        "restore voting rights — 投票権を回復する",
+        "restore files from a backup — バックアップからファイルを復元する",
+        "restore factory settings — 工場出荷時の設定に戻す"
+      ]
+    },
+    "example": {
+      "en": [
+        "It took crews six hours to restore power to the village.",
+        "The museum restored the painting without removing every trace of its age.",
+        "The company hopes the new policy will restore confidence in its products.",
+        "I accidentally deleted the folder, but I was able to restore it from a backup."
+      ],
+      "ja": [
+        "It took crews six hours to restore power to the village. — 作業員が村への電力供給を復旧させるまでに6時間かかった。",
+        "The museum restored the painting without removing every trace of its age. — 美術館は、年月を経た痕跡をすべて消すことなく絵画を修復した。",
+        "The company hopes the new policy will restore confidence in its products. — 同社は、新たな方針で自社製品への信頼を取り戻せると期待している。",
+        "I accidentally deleted the folder, but I was able to restore it from a backup. — うっかりフォルダを削除したけれど、バックアップから復元できた。"
+      ]
+    }
   }
 ]
