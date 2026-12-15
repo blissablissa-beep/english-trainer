@@ -7323,5 +7323,112 @@
         "‘Are you taking any medication?’ ‘Yes, I’m taking antibiotics.’ — 「何か薬を飲んでいますか？」「はい、抗菌薬を飲んでいます」"
       ]
     }
+  },
+  {
+    "id": "vaccine",
+    "sid": "2026-02605",
+    "word": "vaccine",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "medicine",
+      "public health"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "vaccine",
+        "vaccines"
+      ],
+      "patterns": [
+        "a vaccine against / for + disease",
+        "get / receive a vaccine",
+        "a dose of + vaccine",
+        "develop / administer a vaccine"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/vækˈsiːn/",
+        "uk": "/ˈvæk.siːn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a preparation given to stimulate an immune response, usually to help protect against a particular infectious disease"
+      ],
+      "ja": [
+        "免疫反応を起こさせ、通常は特定の感染症から身を守るために使う製剤。ワクチン。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Vaccine’ names the product; ‘vaccination’ names the act of giving or receiving it. ‘A dose’ is one amount administered, so ‘two doses of the same vaccine’ does not imply two different products. ‘Shot’ is informal and emphasizes an injection. Some vaccines are given by mouth or as a nasal spray.",
+      "ja": "vaccine は製剤そのもの、vaccination は接種という行為を指す。a dose は接種1回分なので、two doses of the same vaccine は「同じワクチンを2回分」。shot は注射を指す口語。ワクチンには経口や経鼻で接種するものもある。"
+    },
+    "minimal": {
+      "en": [
+        "The researchers developed a vaccine. / The clinic offers vaccination.",
+        "The study compared two vaccines. / She received two doses of the same vaccine."
+      ],
+      "ja": [
+        "前者は研究者がワクチンを開発した。後者は診療所がワクチン接種を行っている。",
+        "前者は2種類のワクチンの比較。後者は同じワクチンの2回分の接種。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "shot",
+        "note": {
+          "en": "An informal word for an injection, especially when the vaccine is understood.",
+          "ja": "注射を指す口語。文脈でワクチン接種にも使う。"
+        }
+      },
+      {
+        "word": "vaccination",
+        "note": {
+          "en": "The related term for administering or receiving a vaccine.",
+          "ja": "ワクチンを接種する、または接種を受けることを指す関連語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin vaccinus ‘of cows,’ from vacca ‘cow,’ through the early use of cowpox in protection against smallpox.",
+      "ja": "ラテン語 vacca（牛）に由来する vaccinus（牛の）から。初期に牛痘を用いて天然痘を予防したことにちなむ。"
+    },
+    "equivalents": {
+      "de": "der Impfstoff",
+      "it": "il vaccino",
+      "fr": "le vaccin",
+      "es": "la vacuna"
+    },
+    "collocations": {
+      "en": [
+        "a flu vaccine",
+        "develop a vaccine",
+        "administer a vaccine",
+        "a dose of the vaccine",
+        "vaccine safety"
+      ],
+      "ja": [
+        "a flu vaccine — インフルエンザワクチン",
+        "develop a vaccine — ワクチンを開発する",
+        "administer a vaccine — ワクチンを接種する",
+        "a dose of the vaccine — そのワクチンの1回分",
+        "vaccine safety — ワクチンの安全性"
+      ]
+    },
+    "example": {
+      "en": [
+        "The clinic started offering the flu vaccine in October.",
+        "The researchers compared two vaccines against the same disease.",
+        "The first and second doses were of the same vaccine."
+      ],
+      "ja": [
+        "The clinic started offering the flu vaccine in October. — 診療所は10月にインフルエンザワクチンの接種を始めた。",
+        "The researchers compared two vaccines against the same disease. — 研究者たちは同じ病気に対する2種類のワクチンを比較した。",
+        "The first and second doses were of the same vaccine. — 1回目と2回目は同じワクチンを接種した。"
+      ]
+    }
   }
 ]
