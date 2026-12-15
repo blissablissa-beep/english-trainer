@@ -6549,5 +6549,118 @@
         "The report identifies habitat loss as a major driver of biodiversity loss in the region. — 報告書は、生息地の喪失がその地域の生物多様性の損失を引き起こす主な要因だと指摘している。"
       ]
     }
+  },
+  {
+    "id": "deforestation",
+    "sid": "2026-02598",
+    "word": "deforestation",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "environment",
+      "climate"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "deforestation"
+      ],
+      "patterns": [
+        "reduce / halt deforestation",
+        "the rate of deforestation",
+        "deforestation in + place",
+        "deforestation driven by + cause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/diːˌfɔːr.əˈsteɪ.ʃən/",
+        "uk": "/diːˌfɒr.ɪˈsteɪ.ʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the clearing or long-term loss of forest, especially when forested land is converted to uses such as farming or grazing"
+      ],
+      "ja": [
+        "森林が切り開かれ、長期的に失われること。森林減少、森林破壊。特に農地や放牧地などへの転用を指す。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Logging’ names the activity of harvesting trees for timber. ‘Deforestation’ focuses on the lasting loss of forest. Where trees are harvested and the forest is expected to regrow, technical land-use definitions usually exclude that temporary loss. ‘Forest degradation’ refers to a decline in forest condition or function while the land remains forest.",
+      "ja": "logging は木材を得るための伐採という作業。deforestation は森林が長期にわたって失われることに焦点を当てる。伐採後に森林の再生が見込まれる一時的な減少は、土地利用の専門的な定義では通常区別される。forest degradation（森林劣化）は、森林として残っていても状態や機能が低下すること。"
+    },
+    "minimal": {
+      "en": [
+        "The company logged the area and replanted it. / The forest was cleared to create pasture, resulting in deforestation.",
+        "The forest still stands, but its condition has deteriorated. / The forest has been replaced by farmland."
+      ],
+      "ja": [
+        "前者は伐採したあと植え直した。後者は放牧地への転用で森林が失われた。",
+        "前者は森林が残ったまま状態が悪化した森林劣化。後者は農地への転用による森林減少。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "forest clearance",
+        "note": {
+          "en": "Emphasizes the act of clearing forested land.",
+          "ja": "森林を切り開く行為に焦点を当てる。"
+        }
+      },
+      {
+        "word": "forest loss",
+        "note": {
+          "en": "A broader expression whose scope depends on how loss is measured.",
+          "ja": "森林の喪失を表すより広い語。何を喪失と数えるかは測り方による。"
+        }
+      },
+      {
+        "word": "reforestation",
+        "note": {
+          "en": "A contrasting term for bringing forest back to previously forested land.",
+          "ja": "対になる関連語。かつて森林だった土地で森林を再生すること。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Deforest + the noun suffix -ation. In deforest, de- indicates removal and forest names what is removed.",
+      "ja": "deforest（森林を取り除く）＋ 名詞を作る接尾辞 -ation。de- は除去、forest は森林を表す。"
+    },
+    "equivalents": {
+      "de": "die Entwaldung",
+      "it": "la deforestazione / il disboscamento",
+      "fr": "la déforestation",
+      "es": "la deforestación"
+    },
+    "collocations": {
+      "en": [
+        "tropical deforestation",
+        "rates of deforestation",
+        "halt deforestation",
+        "deforestation driven by agricultural expansion",
+        "emissions from deforestation"
+      ],
+      "ja": [
+        "tropical deforestation — 熱帯林の減少",
+        "rates of deforestation — 森林減少率",
+        "halt deforestation — 森林減少を食い止める",
+        "deforestation driven by agricultural expansion — 農地拡大による森林減少",
+        "emissions from deforestation — 森林減少に伴う排出"
+      ]
+    },
+    "example": {
+      "en": [
+        "Deforestation can reduce biodiversity by destroying habitats that many species depend on.",
+        "The study found that agricultural expansion was the main driver of deforestation in the region.",
+        "The researchers used satellite images to track the rate of deforestation."
+      ],
+      "ja": [
+        "Deforestation can reduce biodiversity by destroying habitats that many species depend on. — 森林減少は、多くの種が頼る生息地を失わせ、生物多様性を低下させうる。",
+        "The study found that agricultural expansion was the main driver of deforestation in the region. — 調査によると、その地域の森林減少の主因は農地の拡大だった。",
+        "The researchers used satellite images to track the rate of deforestation. — 研究者たちは衛星画像を使って森林減少のペースを追跡した。"
+      ]
+    }
   }
 ]
