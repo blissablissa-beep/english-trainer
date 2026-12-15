@@ -6891,5 +6891,111 @@
         "Genetic diversity can vary even among populations of the same species. — 同じ種でも、個体群によって遺伝的多様性は異なりうる。"
       ]
     }
+  },
+  {
+    "id": "pollutant",
+    "sid": "2026-02601",
+    "word": "pollutant",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "environment"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "pollutant",
+        "pollutants"
+      ],
+      "patterns": [
+        "a pollutant in + air / water / soil",
+        "pollutants from + source",
+        "remove / detect pollutants",
+        "the concentration of + pollutant"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/pəˈluː.tənt/",
+        "uk": "/pəˈluː.tənt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a substance that causes pollution when present in the air, water, soil, or elsewhere in the environment"
+      ],
+      "ja": [
+        "大気・水・土壌などの環境を汚染する物質。汚染物質。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Pollutant’ names a substance and is countable; ‘pollution’ names the environmental problem and is generally uncountable. ‘Emissions’ focuses on what a source releases or on the amount released. ‘Contaminant’ is often used when the focus is on an unwanted substance in a specific sample, material, or product.",
+      "ja": "pollutant は個々の汚染物質を指す可算名詞。pollution は汚染そのものを指し、通常は不可算。emissions は発生源から出るものや、その排出量を表す。contaminant は特定の試料・材料・製品への異物の混入に注目するときによく使う。"
+    },
+    "minimal": {
+      "en": [
+        "The lab identified three pollutants in the river. / The report describes water pollution in the region.",
+        "The team measured pollutant concentrations near the road. / The team measured emissions from buses."
+      ],
+      "ja": [
+        "前者は川で汚染物質を3種類特定したこと。後者は地域の水質汚染を報告したこと。",
+        "前者は道路付近にある汚染物質の濃度、後者はバスから排出されるものやその量を測った。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "contaminant",
+        "note": {
+          "en": "An unwanted substance present in a particular material, product, or sample.",
+          "ja": "材料・製品・試料などに混入した望ましくない物質。"
+        }
+      },
+      {
+        "word": "harmful substance",
+        "note": {
+          "en": "A broad description that can apply outside environmental contexts as well.",
+          "ja": "有害物質。環境汚染以外の文脈にも使える広い表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Pollute + -ant, a suffix that can name an agent. Pollute comes from Latin polluere ‘to soil or defile.’",
+      "ja": "pollute（汚染する）＋ 行為の主体を表す接尾辞 -ant。pollute はラテン語 polluere（汚す）に由来する。"
+    },
+    "equivalents": {
+      "de": "der Schadstoff",
+      "it": "l’inquinante / la sostanza inquinante",
+      "fr": "le polluant",
+      "es": "el contaminante"
+    },
+    "collocations": {
+      "en": [
+        "air pollutants",
+        "waterborne pollutants",
+        "pollutant concentrations",
+        "remove pollutants from water",
+        "release pollutants into the air"
+      ],
+      "ja": [
+        "air pollutants — 大気汚染物質",
+        "waterborne pollutants — 水を介して運ばれる汚染物質",
+        "pollutant concentrations — 汚染物質の濃度",
+        "remove pollutants from water — 水から汚染物質を除去する",
+        "release pollutants into the air — 大気中に汚染物質を放出する"
+      ]
+    },
+    "example": {
+      "en": [
+        "Researchers found higher concentrations of several air pollutants near busy roads.",
+        "The lab tested the river water for pollutants after the spill.",
+        "The report identifies which pollutants are present and where they come from."
+      ],
+      "ja": [
+        "Researchers found higher concentrations of several air pollutants near busy roads. — 研究者たちは、交通量の多い道路の周辺で複数の大気汚染物質の濃度が高いことを確認した。",
+        "The lab tested the river water for pollutants after the spill. — 流出事故のあと、研究所は川の水に汚染物質が含まれているか調べた。",
+        "The report identifies which pollutants are present and where they come from. — その報告書は、どの汚染物質が存在し、どこから来たかを明らかにしている。"
+      ]
+    }
   }
 ]
