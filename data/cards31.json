@@ -2000,5 +2000,135 @@
         "I’m not really up for a big night out, but I’d be happy to grab a quick bite. — 今夜は派手に遊びに出る気分じゃないけど、軽く何か食べに行くならいいよ。"
       ]
     }
+  },
+  {
+    "id": "restoration",
+    "sid": "2026-02561",
+    "word": "restoration",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun"
+    ],
+    "grammar": {
+      "pos": "countable or uncountable noun",
+      "forms": [
+        "restoration",
+        "restorations"
+      ],
+      "patterns": [
+        "restoration of + object / service / right",
+        "undergo restoration",
+        "be under restoration",
+        "restoration work / project",
+        "the restoration of X to Y"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌres.təˈreɪ.ʃən/",
+        "uk": "/ˌres.tərˈeɪ.ʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the process of returning a building, object, or work of art to an earlier or original condition",
+        "the return of a service, right, institution, or other thing that was lost or interrupted",
+        "work to recover the condition or function of a damaged habitat or ecosystem"
+      ],
+      "ja": [
+        "建物・物品・美術品などを以前の状態や本来の姿に戻すこと。修復、復元。",
+        "失われたり中断したりしたサービス、権利、制度などを取り戻すこと。復旧、回復、復活。",
+        "損なわれた生息地や生態系の状態・機能を回復させること。再生、修復。"
+      ]
+    },
+    "nuance": {
+      "en": "Restoration focuses on bringing back a former condition, function, or status. For a damaged painting, the aim may be to recover parts of its original appearance. For an interrupted service, restoration means getting it working again. The process is often uncountable, as in ‘under restoration.’ ‘A restoration’ can refer to a particular project or its result.",
+      "ja": "以前の状態・機能・地位を取り戻すことに焦点がある。絵画なら元の見た目を回復する「修復・復元」、止まったサービスなら「復旧」、失われた権利なら「回復」と訳せる。under restoration（修復中）のように作業全体を指す場合は不可算が多く、a restoration は個別の修復事業やその成果を指せる。"
+    },
+    "minimal": {
+      "en": [
+        "The theatre underwent restoration. / The theatre underwent renovation.",
+        "The museum funded the conservation of the painting. / The museum funded the restoration of the painting.",
+        "Crews repaired the damaged cables. / The restoration of power took several hours."
+      ],
+      "ja": [
+        "restoration は劇場をかつての姿に戻すことに重点がある。renovation は使いやすさの改善や設備の刷新も含む改修。",
+        "conservation は劣化を防ぎ、作品を保存するための措置を広く指す。restoration は失われた外観などを回復する作業に焦点を当てる。",
+        "repair は壊れたケーブル自体を直すこと。restoration of power は電力供給が再開すること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "repair",
+        "note": {
+          "en": "Fixing damage or a fault, often to make something work again.",
+          "ja": "傷や故障箇所を直すこと。修理。"
+        }
+      },
+      {
+        "word": "renovation",
+        "note": {
+          "en": "Renewal or improvement of a building or space, often including updates.",
+          "ja": "建物や空間の改修。設備の更新なども含む。"
+        }
+      },
+      {
+        "word": "conservation",
+        "note": {
+          "en": "Protection and care aimed at preserving an object, building, or environment.",
+          "ja": "作品・建物・環境を守り、長持ちさせるための保存・保全。修復を含むこともある。"
+        }
+      },
+      {
+        "word": "reinstatement",
+        "note": {
+          "en": "The formal return of a person to a position or of a rule or right to effect.",
+          "ja": "人を元の地位に戻したり、規則や権利を正式に復活させたりすること。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin restauratio, from restaurare ‘to renew or restore,’ through French. It belongs to the same word family as the English verb restore.",
+      "ja": "フランス語を経てラテン語 restauratio に由来。元の動詞 restaurare は「新たにする、元に戻す」を意味する。英語の動詞 restore と同族。"
+    },
+    "equivalents": {
+      "de": "die Restaurierung / die Wiederherstellung",
+      "it": "il restauro / il ripristino",
+      "fr": "la restauration / le rétablissement",
+      "es": "la restauración / el restablecimiento"
+    },
+    "collocations": {
+      "en": [
+        "the restoration of a historic building",
+        "painting restoration",
+        "under restoration",
+        "the restoration of power",
+        "the restoration of voting rights",
+        "the restoration of the monarchy",
+        "habitat restoration"
+      ],
+      "ja": [
+        "the restoration of a historic building — 歴史的建造物の修復",
+        "painting restoration — 絵画の修復",
+        "under restoration — 修復中",
+        "the restoration of power — 電力供給の復旧",
+        "the restoration of voting rights — 投票権の回復",
+        "the restoration of the monarchy — 王政復古",
+        "habitat restoration — 生息地の再生"
+      ]
+    },
+    "example": {
+      "en": [
+        "During the restoration, workers uncovered the theatre’s original painted ceiling.",
+        "The restoration of water service took most of the afternoon.",
+        "The wetland restoration project has brought several bird species back to the area."
+      ],
+      "ja": [
+        "During the restoration, workers uncovered the theatre’s original painted ceiling. — 修復作業中に、劇場の建設当時の天井画が見つかった。",
+        "The restoration of water service took most of the afternoon. — 水道の復旧に午後の大半がかかった。",
+        "The wetland restoration project has brought several bird species back to the area. — 湿地の再生事業によって、数種の鳥がその地域に戻ってきた。"
+      ]
+    }
   }
 ]
