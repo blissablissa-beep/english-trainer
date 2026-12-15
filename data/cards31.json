@@ -5678,5 +5678,114 @@
         "The survey reported separate figures for overweight and obesity. — その調査は、過体重と肥満の数値を分けて報告した。"
       ]
     }
+  },
+  {
+    "id": "diabetes",
+    "sid": "2026-02590",
+    "word": "diabetes",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "health"
+    ],
+    "grammar": {
+      "pos": "uncountable noun with singular agreement",
+      "forms": [
+        "diabetes"
+      ],
+      "patterns": [
+        "have / develop diabetes",
+        "be diagnosed with diabetes",
+        "live with diabetes",
+        "type 1 / type 2 / gestational diabetes"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌdaɪ.əˈbiː.t̬iːz/",
+        "uk": "/ˌdaɪ.əˈbiː.tiːz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a chronic condition in which blood glucose levels can become too high because the body does not make enough insulin or cannot use it effectively"
+      ],
+      "ja": [
+        "糖尿病。インスリンが不足するか、十分に働かなくなることで、血糖値が高くなりやすい慢性の病気。"
+      ]
+    },
+    "nuance": {
+      "en": "Despite the final s, diabetes is uncountable and takes a singular verb. Say ‘has diabetes’ or ‘was diagnosed with diabetes.’ ‘Diabetic’ is the related adjective, as in ‘diabetic complications.’ To refer to people, ‘people with diabetes’ is common in health writing. The names ‘type 1 diabetes’ and ‘type 2 diabetes’ refer to different forms of the condition.",
+      "ja": "語尾に s があっても不可算名詞で、主語なら単数扱い。has diabetes（糖尿病がある）、was diagnosed with diabetes（糖尿病と診断された）のように使う。形容詞は diabetic で、diabetic complications は糖尿病の合併症。人を指すときは、医療・保健の文章では people with diabetes（糖尿病のある人）がよく使われる。type 1 diabetes と type 2 diabetes はそれぞれ1型と2型を指す。"
+    },
+    "minimal": {
+      "en": [
+        "She has diabetes. / She was diagnosed with diabetes last year.",
+        "The clinic supports people with diabetes. / The clinic treats diabetic complications.",
+        "Diabetes is a chronic condition. / Diabetes care is part of the clinic’s services."
+      ],
+      "ja": [
+        "前者は糖尿病があること。後者は昨年診断を受けたという出来事。",
+        "diabetes は病名を表す名詞。diabetic は complications（合併症）を修飾する形容詞。",
+        "どちらも is。前者の主語は病名 diabetes、後者の主語の中心は care（ケア）。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "diabetes mellitus",
+        "note": {
+          "en": "The formal medical name for what diabetes ordinarily refers to.",
+          "ja": "通常 diabetes と呼ぶ「糖尿病」の正式な医学用語。"
+        }
+      },
+      {
+        "word": "high blood sugar",
+        "note": {
+          "en": "A description of elevated blood glucose, which can occur in diabetes.",
+          "ja": "高血糖。血糖値が高い状態を指す関連語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From medical Latin diabetes, from Greek diabētēs ‘siphon,’ related to diabainein ‘to pass through.’ The old image of fluid passing through the body referred to excessive urination.",
+      "ja": "医学ラテン語 diabetes を経て、ギリシャ語 diabētēs（サイフォン）に由来。diabainein（通り抜ける）と同系で、水分が体を通り抜けるというイメージは、尿量が多くなることに由来する。"
+    },
+    "equivalents": {
+      "de": "der Diabetes / die Zuckerkrankheit",
+      "it": "il diabete",
+      "fr": "le diabète",
+      "es": "la diabetes"
+    },
+    "collocations": {
+      "en": [
+        "type 1 diabetes",
+        "type 2 diabetes",
+        "gestational diabetes",
+        "be diagnosed with diabetes",
+        "manage diabetes",
+        "diabetes care"
+      ],
+      "ja": [
+        "type 1 diabetes — 1型糖尿病",
+        "type 2 diabetes — 2型糖尿病",
+        "gestational diabetes — 妊娠糖尿病",
+        "be diagnosed with diabetes — 糖尿病と診断される",
+        "manage diabetes — 糖尿病を管理する",
+        "diabetes care — 糖尿病の診療・ケア"
+      ]
+    },
+    "example": {
+      "en": [
+        "She was diagnosed with type 2 diabetes last year.",
+        "The clinic offers workshops for people living with diabetes.",
+        "The report looked at how access to diabetes care varies across regions."
+      ],
+      "ja": [
+        "She was diagnosed with type 2 diabetes last year. — 彼女は昨年、2型糖尿病と診断された。",
+        "The clinic offers workshops for people living with diabetes. — その診療所は、糖尿病のある人向けに講習会を開いている。",
+        "The report looked at how access to diabetes care varies across regions. — その報告書は、糖尿病の診療の受けやすさが地域によってどう違うかを調べた。"
+      ]
+    }
   }
 ]
