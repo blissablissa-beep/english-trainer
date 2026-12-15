@@ -5351,5 +5351,120 @@
         "The novel follows a small town’s gradual descent into chaos. — その小説は、小さな町が次第に混乱に陥っていくさまを描く。"
       ]
     }
+  },
+  {
+    "id": "obesity",
+    "sid": "2026-02587",
+    "word": "obesity",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "health",
+      "public health"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "obesity"
+      ],
+      "patterns": [
+        "the prevalence of obesity",
+        "people living with obesity",
+        "be diagnosed with obesity",
+        "obesity among + group"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/oʊˈbiː.sə.t̬i/",
+        "uk": "/əʊˈbiː.sə.ti/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a health condition characterized by an excess of body fat"
+      ],
+      "ja": [
+        "体脂肪が過剰に蓄積した状態。肥満。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Obesity’ is an uncountable noun, and ‘obese’ is the corresponding adjective. ‘Overweight’ usually functions as an adjective in everyday English. In public health, ‘overweight and obesity’ can name two separate categories, with obesity having a higher threshold in the same classification. ‘People living with obesity’ is a common way to put the person first in health writing.",
+      "ja": "obesity は不可算名詞で、対応する形容詞は obese。overweight は日常ではふつう形容詞で「体重が標準より重い」。公衆衛生の overweight and obesity では「過体重と肥満」を別々の区分として扱うことがあり、同じ分類では肥満の方が基準値が高い。医療・保健の文章では people living with obesity（肥満のある人）のように、人を先に置く表現もよく見かける。"
+    },
+    "minimal": {
+      "en": [
+        "The study looked at obesity in adults. / Some of the participants were classified as obese.",
+        "The survey reported rates of overweight and obesity. / The athlete put on weight during the off-season."
+      ],
+      "ja": [
+        "obesity は調査の対象となる状態を指す名詞。obese は人の状態を表す形容詞。",
+        "前者は過体重・肥満の割合の報告。後者の put on weight は体重が増えたという変化を表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "excess body fat",
+        "note": {
+          "en": "A descriptive phrase for excess fat tissue, useful in explaining the term.",
+          "ja": "体脂肪が過剰なことを説明する表現。"
+        }
+      },
+      {
+        "word": "overweight",
+        "note": {
+          "en": "A related term for above-range weight; it is often a separate category in health reports.",
+          "ja": "標準範囲を上回る体重を表す関連語。保健統計では肥満と分けることがある。"
+        }
+      },
+      {
+        "word": "adiposity",
+        "note": {
+          "en": "A technical term for the amount or accumulation of body fat, which can vary by degree.",
+          "ja": "体脂肪の量や蓄積を表す専門語。過剰とは限らない。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From French obésité and Latin obesitas ‘corpulence,’ from obesus ‘stout.’ The English adjective obese belongs to the same word family.",
+      "ja": "フランス語 obésité とラテン語 obesitas（肥満）に由来。ラテン語 obesus（太った）にさかのぼり、英語の形容詞 obese も同じ語族。"
+    },
+    "equivalents": {
+      "de": "die Adipositas / das starke Übergewicht",
+      "it": "l’obesità",
+      "fr": "l’obésité",
+      "es": "la obesidad"
+    },
+    "collocations": {
+      "en": [
+        "childhood obesity",
+        "the prevalence of obesity",
+        "obesity rates",
+        "people living with obesity",
+        "obesity prevention",
+        "obesity-related health problems"
+      ],
+      "ja": [
+        "childhood obesity — 小児肥満",
+        "the prevalence of obesity — 肥満の有病率",
+        "obesity rates — 肥満の割合",
+        "people living with obesity — 肥満のある人",
+        "obesity prevention — 肥満の予防",
+        "obesity-related health problems — 肥満に関連する健康上の問題"
+      ]
+    },
+    "example": {
+      "en": [
+        "The report tracks changes in the prevalence of childhood obesity over time.",
+        "The clinic provides long-term support for people living with obesity.",
+        "The researchers reported the figures for overweight and obesity separately."
+      ],
+      "ja": [
+        "The report tracks changes in the prevalence of childhood obesity over time. — その報告書は、小児肥満の割合が時間とともにどう変化したかを追っている。",
+        "The clinic provides long-term support for people living with obesity. — その診療所は、肥満のある人に長期的な支援を提供している。",
+        "The researchers reported the figures for overweight and obesity separately. — 研究者たちは、過体重と肥満の数値を分けて報告した。"
+      ]
+    }
   }
 ]
