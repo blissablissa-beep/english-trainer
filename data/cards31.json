@@ -2403,5 +2403,119 @@
         "In the unit test, we mocked the email service so no messages would actually be sent. — 単体テストではメール送信サービスをモックに置き換えて、実際にはメールが送信されないようにした。"
       ]
     }
+  },
+  {
+    "id": "be-committed-to-doing",
+    "sid": "2026-02564",
+    "word": "be committed to doing",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "expression",
+      "grammar",
+      "business English"
+    ],
+    "grammar": {
+      "pos": "be + participial adjective + prepositional phrase",
+      "forms": [
+        "be committed to doing",
+        "be committed to something"
+      ],
+      "patterns": [
+        "be committed to + -ing",
+        "be committed to + noun",
+        "remain committed to + noun / -ing",
+        "be fully / firmly committed to + noun / -ing"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/bi kəˈmɪt̬.ɪd tə ˈduː.ɪŋ/",
+        "uk": "/bi kəˈmɪt.ɪd tə ˈduː.ɪŋ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to be firmly dedicated to doing something or to fulfilling an undertaking"
+      ],
+      "ja": [
+        "～することに力を注いでいる。～を実行するという強い意思や責任を持っている。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Committed’ has two t’s. The to in ‘be committed to’ is a preposition: follow it with a noun or an -ing form, as in ‘committed to transparency’ or ‘committed to publishing the results.’ The phrase emphasizes an ongoing commitment or a firm undertaking. ‘Commit to doing’ often highlights the act of making that commitment. In organizational statements, the phrase expresses a pledge or policy; the surrounding details show what has actually been done.",
+      "ja": "committed の t は2つ。この to は前置詞で、後ろには名詞か動名詞を置く。committed to transparency（透明性を重視している）、committed to publishing the results（結果を公表すると確約している）など。be committed to は強い決意や継続的な取り組みに、commit to は引き受けたり約束したりする行為に重点を置くことが多い。組織の声明では方針や約束を表し、実際の取り組みは前後の記述から読み取る。"
+    },
+    "minimal": {
+      "en": [
+        "The team is committed to improving accessibility. / The team is determined to improve accessibility.",
+        "The council committed to publishing the data. / The council remains committed to publishing the data.",
+        "We’re up for trying the new approach. / We’re committed to making the new approach work."
+      ],
+      "ja": [
+        "どちらもアクセシビリティを向上させる強い意思を表す。committed to の後ろは improving、determined to の後ろは原形の improve。",
+        "前者は議会がデータの公表を約束したこと。後者はその約束を今も維持していること。",
+        "前者は新しいやり方を試す気があるという意味。後者は新しいやり方を軌道に乗せるために本腰を入れる意思を示す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "be dedicated to doing",
+        "note": {
+          "en": "Emphasizes sustained devotion or effort; to is a preposition here too.",
+          "ja": "継続して力を注ぐことを強調する。ここでも to は前置詞。"
+        }
+      },
+      {
+        "word": "be determined to do",
+        "note": {
+          "en": "Emphasizes resolve to achieve a goal and takes a to-infinitive.",
+          "ja": "目標を達成する決意を強調する。後ろには to 不定詞が来る。"
+        }
+      },
+      {
+        "word": "be resolved to do",
+        "note": {
+          "en": "A more formal expression for having firmly decided to act.",
+          "ja": "実行を固く決意していることを表す、より改まった表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Built from be + committed, the past participle of commit, + the preposition to. The final t of commit doubles in committed and committing. Related entries: commit and commitment.",
+      "ja": "be ＋ commit の過去分詞 committed ＋前置詞 to からなる。commit に -ed や -ing を付けると末尾の t が重なり、committed、committing になる。関連カードは commit と commitment。"
+    },
+    "equivalents": {
+      "de": "sich dafür einsetzen, etwas zu tun",
+      "it": "impegnarsi a fare qualcosa",
+      "fr": "s’engager à faire quelque chose",
+      "es": "estar comprometido(a) con un objetivo / comprometerse a hacer algo"
+    },
+    "collocations": {
+      "en": [
+        "be fully committed to seeing it through",
+        "remain committed to keeping costs down",
+        "be committed to protecting user privacy",
+        "be committed to providing equal access"
+      ],
+      "ja": [
+        "be fully committed to seeing it through — 最後までやり遂げる強い決意がある",
+        "remain committed to keeping costs down — コストを抑える方針を堅持する",
+        "be committed to protecting user privacy — 利用者のプライバシー保護に力を入れている",
+        "be committed to providing equal access — 誰もが平等に利用できるよう取り組んでいる"
+      ]
+    },
+    "example": {
+      "en": [
+        "We’re committed to making the app easier to use with a screen reader.",
+        "Despite the delay, the team remains committed to publishing the results this year.",
+        "I’m committed to practising Spanish every day, even if it’s only for ten minutes."
+      ],
+      "ja": [
+        "We’re committed to making the app easier to use with a screen reader. — スクリーンリーダーでもアプリを使いやすくすることに力を入れています。",
+        "Despite the delay, the team remains committed to publishing the results this year. — 遅れは出ているが、チームは年内に結果を公表する方針を変えていない。",
+        "I’m committed to practising Spanish every day, even if it’s only for ten minutes. — たとえ10分だけでも、毎日スペイン語を練習すると決めている。"
+      ]
+    }
   }
 ]
