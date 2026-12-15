@@ -7214,5 +7214,114 @@
         "‘Do you have high blood pressure?’ ‘No, my blood pressure tends to be low.’ — 「高血圧ですか？」「いいえ、血圧は低めです」"
       ]
     }
+  },
+  {
+    "id": "antibiotic",
+    "sid": "2026-02604",
+    "word": "antibiotic",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "adjective",
+      "medicine"
+    ],
+    "grammar": {
+      "pos": "countable noun; also adjective",
+      "forms": [
+        "antibiotic",
+        "antibiotics"
+      ],
+      "patterns": [
+        "take / prescribe antibiotics",
+        "prescribe an antibiotic for + infection",
+        "a course of antibiotics",
+        "antibiotic + treatment / resistance"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌæn.t̬i.baɪˈɑː.t̬ɪk/",
+        "uk": "/ˌæn.ti.baɪˈɒt.ɪk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(noun) a medicine used to treat certain bacterial infections by killing bacteria or stopping their growth",
+        "(adjective) relating to antibiotics or having antibiotic activity"
+      ],
+      "ja": [
+        "（名詞）抗生物質、抗菌薬。細菌を殺したり、増殖を抑えたりして、一部の細菌感染症を治療する薬。",
+        "（形容詞）抗菌薬に関する、抗菌作用のある。"
+      ]
+    },
+    "nuance": {
+      "en": "‘An antibiotic’ refers to one drug; ‘take antibiotics’ is a common way to describe taking this kind of medicine. An antiviral targets viruses. ‘Antibiotic resistance’ refers to bacteria’s ability to withstand an antibiotic that would otherwise act against them. ‘Antimicrobial’ is a broader term that includes antibiotics and other agents used against microbes.",
+      "ja": "an antibiotic は抗菌薬を一剤指し、take antibiotics は「抗菌薬を服用する」という定番の言い方。antiviral はウイルスを標的とする薬。antibiotic resistance（抗菌薬耐性）は、本来その薬が効く細菌に対して効きにくくなることを指す。antimicrobial は抗菌薬などを含む、微生物に作用する薬剤についてのより広い語。"
+    },
+    "minimal": {
+      "en": [
+        "The doctor prescribed an antibiotic for a bacterial infection. / The doctor prescribed an antiviral for influenza.",
+        "The doctor prescribed an antibiotic. / The lab studies antibiotic resistance."
+      ],
+      "ja": [
+        "前者は細菌感染症に対して抗菌薬を、後者はインフルエンザに対して抗ウイルス薬を処方した。",
+        "前者の antibiotic は薬を指す可算名詞。後者では resistance を修飾する。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "antibacterial drug",
+        "note": {
+          "en": "A close equivalent when referring to medicines that act against bacteria.",
+          "ja": "細菌に作用する薬を指す「抗菌薬」。"
+        }
+      },
+      {
+        "word": "antimicrobial",
+        "note": {
+          "en": "A broader term for an agent that acts against microorganisms.",
+          "ja": "微生物に作用する薬剤などを含む、より広い語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Anti- ‘against’ + biotic ‘relating to life.’ Compare bio- in biology. In medical usage, antibiotic has the narrower sense of a drug acting against bacteria.",
+      "ja": "anti-（～に対抗する）＋ biotic（生命に関する）。biology の bio- と同系。医学用語の antibiotic は、細菌に作用する薬を指す。"
+    },
+    "equivalents": {
+      "de": "das Antibiotikum",
+      "it": "l’antibiotico",
+      "fr": "l’antibiotique",
+      "es": "el antibiótico"
+    },
+    "collocations": {
+      "en": [
+        "take antibiotics",
+        "prescribe an antibiotic",
+        "a course of antibiotics",
+        "antibiotic resistance",
+        "antibiotic-resistant bacteria"
+      ],
+      "ja": [
+        "take antibiotics — 抗菌薬を服用する",
+        "prescribe an antibiotic — 抗菌薬を処方する",
+        "a course of antibiotics — 一定期間の抗菌薬治療",
+        "antibiotic resistance — 抗菌薬耐性",
+        "antibiotic-resistant bacteria — 抗菌薬耐性菌"
+      ]
+    },
+    "example": {
+      "en": [
+        "The doctor prescribed an antibiotic to treat the bacterial infection.",
+        "The hospital keeps track of antibiotic use and resistance.",
+        "‘Are you taking any medication?’ ‘Yes, I’m taking antibiotics.’"
+      ],
+      "ja": [
+        "The doctor prescribed an antibiotic to treat the bacterial infection. — 医師は細菌感染症を治療するために抗菌薬を処方した。",
+        "The hospital keeps track of antibiotic use and resistance. — その病院は、抗菌薬の使用状況と耐性の状況を継続して把握している。",
+        "‘Are you taking any medication?’ ‘Yes, I’m taking antibiotics.’ — 「何か薬を飲んでいますか？」「はい、抗菌薬を飲んでいます」"
+      ]
+    }
   }
 ]
