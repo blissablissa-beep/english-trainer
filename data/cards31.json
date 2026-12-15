@@ -7430,5 +7430,130 @@
         "The first and second doses were of the same vaccine. — 1回目と2回目は同じワクチンを接種した。"
       ]
     }
+  },
+  {
+    "id": "bias",
+    "sid": "2026-02606",
+    "word": "bias",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "research"
+    ],
+    "grammar": {
+      "pos": "countable or uncountable noun; transitive verb",
+      "forms": [
+        "bias",
+        "biases",
+        "biased",
+        "biasing"
+      ],
+      "patterns": [
+        "a bias against / in favor of + person or group",
+        "bias in + data / coverage",
+        "bias + judgment / results",
+        "be biased against / toward + noun",
+        "cut fabric on the bias"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈbaɪ.əs/",
+        "uk": "/ˈbaɪ.əs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a tendency to favor or disfavor someone or something, especially in a way that affects impartial judgment",
+        "a systematic tendency that skews data, measurements, or estimates",
+        "(verb) to influence a judgment or result in a particular direction",
+        "(sewing, in ‘on the bias’) diagonally across the grain of woven fabric"
+      ],
+      "ja": [
+        "特定の人や物事をひいきしたり、不利に扱ったりする傾向。偏り、先入観、偏見。",
+        "データ・測定値・推定値を一定の方向に偏らせる傾向。系統的な偏り、バイアス。",
+        "判断や結果を特定の方向に偏らせる。",
+        "（裁縫、on the bias の形で）布目に対して斜めに。バイアスに。"
+      ]
+    },
+    "nuance": {
+      "en": "Use ‘bias’ without an article for bias in general, or ‘a bias against …’ for a specific tendency. ‘Bias’ is broader than ‘prejudice,’ which often suggests a preconceived judgment about people. Research bias can arise from how a study is designed or who is included, even when nobody intends to favor a result.",
+      "ja": "偏り全般を指すなら冠詞なしの bias、特定の対象に対する偏りなら a bias against … と言える。prejudice は人に対する先入観や偏見をよく指し、bias は報道や調査の偏りにも使う。研究では、誰かが意図して結果を誘導しなくても、調査方法や対象者の選び方で偏りが生じうる。"
+    },
+    "minimal": {
+      "en": [
+        "The reviewer showed a bias against new suppliers. / The survey showed signs of selection bias.",
+        "The question was biased. / The question biased the results."
+      ],
+      "ja": [
+        "前者は新規の供給業者を不利に見る傾向。後者は調査対象の選び方による偏り。",
+        "前者の biased は『質問に偏りがあった』。後者では動詞で『質問が結果を偏らせた』。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "prejudice",
+        "note": {
+          "en": "A preconceived judgment, often negative and directed at people or groups.",
+          "ja": "人や集団に対する否定的な先入観や偏見。"
+        }
+      },
+      {
+        "word": "partiality",
+        "note": {
+          "en": "Favor shown to one side or person, especially where fairness is expected.",
+          "ja": "公平さが求められる場面でのひいき、肩入れ。"
+        }
+      },
+      {
+        "word": "skew",
+        "note": {
+          "en": "As a verb, to distort a result or distribution in a particular direction.",
+          "ja": "動詞で、結果や分布を一方向に偏らせる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The word came through French biais ‘oblique direction.’ The idea of a slant extends to a figurative leaning in judgment. The sewing phrase ‘on the bias’ preserves the directional sense.",
+      "ja": "フランス語 biais（斜めの方向）を経た語。物理的な傾きが、判断のかたよりを表す比喩につながる。裁縫の on the bias には方向の意味が残る。"
+    },
+    "equivalents": {
+      "de": "die Voreingenommenheit / die Verzerrung",
+      "it": "il pregiudizio / la distorsione",
+      "fr": "le biais / le parti pris",
+      "es": "el sesgo / el prejuicio"
+    },
+    "collocations": {
+      "en": [
+        "confirmation bias",
+        "selection bias",
+        "media bias",
+        "a bias in favor of existing suppliers",
+        "bias the results",
+        "cut on the bias"
+      ],
+      "ja": [
+        "confirmation bias — 確証バイアス",
+        "selection bias — 選択バイアス",
+        "media bias — 報道の偏り",
+        "a bias in favor of existing suppliers — 既存の供給業者をひいきする傾向",
+        "bias the results — 結果を偏らせる",
+        "cut on the bias — 布目に対して斜めに裁つ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The questions were worded in a way that could bias the results.",
+        "To reduce bias, the reviewers assessed each application without seeing the applicant’s name.",
+        "The skirt was cut on the bias so the fabric would drape softly."
+      ],
+      "ja": [
+        "The questions were worded in a way that could bias the results. — 質問の文言は、結果に偏りを生じさせかねないものだった。",
+        "To reduce bias, the reviewers assessed each application without seeing the applicant’s name. — 偏りを減らすため、審査員は応募者の名前を見ずに各申請書を評価した。",
+        "The skirt was cut on the bias so the fabric would drape softly. — 布が柔らかく垂れるように、スカートは布目に対して斜めに裁ってあった。"
+      ]
+    }
   }
 ]
