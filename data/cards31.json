@@ -6997,5 +6997,118 @@
         "The report identifies which pollutants are present and where they come from. — その報告書は、どの汚染物質が存在し、どこから来たかを明らかにしている。"
       ]
     }
+  },
+  {
+    "id": "hypertension",
+    "sid": "2026-02602",
+    "word": "hypertension",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "health",
+      "medicine"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "hypertension"
+      ],
+      "patterns": [
+        "have hypertension",
+        "be diagnosed with hypertension",
+        "manage / treat hypertension",
+        "a family history of hypertension"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌhaɪ.pɚˈten.ʃən/",
+        "uk": "/ˌhaɪ.pəˈten.ʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a medical condition in which blood pressure is persistently higher than normal"
+      ],
+      "ja": [
+        "血圧が持続的に高い状態。高血圧、高血圧症。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Hypertension’ is the medical term for high blood pressure as a condition. ‘I have high blood pressure’ is natural in everyday conversation. ‘My blood pressure was high today’ reports a reading on a particular occasion. Use ‘diagnosed with hypertension’ to report a diagnosis. ‘Blood pressure’ is the quantity measured; it can be high, normal, or low.",
+      "ja": "hypertension は高血圧という状態・病名を表す医学用語。会話では I have high blood pressure. が自然。My blood pressure was high today. はその日の測定値が高かったことを述べる。診断について述べるなら diagnosed with hypertension。blood pressure は測定する「血圧」そのもので、高い場合にも低い場合にも使う。"
+    },
+    "minimal": {
+      "en": [
+        "Her blood pressure was high at the check-up. / She was diagnosed with hypertension.",
+        "He takes medication for hypertension. / The nurse measured his blood pressure."
+      ],
+      "ja": [
+        "前者は健診時に血圧が高かったこと。後者は高血圧症と診断されたこと。",
+        "前者の hypertension は治療対象の病名。後者の blood pressure は測定した値。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "high blood pressure",
+        "note": {
+          "en": "The ordinary-language equivalent when it refers to the condition.",
+          "ja": "高血圧という状態を表す日常的な言い方。"
+        }
+      },
+      {
+        "word": "elevated blood pressure",
+        "note": {
+          "en": "A description of raised blood pressure, sometimes referring to a particular reading or a defined category.",
+          "ja": "血圧が高めであること。個々の測定値や、定義された区分を指すこともある。"
+        }
+      },
+      {
+        "word": "hypotension",
+        "note": {
+          "en": "The contrasting medical term for abnormally low blood pressure.",
+          "ja": "対になる医学用語で「低血圧」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Hyper- ‘above normal or excessive’ + tension, here referring to pressure. Compare hypo- ‘below normal’ in hypotension.",
+      "ja": "hyper-（過度の、基準を上回る）＋ tension（ここでは圧力）。hypotension（低血圧）の hypo- は「基準を下回る」。"
+    },
+    "equivalents": {
+      "de": "der Bluthochdruck / die Hypertonie",
+      "it": "l’ipertensione arteriosa",
+      "fr": "l’hypertension artérielle",
+      "es": "la hipertensión arterial"
+    },
+    "collocations": {
+      "en": [
+        "be diagnosed with hypertension",
+        "a family history of hypertension",
+        "untreated hypertension",
+        "manage hypertension",
+        "medication for hypertension"
+      ],
+      "ja": [
+        "be diagnosed with hypertension — 高血圧症と診断される",
+        "a family history of hypertension — 高血圧の家族歴",
+        "untreated hypertension — 未治療の高血圧",
+        "manage hypertension — 高血圧を管理する",
+        "medication for hypertension — 高血圧の治療薬"
+      ]
+    },
+    "example": {
+      "en": [
+        "She was diagnosed with hypertension after several blood pressure checks.",
+        "The clinic offers follow-up appointments for patients with hypertension.",
+        "‘Do you have any medical conditions?’ ‘Yes, I have high blood pressure.’"
+      ],
+      "ja": [
+        "She was diagnosed with hypertension after several blood pressure checks. — 何度か血圧を測ったあと、彼女は高血圧症と診断された。",
+        "The clinic offers follow-up appointments for patients with hypertension. — その診療所では、高血圧の患者に経過観察のための再診を案内している。",
+        "‘Do you have any medical conditions?’ ‘Yes, I have high blood pressure.’ — 「何か持病はありますか？」「はい、高血圧です」"
+      ]
+    }
   }
 ]
