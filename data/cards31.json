@@ -8918,5 +8918,124 @@
         "The room wasn’t too small. On the contrary, it felt surprisingly spacious. — 部屋は狭すぎるどころか、驚くほど広々としていた。"
       ]
     }
+  },
+  {
+    "id": "drudge-work",
+    "sid": "2026-02619",
+    "word": "drudge work",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "work",
+      "informal"
+    ],
+    "grammar": {
+      "pos": "uncountable noun phrase",
+      "forms": [
+        "drudge work",
+        "drudgework"
+      ],
+      "patterns": [
+        "do / automate the drudge work",
+        "take the drudge work out of + noun / -ing",
+        "a bit of drudge work",
+        "leave the drudge work to + person / tool"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdrʌdʒ ˌwɝːk/",
+        "uk": "/ˈdrʌdʒ ˌwɜːk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "tedious, often repetitive or menial work that someone finds unpleasant to do"
+      ],
+      "ja": [
+        "単調でうんざりする作業。繰り返しが多く、面倒でやりがいを感じにくい仕事。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Drudge work’ focuses on how tedious or unrewarding the work feels. It can be essential, such as checking every entry in a spreadsheet. ‘Busywork’ often suggests work of little value assigned to keep someone occupied. ‘Drudgery’ is a close synonym and also fits ‘the drudgery of doing something’ when describing the experience of a tiresome routine. ‘Drudgework’ is also written as one word.",
+      "ja": "drudge work は、作業の単調さややりがいの乏しさに焦点がある。表の項目を一件ずつ確認するような、必要な作業にも使える。busywork は、人を忙しくさせるための仕事や、意義の薄い作業という含みが出やすい。drudgery は近い語で、the drudgery of ～ing とすると、単調な作業を続ける退屈さやつらさを表せる。drudgework と一語でも書く。"
+    },
+    "minimal": {
+      "en": [
+        "Checking the invoice numbers was drudge work. / Copying the same figures onto a form nobody reads felt like busywork.",
+        "The tool handles the drudge work. / The tool takes some of the drudgery out of proofreading."
+      ],
+      "ja": [
+        "前者は請求書番号の確認が単調で面倒だったこと。後者は誰も読まない用紙に同じ数値を転記すること自体に意味がないと感じた。",
+        "前者はツールが面倒な作業を引き受ける。後者は校正に伴う単調さや負担がいくらか軽くなることを表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "drudgery",
+        "note": {
+          "en": "Hard, boring work or the tedium of doing it.",
+          "ja": "骨が折れる単調な仕事、またはその作業に伴う退屈さ。"
+        }
+      },
+      {
+        "word": "tedious work",
+        "note": {
+          "en": "A plain description of work that is boring or repetitive.",
+          "ja": "退屈で繰り返しの多い仕事を指す平易な言い方。"
+        }
+      },
+      {
+        "word": "grunt work",
+        "note": {
+          "en": "An informal term for routine or laborious tasks that receive little recognition.",
+          "ja": "地味で骨が折れ、あまり評価されない作業を指す口語。"
+        }
+      },
+      {
+        "word": "busywork",
+        "note": {
+          "en": "Tasks that keep people occupied but often accomplish little.",
+          "ja": "人を忙しくさせる割に成果の乏しい作業。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Drudge + work. A drudge is someone who does tedious or menial labor. The compound names the work itself.",
+      "ja": "drudge（退屈で骨の折れる雑務をする人）＋ work（仕事）。この複合語では仕事そのものを指す。"
+    },
+    "equivalents": {
+      "de": "die stumpfsinnige Routinearbeit / die Plackerei",
+      "it": "il lavoro monotono e ingrato",
+      "fr": "le travail fastidieux / la besogne répétitive",
+      "es": "el trabajo tedioso / la faena monótona"
+    },
+    "collocations": {
+      "en": [
+        "do the drudge work",
+        "automate the drudge work",
+        "the drudge work of data entry",
+        "take the drudge work out of formatting"
+      ],
+      "ja": [
+        "do the drudge work — 面倒で単調な作業を引き受ける",
+        "automate the drudge work — 単調で面倒な作業を自動化する",
+        "the drudge work of data entry — データ入力という単調な作業",
+        "take the drudge work out of formatting — 書式を整える面倒な作業を省く"
+      ]
+    },
+    "example": {
+      "en": [
+        "The script handles the drudge work of renaming hundreds of files, so I can focus on reviewing them.",
+        "Checking each invoice against the original order is drudge work, but it catches mistakes.",
+        "Everyone wanted to design the survey, but nobody wanted to do the drudge work of cleaning up the responses."
+      ],
+      "ja": [
+        "The script handles the drudge work of renaming hundreds of files, so I can focus on reviewing them. — 何百ものファイル名を変える面倒な作業はスクリプトに任せて、中身の確認に集中できる。",
+        "Checking each invoice against the original order is drudge work, but it catches mistakes. — 請求書を一枚ずつ元の注文と照合するのは単調な作業だけど、ミスを見つけるのに役立つ。",
+        "Everyone wanted to design the survey, but nobody wanted to do the drudge work of cleaning up the responses. — みんなアンケートの設計はやりたがったけど、回答データを整える面倒な作業は誰もやりたがらなかった。"
+      ]
+    }
   }
 ]
