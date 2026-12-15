@@ -7996,5 +7996,238 @@
         "The palace hosted a masked ball in the main hall. — 宮殿の大広間で仮面舞踏会が開かれた。"
       ]
     }
+  },
+  {
+    "id": "remind",
+    "sid": "2026-02611",
+    "word": "remind",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "everyday English"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "remind",
+        "reminds",
+        "reminded",
+        "reminding"
+      ],
+      "patterns": [
+        "remind + person + to + verb",
+        "remind + person + about + event / task",
+        "remind + person + of + person / thing",
+        "remind + person + that + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/rɪˈmaɪnd/",
+        "uk": "/rɪˈmaɪnd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to make someone remember something or prompt them to do something they might forget",
+        "to make someone think of a person, place, or experience, often because of a resemblance"
+      ],
+      "ja": [
+        "人に思い出させる。忘れそうな用事などを知らせる、念を押す。",
+        "人・場所・体験などを連想させる、思い起こさせる。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Remind me to call’ prompts a future action. ‘Remind me about the call’ brings an existing plan or event back to mind. ‘You remind me of my sister’ evokes a person through resemblance, and ‘That song reminds me of home’ evokes a place or memory. The person who remembers is the object of ‘remind’ and the subject of ‘remember.’",
+      "ja": "remind me to call は「電話するのを忘れないように教えて」。remind me about the call は「電話の予定を思い出させて」。remind me of my sister なら「妹に似ていると感じさせる」、reminds me of home なら「故郷を思い出させる」。思い出す人は remind では目的語、remember では主語になる。"
+    },
+    "minimal": {
+      "en": [
+        "Remind me to lock the door. / This key reminds me of my first apartment.",
+        "I remembered the appointment. / My phone reminded me about the appointment.",
+        "Please remind them that the office closes at five. / Please remind them to leave by five."
+      ],
+      "ja": [
+        "前者は戸締まりという行動を忘れないように頼む。後者は鍵を見て初めて住んだ部屋を思い出す。",
+        "前者は自分で予定を思い出した。後者は携帯の通知などで思い出した。",
+        "that は思い出してほしい事実、to は忘れずにしてほしい行動を導く。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "prompt",
+        "note": {
+          "en": "Give someone a cue to do or say something.",
+          "ja": "人が何かをしたり言ったりするきっかけを与える。"
+        }
+      },
+      {
+        "word": "jog someone’s memory",
+        "note": {
+          "en": "Help someone recall something they have forgotten.",
+          "ja": "忘れていたことを思い出すきっかけを与える。"
+        }
+      },
+      {
+        "word": "bring to mind",
+        "note": {
+          "en": "Make someone think of a person, thing, or memory.",
+          "ja": "人や物、記憶を思い起こさせる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Re- ‘again’ + mind in the sense of remembering or keeping something in mind. The related noun is reminder.",
+      "ja": "re-（再び）＋ mind（心に留める、覚えている）。関連する名詞は reminder。"
+    },
+    "equivalents": {
+      "de": "jemanden an etwas erinnern",
+      "it": "ricordare qualcosa a qualcuno / far venire in mente",
+      "fr": "rappeler quelque chose à quelqu’un / faire penser à",
+      "es": "recordarle algo a alguien / hacer pensar en"
+    },
+    "collocations": {
+      "en": [
+        "remind me to send the file",
+        "remind someone about an appointment",
+        "remind someone of home",
+        "remind someone that the deadline is approaching"
+      ],
+      "ja": [
+        "remind me to send the file — ファイルを送るのを忘れないように声をかけて",
+        "remind someone about an appointment — 予約を忘れないよう人に知らせる",
+        "remind someone of home — 人に故郷を思い出させる",
+        "remind someone that the deadline is approaching — 締め切りが近いことを念押しする"
+      ]
+    },
+    "example": {
+      "en": [
+        "Could you remind me to send the file before lunch?",
+        "That song always reminds me of the train rides I took as a child.",
+        "The receptionist reminded us that the office closes at five."
+      ],
+      "ja": [
+        "Could you remind me to send the file before lunch? — 昼食前にファイルを送るのを忘れないよう声をかけてくれる？",
+        "That song always reminds me of the train rides I took as a child. — あの曲を聴くと、子どものころ電車に乗ったことをいつも思い出す。",
+        "The receptionist reminded us that the office closes at five. — 受付の人は、窓口が5時に閉まることを念押ししてくれた。"
+      ]
+    }
+  },
+  {
+    "id": "reminder",
+    "sid": "2026-02612",
+    "word": "reminder",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "everyday English"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "reminder",
+        "reminders"
+      ],
+      "patterns": [
+        "set / send / get a reminder",
+        "a reminder to + verb",
+        "a reminder about + event / task",
+        "a reminder of + thing / experience",
+        "a reminder that + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/rɪˈmaɪn.dɚ/",
+        "uk": "/rɪˈmaɪn.də/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a message, alarm, or other cue that helps someone remember a task, date, or fact",
+        "something that brings a memory to mind or serves as evidence of a past event or fact"
+      ],
+      "ja": [
+        "用事・日付・事実などを忘れないようにする通知、念押し、リマインダー。",
+        "記憶を呼び起こすもの。過去の出来事などを思い起こさせるもの。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Set a reminder’ is used for scheduling a prompt in an app or on a device. ‘Send a reminder’ means giving someone a prompt, often by email. ‘A friendly reminder that …’ is a formula for softening a request or restating a deadline. ‘A reminder of …’ can be something tangible, such as a photograph or a mark left by an event.",
+      "ja": "set a reminder はアプリなどで通知を設定すること。send a reminder はメールなどで相手に念押しの連絡を送ること。A friendly reminder that … は、依頼や締め切りの再案内をやわらかく伝える定型表現。a reminder of … は、写真や出来事の痕跡など、記憶を呼び起こすものにも使える。"
+    },
+    "minimal": {
+      "en": [
+        "I set a calendar reminder to renew my passport. / The passport stamp is a reminder of my first trip abroad.",
+        "I received a reminder about my appointment. / I received confirmation of my appointment."
+      ],
+      "ja": [
+        "前者はパスポートの更新を忘れないための通知。後者は初めての海外旅行を思い出させるもの。",
+        "前者は予約を忘れないための連絡。後者は予約が確定したという連絡。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "prompt",
+        "note": {
+          "en": "A cue that encourages someone to act or remember.",
+          "ja": "行動したり思い出したりするきっかけ。"
+        }
+      },
+      {
+        "word": "alert",
+        "note": {
+          "en": "A notification designed to draw immediate attention.",
+          "ja": "すぐに注意を向けさせる通知。"
+        }
+      },
+      {
+        "word": "memento",
+        "note": {
+          "en": "An object kept because it reminds someone of a person or event.",
+          "ja": "人や出来事を思い出すために取っておく記念品。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Remind + -er. The suffix can name something that performs the action, so a reminder is something that reminds you.",
+      "ja": "remind（思い出させる）＋ -er。ここで -er はその働きをするものを表し、reminder は思い出させてくれるものを指す。"
+    },
+    "equivalents": {
+      "de": "die Erinnerung / die Erinnerungsnachricht / das Erinnerungsstück",
+      "it": "il promemoria / il ricordo",
+      "fr": "le rappel / le souvenir",
+      "es": "el recordatorio / el recuerdo"
+    },
+    "collocations": {
+      "en": [
+        "set a reminder",
+        "send a reminder email",
+        "a friendly reminder",
+        "an appointment reminder",
+        "a reminder of childhood"
+      ],
+      "ja": [
+        "set a reminder — リマインダーを設定する",
+        "send a reminder email — リマインドメールを送る",
+        "a friendly reminder — やわらかい念押し、再案内",
+        "an appointment reminder — 予約のリマインダー",
+        "a reminder of childhood — 子どものころを思い出させるもの"
+      ]
+    },
+    "example": {
+      "en": [
+        "I set a reminder to take the recycling out on Thursday evening.",
+        "Just a friendly reminder that the registration deadline is Friday.",
+        "The old station clock is a reminder of the town’s railway past."
+      ],
+      "ja": [
+        "I set a reminder to take the recycling out on Thursday evening. — 木曜の夕方に資源ごみを出すのを忘れないよう、通知を設定した。",
+        "Just a friendly reminder that the registration deadline is Friday. — 念のためお知らせします。申し込みの締め切りは金曜日です。",
+        "The old station clock is a reminder of the town’s railway past. — 古い駅の時計は、この町と鉄道の歴史を思い起こさせる。"
+      ]
+    }
   }
 ]
