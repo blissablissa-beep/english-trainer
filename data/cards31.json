@@ -6205,5 +6205,123 @@
         "The city publishes an annual report on its greenhouse gas emissions. — 市は温室効果ガス排出量に関する報告書を毎年公表している。"
       ]
     }
+  },
+  {
+    "id": "emission",
+    "sid": "2026-02595",
+    "word": "emission",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "climate",
+      "science"
+    ],
+    "grammar": {
+      "pos": "countable or uncountable noun",
+      "forms": [
+        "emission",
+        "emissions"
+      ],
+      "patterns": [
+        "the emission of + gas / light",
+        "emissions from + source",
+        "reduce / cut / measure + emissions",
+        "carbon dioxide / greenhouse gas + emissions"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪˈmɪʃ.ən/",
+        "uk": "/ɪˈmɪʃ.ən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the act or process of giving off or releasing something, such as gas, light, or radiation",
+        "(often plural) gases or other substances released into the environment, or the amount released"
+      ],
+      "ja": [
+        "気体・光・放射線などを外に出すこと。排出、放出、発光。",
+        "（複数形が多い）環境中に排出されるガスなど。また、その排出量。"
+      ]
+    },
+    "nuance": {
+      "en": "‘The emission of light’ focuses on the process. ‘Vehicle emissions’ usually refers to what vehicles release, or to how much they release when the context is measurement. ‘Carbon dioxide emissions’ specifies CO₂. ‘Greenhouse gas emissions’ covers a wider group of gases. The corresponding verb is ‘emit.’",
+      "ja": "the emission of light は光を放つ現象に焦点を当てる。vehicle emissions は車から出る排出物を指し、測定の文脈では排出量を表す。carbon dioxide emissions は二酸化炭素の排出、greenhouse gas emissions はそれを含む温室効果ガス全般の排出。対応する動詞は emit。"
+    },
+    "minimal": {
+      "en": [
+        "The device emits light. / The device’s emission of light is brief.",
+        "The city tracks emissions from buses. / The city measures the concentration of pollutants in the air."
+      ],
+      "ja": [
+        "emit は「放つ」という動詞。emission は「放つこと」を表す名詞。",
+        "前者はバスを発生源とする排出量。後者は大気中の汚染物質の濃度。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "release",
+        "note": {
+          "en": "A broad term for letting something out.",
+          "ja": "物質などを外に出すことを広く指す。"
+        }
+      },
+      {
+        "word": "discharge",
+        "note": {
+          "en": "Often used for a release from an outlet, especially of liquids or waste.",
+          "ja": "排出口から出る液体や廃棄物などの放出・排出によく使う。"
+        }
+      },
+      {
+        "word": "exhaust",
+        "note": {
+          "en": "Gas from an engine, close to vehicle emissions when referring to tailpipe gases.",
+          "ja": "エンジンから出る排気ガス。排気管からの排出物を指すときの近い語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin emissio ‘a sending out,’ related to emittere ‘to send out,’ the source of English emit.",
+      "ja": "ラテン語 emissio（外に送り出すこと）に由来。英語の emit のもとになったラテン語 emittere（外に送り出す）と同系。"
+    },
+    "equivalents": {
+      "de": "die Emission / der Ausstoß",
+      "it": "l’emissione",
+      "fr": "l’émission / les émissions",
+      "es": "la emisión / las emisiones"
+    },
+    "collocations": {
+      "en": [
+        "greenhouse gas emissions",
+        "carbon dioxide emissions",
+        "vehicle emissions",
+        "cut emissions",
+        "emission standards",
+        "the emission of light"
+      ],
+      "ja": [
+        "greenhouse gas emissions — 温室効果ガスの排出・排出量",
+        "carbon dioxide emissions — 二酸化炭素の排出・排出量",
+        "vehicle emissions — 自動車の排出ガス・排出量",
+        "cut emissions — 排出量を削減する",
+        "emission standards — 排出基準",
+        "the emission of light — 光の放出、発光"
+      ]
+    },
+    "example": {
+      "en": [
+        "The city aims to cut greenhouse gas emissions from public transport.",
+        "The report separates carbon dioxide emissions from methane emissions.",
+        "The sensor records the emission of light from the sample."
+      ],
+      "ja": [
+        "The city aims to cut greenhouse gas emissions from public transport. — 市は公共交通機関からの温室効果ガス排出量の削減を目指している。",
+        "The report separates carbon dioxide emissions from methane emissions. — その報告書は二酸化炭素とメタンの排出量を分けて示している。",
+        "The sensor records the emission of light from the sample. — センサーは試料からの光の放出を記録する。"
+      ]
+    }
   }
 ]
