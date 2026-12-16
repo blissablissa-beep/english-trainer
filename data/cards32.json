@@ -3231,5 +3231,118 @@
         "The museum offers concessions for students and seniors. — その博物館では学生と高齢者に割引料金がある。"
       ]
     }
+  },
+  {
+    "id": "landlord",
+    "sid": "2026-02657",
+    "word": "landlord",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "housing"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "landlord",
+        "landlords"
+      ],
+      "patterns": [
+        "rent + property + from + a landlord",
+        "pay rent to + a landlord",
+        "ask + the landlord + to + verb",
+        "a landlord–tenant relationship"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈlænd.lɔːrd/",
+        "uk": "/ˈlænd.lɔːd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a person or organization that rents out property to a tenant",
+        "UK: a man who runs a pub, especially a traditional one"
+      ],
+      "ja": [
+        "大家、貸主。住宅や店舗などの物件を貸し出す個人や法人。",
+        "英では、パブを切り盛りする男性。"
+      ]
+    },
+    "nuance": {
+      "en": "Landlord describes the person or organization on the renting-out side of the agreement. Tenant describes the person or organization renting the property. In everyday housing talk, landlord is also used generically, including for a woman or a company. Landlady is available for a woman. A property manager may handle repairs and rent collection on the landlord’s behalf.",
+      "ja": "landlord は物件を貸す側で、tenant は借りる側。賃貸の話では landlord は女性や法人にも使われ、女性の貸主を landlady と呼ぶこともある。property manager は管理担当者で、貸主に代わって修繕や家賃の回収を行うことがある。"
+    },
+    "minimal": {
+      "en": [
+        "The tenant pays rent. / The landlord collects rent.",
+        "I called the landlord about the leak. / I called the property manager about the leak."
+      ],
+      "ja": [
+        "借主は家賃を払い、貸主は家賃を受け取る。",
+        "前者では貸主に、後者では物件の管理担当者に水漏れを連絡した。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "lessor",
+        "note": {
+          "en": "The party granting a lease, especially in contracts. It can also refer to someone leasing out equipment.",
+          "ja": "契約書などで使う「賃貸人」。設備などをリースする側にも使える。"
+        }
+      },
+      {
+        "word": "property owner",
+        "note": {
+          "en": "The owner of a property, whether or not it is rented out.",
+          "ja": "物件の所有者。貸し出しているかどうかを問わない。"
+        }
+      },
+      {
+        "word": "landlady",
+        "note": {
+          "en": "A woman who rents out property or, in British usage, runs a pub.",
+          "ja": "女性の大家。英ではパブを切り盛りする女性の意味もある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A compound of land and lord. Its older sense referred to someone with authority over land.",
+      "ja": "land（土地）と lord（領主、主人）の複合語。古くは土地を支配する人を指した。"
+    },
+    "equivalents": {
+      "de": "Vermieter / Vermieterin",
+      "it": "locatore / locatrice; padrone di casa",
+      "fr": "propriétaire bailleur / propriétaire bailleuse",
+      "es": "arrendador / arrendadora; casero / casera"
+    },
+    "collocations": {
+      "en": [
+        "contact the landlord",
+        "ask the landlord to fix a leak",
+        "pay rent to the landlord",
+        "a landlord–tenant dispute"
+      ],
+      "ja": [
+        "contact the landlord — 貸主に連絡する",
+        "ask the landlord to fix a leak — 貸主に水漏れの修理を頼む",
+        "pay rent to the landlord — 貸主に家賃を払う",
+        "a landlord–tenant dispute — 貸主と借主の間の紛争"
+      ]
+    },
+    "example": {
+      "en": [
+        "I asked my landlord to fix the heating before winter.",
+        "The landlord made a concession on the rent in exchange for a longer lease.",
+        "The pub landlord greeted us from behind the bar."
+      ],
+      "ja": [
+        "I asked my landlord to fix the heating before winter. — 冬が来る前に暖房を直してほしいと大家さんに頼んだ。",
+        "The landlord made a concession on the rent in exchange for a longer lease. — 貸主は契約期間を延ばすことと引き換えに、賃料について譲歩した。",
+        "The pub landlord greeted us from behind the bar. — パブの主人がカウンターの向こうから声をかけてくれた。"
+      ]
+    }
   }
 ]
