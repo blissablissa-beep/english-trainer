@@ -3344,5 +3344,121 @@
         "The pub landlord greeted us from behind the bar. — パブの主人がカウンターの向こうから声をかけてくれた。"
       ]
     }
+  },
+  {
+    "id": "tenant",
+    "sid": "2026-02658",
+    "word": "tenant",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "housing",
+      "business"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "tenant",
+        "tenants"
+      ],
+      "patterns": [
+        "a tenant in + building",
+        "a tenant of + landlord",
+        "rent + property + to a tenant",
+        "a tenant + pays rent / renews a lease"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈten.ənt/",
+        "uk": "/ˈten.ənt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a person or organization that rents a home, land, or other premises from a landlord",
+        "a business that rents space in a building such as a shopping centre or an office complex"
+      ],
+      "ja": [
+        "借主、賃借人。大家や貸主から住宅・土地・その他の物件を借りる人や組織。",
+        "商業施設やオフィスビルなどに区画を借りて入る店舗・企業（テナント）。"
+      ]
+    },
+    "nuance": {
+      "en": "Tenant and landlord describe the two sides of a rental arrangement. A tenant has an arrangement to rent the premises, while a resident is someone who lives there. A resident may be an owner, and a commercial tenant may rent space for a shop or office.",
+      "ja": "tenant は借りる側、landlord は貸す側。tenant は物件を借りる立場に、resident はそこに住んでいることに焦点がある。持ち家に住む人も resident で、店舗や事務所を借りる企業も tenant と呼べる。"
+    },
+    "minimal": {
+      "en": [
+        "The tenant pays rent. / The landlord collects rent.",
+        "Tenants must contact the landlord to renew their leases. / All residents can use the bike room."
+      ],
+      "ja": [
+        "借主が家賃を払い、貸主が受け取る。",
+        "前者は契約を更新する借主が対象。後者の自転車置き場は、所有者を含め、そこに住む人なら使える。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "renter",
+        "note": {
+          "en": "An everyday term for someone who rents a home, a car, or something else.",
+          "ja": "日常的な「借りる人」。住宅のほか、車などを借りる人にも使える。"
+        }
+      },
+      {
+        "word": "lessee",
+        "note": {
+          "en": "The party who takes a lease. Common in contracts and also used for leased equipment.",
+          "ja": "契約書などの「賃借人」。設備などのリースを受ける側にも使う。"
+        }
+      },
+      {
+        "word": "occupant",
+        "note": {
+          "en": "Someone who is using or occupying a space. The word focuses on who is there.",
+          "ja": "部屋や建物などを使用している人、占有者。そこを使っていることに焦点がある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French tenant, the present participle of tenir ‘to hold’, ultimately from Latin tenēre.",
+      "ja": "古フランス語 tenir（保持する）の現在分詞 tenant に由来。さかのぼるとラテン語 tenēre（保つ、持つ）。"
+    },
+    "equivalents": {
+      "de": "Mieter / Mieterin",
+      "it": "inquilino / inquilina, locatario / locataria",
+      "fr": "locataire",
+      "es": "inquilino / inquilina, arrendatario / arrendataria"
+    },
+    "collocations": {
+      "en": [
+        "a prospective tenant",
+        "a long-term tenant",
+        "a commercial tenant",
+        "an anchor tenant",
+        "a landlord–tenant dispute"
+      ],
+      "ja": [
+        "a prospective tenant — 入居を検討している借主候補",
+        "a long-term tenant — 長期にわたって借りている人・企業",
+        "a commercial tenant — 店舗や事務所などの借主",
+        "an anchor tenant — 商業施設の集客の核となる店舗",
+        "a landlord–tenant dispute — 貸主と借主の間の争い"
+      ]
+    },
+    "example": {
+      "en": [
+        "The tenant called the landlord when the heating stopped working.",
+        "The new tenants are moving in next week.",
+        "A local bakery became the first tenant in the new shopping centre."
+      ],
+      "ja": [
+        "The tenant called the landlord when the heating stopped working. — 暖房が止まったので、借主は大家さんに電話した。",
+        "The new tenants are moving in next week. — 新しい入居者は来週引っ越してくる。",
+        "A local bakery became the first tenant in the new shopping centre. — 地元のパン屋が、新しいショッピングセンターに最初のテナントとして入った。"
+      ]
+    }
   }
 ]
