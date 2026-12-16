@@ -3106,5 +3106,130 @@
         "When the funding fell through, our plans for the exhibition were left in tatters. — 資金調達が立ち消えになり、展覧会の計画は台無しになった。"
       ]
     }
+  },
+  {
+    "id": "concession",
+    "sid": "2026-02656",
+    "word": "concession",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "negotiation",
+      "business"
+    ],
+    "grammar": {
+      "pos": "countable noun (usually); uncountable in some uses",
+      "forms": [
+        "concession",
+        "concessions"
+      ],
+      "patterns": [
+        "make / offer a concession",
+        "make concessions to + person / group",
+        "as a concession to + person / group",
+        "grant a concession to + company",
+        "concessions available for + group"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kənˈseʃ.ən/",
+        "uk": "/kənˈseʃ.ən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "something you agree to give or allow, often to reach an agreement",
+        "an admission that a point is true or that you have lost",
+        "an official right to operate a business or use a resource, or a business operated under that right",
+        "UK: a reduced price for eligible customers; US: concessions are food and drinks sold at venues"
+      ],
+      "ja": [
+        "譲歩、相手に認める条件。",
+        "相手の指摘や自分の敗北を認めること。",
+        "営業権・採掘権などの許可、またはその許可を得て営む売店など。",
+        "英では学生・高齢者などへの割引料金。米では concessions が会場で売られる飲食物を指すことがある。"
+      ]
+    },
+    "nuance": {
+      "en": "A concession is what one side gives up or agrees to allow. A compromise is often the agreement reached through concessions. In argument, a concession can be an acknowledgment of one point while maintaining your overall position. At a US stadium, a concession stand sells snacks and drinks.",
+      "ja": "交渉での concession は一方が譲る点。compromise は双方が折り合って得た妥協案を指すことが多い。議論では、全体としての立場を保ちつつ相手の主張の一部を認めることも concession と呼ぶ。米国の競技場などにある concession stand は飲食物の売店。"
+    },
+    "minimal": {
+      "en": [
+        "The union made a concession on overtime. / The two sides reached a compromise on overtime.",
+        "They made a concession to local residents. / The city granted a concession to a ferry operator."
+      ],
+      "ja": [
+        "前者は組合が残業について譲歩した。後者は双方が残業について折り合いをつけた。",
+        "前者は住民側に譲歩した。後者は市がフェリー事業者に営業権を与えた。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "compromise",
+        "note": {
+          "en": "A solution reached by adjusting competing demands, typically on both sides.",
+          "ja": "対立する要求を調整して得る妥協・折衷案。"
+        }
+      },
+      {
+        "word": "admission",
+        "note": {
+          "en": "An acknowledgment that something is true, often reluctantly.",
+          "ja": "事実などを認めること。しぶしぶ認める場面にも使う。"
+        }
+      },
+      {
+        "word": "license",
+        "note": {
+          "en": "Official permission for an activity. A concession often confers a specific commercial right.",
+          "ja": "活動の公的な許可。concession は特定の事業を営む権利を指すことがある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin concessio, from concedere ‘to yield or grant’, also the source of English concede.",
+      "ja": "「譲る、認める」を意味するラテン語 concedere に由来する concessio から。英語の concede と同語源。"
+    },
+    "equivalents": {
+      "de": "Zugeständnis / Konzession / Ermäßigung",
+      "it": "concessione / riduzione",
+      "fr": "concession / tarif réduit",
+      "es": "concesión / descuento"
+    },
+    "collocations": {
+      "en": [
+        "make a concession",
+        "win concessions from the other side",
+        "a concession speech",
+        "grant a mining concession",
+        "concession stand",
+        "concession ticket"
+      ],
+      "ja": [
+        "make a concession — 譲歩する",
+        "win concessions from the other side — 相手側から譲歩を引き出す",
+        "a concession speech — 敗北を認める演説",
+        "grant a mining concession — 採掘権を認める",
+        "concession stand — 飲食物の売店（主に米）",
+        "concession ticket — 割引券・割引料金の入場券（主に英）"
+      ]
+    },
+    "example": {
+      "en": [
+        "The landlord made a concession on the rent in exchange for a longer lease.",
+        "She acknowledged that the plan would cost more, but that concession did not change her overall position.",
+        "The city granted the company a concession to operate ferries across the harbour.",
+        "The museum offers concessions for students and seniors."
+      ],
+      "ja": [
+        "The landlord made a concession on the rent in exchange for a longer lease. — 貸主は契約期間を延ばすことと引き換えに、賃料について譲歩した。",
+        "She acknowledged that the plan would cost more, but that concession did not change her overall position. — 彼女はその計画の費用が膨らむことを認めたが、その点を認めても全体としての立場は変わらなかった。",
+        "The city granted the company a concession to operate ferries across the harbour. — 市はその会社に港を横断するフェリーの運航権を与えた。",
+        "The museum offers concessions for students and seniors. — その博物館では学生と高齢者に割引料金がある。"
+      ]
+    }
   }
 ]
