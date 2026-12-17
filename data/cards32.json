@@ -4355,5 +4355,119 @@
         "The reviewer was complimentary about the performances, though she found the plot predictable. — その評者は筋書きは先が読めると感じたものの、出演者の演技は褒めていた。"
       ]
     }
+  },
+  {
+    "id": "ratio",
+    "sid": "2026-02667",
+    "word": "ratio",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "mathematics",
+      "statistics"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "ratio",
+        "ratios"
+      ],
+      "patterns": [
+        "the ratio of A to B",
+        "an A-to-B ratio",
+        "a ratio of 3 to 2",
+        "mix A and B in a 3:2 ratio"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈreɪ.ʃi.oʊ/",
+        "uk": "/ˈreɪ.ʃi.əʊ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a relationship between two quantities, expressed by dividing one by the other or comparing them in a form such as 3:2"
+      ],
+      "ja": [
+        "比、比率。二つの数量を比較して、3:2 のような比や商で表したもの。"
+      ]
+    },
+    "nuance": {
+      "en": "In ‘the ratio of A to B’, A comes first and B second. With 3 red balls and 2 blue ones, the ratio of red to blue is 3:2, which is read ‘three to two’. The proportion of red balls in the whole group is 3 out of 5, or 60%. ‘Proportion’ has other uses, but it often means a share of the whole.",
+      "ja": "the ratio of A to B では、A が先、B が後。赤い球が３個、青い球が２個なら、赤と青の比は 3:2（three to two）。全体に占める赤い球の割合（proportion）は５個中３個で60％。proportion は「全体に占める割合」を表すときによく使う。"
+    },
+    "minimal": {
+      "en": [
+        "The ratio of red balls to blue balls is 3:2. / The proportion of red balls is 60%.",
+        "The ratio of flour to water is 2:1. / The ratio of water to flour is 1:2."
+      ],
+      "ja": [
+        "赤３個・青２個のとき、前者は赤と青の比。後者は全５個に占める赤の割合。",
+        "同じ配合でも、何を先に言うかで比の順番が逆になる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "proportion",
+        "note": {
+          "en": "Often the share of a whole, though it can also express a relationship between quantities.",
+          "ja": "全体に占める割合を指すことが多い。数量同士の関係を表すこともある。"
+        }
+      },
+      {
+        "word": "rate",
+        "note": {
+          "en": "A comparison expressed per unit, such as kilometres per hour or births per thousand people.",
+          "ja": "１時間当たりの距離や人口千人当たりの出生数など、単位当たりの量や頻度。"
+        }
+      },
+      {
+        "word": "quotient",
+        "note": {
+          "en": "In mathematics, the result of dividing one number by another.",
+          "ja": "数学で、一つの数を別の数で割って得られる商。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin ratiō ‘reckoning, calculation, reason’, related to rērī ‘to reckon or think’.",
+      "ja": "ラテン語 ratiō（計算、勘定、理性）に由来。rērī（計算する、考える）と同系。"
+    },
+    "equivalents": {
+      "de": "Verhältnis",
+      "it": "rapporto",
+      "fr": "rapport / ratio",
+      "es": "razón / relación / ratio"
+    },
+    "collocations": {
+      "en": [
+        "a student-to-teacher ratio",
+        "a debt-to-income ratio",
+        "an aspect ratio of 16:9",
+        "a ratio of two to one",
+        "mix in a 1:1 ratio"
+      ],
+      "ja": [
+        "a student-to-teacher ratio — 教員数に対する生徒数の比",
+        "a debt-to-income ratio — 所得に対する債務の比率",
+        "an aspect ratio of 16:9 — 横と縦の比が16:9のアスペクト比",
+        "a ratio of two to one — ２対１の比",
+        "mix in a 1:1 ratio — １対１で混ぜる"
+      ]
+    },
+    "example": {
+      "en": [
+        "Mix two parts oil with one part vinegar for a 2:1 ratio.",
+        "The school has a student-to-teacher ratio of 15 to 1.",
+        "This monitor has an aspect ratio of 16:9."
+      ],
+      "ja": [
+        "Mix two parts oil with one part vinegar for a 2:1 ratio. — オイル２に対して酢１を混ぜ、２対１の比率にする。",
+        "The school has a student-to-teacher ratio of 15 to 1. — その学校では教員一人当たり生徒が15人いる。",
+        "This monitor has an aspect ratio of 16:9. — このモニターの画面は横と縦の比が16対９だ。"
+      ]
+    }
   }
 ]
