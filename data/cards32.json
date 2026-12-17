@@ -7983,5 +7983,124 @@
         "In compliance with your request, we have removed your name from the mailing list. — ご依頼に応じて、送付先リストからお名前を削除しました。"
       ]
     }
+  },
+  {
+    "id": "conformity",
+    "sid": "2026-02697",
+    "word": "conformity",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "society",
+      "business"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "conformity"
+      ],
+      "patterns": [
+        "conformity to + social norms / expectations",
+        "conformity with + standards / requirements",
+        "in conformity with + rules / specifications",
+        "pressure for conformity"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kənˈfɔːr.mə.t̬i/",
+        "uk": "/kənˈfɔː.mə.ti/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the state of matching a standard, specification, or requirement",
+        "behaviour that follows the customs, opinions, or expectations of a group"
+      ],
+      "ja": [
+        "規格・仕様・要件などへの適合、一致。",
+        "集団の慣習・意見・期待に合わせて行動すること。同調。"
+      ]
+    },
+    "nuance": {
+      "en": "In technical writing, conformity often describes how well a product matches a specification. Compliance often focuses on following rules or meeting obligations, though both words can refer to meeting standards. In social contexts, conformity can suggest that pressure to fit in discourages independent judgment.",
+      "ja": "技術文書では conformity は製品などが仕様に合っていることを、compliance は規則や義務を守ることを表す場合が多い。規格への適合にはどちらも使える。社会的な文脈の conformity には、周囲に合わせようとして自分の判断を抑えるという批判的な響きが出ることもある。"
+    },
+    "minimal": {
+      "en": [
+        "The lab checked the product’s conformity with the specifications. / The auditor checked the company’s compliance with the rules.",
+        "The school encourages cooperation. / The school encourages conformity."
+      ],
+      "ja": [
+        "conformity は製品と仕様が合っているか、compliance は会社が規則を守っているかに焦点を当てている。",
+        "cooperation は互いに協力すること。conformity は周囲と同じように振る舞うことで、個性を抑えるという含みもあり得る。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "compliance",
+        "note": {
+          "en": "Meeting requirements or acting in accordance with rules or requests.",
+          "ja": "要件を満たすことや、規則・要請に従うこと。"
+        }
+      },
+      {
+        "word": "uniformity",
+        "note": {
+          "en": "Sameness across a group of people or things.",
+          "ja": "複数の人や物の間に違いがなく、均一であること。"
+        }
+      },
+      {
+        "word": "conventionality",
+        "note": {
+          "en": "Following established customs or traditional ways of doing things.",
+          "ja": "既存の慣習や伝統的なやり方に従うこと。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From French conformité, ultimately from Latin conformis ‘of the same shape’, formed from con- ‘together’ and forma ‘shape, form’.",
+      "ja": "フランス語 conformité を経て、ラテン語 conformis（同じ形の）に由来。con-（ともに）と forma（形）から成る。"
+    },
+    "equivalents": {
+      "de": "Konformität / Übereinstimmung / Anpassung",
+      "it": "conformità / conformismo",
+      "fr": "conformité / conformisme",
+      "es": "conformidad / conformismo"
+    },
+    "collocations": {
+      "en": [
+        "conformity assessment",
+        "a declaration of conformity",
+        "demonstrate conformity with a standard",
+        "in conformity with the specifications",
+        "social conformity",
+        "conformity to group norms",
+        "pressure for conformity"
+      ],
+      "ja": [
+        "conformity assessment — 適合性評価",
+        "a declaration of conformity — 適合宣言書",
+        "demonstrate conformity with a standard — 規格への適合を示す",
+        "in conformity with the specifications — 仕様に合致して",
+        "social conformity — 社会的同調",
+        "conformity to group norms — 集団規範への同調",
+        "pressure for conformity — 同調圧力"
+      ]
+    },
+    "example": {
+      "en": [
+        "The manufacturer tested the device for conformity with the new standard.",
+        "The parts were made in conformity with the customer’s specifications.",
+        "Pressure for conformity made it hard for junior staff to speak up."
+      ],
+      "ja": [
+        "The manufacturer tested the device for conformity with the new standard. — メーカーは機器が新規格に適合しているかを試験した。",
+        "The parts were made in conformity with the customer’s specifications. — 部品は顧客の仕様どおりに製造された。",
+        "Pressure for conformity made it hard for junior staff to speak up. — 同調圧力のせいで、若手社員は意見を言い出しにくかった。"
+      ]
+    }
   }
 ]
