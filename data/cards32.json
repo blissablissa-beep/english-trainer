@@ -6874,5 +6874,367 @@
         "Since her election as chair, Maya has opened the meetings to all members. — 会長に選ばれて以来、マヤは会議を全会員に公開している。"
       ]
     }
+  },
+  {
+    "id": "guess",
+    "sid": "2026-02688",
+    "word": "guess",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun",
+      "conversation"
+    ],
+    "grammar": {
+      "pos": "transitive and intransitive verb; countable noun",
+      "forms": [
+        "guess",
+        "guesses",
+        "guessed",
+        "guessing",
+        "a guess / guesses"
+      ],
+      "patterns": [
+        "guess + noun",
+        "guess who / what / how …",
+        "I guess (that) + clause",
+        "take a guess at + noun",
+        "My guess is (that) + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɡes/",
+        "uk": "/ɡes/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to try to give an answer without knowing whether it is right",
+        "to express a tentative opinion or reluctant agreement, especially in ‘I guess’",
+        "an answer or opinion based on limited information"
+      ],
+      "ja": [
+        "確かな答えが分からないまま推測する、言い当てようとする。",
+        "I guess の形で「たぶん～だと思う」「まあ、そうかな」と控えめな意見や同意を示す。",
+        "推測、当てずっぽうの答え。"
+      ]
+    },
+    "nuance": {
+      "en": "A guess is an attempt at an answer. It can be a wild guess or an educated guess based on clues. In conversation, ‘I guess so’ can sound hesitant or resigned. ‘Guess what!’ often introduces news the speaker is eager to share.",
+      "ja": "guess は答えを推し量ってみること。手がかりを生かした educated guess から、当てずっぽうの wild guess まで幅がある。I guess so. は言い方次第で「まあ、そうかな」とためらいや諦めがにじむ。Guess what! は驚くような話を切り出す「ねえ、聞いて！」。"
+    },
+    "minimal": {
+      "en": [
+        "I guessed the meeting would take an hour. / I assumed the meeting would take an hour.",
+        "I guessed the answer. / I guessed the answer correctly."
+      ],
+      "ja": [
+        "guessed は所要時間を１時間と予想した。assumed は１時間かかるものと考え、それを前提にした。",
+        "guessed だけなら推測で答えたことを表せる。correctly を添えると正解したことが明確になる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "estimate",
+        "note": {
+          "en": "To judge an approximate amount or value using available information.",
+          "ja": "手元の情報から数量や金額などの概算を出す。"
+        }
+      },
+      {
+        "word": "suppose",
+        "note": {
+          "en": "To think something is likely, often tentatively.",
+          "ja": "おそらくそうだろうと考える。"
+        }
+      },
+      {
+        "word": "hunch",
+        "note": {
+          "en": "An intuitive feeling that something is true.",
+          "ja": "直感に基づく予感、勘。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Middle English gessen, probably of Scandinavian origin. Compare Old Norse geta ‘to guess’.",
+      "ja": "中英語 gessen に由来し、北欧諸語に起源を持つと考えられる。古ノルド語 geta（推測する）と関連する。"
+    },
+    "equivalents": {
+      "de": "raten / vermuten / Vermutung",
+      "it": "indovinare / supporre / ipotesi",
+      "fr": "deviner / supposer / conjecture",
+      "es": "adivinar / suponer / conjetura"
+    },
+    "collocations": {
+      "en": [
+        "take a guess",
+        "an educated guess",
+        "a wild guess",
+        "your best guess",
+        "Your guess is as good as mine."
+      ],
+      "ja": [
+        "take a guess — 当ててみる",
+        "an educated guess — 手がかりに基づく推測",
+        "a wild guess — 当てずっぽうの推測",
+        "your best guess — 今の情報でできる最善の推測",
+        "Your guess is as good as mine. — 私にもさっぱり分からないよ。"
+      ]
+    },
+    "example": {
+      "en": [
+        "Can you guess who I ran into on the train?",
+        "I guess we’ll have to wait for the next one.",
+        "If I had to take a guess, I’d say there were about fifty people there."
+      ],
+      "ja": [
+        "Can you guess who I ran into on the train? — 電車で誰にばったり会ったと思う？",
+        "I guess we’ll have to wait for the next one. — まあ、次のを待つしかなさそうだね。",
+        "If I had to take a guess, I’d say there were about fifty people there. — あえて見当をつけるなら、そこには50人くらいいたと思う。"
+      ]
+    }
+  },
+  {
+    "id": "assume",
+    "sid": "2026-02689",
+    "word": "assume",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "reasoning",
+      "work"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "assume",
+        "assumes",
+        "assumed",
+        "assuming"
+      ],
+      "patterns": [
+        "assume (that) + clause",
+        "assume someone / something to be …",
+        "assuming (that) + clause",
+        "assume responsibility for + noun / -ing",
+        "assume the role of + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈsuːm/",
+        "uk": "/əˈsjuːm/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to accept something as true without first checking or proving it",
+        "to take on a responsibility, role, or position",
+        "to take on a particular form, manner, or identity"
+      ],
+      "ja": [
+        "確かめずに～だと思う、～を前提とする、仮定する。",
+        "責任や役割を引き受ける、職に就く。",
+        "形や様相を帯びる、ある態度を取る、別の身元を装う。"
+      ]
+    },
+    "nuance": {
+      "en": "Assume focuses on what you treat as true. ‘I just assumed …’ can acknowledge an unchecked belief. ‘Let’s assume …’ deliberately sets a starting point for reasoning. With a noun such as responsibility or control, assume means ‘take on’.",
+      "ja": "assume は何を事実として扱うかに焦点がある。I just assumed … は「てっきり～だと思っていた」と確認不足を認める言い方。Let’s assume … は議論のために意識的に仮定を置く表現。responsibility や control が目的語なら「引き受ける、掌握する」。"
+    },
+    "minimal": {
+      "en": [
+        "I guessed the meeting would take an hour. / I assumed the meeting would take an hour and booked the room accordingly.",
+        "I assumed the booking was confirmed. / I confirmed the booking."
+      ],
+      "ja": [
+        "guessed は時間を予想した。assumed は１時間という見込みを前提にし、それに合わせて部屋を予約した。",
+        "assumed は予約が確定済みと思い込んでいた。confirmed は自分で予約を確認・確定した。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "suppose",
+        "note": {
+          "en": "To think something is probably true or propose it as a possibility.",
+          "ja": "おそらくそうだと考える、仮にそうだとする。"
+        }
+      },
+      {
+        "word": "take for granted",
+        "note": {
+          "en": "To accept something as obvious without questioning it.",
+          "ja": "疑うことなく当然だと思う。"
+        }
+      },
+      {
+        "word": "take on",
+        "note": {
+          "en": "To accept a task, duty, or role.",
+          "ja": "仕事や責任、役割を引き受ける。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin assumere ‘to take up or take to oneself’, from ad- ‘to’ and sumere ‘to take’.",
+      "ja": "ラテン語 assumere（取り上げる、自分のものとして引き受ける）に由来。ad-（～へ）と sumere（取る）から成る。"
+    },
+    "equivalents": {
+      "de": "annehmen / voraussetzen / übernehmen",
+      "it": "supporre / dare per scontato / assumere",
+      "fr": "supposer / tenir pour acquis / assumer",
+      "es": "suponer / dar por sentado / asumir"
+    },
+    "collocations": {
+      "en": [
+        "mistakenly assume",
+        "assume the worst",
+        "assume responsibility for a project",
+        "assume office",
+        "assume a different form"
+      ],
+      "ja": [
+        "mistakenly assume — 誤って思い込む",
+        "assume the worst — 最悪の事態を想定する",
+        "assume responsibility for a project — プロジェクトの責任を引き受ける",
+        "assume office — 就任する",
+        "assume a different form — 別の形を取る"
+      ]
+    },
+    "example": {
+      "en": [
+        "I just assumed you’d already told her.",
+        "Let’s assume for a moment that both figures are correct.",
+        "Maya assumed responsibility for training the new staff."
+      ],
+      "ja": [
+        "I just assumed you’d already told her. — 君がもう彼女に話したものとばかり思っていたよ。",
+        "Let’s assume for a moment that both figures are correct. — ひとまず、両方の数値が正しいと仮定しよう。",
+        "Maya assumed responsibility for training the new staff. — マヤは新入社員の研修を担当することになった。"
+      ]
+    }
+  },
+  {
+    "id": "assumption",
+    "sid": "2026-02690",
+    "word": "assumption",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "reasoning",
+      "work"
+    ],
+    "grammar": {
+      "pos": "countable noun (belief or premise); uncountable noun (taking on a role)",
+      "forms": [
+        "assumption",
+        "assumptions"
+      ],
+      "patterns": [
+        "make an assumption about + noun",
+        "the assumption that + clause",
+        "on the assumption that + clause",
+        "be based on an assumption",
+        "the assumption of + office / power / responsibility"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈsʌmp.ʃən/",
+        "uk": "/əˈsʌmp.ʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "something accepted as true without verification, often as a starting point for reasoning or action",
+        "the act of taking on a role, responsibility, or power"
+      ],
+      "ja": [
+        "確かめずに正しいと見なすことやその内容。仮定、前提、思い込み。",
+        "役職、責任、権力などを引き受けること。就任、責任の引き受け、権力の掌握。"
+      ]
+    },
+    "nuance": {
+      "en": "An assumption can be a deliberate simplification in a model or an unexamined belief in everyday life. ‘On the assumption that …’ introduces the belief behind a decision. ‘The assumption of office’ is a formal expression for taking up a post.",
+      "ja": "モデルを作るために意識して置く assumption は「仮定」、日常で無意識に抱くものは「思い込み」と訳せる。on the assumption that … は判断や行動の前提を示す。the assumption of office は「就任」を表す改まった言い方。"
+    },
+    "minimal": {
+      "en": [
+        "My guess was that the meeting would last an hour. / I booked the room on the assumption that the meeting would last an hour.",
+        "The assumption that she was in charge caused confusion. / Her assumption of responsibility ended the confusion."
+      ],
+      "ja": [
+        "guess は会議の長さについての予想。assumption は部屋を予約する際の判断の前提。",
+        "the assumption that … は彼女が担当だという思い込み。her assumption of responsibility は実際に彼女が責任を引き受けたこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "premise",
+        "note": {
+          "en": "A statement or idea used as the basis of an argument.",
+          "ja": "議論や推論の出発点となる前提。"
+        }
+      },
+      {
+        "word": "hypothesis",
+        "note": {
+          "en": "A proposed explanation that can be tested.",
+          "ja": "検証の対象となる仮説。"
+        }
+      },
+      {
+        "word": "supposition",
+        "note": {
+          "en": "A belief or possibility entertained without firm proof.",
+          "ja": "確たる証拠のない推測や想定。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin assumptio ‘a taking up’, derived from assumere ‘to take up’. The p in assumption comes from the Latin stem assumpt- and is pronounced in English.",
+      "ja": "ラテン語 assumere（取り上げる、引き受ける）から派生した assumptio に由来。assume にはない p はラテン語の語幹 assumpt- に由来し、英語でも発音する。"
+    },
+    "equivalents": {
+      "de": "Annahme / Voraussetzung / Übernahme",
+      "it": "ipotesi / presupposto / assunzione",
+      "fr": "hypothèse / présupposé / prise de fonctions",
+      "es": "suposición / supuesto / asunción"
+    },
+    "collocations": {
+      "en": [
+        "make an assumption",
+        "question an assumption",
+        "a faulty assumption",
+        "an underlying assumption",
+        "a working assumption",
+        "the assumption of office"
+      ],
+      "ja": [
+        "make an assumption — 仮定を置く",
+        "question an assumption — 前提を疑う",
+        "a faulty assumption — 誤った前提",
+        "an underlying assumption — 根底にある前提",
+        "a working assumption — 作業を進めるための暫定的な仮定",
+        "the assumption of office — 就任"
+      ]
+    },
+    "example": {
+      "en": [
+        "We booked the room on the assumption that everyone would attend.",
+        "The new data led us to question our original assumptions.",
+        "It’s easy to make assumptions about people based on their accents."
+      ],
+      "ja": [
+        "We booked the room on the assumption that everyone would attend. — 全員が出席する前提で部屋を予約した。",
+        "The new data led us to question our original assumptions. — 新しいデータを見て、私たちは当初の前提を疑うようになった。",
+        "It’s easy to make assumptions about people based on their accents. — 人の話し方のなまりだけで、その人についてあれこれ決めつけてしまいがちだ。"
+      ]
+    }
   }
 ]
