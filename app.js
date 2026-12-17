@@ -1321,6 +1321,46 @@ function renderTextBlock(
   `;
 }
 
+function renderMinimalContrast(minimal, language) {
+  const label = text("minimal");
+  const english = normalizeText(minimal?.en);
+  const japanese = normalizeText(minimal?.ja);
+
+  if (language !== "ja" || !english.length) {
+    return renderTextBlock(label, minimal?.[language]);
+  }
+
+  const renderExamples = examples =>
+    `<span lang="en">${examples.map(highlight).join("<br>")}</span>`;
+
+  if (english.length !== japanese.length) {
+    // Some older cards have one explanation for several examples.
+    const examples = renderExamples(english);
+    const explanation = japanese.length
+      ? `<p class="text">${japanese.map(highlight).join("<br>")}</p>`
+      : "";
+
+    return `
+      <div class="label">${escapeHtml(label)}</div>
+      <p class="text">${examples}</p>
+      ${explanation}
+    `;
+  }
+
+  const comparisons = english.map((example, index) =>
+    `${renderExamples([example])}<br>${highlight(japanese[index])}`
+  );
+
+  const body = comparisons.length === 1
+    ? `<p class="text">${comparisons[0]}</p>`
+    : `<ul class="text">${comparisons.map(item => `<li>${item}</li>`).join("")}</ul>`;
+
+  return `
+    <div class="label">${escapeHtml(label)}</div>
+    ${body}
+  `;
+}
+
 function renderPronunciation(card) {
   const ipa =
     card.pronunciation?.ipa || {};
@@ -1606,10 +1646,7 @@ function renderCard(card) {
       card.nuance?.[language]
     )}
 
-    ${renderTextBlock(
-      text("minimal"),
-      card.minimal?.[language]
-    )}
+    ${renderMinimalContrast(card.minimal, language)}
 
     ${renderTextBlock(
       text("etymology"),
