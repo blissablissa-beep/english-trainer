@@ -5535,5 +5535,253 @@
         "In all innocence, the child asked why nobody had eaten the cake. — 子どもは何の悪気もなく、どうして誰もケーキを食べなかったのかと尋ねた。"
       ]
     }
+  },
+  {
+    "id": "prove",
+    "sid": "2026-02677",
+    "word": "prove",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "reasoning"
+    ],
+    "grammar": {
+      "pos": "transitive verb; linking verb",
+      "forms": [
+        "prove",
+        "proves",
+        "proved (past)",
+        "proved / proven (past participle)",
+        "proving"
+      ],
+      "patterns": [
+        "prove + noun",
+        "prove (that) + clause",
+        "prove someone right / wrong",
+        "prove + adjective",
+        "prove to be + noun / adjective",
+        "prove oneself"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/pruːv/",
+        "uk": "/pruːv/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to show that something is true by using facts or reasoning",
+        "to turn out to have a particular quality or identity",
+        "to show what one is capable of"
+      ],
+      "ja": [
+        "事実や論拠によって、あることが真実だと証明する、立証する。",
+        "結果として～だと分かる、～であることが判明する。",
+        "能力や実力を示す。特に prove oneself の形で使う。"
+      ]
+    },
+    "nuance": {
+      "en": "In ‘The test proved that the method worked’, the test supplies the evidence. In ‘The method proved effective’, effective describes the method itself. The past tense is proved. Both proved and proven are past participles. Before a noun, proven is usual, as in ‘a proven method’.",
+      "ja": "The test proved that … では、試験が何かを証明する。The method proved effective. では、方法そのものが有効だと分かったという意味。過去形は proved、過去分詞は proved と proven の両方が使える。名詞の前では a proven method（実績のある方法）のように proven が普通。"
+    },
+    "minimal": {
+      "en": [
+        "The trial proved the drug’s effectiveness. / The drug proved effective in the trial.",
+        "She proved me wrong. / She proved herself wrong."
+      ],
+      "ja": [
+        "最初の文では試験が薬の有効性を証明した。次の文では試験で薬が有効だと分かった。",
+        "me なら私の考えが間違っていたと彼女が示した。herself なら彼女自身の考えが間違っていたと自ら示した。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "demonstrate",
+        "note": {
+          "en": "To show something clearly, often with examples or results.",
+          "ja": "実例や結果を通して明確に示す。"
+        }
+      },
+      {
+        "word": "establish",
+        "note": {
+          "en": "To show that a fact or claim is true, especially in formal contexts.",
+          "ja": "事実や主張を確かなものとして示す、立証する。"
+        }
+      },
+      {
+        "word": "turn out",
+        "note": {
+          "en": "A conversational equivalent of prove in its linking use.",
+          "ja": "「結果的に～だと分かる」という意味で使える会話的な表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French prover, from Latin probāre ‘to test, approve or demonstrate’, related to probus ‘good, sound’.",
+      "ja": "古フランス語 prover を経て、ラテン語 probāre（試す、認める、証明する）に由来。probus（良い、確かな）と同系。"
+    },
+    "equivalents": {
+      "de": "beweisen / sich als … erweisen",
+      "it": "dimostrare / rivelarsi",
+      "fr": "prouver / se révéler",
+      "es": "demostrar / resultar"
+    },
+    "collocations": {
+      "en": [
+        "prove one’s innocence",
+        "prove a point",
+        "prove someone wrong",
+        "prove useful",
+        "prove oneself",
+        "a proven track record"
+      ],
+      "ja": [
+        "prove one’s innocence — 身の潔白を証明する",
+        "prove a point — 自分の主張が正しいと示す",
+        "prove someone wrong — 人の考えが間違っていると示す",
+        "prove useful — 役に立つことが分かる",
+        "prove oneself — 実力を示す",
+        "a proven track record — 確かな実績"
+      ]
+    },
+    "example": {
+      "en": [
+        "The footage helped her prove her innocence.",
+        "Can you prove that the document existed before that date?",
+        "Finding the original document proved harder than we expected."
+      ],
+      "ja": [
+        "The footage helped her prove her innocence. — その映像は彼女が無実を証明するのに役立った。",
+        "Can you prove that the document existed before that date? — その日より前にその文書が存在していたことを証明できますか。",
+        "Finding the original document proved harder than we expected. — 原本を探し出すのは、やってみると予想以上に難しかった。"
+      ]
+    }
+  },
+  {
+    "id": "proof",
+    "sid": "2026-02678",
+    "word": "proof",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "reasoning",
+      "mathematics",
+      "publishing"
+    ],
+    "grammar": {
+      "pos": "uncountable and countable noun",
+      "forms": [
+        "proof (evidence)",
+        "a proof / proofs (mathematics, printing)"
+      ],
+      "patterns": [
+        "proof of + noun",
+        "proof that + clause",
+        "provide proof of + noun",
+        "a proof of + theorem",
+        "a piece of proof"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/pruːf/",
+        "uk": "/pruːf/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "facts or information that establish that something is true",
+        "a logical argument establishing a mathematical result",
+        "a trial copy of a text or image prepared for checking before publication"
+      ],
+      "ja": [
+        "あることが真実だと裏付ける証拠、証明。通常は不可算。",
+        "数学の定理などを論理的に示す証明。個々の証明は数えられる。",
+        "印刷・出版前に確認するための校正刷り、ゲラ。"
+      ]
+    },
+    "nuance": {
+      "en": "Evidence supports a conclusion. Calling it proof suggests that the speaker considers it enough to settle the question. In this sense, say ‘I need proof’ or ‘Do you have any proof?’ In mathematics, ‘two proofs of the same theorem’ means two arguments that establish the result. The noun ends in /f/, while the verb prove ends in /v/.",
+      "ja": "evidence は結論を支持する材料。proof と呼ぶと、話し手がそれで十分に事実を示せると見ている響きがある。この意味では I need proof. や Do you have any proof? のように使う。数学では同じ定理に二通りの証明があれば two proofs と数える。語末は名詞 proof が /f/、動詞 prove が /v/。"
+    },
+    "minimal": {
+      "en": [
+        "She proved her innocence. / She provided proof of her innocence.",
+        "The fingerprints are evidence that he was there. / The fingerprints are proof that he was there."
+      ],
+      "ja": [
+        "動詞 prove は目的語 her innocence を直接取る。名詞 proof の後は of で証明の対象を示す。",
+        "evidence は彼がいたことを裏付ける材料。proof は、話し手が指紋を決め手と見ていることを伝える。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "evidence",
+        "note": {
+          "en": "Information that supports a conclusion, even if questions remain.",
+          "ja": "結論の裏付けとなる情報。決め手に欠ける場合にも使える。"
+        }
+      },
+      {
+        "word": "confirmation",
+        "note": {
+          "en": "Information that verifies an earlier belief or report.",
+          "ja": "先に得た情報や見込みが正しいと確認するもの。"
+        }
+      },
+      {
+        "word": "demonstration",
+        "note": {
+          "en": "An explanation or argument showing why a claim is true.",
+          "ja": "主張が成り立つ理由を示す説明や論証。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French prove ‘test, evidence’, related to prover ‘to test or prove’. Both proof and prove ultimately go back to Latin probāre.",
+      "ja": "古フランス語 prove（試験、証拠）に由来し、動詞 prover（試す、証明する）と同系。英語の proof と prove はともにラテン語 probāre にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "Beweis / Nachweis / Korrekturabzug",
+      "it": "prova / dimostrazione / bozza di stampa",
+      "fr": "preuve / démonstration / épreuve",
+      "es": "prueba / demostración / prueba de imprenta"
+    },
+    "collocations": {
+      "en": [
+        "proof of identity",
+        "proof of purchase",
+        "proof of address",
+        "conclusive proof",
+        "the burden of proof",
+        "check the page proofs"
+      ],
+      "ja": [
+        "proof of identity — 本人確認書類、身元の証明",
+        "proof of purchase — 購入証明",
+        "proof of address — 住所を証明する書類",
+        "conclusive proof — 決定的な証拠",
+        "the burden of proof — 立証責任",
+        "check the page proofs — 校正刷りを確認する"
+      ]
+    },
+    "example": {
+      "en": [
+        "Keep your receipt as proof of purchase.",
+        "We have no proof that anyone altered the document.",
+        "She found a shorter proof of the same theorem.",
+        "The publisher sent me the page proofs yesterday."
+      ],
+      "ja": [
+        "Keep your receipt as proof of purchase. — 購入証明としてレシートを保管してください。",
+        "We have no proof that anyone altered the document. — 誰かがその文書を改変したという確証はない。",
+        "She found a shorter proof of the same theorem. — 彼女は同じ定理のもっと短い証明を見つけた。",
+        "The publisher sent me the page proofs yesterday. — 昨日、出版社から校正刷りが届いた。"
+      ]
+    }
   }
 ]
