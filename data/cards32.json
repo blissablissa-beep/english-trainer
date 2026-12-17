@@ -6512,5 +6512,367 @@
         "Rents have gone up near the station. — 駅の近くでは家賃が上がっている。"
       ]
     }
+  },
+  {
+    "id": "vote",
+    "sid": "2026-02685",
+    "word": "vote",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun",
+      "politics"
+    ],
+    "grammar": {
+      "pos": "intransitive and transitive verb; countable noun; also the vote",
+      "forms": [
+        "vote",
+        "votes",
+        "voted",
+        "voting",
+        "a vote / votes"
+      ],
+      "patterns": [
+        "vote for / against + person or proposal",
+        "vote on + issue",
+        "vote to + verb",
+        "vote in + election",
+        "put something to a vote"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/voʊt/",
+        "uk": "/vəʊt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to express a formal choice or decision in an election or meeting",
+        "a single expression of choice, or an occasion when a group makes a decision by voting",
+        "the vote: the right to vote or the total votes cast"
+      ],
+      "ja": [
+        "選挙で投票する、会議などで賛否を表明する。",
+        "一票、投票、採決。",
+        "the vote で、選挙権や投票総数。"
+      ]
+    },
+    "nuance": {
+      "en": "Vote on names the issue being decided. Vote for or against tells us which side someone takes. ‘I voted for her’ tells us my choice even if she lost. ‘She got 60% of the vote’ gives her share of all votes cast.",
+      "ja": "vote on は採決の対象を、vote for / against は賛否を示す。I voted for her. は自分の投票先を表し、落選した人についても言える。60% of the vote は得票率60％。"
+    },
+    "minimal": {
+      "en": [
+        "We voted on the proposal. / We voted for the proposal.",
+        "I voted for Maya. / The members elected Maya chair."
+      ],
+      "ja": [
+        "on はその案を採決にかけたこと、for はその案に賛成票を投じたことを示す。",
+        "私はマヤに投票した。会員たちはマヤを会長に選出した。vote は投票行為、elect は選出の結果に焦点がある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "cast a ballot",
+        "note": {
+          "en": "To formally record a vote in an election.",
+          "ja": "選挙で一票を投じる。"
+        }
+      },
+      {
+        "word": "ballot",
+        "note": {
+          "en": "A vote by ballot or the paper used to vote.",
+          "ja": "投票や、投票に使う用紙。"
+        }
+      },
+      {
+        "word": "poll",
+        "note": {
+          "en": "A vote or a survey of people’s opinions.",
+          "ja": "投票のほか、意見を調べる世論調査にも使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin votum ‘vow, wish’, from vovēre ‘to vow’. The noun came to express a formal declaration of choice.",
+      "ja": "ラテン語 vovēre（誓う）から派生した votum（誓い、願い）に由来。自分の選択を正式に表明する意味へと発展した。"
+    },
+    "equivalents": {
+      "de": "abstimmen / wählen / Stimme",
+      "it": "votare / voto",
+      "fr": "voter / voix / vote",
+      "es": "votar / voto"
+    },
+    "collocations": {
+      "en": [
+        "cast a vote",
+        "put a motion to a vote",
+        "win by one vote",
+        "the right to vote",
+        "a vote of no confidence"
+      ],
+      "ja": [
+        "cast a vote — 一票を投じる",
+        "put a motion to a vote — 動議を採決にかける",
+        "win by one vote — １票差で勝つ",
+        "the right to vote — 選挙権",
+        "a vote of no confidence — 不信任投票"
+      ]
+    },
+    "example": {
+      "en": [
+        "Who did you vote for?",
+        "The committee voted to postpone the decision.",
+        "The proposal passed by a single vote."
+      ],
+      "ja": [
+        "Who did you vote for? — 誰に投票したの？",
+        "The committee voted to postpone the decision. — 委員会は採決で決定の延期を決めた。",
+        "The proposal passed by a single vote. — その提案はわずか１票差で可決された。"
+      ]
+    }
+  },
+  {
+    "id": "elect",
+    "sid": "2026-02686",
+    "word": "elect",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "adjective",
+      "politics"
+    ],
+    "grammar": {
+      "pos": "transitive verb; adjective after a title",
+      "forms": [
+        "elect",
+        "elects",
+        "elected",
+        "electing",
+        "-elect (president-elect)"
+      ],
+      "patterns": [
+        "elect someone + office",
+        "elect someone as + role",
+        "be elected to + body",
+        "elect to + verb",
+        "president-elect / mayor-elect"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪˈlekt/",
+        "uk": "/ɪˈlekt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to choose someone for a position by voting",
+        "formally, to choose to do something",
+        "after a title, chosen for the position but not yet in office"
+      ],
+      "ja": [
+        "投票で人を役職に選ぶ、選出する。",
+        "改まった表現で、～することを選択する。",
+        "役職名の後ろに付けて、選出されて就任を控えた、次期の。"
+      ]
+    },
+    "nuance": {
+      "en": "In ‘They elected her chair’, her is the person chosen and chair is the office. A unique office often takes no article in this construction. ‘Elected to the board’ means she became a board member. In formal writing, ‘elect to do something’ expresses a deliberate choice.",
+      "ja": "They elected her chair. の her は選ばれた人、chair は役職。会長など一人が務める役職はこの形で無冠詞になることが多い。elected to the board は役員に選ばれたという意味。改まった文の elect to do は自ら～することを選ぶという意味。"
+    },
+    "minimal": {
+      "en": [
+        "They voted for Maya. / They elected Maya chair.",
+        "She was elected to the board. / She elected to leave the board."
+      ],
+      "ja": [
+        "voted for はマヤに票を投じたこと。elected は投票の結果、マヤが会長に選ばれたこと。",
+        "was elected to の to は前置詞で、役員に選出された。elected to leave の to は不定詞の一部で、自ら退任を選んだ。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "choose",
+        "note": {
+          "en": "A general term for picking among alternatives.",
+          "ja": "選択肢の中から選ぶという広い意味の語。"
+        }
+      },
+      {
+        "word": "select",
+        "note": {
+          "en": "To choose, often after considering qualifications or criteria.",
+          "ja": "資格や基準を考慮して選ぶ、選抜する。"
+        }
+      },
+      {
+        "word": "appoint",
+        "note": {
+          "en": "To give someone a position by an official decision.",
+          "ja": "権限のある人や機関が任命する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin electus, the past participle of eligere ‘to pick out’, from e- ‘out’ and legere ‘to gather, choose’.",
+      "ja": "ラテン語 eligere（選び出す）の過去分詞 electus に由来。e-（外へ）と legere（集める、選ぶ）から成る。"
+    },
+    "equivalents": {
+      "de": "wählen / sich entscheiden",
+      "it": "eleggere / decidere",
+      "fr": "élire / choisir",
+      "es": "elegir / optar por"
+    },
+    "collocations": {
+      "en": [
+        "elect a representative",
+        "be elected mayor",
+        "be elected to parliament",
+        "elect to remain anonymous",
+        "the president-elect"
+      ],
+      "ja": [
+        "elect a representative — 代表者を選出する",
+        "be elected mayor — 市長に当選する",
+        "be elected to parliament — 国会議員に選出される",
+        "elect to remain anonymous — 匿名を希望する",
+        "the president-elect — 次期大統領"
+      ]
+    },
+    "example": {
+      "en": [
+        "The members elected Maya chair by a single vote.",
+        "Several applicants elected to withdraw their applications.",
+        "The mayor-elect will take office in April."
+      ],
+      "ja": [
+        "The members elected Maya chair by a single vote. — 会員たちの投票により、マヤが１票差で会長に選ばれた。",
+        "Several applicants elected to withdraw their applications. — 数人の応募者は自ら応募を取り下げることにした。",
+        "The mayor-elect will take office in April. — 次期市長は４月に就任する。"
+      ]
+    }
+  },
+  {
+    "id": "election",
+    "sid": "2026-02687",
+    "word": "election",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "politics"
+    ],
+    "grammar": {
+      "pos": "countable noun for an event; also uncountable for the process of being elected",
+      "forms": [
+        "election",
+        "elections"
+      ],
+      "patterns": [
+        "an election for + office",
+        "vote in an election",
+        "stand for election / run for election",
+        "someone’s election as + office",
+        "election to + body"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪˈlek.ʃən/",
+        "uk": "/ɪˈlek.ʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "an occasion when people vote to choose someone for a position",
+        "the act or result of being chosen for a position by a vote"
+      ],
+      "ja": [
+        "投票で役職に就く人を選ぶ機会、選挙。",
+        "投票で人が選ばれること、選出、当選。"
+      ]
+    },
+    "nuance": {
+      "en": "‘The election for chair’ names the contest. ‘Maya’s election as chair’ tells us that Maya won. A vote can also decide a proposal, while an election typically fills a position. ‘Stand for election’ is common in British English and ‘run for election’ in American English.",
+      "ja": "the election for chair は会長を決める選挙。Maya’s election as chair はマヤが会長に選ばれたこと。vote は議案の採決にも使い、election は通常、役職に就く人を選ぶときに使う。「立候補する」は英語圏のうち英国で stand for election、米国で run for election がよく使われる。"
+    },
+    "minimal": {
+      "en": [
+        "The election for chair surprised us. / Maya’s election as chair surprised us.",
+        "We held an election to choose a chair. / We took a vote on the budget."
+      ],
+      "ja": [
+        "最初の文では会長選挙そのものが驚きの対象。次の文ではマヤが会長に選ばれたことに驚いている。",
+        "会長を選ぶのは election（選挙）。予算案への賛否を決めるのは vote（採決）。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "vote",
+        "note": {
+          "en": "A decision by voting, including on a proposal.",
+          "ja": "人を選ぶ場合や議案の採決に使う。"
+        }
+      },
+      {
+        "word": "ballot",
+        "note": {
+          "en": "A process of voting, often in secret, or a voting paper.",
+          "ja": "投票の手続き、特に無記名投票。または投票用紙。"
+        }
+      },
+      {
+        "word": "race",
+        "note": {
+          "en": "An electoral contest viewed as competition among candidates.",
+          "ja": "候補者同士の競争に焦点を当てた選挙戦。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin electio ‘choice, selection’, derived from eligere ‘to pick out’, the source of elect.",
+      "ja": "ラテン語 electio（選択、選出）に由来。動詞 elect と同じく eligere（選び出す）から派生した語。"
+    },
+    "equivalents": {
+      "de": "Wahl",
+      "it": "elezione / elezioni",
+      "fr": "élection",
+      "es": "elección / elecciones"
+    },
+    "collocations": {
+      "en": [
+        "hold an election",
+        "call an election",
+        "a general election",
+        "a close election",
+        "an election campaign",
+        "win an election"
+      ],
+      "ja": [
+        "hold an election — 選挙を実施する",
+        "call an election — 選挙の実施を決めて発表する",
+        "a general election — 総選挙",
+        "a close election — 接戦の選挙",
+        "an election campaign — 選挙運動",
+        "win an election — 選挙に勝つ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The club holds an election for chair every two years.",
+        "Maya won the election by one vote.",
+        "Since her election as chair, Maya has opened the meetings to all members."
+      ],
+      "ja": [
+        "The club holds an election for chair every two years. — クラブでは２年ごとに会長選挙を行う。",
+        "Maya won the election by one vote. — マヤは１票差で当選した。",
+        "Since her election as chair, Maya has opened the meetings to all members. — 会長に選ばれて以来、マヤは会議を全会員に公開している。"
+      ]
+    }
   }
 ]
