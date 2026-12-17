@@ -6269,5 +6269,248 @@
         "English borrowed the word ‘kindergarten’ from German. — 英語は kindergarten という語をドイツ語から借用した。"
       ]
     }
+  },
+  {
+    "id": "lend",
+    "sid": "2026-02683",
+    "word": "lend",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "money",
+      "communication"
+    ],
+    "grammar": {
+      "pos": "transitive and intransitive verb",
+      "forms": [
+        "lend",
+        "lends",
+        "lent (past and past participle)",
+        "lending"
+      ],
+      "patterns": [
+        "lend someone something",
+        "lend something to someone",
+        "lend + quality + to + noun",
+        "lend itself to + noun / -ing"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/lend/",
+        "uk": "/lend/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to let someone use something temporarily or give them money on the understanding that it will be repaid",
+        "to give something a particular quality or provide support",
+        "to be well suited to a particular use in the phrase ‘lend itself to’"
+      ],
+      "ja": [
+        "物を一時的に貸す、返済を前提にお金を貸す。",
+        "性質や雰囲気を添える、力を貸す。",
+        "lend itself to … の形で「～に向いている」。"
+      ]
+    },
+    "nuance": {
+      "en": "The subject of lend is the person giving temporary use of something. ‘Could you lend me your pen?’ and ‘Could I borrow your pen?’ make the same request. With ‘it’ as the object, ‘lend it to me’ is the usual order. In ‘lend itself to’, to is a preposition, so a verb following it takes the -ing form.",
+      "ja": "lend の主語は貸す側。Could you lend me your pen? と Could I borrow your pen? はどちらも「ペンを貸してくれる？」。物を it で受けるときは lend it to me が自然。lend itself to の to は前置詞なので、動詞を続けるなら -ing 形にする。"
+    },
+    "minimal": {
+      "en": [
+        "Maya lent me a book. / I borrowed a book from Maya.",
+        "She lent me her car. / She rented her car to me."
+      ],
+      "ja": [
+        "同じ貸し借りでも、lent の主語は貸したマヤ、borrowed の主語は借りた私。",
+        "lent は一時的に車を貸したことを表す。rented は料金を取って貸したことを明示する。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "loan",
+        "note": {
+          "en": "Common as a verb in American English, especially for money or an item on temporary loan.",
+          "ja": "特に米語で、お金や物を貸す意味の動詞として使う。"
+        }
+      },
+      {
+        "word": "give",
+        "note": {
+          "en": "In expressions such as ‘give weight to’, it can replace figurative lend.",
+          "ja": "give weight to（重みを与える）など、比喩的な lend と置き換えられる場合がある。"
+        }
+      },
+      {
+        "word": "be suited to",
+        "note": {
+          "en": "To be a good fit for a purpose, like ‘lend itself to’.",
+          "ja": "lend itself to と同様に、ある用途に適していることを表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English lǣnan ‘to lend’, related to lǣn ‘a loan’ and German leihen.",
+      "ja": "古英語 lǣnan（貸す）に由来。古英語 lǣn（貸し付け）やドイツ語 leihen と同系。"
+    },
+    "equivalents": {
+      "de": "leihen / verleihen",
+      "it": "prestare",
+      "fr": "prêter",
+      "es": "prestar"
+    },
+    "collocations": {
+      "en": [
+        "lend someone a hand",
+        "lend an ear",
+        "lend support to a proposal",
+        "lend credibility to a claim",
+        "lend itself to comparison"
+      ],
+      "ja": [
+        "lend someone a hand — 人に手を貸す",
+        "lend an ear — 耳を傾ける",
+        "lend support to a proposal — 提案を支持する",
+        "lend credibility to a claim — 主張に信憑性を与える",
+        "lend itself to comparison — 比較に適している"
+      ]
+    },
+    "example": {
+      "en": [
+        "Could you lend me your charger for a minute?",
+        "The handwritten notes lent credibility to her account.",
+        "This story lends itself to being told aloud."
+      ],
+      "ja": [
+        "Could you lend me your charger for a minute? — ちょっと充電器を貸してくれる？",
+        "The handwritten notes lent credibility to her account. — 手書きのメモが彼女の証言に信憑性を与えた。",
+        "This story lends itself to being told aloud. — この物語は声に出して語るのに向いている。"
+      ]
+    }
+  },
+  {
+    "id": "rent",
+    "sid": "2026-02684",
+    "word": "rent",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun",
+      "housing"
+    ],
+    "grammar": {
+      "pos": "transitive and intransitive verb; uncountable and countable noun",
+      "forms": [
+        "rent / rents / rented / renting (verb)",
+        "rent / rents (noun)"
+      ],
+      "patterns": [
+        "rent something from someone",
+        "rent something (out) to someone",
+        "rent something for + period",
+        "a property rents for + amount",
+        "pay rent on + property"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/rent/",
+        "uk": "/rent/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to pay to use property or equipment for a period of time",
+        "to let someone use something in exchange for payment",
+        "money paid for the use of a home, land, or other property"
+      ],
+      "ja": [
+        "料金を払って住宅や車、機材などを借りる。",
+        "料金を取って物件などを貸す、貸し出す。",
+        "家賃、地代、賃料。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Rent from’ identifies the owner or provider. ‘Rent to’ identifies the customer, and ‘rent out’ makes the owner’s role clear. In British English, hire is also common for short-term use of cars and equipment. Rent is usually uncountable in ‘pay rent’. Use ‘rents’ to compare prices across properties or areas.",
+      "ja": "rent は借りる側も貸す側も主語になれる。from の後ろに貸主、to の後ろに借主を置く。rent out なら貸し出す側だと分かる。英国では車や機材の短期レンタルに hire もよく使う。pay rent の rent は不可算。複数の物件や地域の家賃を比べるときは rents も使う。"
+    },
+    "minimal": {
+      "en": [
+        "We rent this flat from Maya. / Maya rents this flat out to us.",
+        "We signed a lease in May. / We started paying rent in June."
+      ],
+      "ja": [
+        "同じ部屋を私たちがマヤから借りている。貸主のマヤを主語にすると rent out to us になる。",
+        "lease は５月に署名した賃貸借契約。rent は６月から払い始めた家賃。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "hire",
+        "note": {
+          "en": "Common in British English for paying to use a car or equipment temporarily.",
+          "ja": "主に英国で、車や機材を短期間、有料で借りる。"
+        }
+      },
+      {
+        "word": "lease",
+        "note": {
+          "en": "To rent or rent out under an agreement, often for a specified term.",
+          "ja": "契約に基づいて一定期間借りる、または貸す。"
+        }
+      },
+      {
+        "word": "let",
+        "note": {
+          "en": "A common British term for renting out a property.",
+          "ja": "英国で住宅などを貸し出すことを表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French rente ‘income, revenue’, ultimately related to Latin reddere ‘to give back, pay’. The verb developed from the noun.",
+      "ja": "古フランス語 rente（収入、収益）に由来し、ラテン語 reddere（返す、支払う）にさかのぼる。動詞は名詞から生まれた。"
+    },
+    "equivalents": {
+      "de": "mieten / vermieten / Miete",
+      "it": "prendere in affitto / dare in affitto / affitto",
+      "fr": "louer / mettre en location / loyer",
+      "es": "alquilar / dar en alquiler / alquiler"
+    },
+    "collocations": {
+      "en": [
+        "rent a car",
+        "rent out a spare room",
+        "pay the rent",
+        "raise the rent",
+        "fall behind on the rent",
+        "for rent"
+      ],
+      "ja": [
+        "rent a car — レンタカーを借りる",
+        "rent out a spare room — 空き部屋を貸し出す",
+        "pay the rent — 家賃を払う",
+        "raise the rent — 家賃を上げる",
+        "fall behind on the rent — 家賃の支払いが滞る",
+        "for rent — 貸し出し中、入居者募集中"
+      ]
+    },
+    "example": {
+      "en": [
+        "We rented a car for the weekend.",
+        "They rent out their apartment while they’re abroad.",
+        "Does the rent include heating?",
+        "Rents have gone up near the station."
+      ],
+      "ja": [
+        "We rented a car for the weekend. — 週末にレンタカーを借りた。",
+        "They rent out their apartment while they’re abroad. — 二人は海外にいる間、自宅のマンションを貸し出している。",
+        "Does the rent include heating? — 家賃に暖房費は含まれていますか。",
+        "Rents have gone up near the station. — 駅の近くでは家賃が上がっている。"
+      ]
+    }
   }
 ]
