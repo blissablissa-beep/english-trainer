@@ -7866,5 +7866,122 @@
         "A meteor streaked across the sky. — 流星が空をさっと横切った。"
       ]
     }
+  },
+  {
+    "id": "compliance",
+    "sid": "2026-02696",
+    "word": "compliance",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "business",
+      "law"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "compliance"
+      ],
+      "patterns": [
+        "compliance with + rule / standard / request",
+        "be in compliance with + requirement",
+        "bring something into compliance with + standard",
+        "ensure compliance with + regulations"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kəmˈplaɪ.əns/",
+        "uk": "/kəmˈplaɪ.əns/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the act or state of following rules or meeting requirements",
+        "the act of doing what someone asks or orders"
+      ],
+      "ja": [
+        "法令・規則の遵守、基準や要件への適合。",
+        "依頼に応じること、指示や命令に従うこと。"
+      ]
+    },
+    "nuance": {
+      "en": "Both the noun compliance and the verb comply take with. ‘In compliance with your request’ is a formal way to say ‘as you requested’. Compliance describes what someone does, so a person can comply while privately disagreeing.",
+      "ja": "名詞 compliance も動詞 comply も、従う対象を with で示す。in compliance with your request は「ご依頼に応じて」という改まった表現で、as you requested とも言える。内心は反対でも、指示どおりに行動すれば compliance と言える。"
+    },
+    "minimal": {
+      "en": [
+        "The device is in compliance with the standard. / We brought the device into compliance with the standard.",
+        "We complied with the request. / We agreed with the proposal."
+      ],
+      "ja": [
+        "is in compliance は機器が規格に適合している状態。brought … into compliance は機器に手を加えて規格に適合させたことを表す。",
+        "complied with は求められたとおりに行動したこと。agreed with は提案に賛同したこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "adherence",
+        "note": {
+          "en": "Consistently following a rule, principle, or practice. Usually followed by ‘to’.",
+          "ja": "規則や原則などを守り続けること。adherence to の形を取る。"
+        }
+      },
+      {
+        "word": "conformity",
+        "note": {
+          "en": "Correspondence with a standard or with accepted social behaviour.",
+          "ja": "規格への適合や、社会的な慣習への同調。"
+        }
+      },
+      {
+        "word": "obedience",
+        "note": {
+          "en": "Following the orders of a person or authority.",
+          "ja": "人や権威の命令に従うこと。服従。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from comply and the noun suffix -ance. Comply ultimately comes from Latin complēre ‘to fill up, fulfil’.",
+      "ja": "動詞 comply に名詞を作る接尾辞 -ance が付いた語。comply はラテン語 complēre（満たす、果たす）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "Einhaltung / Befolgung",
+      "it": "conformità / osservanza",
+      "fr": "conformité / respect des règles",
+      "es": "cumplimiento / conformidad"
+    },
+    "collocations": {
+      "en": [
+        "regulatory compliance",
+        "ensure compliance with the rules",
+        "monitor compliance",
+        "demonstrate compliance with a standard",
+        "a compliance officer",
+        "in compliance with your request"
+      ],
+      "ja": [
+        "regulatory compliance — 規制の遵守",
+        "ensure compliance with the rules — 規則が守られるようにする",
+        "monitor compliance — 遵守状況を監視する",
+        "demonstrate compliance with a standard — 規格への適合を示す",
+        "a compliance officer — コンプライアンス担当者",
+        "in compliance with your request — ご依頼に応じて"
+      ]
+    },
+    "example": {
+      "en": [
+        "The audit team checked compliance with the company’s internal rules.",
+        "The manufacturer submitted test reports to demonstrate compliance with the new standard.",
+        "In compliance with your request, we have removed your name from the mailing list."
+      ],
+      "ja": [
+        "The audit team checked compliance with the company’s internal rules. — 監査チームは社内規則の遵守状況を確認した。",
+        "The manufacturer submitted test reports to demonstrate compliance with the new standard. — メーカーは新規格への適合を示すため、試験報告書を提出した。",
+        "In compliance with your request, we have removed your name from the mailing list. — ご依頼に応じて、送付先リストからお名前を削除しました。"
+      ]
+    }
   }
 ]
