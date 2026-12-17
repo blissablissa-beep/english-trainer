@@ -8102,5 +8102,245 @@
         "Pressure for conformity made it hard for junior staff to speak up. — 同調圧力のせいで、若手社員は意見を言い出しにくかった。"
       ]
     }
+  },
+  {
+    "id": "assess",
+    "sid": "2026-02698",
+    "word": "assess",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "business",
+      "education"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "assess",
+        "assesses",
+        "assessed",
+        "assessing"
+      ],
+      "patterns": [
+        "assess + risk / damage / performance",
+        "assess whether + clause",
+        "assess how + clause",
+        "assess something against + criteria",
+        "assess something at + amount"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈses/",
+        "uk": "/əˈses/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to examine information and judge the quality, extent, or significance of something",
+        "to determine a monetary value or an amount to be paid, often officially"
+      ],
+      "ja": [
+        "情報を検討して質・程度・重要性などを評価する、見極める。",
+        "金銭的な価値や支払額などを査定する、算定する。"
+      ]
+    },
+    "nuance": {
+      "en": "Assess takes the subject of the evaluation directly. In ‘assess the design against the criteria’, the design is what you examine and the criteria are the standard you use. ‘Assess whether’ introduces a question to be settled. Assess and evaluate often overlap, especially when judging performance.",
+      "ja": "評価の対象は assess の直後に置く。assess the design against the criteria なら、評価する対象は設計で、判断のよりどころが評価基準。assess whether … は「～かどうかを見極める」。業績や性能の評価では evaluate ともよく置き換えられる。"
+    },
+    "minimal": {
+      "en": [
+        "We assessed the damage. / We estimated the cost of repairs.",
+        "We assessed the device’s conformity with the standard. / We conducted a conformity assessment of the device."
+      ],
+      "ja": [
+        "assessed は被害の状況や程度を調べて判断したこと。estimated は修理費の概算を出したこと。",
+        "動詞 assess では適合性を目的語に置く。名詞 conformity assessment（適合性評価）には「実施する」の conduct を組み合わせている。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "evaluate",
+        "note": {
+          "en": "To judge quality, value, or effectiveness, often against criteria.",
+          "ja": "基準などに照らして質・価値・有効性を評価する。"
+        }
+      },
+      {
+        "word": "estimate",
+        "note": {
+          "en": "To judge an approximate quantity, cost, or duration.",
+          "ja": "数量・費用・期間などの見当をつける。"
+        }
+      },
+      {
+        "word": "appraise",
+        "note": {
+          "en": "To judge value or quality, often in a formal valuation or performance review.",
+          "ja": "資産価値や勤務成績などを正式に査定する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin assidēre ‘to sit beside’, via its participial stem assess-. The image is of sitting beside a judge to assist in reaching a decision.",
+      "ja": "ラテン語 assidēre（そばに座る）の分詞語幹 assess- に由来。裁判官の隣に座って判断を補佐する役割が語の背景にある。"
+    },
+    "equivalents": {
+      "de": "beurteilen / einschätzen / bewerten",
+      "it": "valutare / stimare",
+      "fr": "évaluer / estimer",
+      "es": "evaluar / valorar / tasar"
+    },
+    "collocations": {
+      "en": [
+        "assess the risks",
+        "assess the extent of the damage",
+        "assess the impact of a change",
+        "assess a student’s progress",
+        "assess the value of a property"
+      ],
+      "ja": [
+        "assess the risks — リスクを評価する",
+        "assess the extent of the damage — 被害の程度を見極める",
+        "assess the impact of a change — 変更の影響を評価する",
+        "assess a student’s progress — 生徒の進歩を評価する",
+        "assess the value of a property — 不動産の価値を査定する"
+      ]
+    },
+    "example": {
+      "en": [
+        "We need to assess whether the design meets the new requirements.",
+        "The panel assessed each proposal against the same criteria.",
+        "The damage was assessed at $5,000."
+      ],
+      "ja": [
+        "We need to assess whether the design meets the new requirements. — その設計が新しい要件を満たすかどうかを見極める必要がある。",
+        "The panel assessed each proposal against the same criteria. — 審査委員会はどの提案も同じ基準に照らして評価した。",
+        "The damage was assessed at $5,000. — 被害額は5,000ドルと査定された。"
+      ]
+    }
+  },
+  {
+    "id": "assessment",
+    "sid": "2026-02699",
+    "word": "assessment",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "business",
+      "education"
+    ],
+    "grammar": {
+      "pos": "countable and uncountable noun",
+      "forms": [
+        "assessment",
+        "assessments"
+      ],
+      "patterns": [
+        "an assessment of + noun",
+        "an assessment of whether + clause",
+        "conduct / carry out an assessment",
+        "in someone’s assessment",
+        "assessment for + purpose"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈses.mənt/",
+        "uk": "/əˈses.mənt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the process of examining something to judge its quality, extent, or significance",
+        "a particular evaluation or the judgment reached through it",
+        "a valuation or calculation of an amount due, especially for tax purposes"
+      ],
+      "ja": [
+        "質や程度などを調べて判断すること。評価、査定。",
+        "個々の評価やその結果。判断、見立て。",
+        "金銭的価値の査定や、特に税額などの算定。"
+      ]
+    },
+    "nuance": {
+      "en": "Assessment can refer to a process, as in ‘continuous assessment’, or a particular evaluation, as in ‘a risk assessment’. ‘What’s your assessment of the situation?’ asks for someone’s considered view. In compounds, the first noun often identifies what is being assessed, as in ‘conformity assessment’.",
+      "ja": "continuous assessment（継続的評価）では評価の過程を指し、a risk assessment では一件のリスク評価として数える。What’s your assessment of the situation? は「状況をどう見ていますか」と相手の見立てを尋ねる言い方。conformity assessment（適合性評価）のように、評価対象を名詞の前に置くことも多い。"
+    },
+    "minimal": {
+      "en": [
+        "The assessment took two days. / Her assessment was that the risk was low.",
+        "We carried out a risk assessment. / We assessed the risks."
+      ],
+      "ja": [
+        "took two days では評価作業に２日かかった。Her assessment was that … ではリスクは低いという本人の判断を述べている。",
+        "名詞なら carry out a risk assessment、動詞なら assess the risks。どちらもリスクを評価したという意味。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "evaluation",
+        "note": {
+          "en": "A close synonym, particularly for judging quality or effectiveness.",
+          "ja": "特に質や有効性を判断する場合に近い語。"
+        }
+      },
+      {
+        "word": "appraisal",
+        "note": {
+          "en": "A formal judgment of value or job performance.",
+          "ja": "資産価値の査定や正式な人事評価。"
+        }
+      },
+      {
+        "word": "judgment",
+        "note": {
+          "en": "An opinion or conclusion reached after considering the facts.",
+          "ja": "事実を考慮したうえでの判断や結論。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From assess and the noun-forming suffix -ment. The noun can name both the act of assessing and its result.",
+      "ja": "動詞 assess（評価する）に名詞を作る接尾辞 -ment が付いた語。評価する行為と、そこから得た判断の両方を表す。"
+    },
+    "equivalents": {
+      "de": "Bewertung / Beurteilung / Einschätzung",
+      "it": "valutazione / stima",
+      "fr": "évaluation / appréciation",
+      "es": "evaluación / valoración / tasación"
+    },
+    "collocations": {
+      "en": [
+        "conformity assessment",
+        "a risk assessment",
+        "an environmental impact assessment",
+        "a preliminary assessment",
+        "an independent assessment",
+        "continuous assessment"
+      ],
+      "ja": [
+        "conformity assessment — 適合性評価",
+        "a risk assessment — リスク評価",
+        "an environmental impact assessment — 環境影響評価",
+        "a preliminary assessment — 予備評価",
+        "an independent assessment — 独立した立場からの評価",
+        "continuous assessment — 継続的評価"
+      ]
+    },
+    "example": {
+      "en": [
+        "The lab carried out a conformity assessment of the device.",
+        "What’s your assessment of the situation?",
+        "Our initial assessment was that the repairs would take a week."
+      ],
+      "ja": [
+        "The lab carried out a conformity assessment of the device. — 試験所はその機器の適合性評価を実施した。",
+        "What’s your assessment of the situation? — 状況をどう見ていますか。",
+        "Our initial assessment was that the repairs would take a week. — 当初の見立てでは、修理に１週間かかると考えていた。"
+      ]
+    }
   }
 ]
