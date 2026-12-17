@@ -4939,5 +4939,236 @@
         "No one spoke against the proposal, but three members voted against it. — 提案への反対意見を述べた人はいなかったが、採決では３人の委員が反対票を投じた。"
       ]
     }
+  },
+  {
+    "id": "asymmetry",
+    "sid": "2026-02672",
+    "word": "asymmetry",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "geometry",
+      "economics"
+    ],
+    "grammar": {
+      "pos": "uncountable and countable noun",
+      "forms": [
+        "asymmetry",
+        "asymmetries"
+      ],
+      "patterns": [
+        "asymmetry between A and B",
+        "an asymmetry in + noun",
+        "an asymmetry of power"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/eɪˈsɪm.ə.tri/",
+        "uk": "/eɪˈsɪm.ə.tri/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a lack of symmetry in shape or arrangement",
+        "a difference between two sides in what they have, know, or can do"
+      ],
+      "ja": [
+        "形や配置が対称になっていないこと。非対称、左右の違い。",
+        "情報や権力などについて、一方が他方より多くを持つこと。非対称性、偏り。"
+      ]
+    },
+    "nuance": {
+      "en": "Asymmetry can be a deliberate feature of a design. In economics, information asymmetry arises when one party has more or better information than the other. Use ‘an asymmetry’ for a specific difference and ‘asymmetries’ for several.",
+      "ja": "デザインでは意図的に左右の形や配置を変えることもある。経済学の information asymmetry は、一方が他方より多くの情報や質の高い情報を持つ状況を指す。個々の非対称な点を数えるときは an asymmetry、複数なら asymmetries。"
+    },
+    "minimal": {
+      "en": [
+        "The jacket’s asymmetry is deliberate. / The jacket’s uneven stitching is accidental.",
+        "There’s an information gap in the report. / There’s information asymmetry between the buyer and the seller."
+      ],
+      "ja": [
+        "asymmetry は左右で異なるデザインを、uneven stitching は縫い目の不ぞろいを指す。",
+        "報告書の information gap は情報の欠落。売り手と買い手の information asymmetry は両者が持つ情報の差。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "imbalance",
+        "note": {
+          "en": "A difference in amount, strength, or influence that often seems excessive.",
+          "ja": "量や力、影響力の釣り合いが取れていないこと。"
+        }
+      },
+      {
+        "word": "unevenness",
+        "note": {
+          "en": "Variation in level, quality, or distribution.",
+          "ja": "高さや質、分布などのむら。"
+        }
+      },
+      {
+        "word": "disparity",
+        "note": {
+          "en": "A noticeable difference, especially in social or economic conditions.",
+          "ja": "特に社会的・経済的条件における目立った格差。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Greek asymmetria, formed with privative a- ‘without’ and symmetria ‘proportion’. The stress falls on ‘sym’ in asymmetry.",
+      "ja": "ギリシャ語 asymmetria に由来。否定の接頭辞 a- と symmetria（釣り合い）から成る。英語では a-SYM-me-try と sym に強勢を置く。"
+    },
+    "equivalents": {
+      "de": "Asymmetrie",
+      "it": "asimmetria",
+      "fr": "asymétrie",
+      "es": "asimetría"
+    },
+    "collocations": {
+      "en": [
+        "facial asymmetry",
+        "deliberate asymmetry",
+        "information asymmetry",
+        "an asymmetry of power",
+        "reduce information asymmetry"
+      ],
+      "ja": [
+        "facial asymmetry — 顔の左右差",
+        "deliberate asymmetry — 意図的な非対称",
+        "information asymmetry — 情報の非対称性",
+        "an asymmetry of power — 力関係の偏り",
+        "reduce information asymmetry — 情報の非対称性を小さくする"
+      ]
+    },
+    "example": {
+      "en": [
+        "The artist used asymmetry to draw attention to the single red flower.",
+        "The seller knows more about the car’s history than the buyer does. This creates information asymmetry.",
+        "The negotiations revealed a striking asymmetry of power between the two sides."
+      ],
+      "ja": [
+        "The artist used asymmetry to draw attention to the single red flower. — 画家は一輪の赤い花に目が向くよう、左右非対称の構図を使った。",
+        "The seller knows more about the car’s history than the buyer does. This creates information asymmetry. — 売り手は買い手よりも車の履歴をよく知っている。ここに情報の非対称性が生じる。",
+        "The negotiations revealed a striking asymmetry of power between the two sides. — 交渉を通じて両者の力関係に著しい偏りがあることが明らかになった。"
+      ]
+    }
+  },
+  {
+    "id": "symmetry",
+    "sid": "2026-02673",
+    "word": "symmetry",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "geometry",
+      "design"
+    ],
+    "grammar": {
+      "pos": "uncountable and countable noun",
+      "forms": [
+        "symmetry",
+        "symmetries"
+      ],
+      "patterns": [
+        "the symmetry of + noun",
+        "symmetry between A and B",
+        "have an axis of symmetry",
+        "show rotational symmetry"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsɪm.ə.tri/",
+        "uk": "/ˈsɪm.ə.tri/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the property of a shape or pattern that looks the same after a reflection, rotation, or other transformation",
+        "a close correspondence or pleasing balance between parts of something"
+      ],
+      "ja": [
+        "対称性。図形や模様を鏡に映したり、一定の角度だけ回転させたりしても元の形と重なる性質。",
+        "複数の部分の間に見られる整った対応、釣り合い。"
+      ]
+    },
+    "nuance": {
+      "en": "Mirror symmetry is the familiar case in which two halves reflect each other. Rotational symmetry means a shape matches itself after a turn of less than 360 degrees. In writing, symmetry can describe the way the ending echoes the beginning.",
+      "ja": "左右が鏡像のように対応するのは鏡映対称の一例。回転対称なら、１回転する前に元の形と重なる角度がある。文章では、結末が冒頭と呼応するような構成にも symmetry を使える。"
+    },
+    "minimal": {
+      "en": [
+        "The garden has symmetry. / The garden has balance.",
+        "A square has four lines of symmetry. / A square has rotational symmetry."
+      ],
+      "ja": [
+        "symmetry は植栽や小道などの配置が対応していること。balance は全体が視覚的に釣り合っていることで、左右の配置が違っていても成り立つ。",
+        "正方形には折ると両側が重なる対称軸が４本ある。中心の周りに90度回転させても重なるので、回転対称性もある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "balance",
+        "note": {
+          "en": "A pleasing distribution of visual weight, even when the two sides differ.",
+          "ja": "左右の形が異なっていても成り立つ、見た目の釣り合い。"
+        }
+      },
+      {
+        "word": "correspondence",
+        "note": {
+          "en": "A close match between parts or features.",
+          "ja": "部分や特徴の間の対応、一致。"
+        }
+      },
+      {
+        "word": "regularity",
+        "note": {
+          "en": "A consistent pattern of spacing, form, or repetition.",
+          "ja": "間隔や形、繰り返しに見られる規則性。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Greek symmetria ‘agreement in measure, proportion’, from syn- ‘together’ and metron ‘measure’.",
+      "ja": "ギリシャ語 symmetria（寸法の一致、釣り合い）に由来。syn-（ともに）と metron（尺度）から成る。"
+    },
+    "equivalents": {
+      "de": "Symmetrie",
+      "it": "simmetria",
+      "fr": "symétrie",
+      "es": "simetría"
+    },
+    "collocations": {
+      "en": [
+        "a line of symmetry",
+        "mirror symmetry",
+        "rotational symmetry",
+        "bilateral symmetry",
+        "break the symmetry"
+      ],
+      "ja": [
+        "a line of symmetry — 対称軸",
+        "mirror symmetry — 鏡映対称",
+        "rotational symmetry — 回転対称性",
+        "bilateral symmetry — 左右相称",
+        "break the symmetry — 対称性を崩す"
+      ]
+    },
+    "example": {
+      "en": [
+        "A vertical line through the centre of the façade forms its axis of symmetry.",
+        "The designer moved one window to break the symmetry.",
+        "There’s a pleasing symmetry between the first and last scenes of the film."
+      ],
+      "ja": [
+        "A vertical line through the centre of the façade forms its axis of symmetry. — 建物の正面中央を縦に通る線が対称軸になっている。",
+        "The designer moved one window to break the symmetry. — 設計者は対称性を崩すために窓を一つずらした。",
+        "There’s a pleasing symmetry between the first and last scenes of the film. — その映画は最初と最後の場面がうまく呼応している。"
+      ]
+    }
   }
 ]
