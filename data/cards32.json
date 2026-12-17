@@ -6149,5 +6149,125 @@
         "I’ve never thought about it that way. — そんなふうに考えたことはなかった。"
       ]
     }
+  },
+  {
+    "id": "borrow",
+    "sid": "2026-02682",
+    "word": "borrow",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "money",
+      "language"
+    ],
+    "grammar": {
+      "pos": "transitive and intransitive verb",
+      "forms": [
+        "borrow",
+        "borrows",
+        "borrowed",
+        "borrowing"
+      ],
+      "patterns": [
+        "borrow something from someone",
+        "borrow something for + period",
+        "borrow money from a bank",
+        "borrow heavily from + source"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈbɑːr.oʊ/",
+        "uk": "/ˈbɒr.əʊ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to take and use something with permission, intending to return it",
+        "to obtain money that you agree to pay back",
+        "to take a word, idea, or technique from another source and use it"
+      ],
+      "ja": [
+        "物を、返すつもりで許可を得て借りる。",
+        "返済を約束してお金を借りる、借り入れる。",
+        "言葉・発想・技法などをほかから借用する、取り入れる。"
+      ]
+    },
+    "nuance": {
+      "en": "The borrower is the subject of ‘borrow’. Name the item first and use ‘from’ for its source. ‘Could I borrow your pen?’ and ‘Could you lend me your pen?’ make the same request. For a service you pay for, such as getting a car from a rental company, use ‘rent’ or, in British English, ‘hire’.",
+      "ja": "borrow の主語は借りる側。借りる物を目的語にして、相手は from で示す。Could I borrow your pen? と Could you lend me your pen? はどちらも「ペンを貸してもらえる？」。レンタカー会社で料金を払って車を借りるときは rent、イギリス英語では hire も使う。"
+    },
+    "minimal": {
+      "en": [
+        "I borrowed a book from Maya. / Maya lent a book to me.",
+        "We borrowed a car from a friend. / We rented a car at the airport."
+      ],
+      "ja": [
+        "同じ貸し借りを、borrowed では借りた私、lent では貸したマヤを主語にして述べている。",
+        "borrowed は友人の車を借りたこと、rented は空港で料金を払って車を借りたことを表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "check out",
+        "note": {
+          "en": "To borrow an item from a library, especially in American English.",
+          "ja": "主に米語で、図書館の貸出手続きをして借りる。"
+        }
+      },
+      {
+        "word": "take out a loan",
+        "note": {
+          "en": "To arrange to borrow money, usually from a financial institution.",
+          "ja": "金融機関などで融資を受ける、ローンを組む。"
+        }
+      },
+      {
+        "word": "draw on",
+        "note": {
+          "en": "To use ideas, knowledge, or experience as a resource.",
+          "ja": "考えや知識、経験などを活用する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English borgian ‘to borrow or lend’, related to borg ‘pledge, security’.",
+      "ja": "古英語 borgian（借りる、貸す）に由来。borg（担保、保証）と同系。"
+    },
+    "equivalents": {
+      "de": "sich etwas leihen / entlehnen",
+      "it": "prendere in prestito",
+      "fr": "emprunter",
+      "es": "pedir prestado / tomar prestado"
+    },
+    "collocations": {
+      "en": [
+        "borrow a book from the library",
+        "borrow money from a friend",
+        "borrow a phrase from someone",
+        "borrow heavily from earlier works",
+        "be living on borrowed time"
+      ],
+      "ja": [
+        "borrow a book from the library — 図書館で本を借りる",
+        "borrow money from a friend — 友人からお金を借りる",
+        "borrow a phrase from someone — 人の言い回しを借りる",
+        "borrow heavily from earlier works — 先行作品から多くを取り入れる",
+        "be living on borrowed time — いつ終わってもおかしくない状態で持ちこたえている"
+      ]
+    },
+    "example": {
+      "en": [
+        "Could I borrow your charger for a minute?",
+        "How much did you borrow from the bank?",
+        "English borrowed the word ‘kindergarten’ from German."
+      ],
+      "ja": [
+        "Could I borrow your charger for a minute? — ちょっと充電器を借りてもいい？",
+        "How much did you borrow from the bank? — 銀行からいくら借りたの？",
+        "English borrowed the word ‘kindergarten’ from German. — 英語は kindergarten という語をドイツ語から借用した。"
+      ]
+    }
   }
 ]
