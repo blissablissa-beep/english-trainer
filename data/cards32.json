@@ -4708,5 +4708,122 @@
         "This photo doesn’t do the sunset justice. — この写真では夕焼けの美しさが伝わりきらない。"
       ]
     }
+  },
+  {
+    "id": "rely",
+    "sid": "2026-02670",
+    "word": "rely",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "trust"
+    ],
+    "grammar": {
+      "pos": "intransitive verb",
+      "forms": [
+        "rely",
+        "relies",
+        "relied",
+        "relying"
+      ],
+      "patterns": [
+        "rely on / upon + person or thing",
+        "rely on someone for + noun",
+        "rely on someone to + verb",
+        "rely on + -ing"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/rɪˈlaɪ/",
+        "uk": "/rɪˈlaɪ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to need someone or something for help, support, or a particular purpose",
+        "to trust someone to do something or trust that something will work or be accurate"
+      ],
+      "ja": [
+        "人や物を頼りにする、頼っている。",
+        "人が何かをしてくれると信頼する、物の働きや情報の正確さを当てにする。"
+      ]
+    },
+    "nuance": {
+      "en": "Use ‘on’ before the person or thing you rely on. ‘Upon’ is more formal. ‘Rely on someone for help’ names what you need. ‘Rely on someone to help’ names the action you trust them to take. Depend on can also introduce a condition, as in ‘It depends on the weather.’",
+      "ja": "頼る相手や物は on で示し、改まった文では upon も使う。rely on someone for help は何を頼るか、rely on someone to help は相手にどんな行動を期待するかを示す。depend on には「～次第である」という用法もあり、その意味では通常 rely on に置き換えられない。"
+    },
+    "minimal": {
+      "en": [
+        "I rely on her for advice. / I rely on her to tell me when I’m wrong.",
+        "We rely on the ferry. / Whether we go depends on the weather."
+      ],
+      "ja": [
+        "for advice は「助言を頼りにしている」。to tell me … は「自分が間違っていたら彼女が指摘してくれると信頼している」。",
+        "rely on は「フェリーを交通手段として頼りにしている」。depends on は「行くかどうかは天気次第」。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "depend on",
+        "note": {
+          "en": "Often interchangeable with rely on for support. It can also express a condition.",
+          "ja": "支えや助けを頼る意味では rely on とよく置き換えられる。「～次第」の意味もある。"
+        }
+      },
+      {
+        "word": "count on",
+        "note": {
+          "en": "A conversational way to say you expect someone to help or something to happen.",
+          "ja": "助けや出来事を当てにするという会話的な表現。"
+        }
+      },
+      {
+        "word": "trust",
+        "note": {
+          "en": "To have confidence in someone or something. It takes a direct object.",
+          "ja": "人や物を信頼する。trust someone のように目的語を直接取る。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French relier ‘to bind together’, from Latin religāre ‘to bind’, formed from re- and ligāre ‘to tie’.",
+      "ja": "古フランス語 relier（結び合わせる）を経て、ラテン語 religāre（結びつける）に由来。re- と ligāre（結ぶ）から成る。"
+    },
+    "equivalents": {
+      "de": "sich auf jemanden / etwas verlassen",
+      "it": "fare affidamento su / contare su",
+      "fr": "compter sur / se fier à",
+      "es": "contar con / confiar en"
+    },
+    "collocations": {
+      "en": [
+        "rely heavily on public transport",
+        "rely solely on memory",
+        "rely on someone for support",
+        "rely on someone to keep a promise",
+        "a source you can rely on"
+      ],
+      "ja": [
+        "rely heavily on public transport — 公共交通機関に大きく頼る",
+        "rely solely on memory — 記憶だけを頼りにする",
+        "rely on someone for support — 人の支えを頼りにする",
+        "rely on someone to keep a promise — 人が約束を守ってくれると信じる",
+        "a source you can rely on — 信頼できる情報源"
+      ]
+    },
+    "example": {
+      "en": [
+        "You can rely on me to keep this between us.",
+        "Many islanders rely on the ferry to get to work.",
+        "I checked the original document instead of relying on memory."
+      ],
+      "ja": [
+        "You can rely on me to keep this between us. — この話は二人だけの秘密にするよ。安心して。",
+        "Many islanders rely on the ferry to get to work. — 島民の多くは通勤にフェリーを利用していて、欠かせない足になっている。",
+        "I checked the original document instead of relying on memory. — 記憶に頼らず、原文を確認した。"
+      ]
+    }
   }
 ]
