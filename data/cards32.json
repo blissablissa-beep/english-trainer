@@ -3682,5 +3682,231 @@
         "He is a second-year resident in pediatrics. — 彼は小児科の専門研修を受けている２年目の医師だ。"
       ]
     }
+  },
+  {
+    "id": "lessor",
+    "sid": "2026-02661",
+    "word": "lessor",
+    "level": "C1",
+    "freq": "rare",
+    "tags": [
+      "noun",
+      "formal",
+      "contracts"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "lessor",
+        "lessors"
+      ],
+      "patterns": [
+        "the lessor under the lease",
+        "the lessor leases + asset + to the lessee",
+        "with the lessor’s consent"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈles.ɔːr/",
+        "uk": "/lesˈɔː/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a person or organization that grants another party a lease on property or equipment"
+      ],
+      "ja": [
+        "賃貸人、リースを提供する側。物件や設備などを賃貸借契約に基づいて貸し出す人や組織。"
+      ]
+    },
+    "nuance": {
+      "en": "Lessor is common in contracts. The lessor grants the lease, and the lessee takes it. In everyday conversations about renting a home, landlord is more usual. Lessor also applies to leases of vehicles or equipment.",
+      "ja": "lessor は契約書でよく使う。貸す側が lessor、借りる側が lessee。住宅の賃貸についての日常会話では landlord が一般的。車両や設備のリースでも、貸す側を lessor と呼ぶ。"
+    },
+    "minimal": {
+      "en": [
+        "The lessor leases the vehicle to the lessee. / The lessee leases the vehicle from the lessor.",
+        "My landlord lives next door. / The lessor may inspect the equipment with prior notice."
+      ],
+      "ja": [
+        "貸主は借主に車両を貸し、借主は貸主から車両を借りる。to と from で向きが分かる。",
+        "前者は住まいの大家についての日常会話。後者は設備の貸主について定める契約書の文体。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "landlord",
+        "note": {
+          "en": "The usual word for the party renting out a home or other premises.",
+          "ja": "住宅や店舗などの物件を貸す側を指す一般的な語。"
+        }
+      },
+      {
+        "word": "leasing company",
+        "note": {
+          "en": "A company in the business of leasing assets to customers.",
+          "ja": "車両や設備などを貸し出す事業を営む会社。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From the Anglo-French legal vocabulary, related to the verb that became English lease. The ending -or marks the party performing the action.",
+      "ja": "英語の lease になった動詞と同系のアングロフランス語の法律用語に由来。語尾の -or は行為をする側を表す。"
+    },
+    "equivalents": {
+      "de": "Vermieter / Vermieterin; Leasinggeber / Leasinggeberin",
+      "it": "locatore / locatrice; concedente",
+      "fr": "bailleur / bailleresse; crédit-bailleur",
+      "es": "arrendador / arrendadora"
+    },
+    "collocations": {
+      "en": [
+        "the lessor and the lessee",
+        "the lessor’s written consent",
+        "the lessor’s obligations",
+        "return the equipment to the lessor"
+      ],
+      "ja": [
+        "the lessor and the lessee — 賃貸人と賃借人",
+        "the lessor’s written consent — 貸主の書面による同意",
+        "the lessor’s obligations — 貸主の義務",
+        "return the equipment to the lessor — 設備を貸主に返却する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The lessee returned the equipment to the lessor at the end of the lease.",
+        "The lessee must obtain the lessor’s written consent before making alterations.",
+        "The lessor agreed to replace the machine while it was being repaired."
+      ],
+      "ja": [
+        "The lessee returned the equipment to the lessor at the end of the lease. — 借主はリース期間の満了時に設備を貸主に返却した。",
+        "The lessee must obtain the lessor’s written consent before making alterations. — 借主は改装を行う前に、貸主の書面による同意を得なければならない。",
+        "The lessor agreed to replace the machine while it was being repaired. — 貸主は機械の修理中に代替機を提供することに同意した。"
+      ]
+    }
+  },
+  {
+    "id": "lease",
+    "sid": "2026-02662",
+    "word": "lease",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "housing",
+      "contracts"
+    ],
+    "grammar": {
+      "pos": "countable noun; transitive verb",
+      "forms": [
+        "lease / leases (noun)",
+        "lease / leases / leased / leasing (verb)"
+      ],
+      "patterns": [
+        "sign / renew a lease",
+        "a lease on + property",
+        "lease + asset + from + lessor",
+        "lease + asset + to + lessee",
+        "lease out + property"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/liːs/",
+        "uk": "/liːs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "an agreement giving someone the right to use property or equipment for a period, usually in return for payment",
+        "to take or grant the use of property or equipment under a lease"
+      ],
+      "ja": [
+        "賃貸借契約、リース契約。通常は対価を払って一定期間、物件や設備などを使う取り決め。",
+        "賃貸借契約やリース契約で借りる、または貸し出す。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Sign a lease’ refers to signing the agreement. ‘Pay rent’ refers to making the payment. The verb lease works in both directions. ‘Lease from’ identifies the party you borrow the asset from. ‘Lease to’ identifies the party you let use it, and ‘lease out’ also makes the lending direction clear. ‘Rent’ is more general and is common for both homes and short-term rentals.",
+      "ja": "sign a lease は契約を結ぶこと、pay rent は賃料を支払うこと。動詞 lease は「借りる」「貸す」の両方に使う。from の後ろは貸主、to の後ろは借主。lease out も貸し出す方向を明示する。rent のほうが用途が広く、住宅にも短期のレンタルにもよく使う。"
+    },
+    "minimal": {
+      "en": [
+        "We signed a two-year lease. / We pay rent every month.",
+        "We lease the office from the owner. / The owner leases the office to us."
+      ],
+      "ja": [
+        "前者は２年契約を結んだこと。後者は毎月の賃料の支払い。",
+        "前者では私たちが借り、後者では所有者が私たちに貸している。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "rental agreement",
+        "note": {
+          "en": "An agreement to rent property or another asset. The term is also used for shorter arrangements.",
+          "ja": "物件などを借りる契約。短期の取り決めにも使う。"
+        }
+      },
+      {
+        "word": "rent",
+        "note": {
+          "en": "As a verb, a general word for taking or granting use in return for payment. As a noun, the payment for that use.",
+          "ja": "動詞では「賃料を払って借りる・賃料を取って貸す」。名詞ではその賃料。"
+        }
+      },
+      {
+        "word": "let",
+        "note": {
+          "en": "In British English, a common verb for renting property out.",
+          "ja": "主にイギリス英語で、物件を貸し出す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Anglo-French lesser ‘to let, allow or leave’, ultimately from Latin laxāre ‘to loosen’.",
+      "ja": "「許す、委ねる」などを意味するアングロフランス語 lesser に由来し、さらにラテン語 laxāre（緩める）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "Mietvertrag / Leasingvertrag; mieten / vermieten / leasen",
+      "it": "contratto di locazione / di leasing; prendere o dare in locazione",
+      "fr": "bail / contrat de leasing; prendre ou donner à bail",
+      "es": "contrato de arrendamiento; tomar o dar en arrendamiento"
+    },
+    "collocations": {
+      "en": [
+        "sign a lease",
+        "renew a lease",
+        "the lease expires",
+        "break a lease",
+        "lease out an apartment",
+        "a new lease on life"
+      ],
+      "ja": [
+        "sign a lease — 賃貸借契約に署名する",
+        "renew a lease — 賃貸借契約を更新する",
+        "the lease expires — 賃貸借契約が満了する",
+        "break a lease — 賃貸借契約を途中で打ち切る",
+        "lease out an apartment — アパートの一室を貸し出す",
+        "a new lease on life — 新たな活力、再出発の機会"
+      ]
+    },
+    "example": {
+      "en": [
+        "Our lease expires in June, but we’d like to renew it.",
+        "The company leases its delivery vans from a local firm.",
+        "They lease out the ground floor to a local bakery.",
+        "The renovation gave the old theatre a new lease on life."
+      ],
+      "ja": [
+        "Our lease expires in June, but we’d like to renew it. — 賃貸借契約は６月に満了するけど、ぼくらは更新したい。",
+        "The company leases its delivery vans from a local firm. — その会社は地元企業から配送用のバンをリースで借りている。",
+        "They lease out the ground floor to a local bakery. — 彼らは１階を地元のパン屋に貸している。",
+        "The renovation gave the old theatre a new lease on life. — 改修で古い劇場が息を吹き返した。"
+      ]
+    }
   }
 ]
