@@ -13134,5 +13134,240 @@
         "Strange as it may seem, both answers are correct. — 奇妙に思えるかもしれないが、答えはどちらも正しい。"
       ]
     }
+  },
+  {
+    "id": "also",
+    "sid": "2026-02738",
+    "word": "also",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "adverb",
+      "communication"
+    ],
+    "grammar": {
+      "pos": "adverb",
+      "forms": [
+        "also"
+      ],
+      "patterns": [
+        "subject + also + main verb",
+        "subject + be + also + complement",
+        "subject + auxiliary + also + verb",
+        "Also, + clause",
+        "not only A but also B"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈɑːl.soʊ/",
+        "uk": "/ˈɔːl.səʊ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "in addition to what has already been mentioned",
+        "used to introduce another point"
+      ],
+      "ja": [
+        "～も、～もまた。すでに述べたことに情報を加える。",
+        "文頭で「また、それから」と別の点を付け加える。"
+      ]
+    },
+    "nuance": {
+      "en": "Also usually comes before a main verb, after a main verb be, or after the first auxiliary. In conversation, too and as well are common at the end. In a negative reply meaning ‘me neither’, use ‘I don’t either’. German also usually means ‘so’ or ‘therefore’. English also often corresponds to German auch.",
+      "ja": "基本の位置は一般動詞の前、be 動詞の後、助動詞があれば最初の助動詞の後。会話では文末の too や as well も自然。否定文を受けて「私も～しない」なら I don’t either. と言える。ドイツ語の also は「つまり、だから」などの意味で、英語の also に近いのは auch。"
+    },
+    "minimal": {
+      "en": [
+        "She also teaches Italian. / She teaches Italian too.",
+        "I also speak German. / I can also speak German."
+      ],
+      "ja": [
+        "どちらも「彼女はイタリア語も教える」。also は一般動詞の前、too はここでは文末に置く。",
+        "一般動詞 speak の前に置く also は、助動詞 can が加わると can と speak の間に入る。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "too",
+        "note": {
+          "en": "Common at the end of a clause, especially in conversation.",
+          "ja": "特に会話で文末に置きやすい「～も」。"
+        }
+      },
+      {
+        "word": "as well",
+        "note": {
+          "en": "Often used at the end of a spoken statement.",
+          "ja": "話し言葉で文末によく置く「～もまた」。"
+        }
+      },
+      {
+        "word": "in addition",
+        "note": {
+          "en": "Introduces an additional point, often in writing.",
+          "ja": "文章などで情報を加える「さらに、加えて」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English ealswā ‘just so, likewise’, the same source as the shorter form as.",
+      "ja": "古英語 ealswā（まさにそのように、同様に）に由来。前のカードの as は同じ語が短くなった形。"
+    },
+    "equivalents": {
+      "de": "auch / außerdem",
+      "it": "anche / inoltre",
+      "fr": "aussi / également",
+      "es": "también / además"
+    },
+    "collocations": {
+      "en": [
+        "also known as",
+        "also available in Japanese",
+        "may also apply",
+        "not only A but also B",
+        "see also"
+      ],
+      "ja": [
+        "also known as — 別名～、～としても知られる",
+        "also available in Japanese — 日本語版もある",
+        "may also apply — ～にも当てはまる場合がある",
+        "not only A but also B — AだけでなくBも",
+        "see also — ～も参照"
+      ]
+    },
+    "example": {
+      "en": [
+        "Maya teaches Italian. She also translates novels.",
+        "She’s also a talented pianist.",
+        "I’ve also attached the original German text.",
+        "Also, could you check the dates?"
+      ],
+      "ja": [
+        "Maya teaches Italian. She also translates novels. — マヤはイタリア語を教えている。小説の翻訳もしている。",
+        "She’s also a talented pianist. — 彼女は才能あるピアニストでもある。",
+        "I’ve also attached the original German text. — ドイツ語の原文も添付しました。",
+        "Also, could you check the dates? — それから、日付も確認してもらえる？"
+      ]
+    }
+  },
+  {
+    "id": "besides",
+    "sid": "2026-02739",
+    "word": "besides",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "preposition",
+      "adverb",
+      "communication"
+    ],
+    "grammar": {
+      "pos": "preposition and adverb",
+      "forms": [
+        "besides"
+      ],
+      "patterns": [
+        "besides + noun / object pronoun",
+        "besides + -ing",
+        "Who else besides …?",
+        "no one besides + person",
+        "Besides, + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/bɪˈsaɪdz/",
+        "uk": "/bɪˈsaɪdz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "in addition to someone or something",
+        "other than someone or something, especially in questions and negatives",
+        "used to add another reason or argument"
+      ],
+      "ja": [
+        "～に加えて、～のほかにも。",
+        "特に疑問文や否定文で、～以外に。",
+        "副詞で、理由や論拠を付け加える「それに、だいいち」。"
+      ]
+    },
+    "nuance": {
+      "en": "As a preposition, besides can introduce a noun or an -ing form. At the start of a sentence, ‘Besides, …’ often adds a reason that strengthens a decision or argument. ‘Also, …’ can simply add information. Beside without the final s usually means ‘next to’.",
+      "ja": "前置詞 besides の後ろには名詞や動名詞を置ける。文頭の Besides, … は、判断や主張を後押しする理由をもう一つ添えることが多い。Also, … は単に情報を追加するときにも使いやすい。末尾の s がない beside は通常「～の隣に」。"
+    },
+    "minimal": {
+      "en": [
+        "Who sat beside Maya? / Who besides Maya sat there?",
+        "The flat also has a balcony. / I don’t want the flat. Besides, the rent is too high."
+      ],
+      "ja": [
+        "beside Maya は「マヤの隣に誰が座ったの？」。besides Maya は「マヤのほかに誰がそこに座ったの？」。",
+        "also はバルコニーがあるという追加情報。Besides はその部屋を借りたくない理由として「だいいち、家賃が高すぎる」と付け加えている。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "in addition to",
+        "note": {
+          "en": "A neutral way to add an item or activity.",
+          "ja": "物事や行動を付け加える「～に加えて」。"
+        }
+      },
+      {
+        "word": "apart from",
+        "note": {
+          "en": "Can mean either ‘in addition to’ or ‘except for’, depending on context.",
+          "ja": "文脈によって「～に加えて」「～を除いて」の両方を表す。"
+        }
+      },
+      {
+        "word": "what’s more",
+        "note": {
+          "en": "Introduces a further point, often with emphasis.",
+          "ja": "さらに強調したい点を加える「そのうえ」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from beside with the old adverbial ending -s, also found in words such as always.",
+      "ja": "beside に古い副詞語尾 -s が付いた形。同じ種類の語尾が always にも見られる。"
+    },
+    "equivalents": {
+      "de": "außer / neben / außerdem",
+      "it": "oltre a / inoltre / per di più",
+      "fr": "en plus de / à part / d’ailleurs",
+      "es": "además de / aparte de / además"
+    },
+    "collocations": {
+      "en": [
+        "besides that",
+        "besides being …",
+        "what else besides …?",
+        "no one besides me",
+        "and much else besides"
+      ],
+      "ja": [
+        "besides that — そのほかに、それに加えて",
+        "besides being … — ～であるうえに",
+        "what else besides …? — ～のほかに何が？",
+        "no one besides me — 私以外には誰も～ない",
+        "and much else besides — そのほかにもいろいろ"
+      ]
+    },
+    "example": {
+      "en": [
+        "Besides teaching Italian, Maya translates novels.",
+        "No one besides me knew the password.",
+        "Let’s walk. It’s only ten minutes. Besides, the buses are on strike."
+      ],
+      "ja": [
+        "Besides teaching Italian, Maya translates novels. — マヤはイタリア語を教えるほか、小説の翻訳もしている。",
+        "No one besides me knew the password. — 私以外にパスワードを知っている人はいなかった。",
+        "Let’s walk. It’s only ten minutes. Besides, the buses are on strike. — 歩いて行こうよ。たった10分だし。それに、バスはスト中だよ。"
+      ]
+    }
   }
 ]
