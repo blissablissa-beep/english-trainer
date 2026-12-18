@@ -10051,5 +10051,256 @@
         "She led an energetic campaign to save the local library. — 彼女は地元の図書館を存続させるため、先頭に立って精力的に活動した。"
       ]
     }
+  },
+  {
+    "id": "weather",
+    "sid": "2026-02714",
+    "word": "weather",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "nature"
+    ],
+    "grammar": {
+      "pos": "uncountable noun; transitive and intransitive verb",
+      "forms": [
+        "weather",
+        "weathers",
+        "weathered",
+        "weathering"
+      ],
+      "patterns": [
+        "What’s the weather like in …?",
+        "What … weather!",
+        "weather permitting",
+        "weather a storm / crisis",
+        "weather to + colour"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈweð.ɚ/",
+        "uk": "/ˈweð.ə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the conditions outside at a particular time and place, including temperature, wind and precipitation",
+        "to come through a difficult period successfully",
+        "to change in appearance or wear away through exposure to the elements, or cause this to happen"
+      ],
+      "ja": [
+        "ある場所・時点での天気、天候。気温、風、雨などを含む。",
+        "嵐や危機などを乗り切る、しのぐ。",
+        "風雨や日光にさらされて変色・風化する、または風化させる。"
+      ]
+    },
+    "nuance": {
+      "en": "Weather is usually uncountable. Say ‘What lovely weather!’ or ‘What a lovely day!’ Weather describes conditions at a given time, while climate describes long-term patterns. Weather and whether sound alike in most varieties of English.",
+      "ja": "天気の意味では通常は不可算。感嘆文は What lovely weather! で、day を使うなら What a lovely day! となる。weather はその時々の天候、climate は長期的な気候の傾向。多くの地域では whether（～かどうか）と同じ発音。"
+    },
+    "minimal": {
+      "en": [
+        "What’s the weather like in Hamburg today? / What’s the climate like in Hamburg?",
+        "What lovely weather! / What a lovely day!"
+      ],
+      "ja": [
+        "weather の文はハンブルクの今日の天気を、climate の文はハンブルクがどんな気候の土地かを尋ねている。",
+        "weather は不可算なので冠詞なし。day は１日、２日と数えられるので、単数なら a を付ける。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "conditions",
+        "note": {
+          "en": "The circumstances outdoors, including weather and sometimes visibility or road conditions.",
+          "ja": "屋外の状況。天候のほか、視界や路面の状態も含み得る。"
+        }
+      },
+      {
+        "word": "ride out",
+        "note": {
+          "en": "To get through a difficult situation by waiting for it to pass.",
+          "ja": "困難な状況が過ぎるまで持ちこたえる。"
+        }
+      },
+      {
+        "word": "withstand",
+        "note": {
+          "en": "To resist a force or pressure without serious damage.",
+          "ja": "力や圧力に耐える。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English weder ‘weather, air, storm’, related to German Wetter and Dutch weer.",
+      "ja": "古英語 weder（天候、空気、嵐）に由来。ドイツ語 Wetter、オランダ語 weer と同系。"
+    },
+    "equivalents": {
+      "de": "Wetter / überstehen / verwittern",
+      "it": "tempo / superare",
+      "fr": "temps / traverser",
+      "es": "tiempo / capear"
+    },
+    "collocations": {
+      "en": [
+        "the weather forecast",
+        "a spell of warm weather",
+        "weather permitting",
+        "feel under the weather",
+        "weather the storm"
+      ],
+      "ja": [
+        "the weather forecast — 天気予報",
+        "a spell of warm weather — 暖かい日が続く期間",
+        "weather permitting — 天気がよければ",
+        "feel under the weather — どうも体調がすぐれない",
+        "weather the storm — 難局を乗り切る"
+      ]
+    },
+    "example": {
+      "en": [
+        "What’s the weather like where you are?",
+        "Whether we go depends on the weather.",
+        "The company weathered the crisis without laying anyone off.",
+        "The wood has weathered to a silvery grey."
+      ],
+      "ja": [
+        "What’s the weather like where you are? — そっちの天気はどう？",
+        "Whether we go depends on the weather. — 行くかどうかは天気次第だよ。",
+        "The company weathered the crisis without laying anyone off. — その会社は一人も解雇せずに危機を乗り切った。",
+        "The wood has weathered to a silvery grey. — 木材は風雨にさらされて銀灰色に変わった。"
+      ]
+    }
+  },
+  {
+    "id": "rain",
+    "sid": "2026-02715",
+    "word": "rain",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "nature"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun; intransitive and transitive verb",
+      "forms": [
+        "rain",
+        "the rains (seasonal)",
+        "rains",
+        "rained",
+        "raining"
+      ],
+      "patterns": [
+        "It’s raining.",
+        "It rains a lot in …",
+        "get caught in the rain",
+        "rain down on + noun",
+        "be rained off (UK) / out (US)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/reɪn/",
+        "uk": "/reɪn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "water falling from clouds in drops",
+        "a season of heavy rainfall, especially in ‘the rains’",
+        "to fall from the sky as drops of water",
+        "to fall or cause things to fall in large numbers"
+      ],
+      "ja": [
+        "雨、雨水。",
+        "the rains で、特定の季節に降る大雨、雨季。",
+        "雨が降る。",
+        "多数のものが雨のように降り注ぐ、降らせる。"
+      ]
+    },
+    "nuance": {
+      "en": "Use ‘it’ as the subject when talking about rain as a weather event. ‘It’s raining’ describes what is happening now. ‘It rains a lot here’ describes a pattern. With the noun, say ‘heavy rain’. With the verb, say ‘It’s raining heavily’ or ‘It’s raining hard’.",
+      "ja": "天候を表す動詞では it を主語にする。It’s raining. は今降っている雨、It rains a lot here. はその土地の傾向。大雨は名詞なら heavy rain、動詞なら It’s raining heavily. や It’s raining hard. と表す。"
+    },
+    "minimal": {
+      "en": [
+        "Is it raining in London? / Does it rain a lot in London?",
+        "It’s raining. / It’s a rainy day."
+      ],
+      "ja": [
+        "進行形ではロンドンで今降っているか、現在形ではふだん雨が多いかを聞いている。",
+        "raining は今降っていることを表す。rainy はその日を雨がちな一日と形容するので、話している瞬間にはやんでいることもある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "drizzle",
+        "note": {
+          "en": "Very light rain in tiny drops.",
+          "ja": "細かな水滴が降る霧雨。"
+        }
+      },
+      {
+        "word": "shower",
+        "note": {
+          "en": "A short period of rain, sometimes heavy.",
+          "ja": "短時間のにわか雨。強く降ることもある。"
+        }
+      },
+      {
+        "word": "downpour",
+        "note": {
+          "en": "A sudden fall of very heavy rain.",
+          "ja": "急に激しく降る雨、どしゃ降り。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The noun comes from Old English regn and the verb from regnian. Compare German Regen and regnen.",
+      "ja": "名詞は古英語 regn、動詞は regnian に由来。ドイツ語の Regen（雨）、regnen（雨が降る）と同系。"
+    },
+    "equivalents": {
+      "de": "Regen / regnen",
+      "it": "pioggia / piovere",
+      "fr": "pluie / pleuvoir",
+      "es": "lluvia / llover"
+    },
+    "collocations": {
+      "en": [
+        "heavy rain",
+        "light rain",
+        "a chance of rain",
+        "get caught in the rain",
+        "pour with rain",
+        "come rain or shine"
+      ],
+      "ja": [
+        "heavy rain — 大雨",
+        "light rain — 小雨",
+        "a chance of rain — 雨の降る可能性",
+        "get caught in the rain — 雨に降られる",
+        "pour with rain — 雨が激しく降る（主に英）",
+        "come rain or shine — 雨でも晴れでも、何があっても"
+      ]
+    },
+    "example": {
+      "en": [
+        "Is it raining outside?",
+        "We got caught in the rain on the way home.",
+        "It rained so hard that we could barely hear each other.",
+        "Confetti rained down on the crowd."
+      ],
+      "ja": [
+        "Is it raining outside? — 外、雨が降ってる？",
+        "We got caught in the rain on the way home. — 帰り道で雨に降られた。",
+        "It rained so hard that we could barely hear each other. — 雨音が激しくて、お互いの声がほとんど聞こえなかった。",
+        "Confetti rained down on the crowd. — 紙吹雪が人々の上に降り注いだ。"
+      ]
+    }
   }
 ]
