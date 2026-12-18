@@ -1548,5 +1548,132 @@
         "Thanks to your shortcut, we’re now half an hour late. — 君の言う近道のおかげで、もう30分も遅刻だよ。"
       ]
     }
+  },
+  {
+    "id": "veto",
+    "sid": "2026-02769",
+    "word": "veto",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb",
+      "politics"
+    ],
+    "grammar": {
+      "pos": "noun and transitive verb",
+      "forms": [
+        "veto",
+        "vetoes",
+        "vetoed",
+        "vetoing"
+      ],
+      "patterns": [
+        "have a veto over + noun",
+        "exercise a veto",
+        "veto a bill",
+        "veto a proposal",
+        "override a veto"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈviː.toʊ/",
+        "uk": "/ˈviː.təʊ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the power to block a decision or proposal",
+        "an official use of that power",
+        "to use one’s authority to stop a proposal from going ahead",
+        "informally, to rule out an idea or plan"
+      ],
+      "ja": [
+        "決定や提案を阻止できる権限、拒否権。",
+        "拒否権の行使。",
+        "権限を使って法案などの成立を阻む、拒否権を行使する。",
+        "口語で、案や計画にダメ出しをして取りやめにさせる。"
+      ]
+    },
+    "nuance": {
+      "en": "Someone who votes against a proposal may be outvoted. Someone who vetoes it has the power to block it, though some vetoes can be overridden. In everyday conversation, veto can humorously cast a friend or family member as the final decision-maker.",
+      "ja": "反対票を投じても多数決で負けることはある。veto は、自分の権限で決定に待ったをかけること。制度によっては再可決などで拒否権の効果を覆せる。日常では、家族や友人が一言で案を却下したときに、決定権を握っているかのように冗談めかして使う。"
+    },
+    "minimal": {
+      "en": [
+        "She voted against the proposal. / She vetoed the proposal.",
+        "The president threatened to veto the bill. / The president vetoed the bill."
+      ],
+      "ja": [
+        "voted against は反対票を投じたこと。可決された可能性もある。vetoed は拒否権を使って提案を阻止したこと。",
+        "threatened to veto は拒否権の行使をちらつかせた段階。vetoed は実際に拒否権を行使したこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "reject",
+        "note": {
+          "en": "A broad term for refusing to accept something.",
+          "ja": "提案などを受け入れず退ける一般的な語。"
+        }
+      },
+      {
+        "word": "block",
+        "note": {
+          "en": "Prevent something from proceeding by any means.",
+          "ja": "手段を問わず、進行や成立を阻む。"
+        }
+      },
+      {
+        "word": "shoot down",
+        "note": {
+          "en": "Informally, dismiss an idea quickly or forcefully.",
+          "ja": "案を即座に、または手厳しく退ける口語表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin vetō, “I forbid”, the first-person singular present of vetāre, “to forbid”.",
+      "ja": "ラテン語 vetāre（禁じる）の現在形・一人称単数 vetō（私は禁じる）に由来。"
+    },
+    "equivalents": {
+      "de": "Veto / ein Veto einlegen",
+      "it": "veto / porre il veto",
+      "fr": "veto / opposer son veto",
+      "es": "veto / vetar"
+    },
+    "collocations": {
+      "en": [
+        "have a veto over appointments",
+        "exercise a veto",
+        "veto a bill",
+        "a presidential veto",
+        "override a veto",
+        "veto power"
+      ],
+      "ja": [
+        "have a veto over appointments — 人事について拒否権を持つ",
+        "exercise a veto — 拒否権を行使する",
+        "veto a bill — 法案に拒否権を行使する",
+        "a presidential veto — 大統領による拒否権の行使",
+        "override a veto — 拒否権の行使を覆す",
+        "veto power — 拒否権"
+      ]
+    },
+    "example": {
+      "en": [
+        "Each partner has a veto over major decisions.",
+        "The governor vetoed the bill.",
+        "The legislature voted to override the veto.",
+        "I suggested karaoke, but my friends vetoed the idea."
+      ],
+      "ja": [
+        "Each partner has a veto over major decisions. — 各パートナーは重要な決定に対して拒否権を持つ。",
+        "The governor vetoed the bill. — 知事はその法案に拒否権を行使した。",
+        "The legislature voted to override the veto. — 議会は採決で拒否権の行使を覆した。",
+        "I suggested karaoke, but my friends vetoed the idea. — カラオケはどうかと提案したけど、友人たちにあっさり却下された。"
+      ]
+    }
   }
 ]
