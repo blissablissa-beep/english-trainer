@@ -6481,5 +6481,224 @@
         "The poet uses synesthesia to describe the sound of a flute as silver. — 詩人は共感覚表現を使い、フルートの音色を銀色と描写している。"
       ]
     }
+  },
+  {
+    "id": "hydrogen",
+    "sid": "2026-02809",
+    "word": "hydrogen",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "science",
+      "chemistry"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "hydrogen"
+      ],
+      "patterns": [
+        "a hydrogen atom",
+        "a molecule of hydrogen",
+        "produce hydrogen from + source",
+        "use hydrogen as a fuel"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈhaɪ.drə.dʒən/",
+        "uk": "/ˈhaɪ.drə.dʒən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the lightest chemical element, with symbol H and atomic number 1",
+        "a colorless, odorless gas made up of H₂ molecules"
+      ],
+      "ja": [
+        "水素。元素記号 H、原子番号１の最も軽い元素。",
+        "水素分子 H₂ からなる無色無臭の気体。"
+      ]
+    },
+    "nuance": {
+      "en": "Hydrogen can name the element in a compound or the gas itself. The hydrogen in water is chemically bound to oxygen. To count individual particles, use hydrogen atoms or hydrogen molecules.",
+      "ja": "hydrogen は化合物を構成する元素も、水素ガスそのものも指す。水に含まれる水素は酸素と化学結合している。粒子を数えるときは two hydrogen atoms（水素原子２個）のように単位を添える。"
+    },
+    "minimal": {
+      "en": [
+        "a hydrogen atom / a hydrogen molecule",
+        "Water contains hydrogen. / Water contains dissolved hydrogen."
+      ],
+      "ja": [
+        "a hydrogen atom は水素原子１個（H）。a hydrogen molecule は通常、水素原子２個が結合した水素分子１個（H₂）。",
+        "contains hydrogen は水の構成元素に水素があること。contains dissolved hydrogen は水に水素ガスが溶けていること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "H",
+        "note": {
+          "en": "The chemical symbol for the element hydrogen.",
+          "ja": "元素としての水素を示す記号。"
+        }
+      },
+      {
+        "word": "dihydrogen",
+        "note": {
+          "en": "The chemical name for H₂, usually called molecular hydrogen.",
+          "ja": "H₂ を明示する化学名。一般には molecular hydrogen（水素分子）ともいう。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From French hydrogène, coined from Greek roots meaning “water” and “producing”. Hydrogen forms water when it reacts with oxygen.",
+      "ja": "フランス語 hydrogène に由来。ギリシャ語の「水」と「生み出す」を表す語根から、酸素と反応して水を生じる性質にちなんだ名称。"
+    },
+    "equivalents": {
+      "de": "Wasserstoff",
+      "it": "idrogeno",
+      "fr": "hydrogène",
+      "es": "hidrógeno"
+    },
+    "collocations": {
+      "en": [
+        "hydrogen gas",
+        "a hydrogen bond",
+        "a hydrogen fuel cell",
+        "green hydrogen",
+        "hydrogen production"
+      ],
+      "ja": [
+        "hydrogen gas — 水素ガス",
+        "a hydrogen bond — 水素結合",
+        "a hydrogen fuel cell — 水素燃料電池",
+        "green hydrogen — グリーン水素",
+        "hydrogen production — 水素製造"
+      ]
+    },
+    "example": {
+      "en": [
+        "Each water molecule contains two hydrogen atoms and one oxygen atom.",
+        "Hydrogen is the most abundant element in the universe.",
+        "The bus uses hydrogen as a fuel."
+      ],
+      "ja": [
+        "Each water molecule contains two hydrogen atoms and one oxygen atom. — 水分子１個には水素原子２個と酸素原子１個が含まれる。",
+        "Hydrogen is the most abundant element in the universe. — 水素は宇宙で最も豊富な元素だ。",
+        "The bus uses hydrogen as a fuel. — そのバスは水素を燃料に使っている。"
+      ]
+    }
+  },
+  {
+    "id": "oxygen",
+    "sid": "2026-02810",
+    "word": "oxygen",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "science",
+      "chemistry"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "oxygen"
+      ],
+      "patterns": [
+        "an oxygen atom",
+        "a molecule of oxygen",
+        "a lack of oxygen",
+        "supply someone with oxygen",
+        "oxygen dissolved in water"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈɑːk.sɪ.dʒən/",
+        "uk": "/ˈɒk.sɪ.dʒən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the chemical element with symbol O and atomic number 8",
+        "the colorless, odorless gas O₂ that makes up about 21 percent of dry air by volume"
+      ],
+      "ja": [
+        "酸素。元素記号 O、原子番号８の元素。",
+        "乾燥空気の体積の約21％を占める無色無臭の気体（O₂）。"
+      ]
+    },
+    "nuance": {
+      "en": "Air is a mixture of gases. Oxygen is one component. Fish take in oxygen molecules dissolved in water through their gills. The oxygen atoms bound in H₂O are a separate matter.",
+      "ja": "air（空気）は気体の混合物で、oxygen（酸素）はその成分の一つ。魚がえらから取り込むのは水中に溶けている酸素分子 O₂。水分子 H₂O の一部になっている酸素原子とは区別する。"
+    },
+    "minimal": {
+      "en": [
+        "an oxygen atom / an oxygen molecule",
+        "The tank contains compressed air. / The tank contains pure oxygen."
+      ],
+      "ja": [
+        "an oxygen atom は酸素原子１個（O）。an oxygen molecule は通常、酸素原子２個が結合した酸素分子１個（O₂）。",
+        "compressed air は窒素なども含む圧縮空気。pure oxygen は純酸素。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "O",
+        "note": {
+          "en": "The chemical symbol for oxygen.",
+          "ja": "元素としての酸素を示す記号。"
+        }
+      },
+      {
+        "word": "dioxygen",
+        "note": {
+          "en": "The chemical name for O₂, distinct from ozone, O₃.",
+          "ja": "酸素分子 O₂ を指す化学名。オゾン O₃ と区別できる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From French oxygène, literally “acid producer”. The name reflects the early belief that all acids contained oxygen.",
+      "ja": "フランス語 oxygène に由来。語源上は「酸を生み出すもの」。かつて酸にはすべて酸素が含まれると考えられていたことにちなむ。"
+    },
+    "equivalents": {
+      "de": "Sauerstoff",
+      "it": "ossigeno",
+      "fr": "oxygène",
+      "es": "oxígeno"
+    },
+    "collocations": {
+      "en": [
+        "dissolved oxygen",
+        "oxygen levels",
+        "oxygen supply",
+        "an oxygen mask",
+        "oxygen consumption",
+        "release oxygen"
+      ],
+      "ja": [
+        "dissolved oxygen — 溶存酸素",
+        "oxygen levels — 酸素濃度、酸素量",
+        "oxygen supply — 酸素の供給",
+        "an oxygen mask — 酸素マスク",
+        "oxygen consumption — 酸素消費量",
+        "release oxygen — 酸素を放出する"
+      ]
+    },
+    "example": {
+      "en": [
+        "Oxygen makes up about a fifth of the air we breathe.",
+        "Fish absorb dissolved oxygen through their gills.",
+        "Plants release oxygen during photosynthesis."
+      ],
+      "ja": [
+        "Oxygen makes up about a fifth of the air we breathe. — 私たちが吸う空気のおよそ５分の１は酸素だ。",
+        "Fish absorb dissolved oxygen through their gills. — 魚はえらを通して水に溶けた酸素を取り込む。",
+        "Plants release oxygen during photosynthesis. — 植物は光合成の際に酸素を放出する。"
+      ]
+    }
   }
 ]
