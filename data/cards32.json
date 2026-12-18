@@ -12090,5 +12090,271 @@
         "She downed a glass of water after her run. — 彼女は走ったあと、コップ１杯の水を一気に飲んだ。"
       ]
     }
+  },
+  {
+    "id": "high",
+    "sid": "2026-02730",
+    "word": "high",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "adjective",
+      "adverb",
+      "noun",
+      "weather"
+    ],
+    "grammar": {
+      "pos": "adjective, adverb and countable noun",
+      "forms": [
+        "high",
+        "higher",
+        "highest",
+        "a high / highs"
+      ],
+      "patterns": [
+        "be high in + nutrient",
+        "high above + noun",
+        "a high of + number",
+        "reach a new high",
+        "hold something high"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/haɪ/",
+        "uk": "/haɪ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "far above the ground or extending a long way upwards",
+        "large in amount, degree, rank, or pitch",
+        "at or to a great height",
+        "a peak value or a feeling of intense happiness",
+        "informally, affected by a drug"
+      ],
+      "ja": [
+        "高い位置にある、高さがある。",
+        "数値・程度・地位・音程などが高い。",
+        "副詞で、高い所に、高く。",
+        "名詞で、最高値、最高気温、高揚感。",
+        "口語で、薬物などでハイになっている。"
+      ]
+    },
+    "nuance": {
+      "en": "High describes a level. Go up describes a rise, even if the resulting level is still low. Use high for prices and expensive for the things you buy. For a person’s height, use tall. As an adverb, high often refers to physical height, while highly often means ‘very’ or ‘with great approval’.",
+      "ja": "high は水準が高いこと、go up は上がる動き。上がっても水準が低いことはある。値段が高いなら a high price、品物が高いなら an expensive item。人の背には tall を使う。副詞 high は物理的な高さを、highly は程度や評価の高さを表すことが多い。"
+    },
+    "minimal": {
+      "en": [
+        "The temperature is high. / The temperature has gone up.",
+        "The price is high. / The camera is expensive.",
+        "The bird flew high. / She spoke highly of him."
+      ],
+      "ja": [
+        "is high は今の気温が高いこと。has gone up は以前より気温が上がったこと。",
+        "価格の高さには high、カメラ自体が高価だと言うときには expensive を使う。",
+        "high は飛んだ位置の高さ。highly は彼を高く評価していたことを表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "tall",
+        "note": {
+          "en": "Used for a person’s height and often for upright objects.",
+          "ja": "人の背丈や、木・ビルなど縦に伸びる物の高さに使う。"
+        }
+      },
+      {
+        "word": "elevated",
+        "note": {
+          "en": "Above an expected level, often in technical writing.",
+          "ja": "通常の水準より高い。専門的な文章でも使う。"
+        }
+      },
+      {
+        "word": "peak",
+        "note": {
+          "en": "The highest point reached during a period.",
+          "ja": "ある期間のうちに達した最高点。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English hēah, related to German hoch and Dutch hoog.",
+      "ja": "古英語 hēah（高い）に由来。ドイツ語 hoch、オランダ語 hoog と同系。"
+    },
+    "equivalents": {
+      "de": "hoch / Höchststand",
+      "it": "alto / massimo",
+      "fr": "haut / élevé / maximum",
+      "es": "alto / elevado / máximo"
+    },
+    "collocations": {
+      "en": [
+        "a high temperature",
+        "high expectations",
+        "a high standard",
+        "high in protein",
+        "a record high",
+        "be in high spirits"
+      ],
+      "ja": [
+        "a high temperature — 高い温度、高熱",
+        "high expectations — 大きな期待",
+        "a high standard — 高い水準",
+        "high in protein — タンパク質が豊富な",
+        "a record high — 過去最高値",
+        "be in high spirits — 上機嫌である"
+      ]
+    },
+    "example": {
+      "en": [
+        "Today’s high was 28 degrees.",
+        "The shelf is too high for me to reach.",
+        "The violinist played a very high note.",
+        "I was still on a high after passing the exam."
+      ],
+      "ja": [
+        "Today’s high was 28 degrees. — 今日の最高気温は28度だった。",
+        "The shelf is too high for me to reach. — 棚が高すぎて手が届かない。",
+        "The violinist played a very high note. — バイオリニストはとても高い音を出した。",
+        "I was still on a high after passing the exam. — 試験に合格した喜びで、まだ気持ちが高ぶっていた。"
+      ]
+    }
+  },
+  {
+    "id": "low",
+    "sid": "2026-02731",
+    "word": "low",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "adjective",
+      "adverb",
+      "noun",
+      "weather"
+    ],
+    "grammar": {
+      "pos": "adjective, adverb and countable noun",
+      "forms": [
+        "low",
+        "lower",
+        "lowest",
+        "a low / lows"
+      ],
+      "patterns": [
+        "be low in + nutrient",
+        "be low on + supplies",
+        "run low on + noun",
+        "a low of + number",
+        "keep something low"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/loʊ/",
+        "uk": "/ləʊ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "near the ground or extending only a short way upwards",
+        "small in amount, degree, rank, pitch, or volume",
+        "sad or lacking energy",
+        "at or to a low level",
+        "a minimum value or a particularly difficult period"
+      ],
+      "ja": [
+        "位置が低い、高さがあまりない。",
+        "数値・程度・地位・音程・音量などが低い。",
+        "気分が沈んだ、元気のない。",
+        "副詞で、低い所に、低く。",
+        "名詞で、最低値、最低気温、気分や状況のどん底。"
+      ]
+    },
+    "nuance": {
+      "en": "Low describes a level. Go down describes a decrease. ‘Low in salt’ describes the amount of salt a food contains. ‘Low on salt’ usually means you have little salt left. A low voice may be quiet or deep, depending on the context.",
+      "ja": "low は水準が低いこと、go down は下がる動き。low in salt は食品の塩分が少ないこと、low on salt は手元の塩が残り少ないこと。a low voice は文脈によって小声にも低い声にもなる。"
+    },
+    "minimal": {
+      "en": [
+        "The temperature is low. / The temperature has gone down.",
+        "This soup is low in salt. / We’re low on salt.",
+        "The table is low. / The table is short."
+      ],
+      "ja": [
+        "is low は今の気温が低いこと。has gone down は以前より気温が下がったこと。",
+        "low in はスープの塩分が少ない。low on は塩の買い置きが残り少ない。",
+        "low は床から天板までの高さが低い。short は文脈によってテーブルの長さが短いことを表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "slight",
+        "note": {
+          "en": "Small in degree, as in ‘a slight risk’.",
+          "ja": "程度がわずかな。a slight risk は小さなリスク。"
+        }
+      },
+      {
+        "word": "quiet",
+        "note": {
+          "en": "Low in volume, as in ‘a quiet voice’.",
+          "ja": "音量が小さい。声の大きさについて使える。"
+        }
+      },
+      {
+        "word": "down",
+        "note": {
+          "en": "Feeling unhappy or discouraged.",
+          "ja": "気分が沈んでいる、落ち込んでいる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old Norse lágr ‘low’, related to Swedish låg and Danish lav.",
+      "ja": "古ノルド語 lágr（低い）に由来。スウェーデン語 låg、デンマーク語 lav と同系。"
+    },
+    "equivalents": {
+      "de": "niedrig / tief / Tiefpunkt",
+      "it": "basso / minimo",
+      "fr": "bas / faible / minimum",
+      "es": "bajo / mínimo"
+    },
+    "collocations": {
+      "en": [
+        "a low ceiling",
+        "at low tide",
+        "in a low voice",
+        "feel low",
+        "run low on fuel",
+        "keep a low profile",
+        "an all-time low"
+      ],
+      "ja": [
+        "a low ceiling — 低い天井",
+        "at low tide — 干潮時に",
+        "in a low voice — 小声で、低い声で",
+        "feel low — 気分が沈む",
+        "run low on fuel — 燃料が残り少なくなる",
+        "keep a low profile — 目立たないようにする",
+        "an all-time low — 過去最低値"
+      ]
+    },
+    "example": {
+      "en": [
+        "The overnight low was three degrees below zero.",
+        "The plane flew low over the sea.",
+        "We’re running low on coffee.",
+        "I was feeling a bit low, so I went for a walk."
+      ],
+      "ja": [
+        "The overnight low was three degrees below zero. — 夜間の最低気温は氷点下３度だった。",
+        "The plane flew low over the sea. — 飛行機は海の上を低く飛んだ。",
+        "We’re running low on coffee. — コーヒーがそろそろ切れそうだ。",
+        "I was feeling a bit low, so I went for a walk. — 少し気分が沈んでいたので散歩に出た。"
+      ]
+    }
   }
 ]
