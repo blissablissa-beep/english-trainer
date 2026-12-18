@@ -3168,5 +3168,257 @@
         "I expected more pushback on the price. — 価格についてはもっと難色を示されると思っていた。"
       ]
     }
+  },
+  {
+    "id": "object",
+    "sid": "2026-02782",
+    "word": "object",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "communication"
+    ],
+    "grammar": {
+      "pos": "noun and verb",
+      "forms": [
+        "object",
+        "objects",
+        "objected",
+        "objecting"
+      ],
+      "patterns": [
+        "object to + noun / doing something",
+        "object that + clause",
+        "the object of + noun",
+        "the object is to do something"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "n. /ˈɑːb.dʒekt/ · v. /əbˈdʒekt/",
+        "uk": "n. /ˈɒb.dʒekt/ · v. /əbˈdʒekt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a thing that can be seen or touched",
+        "a person or thing that attention or feelings are directed toward",
+        "an aim or purpose",
+        "a grammatical element such as the receiver of an action",
+        "to express opposition or give a reason for disagreeing"
+      ],
+      "ja": [
+        "物、物体。",
+        "関心や感情などの対象。",
+        "目的、目標。",
+        "文法上の目的語。",
+        "反対する、異議を唱える。"
+      ]
+    },
+    "nuance": {
+      "en": "Stress the first syllable in the noun (OBject) and the second in the verb (obJECT). In “object to paying”, to is a preposition, so a verb after it takes the -ing form. To give the reason for an objection, you can use a that-clause.",
+      "ja": "名詞は OBject、動詞は obJECT と強勢の位置が変わる。object to の to は前置詞なので「払うことに反対する」は object to paying。反対の理由を文で示すなら She objected that the fee was too high.（彼女は料金が高すぎると異議を唱えた）のように言える。"
+    },
+    "minimal": {
+      "en": [
+        "I object to paying the fee. / I refuse to pay the fee.",
+        "The object is to win. / I object to the rules."
+      ],
+      "ja": [
+        "object to paying は支払いに異議があること。refuse to pay は支払いを拒むこと。異議があっても支払う場合はある。",
+        "The object は「目的」という名詞で、勝つことが目的。I object は「反対する」という動詞で、ルールに異議がある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "oppose",
+        "note": {
+          "en": "Takes a direct object, as in “oppose the plan”.",
+          "ja": "oppose the plan のように to を挟まず目的語を取る。"
+        }
+      },
+      {
+        "word": "item",
+        "note": {
+          "en": "One thing in a group or list.",
+          "ja": "品物や一覧の中の一つ。"
+        }
+      },
+      {
+        "word": "aim",
+        "note": {
+          "en": "A result someone hopes to achieve.",
+          "ja": "達成しようとする目的。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin obicere, “to throw in the way”, and its participle obiectus. The noun suggests something placed before the mind, the verb a point raised against a claim.",
+      "ja": "ラテン語 obicere（前に投げ出す、行く手に置く）とその分詞 obiectus に由来。名詞は目の前に置かれた対象、動詞は相手の主張に対して反論を差し出すイメージ。"
+    },
+    "equivalents": {
+      "de": "Gegenstand / Ziel / Einwände erheben",
+      "it": "oggetto / scopo / obiettare",
+      "fr": "objet / but / s’opposer à",
+      "es": "objeto / objetivo / oponerse a"
+    },
+    "collocations": {
+      "en": [
+        "a sharp object",
+        "an object of admiration",
+        "the object of the game",
+        "a direct object",
+        "object strongly to a proposal",
+        "Money is no object."
+      ],
+      "ja": [
+        "a sharp object — 先のとがった物、刃物類",
+        "an object of admiration — 称賛の的",
+        "the object of the game — ゲームの目的",
+        "a direct object — 直接目的語",
+        "object strongly to a proposal — 提案に強く反対する",
+        "Money is no object. — 費用はいくらかかっても構わない。"
+      ]
+    },
+    "example": {
+      "en": [
+        "I felt a hard object in my pocket.",
+        "The object of the game is to collect all four keys.",
+        "In “I read books,” the object is “books.”",
+        "Would you object to sharing an office?",
+        "Several residents objected to the plan."
+      ],
+      "ja": [
+        "I felt a hard object in my pocket. — ポケットの中で何か硬い物が手に触れた。",
+        "The object of the game is to collect all four keys. — ゲームの目的は４本の鍵をすべて集めることだ。",
+        "In “I read books,” the object is “books.” — I read books. の目的語は books だ。",
+        "Would you object to sharing an office? — ほかの人と同じ仕事部屋を使うことになっても差し支えありませんか。",
+        "Several residents objected to the plan. — 住民数人がその計画に異議を唱えた。"
+      ]
+    }
+  },
+  {
+    "id": "objection",
+    "sid": "2026-02783",
+    "word": "objection",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "communication"
+    ],
+    "grammar": {
+      "pos": "countable and uncountable noun",
+      "forms": [
+        "objection",
+        "objections"
+      ],
+      "patterns": [
+        "an objection to + noun / doing something",
+        "raise an objection to something",
+        "have no objection to doing something",
+        "on the grounds that + clause",
+        "the objection that + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əbˈdʒek.ʃən/",
+        "uk": "/əbˈdʒek.ʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a statement or reason expressing opposition",
+        "a feeling of opposition or disapproval",
+        "a formal protest, especially in court"
+      ],
+      "ja": [
+        "異議、反対意見、反対する理由。",
+        "反対の気持ち、異存。",
+        "法廷などでの正式な異議申し立て。"
+      ]
+    },
+    "nuance": {
+      "en": "Count individual points with an objection or two objections. For general opposition, say “There was little objection.” “I have no objection” gives consent without necessarily showing enthusiasm. As with object to, the preposition to can be followed by an -ing form.",
+      "ja": "個別の反対理由なら two objections（２点の異議）と数えられる。反対の程度なら little objection（ほとんど反対がない）。I have no objection. は「異存はありません」で、積極的な賛成まで表すとは限らない。動詞 object と同じく、to の後には名詞や動名詞を置く。"
+    },
+    "minimal": {
+      "en": [
+        "I object to changing the deadline. / I have no objection to changing the deadline.",
+        "We received two objections. / We received some pushback."
+      ],
+      "ja": [
+        "I object to は期限の変更に反対している。I have no objection to は期限を変更しても差し支えないという意味。",
+        "two objections は異議が２件あったと数えている。some pushback は反発があったと全体の反応を伝えている。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "pushback",
+        "note": {
+          "en": "Resistance to a proposal, usually viewed as a collective reaction.",
+          "ja": "提案に対する反発をひとまとまりの反応として捉える。"
+        }
+      },
+      {
+        "word": "reservation",
+        "note": {
+          "en": "A doubt that may fall short of outright opposition.",
+          "ja": "全面的な反対まではいかない懸念や留保。"
+        }
+      },
+      {
+        "word": "protest",
+        "note": {
+          "en": "An explicit expression of disagreement, sometimes public.",
+          "ja": "はっきりと示す抗議。公の場での抗議にも使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin obiectio, “a throwing in the way” or “an objection”, from the same root as the verb object.",
+      "ja": "ラテン語 obiectio（行く手に投げ出すこと、反論）に由来。動詞 object と同じ語根を持つ。"
+    },
+    "equivalents": {
+      "de": "Einwand / Einspruch",
+      "it": "obiezione",
+      "fr": "objection",
+      "es": "objeción"
+    },
+    "collocations": {
+      "en": [
+        "raise an objection",
+        "a valid objection",
+        "address an objection",
+        "withdraw an objection",
+        "sustain an objection",
+        "overrule an objection"
+      ],
+      "ja": [
+        "raise an objection — 異議を唱える",
+        "a valid objection — もっともな反論",
+        "address an objection — 異議に対応する",
+        "withdraw an objection — 異議を取り下げる",
+        "sustain an objection — 裁判官が異議を認める",
+        "overrule an objection — 裁判官が異議を退ける"
+      ]
+    },
+    "example": {
+      "en": [
+        "My main objection is that the deadline is unrealistic.",
+        "I have no objection to moving the meeting forward.",
+        "If there are no objections, let’s move on.",
+        "The judge sustained the objection."
+      ],
+      "ja": [
+        "My main objection is that the deadline is unrealistic. — 私が反対する一番の理由は、期限に無理があることです。",
+        "I have no objection to moving the meeting forward. — 会議の前倒しに異存はありません。",
+        "If there are no objections, let’s move on. — 異議がなければ次に進みましょう。",
+        "The judge sustained the objection. — 裁判官はその異議を認めた。"
+      ]
+    }
   }
 ]
