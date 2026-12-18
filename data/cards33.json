@@ -1321,5 +1321,232 @@
         "The two sides communicated via an interpreter. — 双方は通訳を介してやり取りした。"
       ]
     }
+  },
+  {
+    "id": "owing to",
+    "sid": "2026-02767",
+    "word": "owing to",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "preposition",
+      "cause"
+    ],
+    "grammar": {
+      "pos": "compound preposition",
+      "forms": [
+        "owing to"
+      ],
+      "patterns": [
+        "owing to + noun phrase",
+        "owing to + pronoun",
+        "owing to the fact that + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈoʊ.ɪŋ tə/",
+        "uk": "/ˈəʊ.ɪŋ tə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "because of a particular circumstance"
+      ],
+      "ja": [
+        "～のために、～が原因で。"
+      ]
+    },
+    "nuance": {
+      "en": "Owing to is a fairly formal way to give a reason, common in notices and reports. It often explains a disruption, but it works for positive outcomes too. Before a full clause, because is usually simpler than owing to the fact that.",
+      "ja": "原因を客観的に示すやや硬い表現。運休や延期の案内でよく見かけるが、好評で公演が増えたといった良い結果にも使える。後ろに主語と動詞を続けたいときは、owing to the fact that より because が簡潔。"
+    },
+    "minimal": {
+      "en": [
+        "Owing to the fog, we turned back. / Because it was foggy, we turned back.",
+        "Owing to your help, we finished early. / Thanks to your help, we finished early."
+      ],
+      "ja": [
+        "owing to の後は the fog という名詞句。because の後は it was foggy という節。どちらも霧のために引き返したという意味。",
+        "Owing to your help は助力を原因として述べる硬い響き。Thanks to your help は相手の貢献を認める言い方で、本人に感謝を伝える場面に自然。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "because of",
+        "note": {
+          "en": "A common choice in everyday conversation.",
+          "ja": "会話でも使いやすい「～のために」。"
+        }
+      },
+      {
+        "word": "due to",
+        "note": {
+          "en": "Often interchangeable with owing to in announcements.",
+          "ja": "運休などの案内では owing to とよく置き換えられる。"
+        }
+      },
+      {
+        "word": "on account of",
+        "note": {
+          "en": "Introduces a reason or circumstance.",
+          "ja": "理由や事情を示す「～のために」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From owing, the present participle of owe. Compare “We owe our success to the team.”",
+      "ja": "owe の現在分詞 owing に由来。We owe our success to the team.（成功はチームのおかげだ）にも、結果をある要因に帰する意味がある。"
+    },
+    "equivalents": {
+      "de": "aufgrund / wegen",
+      "it": "a causa di / per",
+      "fr": "en raison de",
+      "es": "debido a"
+    },
+    "collocations": {
+      "en": [
+        "owing to heavy snow",
+        "owing to a technical fault",
+        "owing to unforeseen circumstances",
+        "owing to staff shortages",
+        "owing to popular demand"
+      ],
+      "ja": [
+        "owing to heavy snow — 大雪のため",
+        "owing to a technical fault — 機器の不具合により",
+        "owing to unforeseen circumstances — 予期せぬ事情により",
+        "owing to staff shortages — 人手不足のため",
+        "owing to popular demand — 好評につき"
+      ]
+    },
+    "example": {
+      "en": [
+        "Owing to heavy snow, all flights have been canceled.",
+        "The hearing was postponed owing to illness.",
+        "Owing to popular demand, we’ve added a second show."
+      ],
+      "ja": [
+        "Owing to heavy snow, all flights have been canceled. — 大雪のため、全便が欠航となりました。",
+        "The hearing was postponed owing to illness. — 病気のため審理は延期された。",
+        "Owing to popular demand, we’ve added a second show. — ご好評につき、追加公演が決まりました。"
+      ]
+    }
+  },
+  {
+    "id": "thanks to",
+    "sid": "2026-02768",
+    "word": "thanks to",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "preposition",
+      "cause"
+    ],
+    "grammar": {
+      "pos": "compound preposition",
+      "forms": [
+        "thanks to"
+      ],
+      "patterns": [
+        "thanks to + noun phrase",
+        "thanks to + pronoun",
+        "thanks in part to + noun phrase",
+        "thanks largely to + noun phrase"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈθæŋks tə/",
+        "uk": "/ˈθæŋks tə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "because someone or something helped bring about a good result",
+        "used to blame someone or something for a bad result, often ironically"
+      ],
+      "ja": [
+        "～のおかげで、～の力を借りて。",
+        "皮肉や非難を込めて、～のせいで。"
+      ]
+    },
+    "nuance": {
+      "en": "Thanks to often gives credit to a person, a tool or even a lucky accident. With a bad outcome it can sound sarcastic, especially in “thanks to you”. The result and the tone of voice help you tell praise from blame.",
+      "ja": "人の助けのほか、道具や偶然が良い結果につながったときにも使う。悪い結果に添えると皮肉に聞こえることがあり、特に thanks to you は声の調子と結果次第で感謝にも非難にもなる。"
+    },
+    "minimal": {
+      "en": [
+        "Thanks to you, we caught the train. / Thanks to you, we missed the train.",
+        "Thanks to your help, we finished early. / Thanks for your help."
+      ],
+      "ja": [
+        "caught the train なら「君のおかげで間に合った」と感謝している。missed the train なら「君のせいで乗り遅れた」と皮肉を言っていると読める。",
+        "Thanks to your help は早く終わった理由を述べる。Thanks for your help. は手伝ってくれたことに直接お礼を言う一言。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "because of",
+        "note": {
+          "en": "States the cause without necessarily giving credit.",
+          "ja": "感謝を込めずに原因だけを示すこともできる。"
+        }
+      },
+      {
+        "word": "owing to",
+        "note": {
+          "en": "A more formal way to explain a cause.",
+          "ja": "事情をやや硬い調子で説明する。"
+        }
+      },
+      {
+        "word": "with the help of",
+        "note": {
+          "en": "Identifies the person or resource that helped.",
+          "ja": "助けになった人や道具を具体的に示す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from the noun thanks and the preposition to. The phrase extends the idea of giving thanks to someone to identifying what made a result possible.",
+      "ja": "感謝を表す名詞 thanks と前置詞 to の組み合わせ。感謝を向ける相手から、結果を可能にした要因まで表す。"
+    },
+    "equivalents": {
+      "de": "dank",
+      "it": "grazie a",
+      "fr": "grâce à",
+      "es": "gracias a"
+    },
+    "collocations": {
+      "en": [
+        "thanks to you",
+        "thanks to a stroke of luck",
+        "thanks in part to",
+        "thanks largely to",
+        "no thanks to you"
+      ],
+      "ja": [
+        "thanks to you — あなたのおかげで",
+        "thanks to a stroke of luck — 思いがけない幸運のおかげで",
+        "thanks in part to — 一つには～のおかげで",
+        "thanks largely to — 主に～のおかげで",
+        "no thanks to you — 君の助けなど借りずに（非難を込めて）"
+      ]
+    },
+    "example": {
+      "en": [
+        "Thanks to your directions, I found the office easily.",
+        "Sales rose thanks in part to repeat customers.",
+        "Thanks to the delay, we had time for lunch.",
+        "Thanks to your shortcut, we’re now half an hour late."
+      ],
+      "ja": [
+        "Thanks to your directions, I found the office easily. — 道を教えてくれたおかげで、すぐに事務所が見つかった。",
+        "Sales rose thanks in part to repeat customers. — 売上が伸びた一因は、常連客が繰り返し買ってくれたことだ。",
+        "Thanks to the delay, we had time for lunch. — 遅れたおかげで昼食をとる時間ができた。",
+        "Thanks to your shortcut, we’re now half an hour late. — 君の言う近道のおかげで、もう30分も遅刻だよ。"
+      ]
+    }
   }
 ]
