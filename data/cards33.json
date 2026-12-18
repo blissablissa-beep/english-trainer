@@ -5211,5 +5211,134 @@
         "Which would you prefer, a window seat or an aisle seat? — 窓側と通路側、どちらの席がよろしいですか。"
       ]
     }
+  },
+  {
+    "id": "experience",
+    "sid": "2026-02798",
+    "word": "experience",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "work"
+    ],
+    "grammar": {
+      "pos": "countable and uncountable noun and transitive verb",
+      "forms": [
+        "experience",
+        "experiences",
+        "experienced",
+        "experiencing"
+      ],
+      "patterns": [
+        "experience in + field / doing something",
+        "experience with + noun",
+        "have experience doing something",
+        "an experience of + noun / doing something",
+        "experience + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪkˈspɪr.i.əns/",
+        "uk": "/ɪkˈspɪə.ri.əns/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "knowledge or skill gained by doing something",
+        "a particular event or situation that someone lives through",
+        "to go through an event or feel an emotion or sensation"
+      ],
+      "ja": [
+        "実際にやって身につけた経験、知識、技能。",
+        "自分が実際に経験した個々の出来事、体験。",
+        "出来事を経験する、感情や感覚を味わう。"
+      ]
+    },
+    "nuance": {
+      "en": "Experience as accumulated knowledge is uncountable. For one memorable event, use an experience. Experience in often names a field or activity, while experience with often names a tool or a type of case. As a verb, experience takes a direct object and can sound formal in everyday conversation.",
+      "ja": "積み重ねた経験は不可算で、豊富な経験なら extensive experience。思い出に残る一つの体験なら a memorable experience。分野や活動には experience in、扱った道具や案件の種類には experience with がよく合う。動詞は目的語を直接取り、会話ではやや硬く響くことがある。"
+    },
+    "minimal": {
+      "en": [
+        "I gained experience in Hamburg. / I had an unforgettable experience in Hamburg.",
+        "I have experience teaching English. / I have three years of experience teaching English."
+      ],
+      "ja": [
+        "gained experience はハンブルクで経験を積んだこと。had an unforgettable experience は現地で忘れられない出来事があったこと。",
+        "have experience は英語を教えた経験があること。three years of experience はその期間が３年であること。年数を数えても experience は単数形のまま。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "expertise",
+        "note": {
+          "en": "Specialized knowledge or skill at a high level.",
+          "ja": "専門分野での高度な知識や技能。"
+        }
+      },
+      {
+        "word": "encounter",
+        "note": {
+          "en": "A particular meeting or contact, often unexpected.",
+          "ja": "人や物との出会い、特に思いがけない遭遇。"
+        }
+      },
+      {
+        "word": "go through",
+        "note": {
+          "en": "A conversational alternative, especially for difficult experiences.",
+          "ja": "特につらい経験をするときに使う口語表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin experientia, from experiri, “to try or test”, also the source of experiment.",
+      "ja": "ラテン語 experiri（試す）から派生した experientia に由来。experiment（実験）と同じ語根を持つ。"
+    },
+    "equivalents": {
+      "de": "Erfahrung / Erlebnis / erleben",
+      "it": "esperienza / vivere / provare",
+      "fr": "expérience / vivre / éprouver",
+      "es": "experiencia / vivir / experimentar"
+    },
+    "collocations": {
+      "en": [
+        "gain practical experience",
+        "hands-on experience",
+        "firsthand experience",
+        "speak from experience",
+        "a learning experience",
+        "user experience",
+        "experience delays"
+      ],
+      "ja": [
+        "gain practical experience — 実務経験を積む",
+        "hands-on experience — 実際に手を動かして得た経験",
+        "firsthand experience — 自分自身の直接の経験",
+        "speak from experience — 自分の経験に基づいて話す",
+        "a learning experience — 学びのある体験",
+        "user experience — ユーザー体験",
+        "experience delays — 遅れが生じる"
+      ]
+    },
+    "example": {
+      "en": [
+        "She has ten years of experience drafting patent applications.",
+        "Do you have any experience with this software?",
+        "Giving my first talk in German was a rewarding experience.",
+        "We shared stories about our experiences abroad.",
+        "Some users are experiencing delays when uploading files."
+      ],
+      "ja": [
+        "She has ten years of experience drafting patent applications. — 彼女には特許出願書類の作成経験が10年ある。",
+        "Do you have any experience with this software? — このソフトを使った経験はありますか。",
+        "Giving my first talk in German was a rewarding experience. — ドイツ語で初めて講演したことは、得るものの多い体験だった。",
+        "We shared stories about our experiences abroad. — 海外でのいろいろな体験を語り合った。",
+        "Some users are experiencing delays when uploading files. — 一部のユーザーでファイルのアップロードに遅れが生じています。"
+      ]
+    }
   }
 ]
