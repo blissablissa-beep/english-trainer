@@ -10812,5 +10812,258 @@
         "I’m snowed under with work this week. — 今週は仕事が山積みで手が回らないんだ。"
       ]
     }
+  },
+  {
+    "id": "fog",
+    "sid": "2026-02720",
+    "word": "fog",
+    "level": "A2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb",
+      "nature"
+    ],
+    "grammar": {
+      "pos": "uncountable and countable noun; transitive and intransitive verb",
+      "forms": [
+        "fog",
+        "fogs",
+        "fogged",
+        "fogging"
+      ],
+      "patterns": [
+        "in thick fog",
+        "a fog of + noun",
+        "be in a fog",
+        "fog up",
+        "fog someone’s judgment"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/fɑːɡ/, /fɔːɡ/",
+        "uk": "/fɒɡ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a cloud of tiny water droplets near the ground that makes it difficult to see",
+        "a state of confusion or unclear thinking",
+        "to become or make a surface cloudy, or to make clear thinking difficult"
+      ],
+      "ja": [
+        "地表近くに細かい水滴が漂い、見通しが悪くなる霧。",
+        "頭に霧がかかったような状態、混乱。",
+        "ガラスなどが曇る、曇らせる。判断などを鈍らせる。"
+      ]
+    },
+    "nuance": {
+      "en": "Fog usually suggests poorer visibility than mist. Say ‘in thick fog’ when describing conditions, or ‘a thick fog’ for a particular bank or layer of fog. ‘I’m in a fog’ borrows the image of poor visibility to describe difficulty thinking clearly.",
+      "ja": "fog は通常、mist（薄霧）より見通しの悪い霧を指す。天候を述べるなら in thick fog、ある場所を覆うひとまとまりの霧なら a thick fog とも言える。I’m in a fog. は霧で先が見えない様子にたとえて「頭がぼんやりしている」。"
+    },
+    "minimal": {
+      "en": [
+        "We could see the bridge through the mist. / We lost sight of the bridge in the fog.",
+        "My glasses fogged up. / The steam fogged up my glasses."
+      ],
+      "ja": [
+        "mist 越しには橋が見えた。fog に包まれると橋が見えなくなった。",
+        "主語が眼鏡なら「曇った」、湯気なら「眼鏡を曇らせた」。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "mist",
+        "note": {
+          "en": "Usually thinner than fog, leaving distant outlines visible.",
+          "ja": "遠くの輪郭がぼんやり見える程度の薄霧。"
+        }
+      },
+      {
+        "word": "haze",
+        "note": {
+          "en": "Reduced clarity in the air, often caused by particles such as dust or smoke.",
+          "ja": "ほこりや煙などで空気がかすんで見える状態。"
+        }
+      },
+      {
+        "word": "cloud",
+        "note": {
+          "en": "As a verb, to make something less clear, including someone’s judgment.",
+          "ja": "動詞で、視界や判断などを曇らせる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Middle English fog was used for mist or vapour. Its earlier origin is uncertain.",
+      "ja": "中英語の fog は霧や蒸気を表した。それ以前の語源ははっきりしていない。"
+    },
+    "equivalents": {
+      "de": "Nebel / beschlagen",
+      "it": "nebbia / appannarsi",
+      "fr": "brouillard / s’embuer",
+      "es": "niebla / empañarse"
+    },
+    "collocations": {
+      "en": [
+        "dense fog",
+        "a bank of fog",
+        "fog rolls in",
+        "the fog lifts",
+        "be in a fog",
+        "fog up"
+      ],
+      "ja": [
+        "dense fog — 濃霧",
+        "a bank of fog — 帯状に広がる霧の塊",
+        "fog rolls in — 霧が立ち込める",
+        "the fog lifts — 霧が晴れる",
+        "be in a fog — 頭がぼんやりしている",
+        "fog up — 曇る"
+      ]
+    },
+    "example": {
+      "en": [
+        "The ferry was delayed because of dense fog.",
+        "As the fog lifted, we could see the other side of the river.",
+        "My glasses fogged up when I opened the oven.",
+        "I spent the whole morning in a fog after a sleepless night."
+      ],
+      "ja": [
+        "The ferry was delayed because of dense fog. — 濃霧でフェリーの出発が遅れた。",
+        "As the fog lifted, we could see the other side of the river. — 霧が晴れるにつれて、川の対岸が見えてきた。",
+        "My glasses fogged up when I opened the oven. — オーブンを開けたら眼鏡が曇った。",
+        "I spent the whole morning in a fog after a sleepless night. — ひと晩眠れず、午前中ずっと頭がぼんやりしていた。"
+      ]
+    }
+  },
+  {
+    "id": "storm",
+    "sid": "2026-02721",
+    "word": "storm",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "nature",
+      "emotions"
+    ],
+    "grammar": {
+      "pos": "countable noun; intransitive and transitive verb",
+      "forms": [
+        "storm",
+        "storms",
+        "stormed",
+        "storming"
+      ],
+      "patterns": [
+        "a storm of + noun",
+        "storm out of / into + place",
+        "storm off",
+        "storm + building / position",
+        "take something by storm"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/stɔːrm/",
+        "uk": "/stɔːm/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a period of severe weather with strong winds and often rain, snow, or thunder",
+        "a sudden intense public reaction",
+        "to move somewhere angrily and forcefully",
+        "to attack or enter a place by force"
+      ],
+      "ja": [
+        "強風を伴い、しばしば雨や雪、雷を伴う嵐。",
+        "抗議や批判などが一斉に巻き起こること。",
+        "怒って勢いよく移動する。",
+        "建物や拠点などに突入する、急襲する。"
+      ]
+    },
+    "nuance": {
+      "en": "Storm is a broad term. A thunderstorm specifically involves thunder and lightning. As a verb of movement, storm often conveys anger. ‘Storm into the building’ describes how someone enters, while ‘storm the building’ typically means to force one’s way in as part of an attack.",
+      "ja": "storm は嵐の総称で、雷鳴や稲妻を伴うものは thunderstorm。移動を表す動詞では怒りが伝わることが多い。storm into the building は怒った様子で建物に入る場面、storm the building は建物への強行突入を表すのが典型的。"
+    },
+    "minimal": {
+      "en": [
+        "She walked out of the room. / She stormed out of the room.",
+        "The company weathered the storm. / The company took the market by storm."
+      ],
+      "ja": [
+        "walked out は歩いて出たことを伝える。stormed out からは怒って足早に出ていく様子が伝わる。",
+        "weathered the storm は難局を乗り切った。took the market by storm は市場でたちまち大人気になった。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "thunderstorm",
+        "note": {
+          "en": "A storm with thunder and lightning.",
+          "ja": "雷鳴と稲妻を伴う嵐。"
+        }
+      },
+      {
+        "word": "gale",
+        "note": {
+          "en": "A very strong wind, with the emphasis on wind strength.",
+          "ja": "非常に強い風。風の強さに焦点がある。"
+        }
+      },
+      {
+        "word": "outcry",
+        "note": {
+          "en": "A strong public expression of anger or disapproval.",
+          "ja": "世間から上がる強い抗議や非難の声。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English storm, related to German Sturm and Dutch storm. The word has long been used for violent weather and forceful attacks.",
+      "ja": "古英語 storm に由来。ドイツ語 Sturm、オランダ語 storm と同系。激しい天候と猛烈な攻撃の両方に古くから使われてきた。"
+    },
+    "equivalents": {
+      "de": "Sturm / stürmen",
+      "it": "tempesta / uscire infuriato / assaltare",
+      "fr": "tempête / sortir en trombe / prendre d’assaut",
+      "es": "tormenta / salir hecho una furia / asaltar"
+    },
+    "collocations": {
+      "en": [
+        "a storm is brewing",
+        "get caught in a storm",
+        "a storm of protest",
+        "the calm before the storm",
+        "weather the storm",
+        "take the world by storm"
+      ],
+      "ja": [
+        "a storm is brewing — 嵐が近づいている、ひと波乱ありそうだ",
+        "get caught in a storm — 嵐に遭う",
+        "a storm of protest — 抗議の嵐",
+        "the calm before the storm — 嵐の前の静けさ",
+        "weather the storm — 難局を乗り切る",
+        "take the world by storm — 世界を席巻する"
+      ]
+    },
+    "example": {
+      "en": [
+        "A storm knocked out the power last night.",
+        "The proposed fare increase sparked a storm of protest.",
+        "He stormed out of the room and slammed the door behind him.",
+        "The troops stormed the fortress at dawn."
+      ],
+      "ja": [
+        "A storm knocked out the power last night. — 昨夜は嵐で停電した。",
+        "The proposed fare increase sparked a storm of protest. — 運賃の値上げ案に抗議が殺到した。",
+        "He stormed out of the room and slammed the door behind him. — 彼は怒って部屋を飛び出し、ドアをバタンと閉めた。",
+        "The troops stormed the fortress at dawn. — 部隊は夜明けに要塞を急襲した。"
+      ]
+    }
   }
 ]
