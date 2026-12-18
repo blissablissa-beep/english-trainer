@@ -11813,5 +11813,282 @@
         "I think I’m coming down with a cold. — どうも風邪をひきかけているみたいだ。"
       ]
     }
+  },
+  {
+    "id": "up",
+    "sid": "2026-02728",
+    "word": "up",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "adverb",
+      "preposition",
+      "adjective",
+      "verb",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "adverb, particle, preposition, adjective, verb and noun",
+      "forms": [
+        "up",
+        "ups",
+        "upped",
+        "upping"
+      ],
+      "patterns": [
+        "go up + stairs / a hill",
+        "be up by + amount",
+        "be up to + person",
+        "be up for + noun / -ing",
+        "be up to + noun / -ing",
+        "up + the price / the stakes"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ʌp/",
+        "uk": "/ʌp/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "towards or at a higher position, level, or amount",
+        "awake and out of bed, or operating and available",
+        "used in phrasal verbs to suggest completion or increased intensity",
+        "willing to do something in ‘up for’, or able to handle it in ‘up to’",
+        "to increase something, or a good period in ‘ups and downs’"
+      ],
+      "ja": [
+        "上へ、上に。位置・水準・数量が上がって。",
+        "起きている、システムなどが稼働している。",
+        "句動詞で、完了や程度の強まりを表すことがある。",
+        "up for で「乗り気で」、up to で「～をこなせる状態で」。",
+        "動詞で「引き上げる」。名詞の ups and downs で「浮き沈み」の良い時期。"
+      ]
+    },
+    "nuance": {
+      "en": "‘I’m up for a walk’ expresses willingness. ‘I’m up to walking that far’ suggests having enough energy or strength. ‘It’s up to you’ gives someone the choice. In ‘use up’, up signals that nothing is left. The meaning depends on the whole phrase.",
+      "ja": "I’m up for a walk. は「散歩したいな」。I’m up to walking that far. は「そこまで歩けるだけの体力がある」。It’s up to you. は「君に任せる」。use up では up が「使い切る」という完了の意味を添える。"
+    },
+    "minimal": {
+      "en": [
+        "Are you up for a hike? / Are you up to a hike?",
+        "The price went up by $10. / The price went up to $10."
+      ],
+      "ja": [
+        "up for は「ハイキングに行きたい？」と気持ちを、up to は「ハイキングに行けそう？」と体調や余力を尋ねる。",
+        "by は値上がり幅が10ドル、to は値上がり後の価格が10ドル。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "upward",
+        "note": {
+          "en": "In the direction of a higher position.",
+          "ja": "上の方向へ。"
+        }
+      },
+      {
+        "word": "awake",
+        "note": {
+          "en": "No longer asleep, though possibly still in bed.",
+          "ja": "目が覚めている。まだベッドの中でも使える。"
+        }
+      },
+      {
+        "word": "willing",
+        "note": {
+          "en": "Ready to do something, as in ‘up for it’.",
+          "ja": "進んで～する気がある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English up, related to German auf and Dutch op.",
+      "ja": "古英語 up に由来。ドイツ語 auf、オランダ語 op と同系。"
+    },
+    "equivalents": {
+      "de": "oben / nach oben / hinauf",
+      "it": "su / in alto",
+      "fr": "en haut / vers le haut",
+      "es": "arriba / hacia arriba"
+    },
+    "collocations": {
+      "en": [
+        "go up the stairs",
+        "turn the volume up",
+        "use up the milk",
+        "be up and running",
+        "Time’s up!",
+        "What are you up to?",
+        "up the stakes"
+      ],
+      "ja": [
+        "go up the stairs — 階段を上る",
+        "turn the volume up — 音量を上げる",
+        "use up the milk — 牛乳を使い切る",
+        "be up and running — 稼働している",
+        "Time’s up! — 時間切れだよ！",
+        "What are you up to? — 何してるの？",
+        "up the stakes — 賭け金を上げる、事の重大さを増す"
+      ]
+    },
+    "example": {
+      "en": [
+        "I was already up when the alarm went off.",
+        "The temperature went up by five degrees in an hour.",
+        "I’m up for a walk, but I don’t feel up to a long hike yet.",
+        "We’ve used up all the flour."
+      ],
+      "ja": [
+        "I was already up when the alarm went off. — 目覚ましが鳴ったときにはもう起きていた。",
+        "The temperature went up by five degrees in an hour. — １時間で気温が５度上がった。",
+        "I’m up for a walk, but I don’t feel up to a long hike yet. — 散歩ならしたいけど、長いハイキングに出かける体力はまだなさそうだ。",
+        "We’ve used up all the flour. — 小麦粉を全部使い切った。"
+      ]
+    }
+  },
+  {
+    "id": "down",
+    "sid": "2026-02729",
+    "word": "down",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "adverb",
+      "preposition",
+      "adjective",
+      "verb",
+      "noun"
+    ],
+    "grammar": {
+      "pos": "adverb, particle, preposition, adjective, verb and noun",
+      "forms": [
+        "down",
+        "downs",
+        "downed",
+        "downing"
+      ],
+      "patterns": [
+        "go down + stairs / a hill",
+        "walk down + street",
+        "be down by + amount",
+        "feel down",
+        "be down for + noun / -ing",
+        "down + a drink"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/daʊn/",
+        "uk": "/daʊn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "towards or at a lower position, level, or amount",
+        "along a road or other route",
+        "unhappy, or temporarily out of operation",
+        "used in phrasal verbs for recording, reducing, or slowing something",
+        "willing to join in, in informal ‘I’m down’ or ‘down for’",
+        "to finish a drink quickly or bring something down",
+        "a low point in ‘ups and downs’, or the soft feathers of birds"
+      ],
+      "ja": [
+        "下へ、下に。位置・水準・数量が下がって。",
+        "通りや道などに沿って、その先へ。",
+        "気分が沈んでいる、機器やサービスが停止している。",
+        "句動詞で、書き留めることや程度・速度の低下などを表す。",
+        "くだけた I’m down. や down for で「乗り気だ、参加したい」。",
+        "動詞で、飲み物を一気に飲む、撃ち落とす。",
+        "名詞で、浮き沈みのうちの不調な時期。また、鳥の柔らかい綿羽、ダウン。"
+      ]
+    },
+    "nuance": {
+      "en": "‘Down the street’ often means farther along the street, even on level ground. ‘I’m down’ can express agreement in casual American conversation when someone suggests a plan. ‘I’m feeling down’ describes a low mood. ‘The site is down’ means it is unavailable.",
+      "ja": "down the street は平らな道でも「通りの先に」と言える。米語のくだけた会話で、誘いに応じる I’m down. は「いいね、乗った」。I’m feeling down. は「気分が沈んでいる」。The site is down. なら「サイトが落ちている」。"
+    },
+    "minimal": {
+      "en": [
+        "I’m up for it. / I’m down for it.",
+        "I’m feeling down. / I’m down for a movie."
+      ],
+      "ja": [
+        "誘いへの返事ならどちらも「乗った、やりたい」。down for it は特に米語でくだけた響き。",
+        "feeling down は気分が沈んでいること。down for a movie は映画を観る気があること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "downward",
+        "note": {
+          "en": "Towards a lower position.",
+          "ja": "下の方向へ。"
+        }
+      },
+      {
+        "word": "along",
+        "note": {
+          "en": "Following a route, as in ‘down the street’.",
+          "ja": "道や川などに沿って。"
+        }
+      },
+      {
+        "word": "low",
+        "note": {
+          "en": "Feeling sad or lacking energy.",
+          "ja": "気分が落ち込んでいる。"
+        }
+      },
+      {
+        "word": "out of order",
+        "note": {
+          "en": "Temporarily unusable, especially of equipment.",
+          "ja": "機器などが故障中で使えない。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The direction word comes from Old English of dūne ‘off the hill’. The word for soft feathers has a separate origin in Old Norse dúnn.",
+      "ja": "方向を表す down は古英語 of dūne（丘から下りて）に由来。羽毛の down は古ノルド語 dúnn に由来する別の語。"
+    },
+    "equivalents": {
+      "de": "unten / hinunter / niedergeschlagen / Daunen",
+      "it": "giù / lungo / abbattuto / piumino",
+      "fr": "en bas / le long de / abattu / duvet",
+      "es": "abajo / a lo largo de / decaído / plumón"
+    },
+    "collocations": {
+      "en": [
+        "turn the volume down",
+        "write it down",
+        "slow down",
+        "just down the street",
+        "ups and downs",
+        "a down jacket"
+      ],
+      "ja": [
+        "turn the volume down — 音量を下げる",
+        "write it down — それを書き留める",
+        "slow down — 速度を落とす",
+        "just down the street — この通りのすぐ先に",
+        "ups and downs — 浮き沈み",
+        "a down jacket — ダウンジャケット"
+      ]
+    },
+    "example": {
+      "en": [
+        "The café is just down the street on the left.",
+        "The server went down at noon and was back up by one.",
+        "‘Want to grab some pizza?’ ‘Yeah, I’m down.’",
+        "She downed a glass of water after her run."
+      ],
+      "ja": [
+        "The café is just down the street on the left. — カフェはこの通りを少し行った左側だよ。",
+        "The server went down at noon and was back up by one. — 正午にサーバーが落ちて、１時までには復旧した。",
+        "‘Want to grab some pizza?’ ‘Yeah, I’m down.’ — 「ピザでも食べに行く？」「うん、行こうよ」",
+        "She downed a glass of water after her run. — 彼女は走ったあと、コップ１杯の水を一気に飲んだ。"
+      ]
+    }
   }
 ]
