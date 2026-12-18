@@ -1929,5 +1929,266 @@
         "The shop sells all manner of tools. — その店はありとあらゆる工具を売っている。"
       ]
     }
+  },
+  {
+    "id": "carry",
+    "sid": "2026-02772",
+    "word": "carry",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "movement"
+    ],
+    "grammar": {
+      "pos": "transitive and intransitive verb",
+      "forms": [
+        "carry",
+        "carries",
+        "carried",
+        "carrying"
+      ],
+      "patterns": [
+        "carry something to + place",
+        "carry something with you",
+        "carry someone on your back",
+        "carry a risk of + noun",
+        "sound + carries"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈker.i/",
+        "uk": "/ˈkær.i/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to hold or support someone or something while moving",
+        "to have something with you",
+        "to transport people or goods, or transmit a signal",
+        "to keep a product for sale",
+        "to involve a risk or penalty",
+        "of a sound, to travel far enough to be heard"
+      ],
+      "ja": [
+        "人や物を支えながら運ぶ、抱いて連れていく。",
+        "身につけている、持ち歩く。",
+        "乗客や荷物を輸送する、信号を伝える。",
+        "店が商品を取り扱う。",
+        "危険を伴う、罰則が科される。",
+        "声や音が遠くまで届く。"
+      ]
+    },
+    "nuance": {
+      "en": "Carry focuses on how something moves or what supports it. Bring and take tell us about direction. You can bring a suitcase to the hotel by rolling it, but if you carry it upstairs, you bear its weight. In “I never carry cash”, the focus is simply on what you have with you.",
+      "ja": "carry は物をどう運ぶか、何がその重さを支えるかに焦点がある。スーツケースをホテルまで転がして持ってきても bring は使えるが、carry it upstairs なら持ち上げて階段を上る姿が浮かぶ。carry cash は現金を携帯すること。"
+    },
+    "minimal": {
+      "en": [
+        "She held the baby. / She carried the baby upstairs.",
+        "Do you carry this brand? / Do you have this brand in stock?"
+      ],
+      "ja": [
+        "held は赤ちゃんを抱いていたこと。carried は抱いたまま上の階へ移動したこと。",
+        "carry はそのブランドを普段から扱っているかを尋ねる。have ... in stock は今、在庫があるかを尋ねる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "bring",
+        "note": {
+          "en": "Move something toward the speaker or another reference point.",
+          "ja": "話し手や基準となる場所へ持ってくる。"
+        }
+      },
+      {
+        "word": "take",
+        "note": {
+          "en": "Move something from here to another place.",
+          "ja": "ここから別の場所へ持っていく。"
+        }
+      },
+      {
+        "word": "transport",
+        "note": {
+          "en": "Move goods or people, often by vehicle.",
+          "ja": "主に乗り物で人や物資を輸送する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Anglo-French carier, “to transport by cart”, related to cartage and ultimately to Latin carrus, “wagon”.",
+      "ja": "アングロフランス語 carier（荷車で運ぶ）に由来。ラテン語 carrus（荷車）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "tragen / mitführen / befördern",
+      "it": "portare / trasportare",
+      "fr": "porter / transporter",
+      "es": "llevar / transportar"
+    },
+    "collocations": {
+      "en": [
+        "carry a suitcase",
+        "carry cash",
+        "carry passengers",
+        "carry a tune",
+        "carry weight",
+        "carry a risk",
+        "carry out a plan",
+        "carry over unused leave"
+      ],
+      "ja": [
+        "carry a suitcase — スーツケースを持って運ぶ",
+        "carry cash — 現金を持ち歩く",
+        "carry passengers — 乗客を運ぶ",
+        "carry a tune — 音程を外さずに歌う",
+        "carry weight — 発言などが重みを持つ",
+        "carry a risk — リスクを伴う",
+        "carry out a plan — 計画を実行する",
+        "carry over unused leave — 未消化の休暇を繰り越す"
+      ]
+    },
+    "example": {
+      "en": [
+        "Can you help me carry this table upstairs?",
+        "I always carry a pen with me.",
+        "This train can carry 800 passengers.",
+        "Do you carry spare parts for this model?",
+        "Her opinion carries a lot of weight here.",
+        "Keep your voice down. Sound carries across the water."
+      ],
+      "ja": [
+        "Can you help me carry this table upstairs? — このテーブルを上の階に運ぶのを手伝ってくれる？",
+        "I always carry a pen with me. — いつもペンを持ち歩いている。",
+        "This train can carry 800 passengers. — この列車は乗客を800人運べる。",
+        "Do you carry spare parts for this model? — この機種の交換部品は扱っていますか。",
+        "Her opinion carries a lot of weight here. — ここでは彼女の意見に大きな影響力がある。",
+        "Keep your voice down. Sound carries across the water. — 声を落として。水面では音が遠くまで届くよ。"
+      ]
+    }
+  },
+  {
+    "id": "carry over",
+    "sid": "2026-02773",
+    "word": "carry over",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "phrasal verb",
+      "time",
+      "work"
+    ],
+    "grammar": {
+      "pos": "phrasal verb",
+      "forms": [
+        "carry over",
+        "carries over",
+        "carried over",
+        "carrying over"
+      ],
+      "patterns": [
+        "carry something over to + period",
+        "carry it over",
+        "be carried over from + period",
+        "carry over into + situation",
+        "carry over from A to B"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌker.i ˈoʊ.vɚ/",
+        "uk": "/ˌkær.i ˈəʊ.və/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to keep something unused or unfinished for a later period",
+        "to remain available or continue into a new period",
+        "to have an effect or remain useful in another situation"
+      ],
+      "ja": [
+        "残ったものや未処理の案件を次の期間に繰り越す、持ち越す。",
+        "残高などが翌期に引き継がれる、状態が続く。",
+        "影響が別の場面にも及ぶ、技能などが別の場面でも生きる。"
+      ]
+    },
+    "nuance": {
+      "en": "With an object, you can carry over five days or carry five days over. A pronoun goes in the middle: carry them over. Without an object, the days themselves carry over. Skills can carry over to a new job, and tension can carry over into home life.",
+      "ja": "人が休暇を繰り越すなら carry over five days と carry five days over の両方が使える。代名詞は carry them over の語順。休暇を主語にすれば Five days carry over.（５日分が繰り越される）。技能が別の仕事で生きる場合にも、緊張が家庭にまで及ぶ場合にも使える。"
+    },
+    "minimal": {
+      "en": [
+        "I carried over three days of leave. / Three days of leave carried over.",
+        "We carried the discussion over to Monday. / We carried on with the discussion."
+      ],
+      "ja": [
+        "I carried over は私が３日分の休暇を繰り越したこと。Three days of leave carried over は３日分が繰り越されたことに焦点を置く。",
+        "carried the discussion over to Monday は議論の続きを月曜に持ち越した。carried on with the discussion は議論を続けた。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "roll over",
+        "note": {
+          "en": "Often used for balances, allowances or unused data.",
+          "ja": "残高や未使用のデータ通信量などを次期に繰り越す。"
+        }
+      },
+      {
+        "word": "carry forward",
+        "note": {
+          "en": "Common for balances entered in the next accounting period.",
+          "ja": "会計で残高などを次期に繰り越す。"
+        }
+      },
+      {
+        "word": "transfer",
+        "note": {
+          "en": "Skills that transfer are useful in a different setting.",
+          "ja": "技能などが別の状況にも応用できる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Carry combines with over to suggest taking something across a boundary in time or between situations.",
+      "ja": "carry（運ぶ）に over（越えて）が加わり、時間や場面の境目を越えて持ち越すことを表す。"
+    },
+    "equivalents": {
+      "de": "übertragen / sich übertragen",
+      "it": "riportare / trasferirsi",
+      "fr": "reporter / se répercuter sur",
+      "es": "trasladar / trasladarse"
+    },
+    "collocations": {
+      "en": [
+        "carry over unused vacation days",
+        "carry a balance over",
+        "carry an item over to the next meeting",
+        "be carried over from last year",
+        "carry over into everyday life"
+      ],
+      "ja": [
+        "carry over unused vacation days — 未消化の休暇を繰り越す",
+        "carry a balance over — 残高を繰り越す",
+        "carry an item over to the next meeting — 議題を次回の会議に持ち越す",
+        "be carried over from last year — 昨年から繰り越される",
+        "carry over into everyday life — 日常生活にも影響が及ぶ"
+      ]
+    },
+    "example": {
+      "en": [
+        "Can I carry these days over to next year?",
+        "Unused data carries over automatically to the next month.",
+        "The listening skills I learned as a teacher carried over to my new job.",
+        "The tension from the meeting carried over into lunch."
+      ],
+      "ja": [
+        "Can I carry these days over to next year? — この休暇を来年に繰り越せますか。",
+        "Unused data carries over automatically to the next month. — 使い切らなかったデータ通信量は自動的に翌月に繰り越される。",
+        "The listening skills I learned as a teacher carried over to my new job. — 教師時代に身につけた、人の話をじっくり聞く力は新しい仕事でも役立った。",
+        "The tension from the meeting carried over into lunch. — 会議の緊張感は昼食の席でも続いた。"
+      ]
+    }
   }
 ]
