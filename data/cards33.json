@@ -7921,5 +7921,251 @@
         "We no longer needed the equipment, so we sold it off. — その設備はもう必要なかったので、売って手放した。"
       ]
     }
+  },
+  {
+    "id": "sell-off",
+    "sid": "2026-02821",
+    "word": "sell-off",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "business",
+      "finance"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "sell-off",
+        "sell-offs",
+        "selloff",
+        "selloffs"
+      ],
+      "patterns": [
+        "a sell-off in + market or sector",
+        "a sell-off of + assets",
+        "trigger a sell-off",
+        "a sell-off by + seller"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsel.ɑːf/",
+        "uk": "/ˈsel.ɒf/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a wave of selling in a financial market, usually accompanied by falling prices",
+        "the sale of a substantial part of an organization’s assets or holdings"
+      ],
+      "ja": [
+        "金融市場で売りが集中すること。通常は価格の下落を伴う。",
+        "企業や政府などが保有資産や事業をまとめて売却すること。"
+      ]
+    },
+    "nuance": {
+      "en": "A sell-off in tech stocks describes selling across a market segment. A sell-off of public land identifies the assets being sold. The noun has stress on sell and is also spelled selloff. The verb sell off is two words.",
+      "ja": "a sell-off in tech stocks はハイテク株に売りが広がること。a sell-off of public land は売却される資産が公有地だと示す。名詞は sell に強勢を置き、selloff とも書く。動詞は sell off と２語。"
+    },
+    "minimal": {
+      "en": [
+        "Investors sold off shares. / The news triggered a sell-off in shares.",
+        "The company announced a sale. / The company announced a sell-off of its assets."
+      ],
+      "ja": [
+        "sold off は投資家が株を売った行動を表す。a sell-off は市場に広がった売りを一つの出来事として捉える。",
+        "a sale は文脈によって特売や売却を指す。a sell-off of its assets は会社が保有資産をまとめて手放すこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "selling pressure",
+        "note": {
+          "en": "A tendency for sellers to drive prices lower, even without a sudden wave of sales.",
+          "ja": "価格を押し下げる売り圧力。急に売りが集中する場合に限らない。"
+        }
+      },
+      {
+        "word": "divestment",
+        "note": {
+          "en": "The disposal of an investment or business interest.",
+          "ja": "投資の引き揚げや事業の売却。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A noun formed from the phrasal verb sell off.",
+      "ja": "句動詞 sell off（売り払う）から生まれた名詞。"
+    },
+    "equivalents": {
+      "de": "Ausverkauf / Veräußerung",
+      "it": "ondata di vendite / dismissione",
+      "fr": "vague de ventes / cession",
+      "es": "venta masiva / desinversión"
+    },
+    "collocations": {
+      "en": [
+        "a sharp sell-off",
+        "a market-wide sell-off",
+        "a bond sell-off",
+        "trigger a sell-off",
+        "an asset sell-off"
+      ],
+      "ja": [
+        "a sharp sell-off — 急激な売りの集中",
+        "a market-wide sell-off — 市場全体に広がる売り",
+        "a bond sell-off — 債券の大量売却",
+        "trigger a sell-off — 大量の売りを引き起こす",
+        "an asset sell-off — 資産の一括売却"
+      ]
+    },
+    "example": {
+      "en": [
+        "The announcement triggered a sell-off in tech stocks.",
+        "Shares recovered after Monday’s sell-off.",
+        "Residents opposed the sell-off of public land."
+      ],
+      "ja": [
+        "The announcement triggered a sell-off in tech stocks. — その発表をきっかけにハイテク株に売りが殺到した。",
+        "Shares recovered after Monday’s sell-off. — 月曜に売り込まれた後、株価は持ち直した。",
+        "Residents opposed the sell-off of public land. — 住民は公有地の大量売却に反対した。"
+      ]
+    }
+  },
+  {
+    "id": "sell",
+    "sid": "2026-02822",
+    "word": "sell",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun",
+      "business"
+    ],
+    "grammar": {
+      "pos": "transitive and intransitive verb and noun",
+      "forms": [
+        "sell",
+        "sells",
+        "sold",
+        "selling"
+      ],
+      "patterns": [
+        "sell something to someone",
+        "sell someone something",
+        "sell something for + price",
+        "sell well",
+        "sell for + price",
+        "sell someone on an idea",
+        "be a hard sell"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/sel/",
+        "uk": "/sel/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to give something to someone in exchange for money or offer it for sale",
+        "to attract buyers or fetch a particular price",
+        "to persuade someone to accept an idea",
+        "in a hard sell or an easy sell, something difficult or easy to persuade people to accept"
+      ],
+      "ja": [
+        "品物を売る、店で取り扱う。",
+        "商品が売れる、ある値段で売れる。",
+        "案などを売り込む、人を説得して納得させる。",
+        "a hard sell や an easy sell で、人に受け入れてもらうのが難しいもの・容易なもの。"
+      ]
+    },
+    "nuance": {
+      "en": "The seller or the product can be the subject. “This shop sells books” describes the shop’s business. “This book sells well” describes demand. Sell someone on an idea means to win their support. The past tense and past participle are both sold.",
+      "ja": "売り手も商品も主語にできる。This shop sells books. は店が本を扱っていること。This book sells well. は本の売れ行きがよいこと。sell someone on an idea は相手に案の魅力を伝えて賛同を得ること。過去形も過去分詞も sold。"
+    },
+    "minimal": {
+      "en": [
+        "The shop sells this camera. / This camera sells well.",
+        "I sold my bike to Mia. / I sold my bike for $100."
+      ],
+      "ja": [
+        "The shop sells は店がそのカメラを売っていること。This camera sells well はカメラがよく売れること。売れ行きには能動形を使う。",
+        "to Mia は売った相手がミアだと示す。for $100 は売値が100ドルだったと示す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "retail",
+        "note": {
+          "en": "Sell directly to consumers.",
+          "ja": "消費者に直接小売りする。"
+        }
+      },
+      {
+        "word": "fetch",
+        "note": {
+          "en": "Bring in a particular price when sold.",
+          "ja": "商品がある値段で売れる。特に競売などで使う。"
+        }
+      },
+      {
+        "word": "pitch",
+        "note": {
+          "en": "Present an idea to win support, whether or not the audience accepts it.",
+          "ja": "賛同を得ようと案を売り込む。相手が納得したかは問わない。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English sellan, which could mean “give” or “hand over” as well as “sell”.",
+      "ja": "古英語 sellan に由来。「売る」のほか「与える、引き渡す」という意味もあった。"
+    },
+    "equivalents": {
+      "de": "verkaufen / sich verkaufen",
+      "it": "vendere / vendersi",
+      "fr": "vendre / se vendre",
+      "es": "vender / venderse"
+    },
+    "collocations": {
+      "en": [
+        "sell at a profit",
+        "sell at a loss",
+        "sell like hot cakes",
+        "sell yourself short",
+        "be sold on an idea",
+        "a hard sell",
+        "sell out of something",
+        "sell off assets"
+      ],
+      "ja": [
+        "sell at a profit — 利益を出して売る",
+        "sell at a loss — 損を出して売る",
+        "sell like hot cakes — 飛ぶように売れる",
+        "sell yourself short — 自分を過小評価する",
+        "be sold on an idea — 案にすっかり乗り気である",
+        "a hard sell — 賛同を得にくい提案、強引な売り込み",
+        "sell out of something — ～が売り切れる",
+        "sell off assets — 資産を売り払う"
+      ]
+    },
+    "example": {
+      "en": [
+        "Do you sell stamps?",
+        "She sold me her old guitar.",
+        "The painting sold for twice the estimated price.",
+        "How did you sell the team on the idea?",
+        "A longer meeting will be a hard sell."
+      ],
+      "ja": [
+        "Do you sell stamps? — 切手は売っていますか。",
+        "She sold me her old guitar. — 彼女は以前使っていたギターを私に売ってくれた。",
+        "The painting sold for twice the estimated price. — その絵は予想価格の２倍で売れた。",
+        "How did you sell the team on the idea? — どうやってその案にチームの賛同を得たの？",
+        "A longer meeting will be a hard sell. — 会議の延長にはなかなか賛同を得られそうにない。"
+      ]
+    }
   }
 ]
