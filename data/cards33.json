@@ -9046,5 +9046,134 @@
         "The company issued bonds to finance a new factory. — 会社は新工場の建設資金を調達するために社債を発行した。"
       ]
     }
+  },
+  {
+    "id": "damage",
+    "sid": "2026-02830",
+    "word": "damage",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "law"
+    ],
+    "grammar": {
+      "pos": "uncountable noun, plural noun and transitive verb",
+      "forms": [
+        "damage",
+        "damages",
+        "damaged",
+        "damaging"
+      ],
+      "patterns": [
+        "cause damage to something",
+        "do damage to something",
+        "damage something",
+        "claim damages for something",
+        "award someone damages"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdæm.ɪdʒ/",
+        "uk": "/ˈdæm.ɪdʒ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "physical harm that reduces the value or usefulness of something",
+        "harm to a reputation, relationship or other intangible interest",
+        "money claimed or awarded as compensation for harm or loss (damages)",
+        "to harm something or make it less effective or valuable"
+      ],
+      "ja": [
+        "物の価値や機能を損なう被害、損傷。",
+        "評判や関係などに及ぶ悪影響、損害。",
+        "複数形 damages で、損害に対して請求する、または裁判所が認める賠償金。",
+        "物を損傷する、信用や関係などを損なう。"
+      ]
+    },
+    "nuance": {
+      "en": "Damage meaning harm is uncountable, even when several things are damaged. Say “extensive damage”. In legal English, damages refers to money. In “The leak damages the floor”, damages is the verb in the third person singular.",
+      "ja": "被害を受けた物が複数でも、損害そのものは不可算で extensive damage（甚大な被害）と言う。法律英語の damages は金銭による賠償を指す。一方、The leak damages the floor. の damages は動詞の三人称単数形。"
+    },
+    "minimal": {
+      "en": [
+        "They assessed the damage. / They assessed the damages.",
+        "The storm damaged the roof. / The storm caused damage to the roof."
+      ],
+      "ja": [
+        "assessed the damage は被害の程度を調べた。assessed the damages は損害賠償額を算定した。",
+        "動詞 damaged には the roof を直接続ける。名詞 damage で損傷した箇所を示すときは to the roof とする。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "harm",
+        "note": {
+          "en": "A broad term for adverse effects, often on people or the environment.",
+          "ja": "人や環境などへの害を広く指す。"
+        }
+      },
+      {
+        "word": "impair",
+        "note": {
+          "en": "Reduce the ability of something to function.",
+          "ja": "機能や能力を低下させる。"
+        }
+      },
+      {
+        "word": "compensation",
+        "note": {
+          "en": "A broader term for payment to make up for loss or harm.",
+          "ja": "損失や被害を埋め合わせる補償を広く表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French damage, ultimately from Latin damnum, “loss or harm”.",
+      "ja": "古フランス語 damage を経てラテン語 damnum（損失、損害）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "Schaden / Schadensersatz / beschädigen",
+      "it": "danno / risarcimento dei danni / danneggiare",
+      "fr": "dommage / dommages-intérêts / endommager",
+      "es": "daño / indemnización por daños y perjuicios / dañar"
+    },
+    "collocations": {
+      "en": [
+        "extensive damage",
+        "irreparable damage",
+        "assess the damage",
+        "limit the damage",
+        "damage someone’s reputation",
+        "seek damages for patent infringement",
+        "award damages"
+      ],
+      "ja": [
+        "extensive damage — 甚大な被害",
+        "irreparable damage — 取り返しのつかない損害",
+        "assess the damage — 被害の程度を調べる",
+        "limit the damage — 被害を最小限に抑える",
+        "damage someone’s reputation — 人の評判を傷つける",
+        "seek damages for patent infringement — 特許権侵害による損害賠償を求める",
+        "award damages — 損害賠償を認める"
+      ]
+    },
+    "example": {
+      "en": [
+        "The storm caused extensive damage to the port.",
+        "The delay damaged our relationship with the client.",
+        "The owner sought damages for the damage to the building.",
+        "The court awarded the patent holder $2 million in damages."
+      ],
+      "ja": [
+        "The storm caused extensive damage to the port. — 嵐で港は甚大な被害を受けた。",
+        "The delay damaged our relationship with the client. — 遅延によって顧客との関係が悪化した。",
+        "The owner sought damages for the damage to the building. — 所有者は建物の損傷に対する損害賠償を求めた。",
+        "The court awarded the patent holder $2 million in damages. — 裁判所は特許権者に対し200万ドルの損害賠償を認めた。"
+      ]
+    }
   }
 ]
