@@ -12748,5 +12748,240 @@
         "The white sails stood out against the dark sky. — 暗い空を背景に白い帆がくっきりと浮かび上がった。"
       ]
     }
+  },
+  {
+    "id": "because",
+    "sid": "2026-02735",
+    "word": "because",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "conjunction",
+      "reason"
+    ],
+    "grammar": {
+      "pos": "subordinating conjunction",
+      "forms": [
+        "because"
+      ],
+      "patterns": [
+        "because + subject + verb",
+        "Because + clause, + main clause",
+        "because of + noun / pronoun / -ing",
+        "It’s because + clause",
+        "just because … doesn’t mean …"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/bɪˈkɑːz/, /bɪˈkɔːz/",
+        "uk": "/bɪˈkɒz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "introducing the reason why something happens or why someone does something"
+      ],
+      "ja": [
+        "～だから、～なので。出来事や行動の理由を示す。"
+      ]
+    },
+    "nuance": {
+      "en": "Because is the natural choice for a direct answer to ‘Why?’ and often puts the focus on the reason. Since can introduce a reason as background to a suggestion or conclusion. Because takes a clause, while because of takes a noun phrase. A sentence can begin with a because-clause if a main clause follows.",
+      "ja": "Why? に直接答えるときは because が自然で、理由そのものに焦点を置きやすい。since は提案や結論の前提として理由を添えるときによく使う。because の後ろは主語と動詞を含む節、because of の後ろは名詞句。主節を続ければ Because で文を始められる。"
+    },
+    "minimal": {
+      "en": [
+        "We stayed inside because it was raining. / We stayed inside because of the rain.",
+        "I took a taxi because I was late. / Since we’re late, let’s take a taxi."
+      ],
+      "ja": [
+        "because の後は it was raining という節。because of の後は the rain という名詞句。どちらも「雨なので屋内にいた」。",
+        "because はタクシーを使った理由を説明する。since は遅れていることを前提にして、タクシーを使おうと提案する。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "since",
+        "note": {
+          "en": "Often introduces a reason the speaker treats as background information.",
+          "ja": "話し手が前提として扱う理由を添えることが多い。"
+        }
+      },
+      {
+        "word": "as",
+        "note": {
+          "en": "Can introduce a background reason, especially in writing.",
+          "ja": "特に文章で、背景となる理由を示すことがある。"
+        }
+      },
+      {
+        "word": "for",
+        "note": {
+          "en": "A formal or literary conjunction that adds an explanation after a statement.",
+          "ja": "先に述べた内容に説明を加える、改まった文体・文学的な文体の接続詞。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From the Middle English phrase by cause, literally ‘by reason’, with cause borrowed from French.",
+      "ja": "中英語の by cause（～という理由で）が一語になったもの。cause はフランス語からの借用語。"
+    },
+    "equivalents": {
+      "de": "weil / da",
+      "it": "perché / poiché",
+      "fr": "parce que / car",
+      "es": "porque"
+    },
+    "collocations": {
+      "en": [
+        "mainly because",
+        "partly because",
+        "precisely because",
+        "because of the weather",
+        "just because"
+      ],
+      "ja": [
+        "mainly because — 主な理由は～だから",
+        "partly because — 理由の一つは～だから",
+        "precisely because — まさに～だからこそ",
+        "because of the weather — 天候のために",
+        "just because — ただなんとなく、単に～だから"
+      ]
+    },
+    "example": {
+      "en": [
+        "‘Why did you leave early?’ ‘Because I had to catch the last train.’",
+        "Because the fog was so thick, we couldn’t see the bridge.",
+        "Just because it’s expensive doesn’t mean it’s better."
+      ],
+      "ja": [
+        "‘Why did you leave early?’ ‘Because I had to catch the last train.’ — 「どうして早く帰ったの？」「終電に乗らなきゃいけなかったから」",
+        "Because the fog was so thick, we couldn’t see the bridge. — 霧がとても濃かったので、橋が見えなかった。",
+        "Just because it’s expensive doesn’t mean it’s better. — 高いからといって、より良いとは限らない。"
+      ]
+    }
+  },
+  {
+    "id": "since",
+    "sid": "2026-02736",
+    "word": "since",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "preposition",
+      "conjunction",
+      "adverb",
+      "time",
+      "reason"
+    ],
+    "grammar": {
+      "pos": "preposition, subordinating conjunction and adverb",
+      "forms": [
+        "since"
+      ],
+      "patterns": [
+        "since + point in time",
+        "have / has + past participle + since + past tense",
+        "ever since + clause",
+        "It’s been + period + since + clause",
+        "Since + reason, + main clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/sɪns/",
+        "uk": "/sɪns/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "from a point or event in the past up to a later reference time, usually now",
+        "at some time after a previously mentioned event, or throughout the time that followed",
+        "because or given that"
+      ],
+      "ja": [
+        "ある時点や出来事を起点に、現在などの基準時まで「～以来、～から」。",
+        "副詞で「それ以降に、その後」「それ以来ずっと」。",
+        "理由や前提を示して「～なので、～だから」。"
+      ]
+    },
+    "nuance": {
+      "en": "Time since marks a starting point. For a situation continuing to the present, the main clause usually uses the present perfect. For gives the length of time. When since gives a reason, it often frames the main point as a natural consequence of something already apparent. If both readings seem possible, ‘because’ makes the causal meaning clear.",
+      "ja": "時間の since は起点を示し、今も続いている状況なら主節には現在完了をよく使う。期間の長さは for で示す。理由の since は、明らかな事情を前提に本題へ進むときに便利。時間と理由の両方に読めそうなら、理由を示す because にすると明確になる。"
+    },
+    "minimal": {
+      "en": [
+        "I’ve been here since nine. / I’ve been here for three hours.",
+        "I’ve worked from home since the office closed. / I work from home because the office closed."
+      ],
+      "ja": [
+        "since nine は「９時から」と起点を、for three hours は「３時間」と長さを示す。",
+        "since の文は閉鎖以来ずっと在宅勤務だと期間を示す。because の文は在宅勤務の理由が閉鎖だと明示する。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "ever since",
+        "note": {
+          "en": "Emphasizes continuity from a particular point onward.",
+          "ja": "ある時点からずっと続いていることを強調する。"
+        }
+      },
+      {
+        "word": "because",
+        "note": {
+          "en": "Directly introduces a reason, especially in answers to ‘Why?’",
+          "ja": "理由を直接示す。特に Why? への返答で自然。"
+        }
+      },
+      {
+        "word": "given that",
+        "note": {
+          "en": "Invites the listener to take a fact into account.",
+          "ja": "ある事実を前提に「～という事情を考えると」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Middle English sithens, ultimately related to Old English sīþþan ‘afterwards, from that time’.",
+      "ja": "中英語 sithens を経て、古英語 sīþþan（その後、その時から）にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "seit / seitdem / da",
+      "it": "da / da quando / siccome",
+      "fr": "depuis / depuis que / puisque",
+      "es": "desde / desde que / ya que"
+    },
+    "collocations": {
+      "en": [
+        "since then",
+        "ever since",
+        "since childhood",
+        "long since",
+        "since you’re here"
+      ],
+      "ja": [
+        "since then — それ以来",
+        "ever since — それ以来ずっと",
+        "since childhood — 子どもの頃から",
+        "long since — とうの昔に",
+        "since you’re here — せっかくここにいるのだから"
+      ]
+    },
+    "example": {
+      "en": [
+        "I’ve been learning Spanish since October.",
+        "It’s been a year since we last met.",
+        "I lent him my dictionary in May and haven’t seen it since.",
+        "Since we’re both here, let’s go over the draft together."
+      ],
+      "ja": [
+        "I’ve been learning Spanish since October. — 10月からスペイン語を勉強している。",
+        "It’s been a year since we last met. — 最後に会ってから１年になるね。",
+        "I lent him my dictionary in May and haven’t seen it since. — ５月に彼に辞書を貸して、それっきり辞書を見ていない。",
+        "Since we’re both here, let’s go over the draft together. — せっかく二人ともここにいるんだし、一緒に草稿を確認しよう。"
+      ]
+    }
   }
 ]
