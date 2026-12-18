@@ -626,5 +626,231 @@
         "She was named after her grandmother. — 彼女の名前は祖母にちなんでつけられた。"
       ]
     }
+  },
+  {
+    "id": "aftermath",
+    "sid": "2026-02761",
+    "word": "aftermath",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "consequences"
+    ],
+    "grammar": {
+      "pos": "singular noun",
+      "forms": [
+        "aftermath"
+      ],
+      "patterns": [
+        "the aftermath of + event",
+        "in the immediate aftermath of + event",
+        "deal with the aftermath"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈæf.tɚ.mæθ/",
+        "uk": "/ˈɑːf.tə.mæθ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the period following a serious event, especially while its effects are still felt",
+        "the lasting effects of an unpleasant event"
+      ],
+      "ja": [
+        "災害や事件などの影響が続く時期、混乱のさなか。",
+        "深刻な出来事が残した影響、余波、後遺症。"
+      ]
+    },
+    "nuance": {
+      "en": "Usually used with the. In the aftermath of sets a scene shaped by an earlier event. Deal with the aftermath focuses on the problems left behind. The effects can last for years.",
+      "ja": "ふつう the を伴う。in the aftermath of は、出来事の影響がまだ残る状況を背景に置く表現。deal with the aftermath は残された問題への対処を指す。数年に及ぶ影響にも使える。"
+    },
+    "minimal": {
+      "en": [
+        "After the storm, we stayed at a school. / In the aftermath of the storm, we stayed at a school.",
+        "We dealt with the aftermath. / We dealt with it afterward."
+      ],
+      "ja": [
+        "After the storm はいつ泊まったかを示す。In the aftermath of the storm は嵐の被害が残り、学校に避難していたような状況を思わせる。",
+        "the aftermath は対処した対象である「事後の混乱」。afterward は対処した時期を示す「後で」。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "fallout",
+        "note": {
+          "en": "Often stresses negative social or political consequences.",
+          "ja": "特に社会的・政治的な悪影響や余波。"
+        }
+      },
+      {
+        "word": "consequences",
+        "note": {
+          "en": "Results of an action or event, whether good or bad.",
+          "ja": "行動や出来事がもたらす結果全般。"
+        }
+      },
+      {
+        "word": "aftereffects",
+        "note": {
+          "en": "Effects that remain after the cause has gone.",
+          "ja": "原因がなくなってからも残る影響。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Originally the grass that grew back after mowing. The second element is an old word for mowing, related to mow.",
+      "ja": "もとは草を刈った後に再び生えた草。後半の math は「草刈り」を意味する古い語で、mow（刈る）と同系。"
+    },
+    "equivalents": {
+      "de": "Nachwirkungen / Folgen",
+      "it": "conseguenze / strascichi",
+      "fr": "suites / séquelles",
+      "es": "secuelas / consecuencias"
+    },
+    "collocations": {
+      "en": [
+        "in the aftermath of the flood",
+        "in the immediate aftermath",
+        "the emotional aftermath",
+        "cope with the aftermath",
+        "the aftermath of a breakup"
+      ],
+      "ja": [
+        "in the aftermath of the flood — 洪水の被害が残る中で",
+        "in the immediate aftermath — 直後の混乱の中で",
+        "the emotional aftermath — 心に残る影響",
+        "cope with the aftermath — 事後の混乱を乗り切る",
+        "the aftermath of a breakup — 別れの後に残る痛手"
+      ]
+    },
+    "example": {
+      "en": [
+        "In the aftermath of the storm, neighbors shared food and water.",
+        "The fighting lasted days, but its aftermath lasted years.",
+        "Who will deal with the aftermath if the plan fails?"
+      ],
+      "ja": [
+        "In the aftermath of the storm, neighbors shared food and water. — 嵐の被害が残る中、近所の人たちは食料と水を分け合った。",
+        "The fighting lasted days, but its aftermath lasted years. — 戦闘は数日で終わったが、その影響は何年も続いた。",
+        "Who will deal with the aftermath if the plan fails? — 計画が失敗したら、誰が後始末をするの？"
+      ]
+    }
+  },
+  {
+    "id": "afterward",
+    "sid": "2026-02762",
+    "word": "afterward",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "adverb",
+      "time"
+    ],
+    "grammar": {
+      "pos": "adverb",
+      "forms": [
+        "afterward",
+        "afterwards"
+      ],
+      "patterns": [
+        "verb + afterward",
+        "shortly afterward",
+        "time interval + afterward",
+        "Afterward, + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈæf.tɚ.wɚd/",
+        "uk": "/ˈɑːf.tə.wəd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "later than an event already mentioned"
+      ],
+      "ja": [
+        "その後で、後になって。"
+      ]
+    },
+    "nuance": {
+      "en": "Afterward points back to an event the listener already knows about. It can mean minutes or years later. Afterward is especially common in American English and afterwards in British English. Both mean the same thing.",
+      "ja": "すでに話に出た出来事を基準に「その後で」と言う副詞。直後にも何年も後にも使える。米語では afterward、英国では afterwards がよく使われ、意味は同じ。"
+    },
+    "minimal": {
+      "en": [
+        "We talked after dinner. / We had dinner and talked afterward.",
+        "I’ll call you later. / I’ll call you afterward."
+      ],
+      "ja": [
+        "after dinner は after の後に基準となる夕食を置く。talked afterward はすでに述べた夕食を受けて「その後で話した」となる。",
+        "later は今より後で電話するという意味で単独でも自然。afterward は会議など、何が終わった後かを相手と共有しているときに使う。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "afterwards",
+        "note": {
+          "en": "A variant especially common in British English.",
+          "ja": "特にイギリス英語でよく使う異形。"
+        }
+      },
+      {
+        "word": "later",
+        "note": {
+          "en": "Can refer to a time after now or after another event.",
+          "ja": "今より後にも、話題の時点より後にも使える。"
+        }
+      },
+      {
+        "word": "subsequently",
+        "note": {
+          "en": "A more formal choice in reports and narratives.",
+          "ja": "報告書などで使う硬めの「その後」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From after and the directional suffix -ward, also found in forward.",
+      "ja": "after に方向を表す接尾辞 -ward が付いた語。forward にも同じ接尾辞がある。"
+    },
+    "equivalents": {
+      "de": "danach / hinterher",
+      "it": "dopo / in seguito",
+      "fr": "ensuite / par la suite",
+      "es": "después / luego"
+    },
+    "collocations": {
+      "en": [
+        "right afterward",
+        "shortly afterward",
+        "soon afterward",
+        "a few days afterward",
+        "for years afterward"
+      ],
+      "ja": [
+        "right afterward — その直後に",
+        "shortly afterward — その後まもなく",
+        "soon afterward — その後ほどなくして",
+        "a few days afterward — その数日後に",
+        "for years afterward — その後何年にもわたって"
+      ]
+    },
+    "example": {
+      "en": [
+        "The storm passed. Shortly afterward, the lights came back on.",
+        "Let’s see the movie and get dinner afterward.",
+        "Only afterward did I realize what she meant."
+      ],
+      "ja": [
+        "The storm passed. Shortly afterward, the lights came back on. — 嵐が過ぎた。その後まもなく、明かりが戻った。",
+        "Let’s see the movie and get dinner afterward. — 映画を見て、その後で夕食にしよう。",
+        "Only afterward did I realize what she meant. — 彼女の言いたかったことがわかったのは、後になってからだった。"
+      ]
+    }
   }
 ]
