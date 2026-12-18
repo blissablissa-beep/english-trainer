@@ -10302,5 +10302,271 @@
         "Confetti rained down on the crowd. — 紙吹雪が人々の上に降り注いだ。"
       ]
     }
+  },
+  {
+    "id": "hail",
+    "sid": "2026-02716",
+    "word": "hail",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb",
+      "nature"
+    ],
+    "grammar": {
+      "pos": "uncountable noun; transitive and intransitive verb",
+      "forms": [
+        "hail",
+        "hails",
+        "hailed",
+        "hailing"
+      ],
+      "patterns": [
+        "It’s hailing.",
+        "a hail of + plural noun",
+        "hail a taxi",
+        "hail A as B",
+        "be hailed as + noun",
+        "hail from + place"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/heɪl/",
+        "uk": "/heɪl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "small balls of ice falling from the sky, or a sudden shower of things",
+        "to fall as balls of ice",
+        "to call or signal to someone, especially to stop a taxi",
+        "to praise or welcome someone or something publicly",
+        "to come originally from a place, in ‘hail from’"
+      ],
+      "ja": [
+        "雹（ひょう）。a hail of … で、一斉に降り注ぐもののたとえ。",
+        "雹が降る。",
+        "大声や合図で呼びかける、タクシーを呼び止める。",
+        "人や物事を公に称賛する、歓迎する。",
+        "hail from … で「～の出身である」。"
+      ]
+    },
+    "nuance": {
+      "en": "Hail is a mass noun for the ice that falls. One piece is a hailstone. ‘Hail a taxi’ suggests signalling to a driver on the street. In news reports, ‘hailed as’ introduces the description people use in praise. ‘Hail from’ is a slightly more formal way of saying ‘come from’.",
+      "ja": "降ってくる雹の総称は不可算の hail、一粒なら a hailstone。hail a taxi は道で運転手に合図して車を止めるイメージ。報道の be hailed as … は「～として称賛される」。出身地を言う hail from は come from より少し改まった響き。"
+    },
+    "minimal": {
+      "en": [
+        "Hail fell on the roof. / A hailstone cracked the window.",
+        "We hailed a taxi outside the station. / We booked a taxi for six."
+      ],
+      "ja": [
+        "hail は屋根に降った雹全体。a hailstone は窓にひびを入れた一粒の雹。",
+        "hailed は駅前でタクシーを呼び止めた。booked は６時に来るよう予約した。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "flag down",
+        "note": {
+          "en": "To signal to a driver to stop, often by waving.",
+          "ja": "手を振るなどして走っている車を止める。"
+        }
+      },
+      {
+        "word": "acclaim",
+        "note": {
+          "en": "To praise someone or something publicly and enthusiastically.",
+          "ja": "人や作品などを公に高く評価する。"
+        }
+      },
+      {
+        "word": "come from",
+        "note": {
+          "en": "A common way to say where someone is originally from.",
+          "ja": "出身地を伝える日常的な表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The weather word comes from Old English hægl, related to German Hagel. The greeting has a separate origin in Old Norse heill ‘healthy, whole’, used as a wish for good health.",
+      "ja": "雹を表す語は古英語 hægl に由来し、ドイツ語 Hagel と同系。呼びかけの語は別系統で、健康を祈る挨拶に使われた古ノルド語 heill（健やかな、完全な）に由来する。"
+    },
+    "equivalents": {
+      "de": "Hagel / hageln / heranwinken / feiern",
+      "it": "grandine / grandinare / fermare un taxi / acclamare",
+      "fr": "grêle / grêler / héler / saluer",
+      "es": "granizo / granizar / parar un taxi / aclamar"
+    },
+    "collocations": {
+      "en": [
+        "heavy hail",
+        "hail damage",
+        "a hail of questions",
+        "hail a cab",
+        "be hailed as a breakthrough",
+        "hail from a small town"
+      ],
+      "ja": [
+        "heavy hail — 激しい雹",
+        "hail damage — 雹による被害",
+        "a hail of questions — 矢継ぎ早の質問",
+        "hail a cab — タクシーを呼び止める",
+        "be hailed as a breakthrough — 画期的な進展と称賛される",
+        "hail from a small town — 小さな町の出身である"
+      ]
+    },
+    "example": {
+      "en": [
+        "We ran for cover when it started to hail.",
+        "She hailed a cab and headed for the station.",
+        "Critics hailed the film as a masterpiece.",
+        "The composer hails from a small town near Hamburg."
+      ],
+      "ja": [
+        "We ran for cover when it started to hail. — 雹が降り始めたので、私たちは走って避難した。",
+        "She hailed a cab and headed for the station. — 彼女はタクシーを呼び止めて駅に向かった。",
+        "Critics hailed the film as a masterpiece. — 批評家たちはその映画を傑作とたたえた。",
+        "The composer hails from a small town near Hamburg. — その作曲家はハンブルク近郊の小さな町の出身だ。"
+      ]
+    }
+  },
+  {
+    "id": "shine",
+    "sid": "2026-02717",
+    "word": "shine",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun",
+      "nature"
+    ],
+    "grammar": {
+      "pos": "intransitive and transitive verb; noun",
+      "forms": [
+        "shine",
+        "shines",
+        "shone / shined (past and past participle)",
+        "shining"
+      ],
+      "patterns": [
+        "shine through + noun",
+        "shine a light on + noun",
+        "shine at / in + activity",
+        "shine one’s shoes",
+        "give something a shine"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ʃaɪn/",
+        "uk": "/ʃaɪn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to give off or reflect light",
+        "to aim a light at something",
+        "to polish something until it reflects light",
+        "to stand out by doing something especially well",
+        "a bright, glossy appearance"
+      ],
+      "ja": [
+        "光を放つ、照る、光を反射して輝く。",
+        "物に光を当てる、照らす。",
+        "靴などを磨いて光らせる。",
+        "ひときわ活躍する、才能を発揮する。",
+        "つや、光沢。"
+      ]
+    },
+    "nuance": {
+      "en": "Shone is common when something gives off light or someone excels. Use shined for polishing shoes. For directing a light, both ‘shone a flashlight’ and ‘shined a flashlight’ occur, with shined especially common in American English. Shone is usually pronounced /ʃoʊn/ in the US and /ʃɒn/ in the UK.",
+      "ja": "太陽が輝いたり、人が活躍したりする場合は shone がよく使われる。靴を磨いたなら shined。懐中電灯を向けた場合は shone a flashlight と shined a flashlight の両方が使われ、特に米語では shined も一般的。shone の発音は米 /ʃoʊn/、英 /ʃɒn/ が代表的。"
+    },
+    "minimal": {
+      "en": [
+        "His shoes shone. / He shined his shoes.",
+        "The sun is shining. / It’s sunny."
+      ],
+      "ja": [
+        "shone は靴そのものが輝いていた様子。shined は彼が靴を磨いてつやを出した動作。",
+        "is shining は太陽が光を放っている様子を描く。sunny は晴れているという天気の説明。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "glow",
+        "note": {
+          "en": "To give off a soft, steady light.",
+          "ja": "柔らかな光を持続的に放つ。"
+        }
+      },
+      {
+        "word": "gleam",
+        "note": {
+          "en": "To shine with a smooth reflected light.",
+          "ja": "滑らかな表面などが光を反射して輝く。"
+        }
+      },
+      {
+        "word": "polish",
+        "note": {
+          "en": "To rub a surface to make it smooth or glossy.",
+          "ja": "表面をこすって滑らかにしたりつやを出したりする。"
+        }
+      },
+      {
+        "word": "excel",
+        "note": {
+          "en": "To be especially good at something.",
+          "ja": "ある分野で抜きん出た能力を示す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English scīnan ‘to shine’, related to German scheinen and Dutch schijnen.",
+      "ja": "古英語 scīnan（輝く）に由来。ドイツ語 scheinen、オランダ語 schijnen と同系。"
+    },
+    "equivalents": {
+      "de": "scheinen / glänzen / polieren",
+      "it": "splendere / brillare / lucidare",
+      "fr": "briller / éclairer / faire briller",
+      "es": "brillar / alumbrar / sacar brillo"
+    },
+    "collocations": {
+      "en": [
+        "shine brightly",
+        "shine a light on a problem",
+        "a chance to shine",
+        "polish something to a high shine",
+        "take a shine to someone",
+        "come rain or shine"
+      ],
+      "ja": [
+        "shine brightly — 明るく輝く",
+        "shine a light on a problem — 問題に光を当てる",
+        "a chance to shine — 実力を発揮する機会",
+        "polish something to a high shine — ぴかぴかに磨き上げる",
+        "take a shine to someone — 人をすぐに気に入る",
+        "come rain or shine — 雨でも晴れでも、何があっても"
+      ]
+    },
+    "example": {
+      "en": [
+        "The sun shone through a gap in the clouds.",
+        "She shone a light into the box.",
+        "He shined his shoes before the interview.",
+        "The young violinist really shone in the final movement."
+      ],
+      "ja": [
+        "The sun shone through a gap in the clouds. — 雲の切れ間から日が差した。",
+        "She shone a light into the box. — 彼女は箱の中に明かりを当てた。",
+        "He shined his shoes before the interview. — 彼は面接の前に靴を磨いた。",
+        "The young violinist really shone in the final movement. — 若いバイオリニストは終楽章でひときわ輝いていた。"
+      ]
+    }
   }
 ]
