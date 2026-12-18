@@ -6974,5 +6974,229 @@
         "The constant noise is starting to get to me. — ずっと続く騒音がだんだんこたえてきた。"
       ]
     }
+  },
+  {
+    "id": "inbound",
+    "sid": "2026-02813",
+    "word": "inbound",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "adverb",
+      "travel",
+      "business"
+    ],
+    "grammar": {
+      "pos": "adjective and adverb",
+      "forms": [
+        "inbound"
+      ],
+      "patterns": [
+        "inbound + noun",
+        "inbound flights from + origin",
+        "travel inbound",
+        "inbound tourism to + destination"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈɪn.baʊnd/",
+        "uk": "/ˈɪn.baʊnd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "traveling toward a particular place or center",
+        "arriving from another country or region",
+        "coming into an organization or system"
+      ],
+      "ja": [
+        "基準となる場所に向かう、中心部へ向かって。",
+        "国外・域外から訪れる、到着する。",
+        "組織やシステムに入ってくる、受信の。"
+      ]
+    },
+    "nuance": {
+      "en": "An inbound flight is heading toward the airport in question. Inbound tourism means visits by people who live abroad. For a company, an inbound call is one it receives.",
+      "ja": "東京発ロンドン行きの便は、ロンドンの空港から見れば inbound。観光での inbound は国外に住む人がその国を訪れることを指し、日本が基準なら「訪日」に当たる。電話なら会社が受ける側。"
+    },
+    "minimal": {
+      "en": [
+        "The flight is outbound from Tokyo. / The flight is inbound to London.",
+        "The train is inbound. / The train is arriving."
+      ],
+      "ja": [
+        "東京発ロンドン行きの同じ便でも、東京を基準にすれば出発する outbound、ロンドンを基準にすれば到着する inbound。",
+        "inbound は列車が中心部などに向かう方向を示す。arriving は列車が今まさに到着するところ。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "incoming",
+        "note": {
+          "en": "Common for calls and messages received.",
+          "ja": "着信や受信メッセージによく使う。"
+        }
+      },
+      {
+        "word": "inward",
+        "note": {
+          "en": "Toward the inside or center.",
+          "ja": "内側や中心へ向かう方向を広く表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From in and bound meaning “heading toward”, as in London-bound.",
+      "ja": "in と「～へ向かう」を表す bound の組み合わせ。London-bound（ロンドン行き）と同じ bound。"
+    },
+    "equivalents": {
+      "de": "ankommend / eingehend",
+      "it": "in arrivo / in entrata",
+      "fr": "à l’arrivée / entrant",
+      "es": "de llegada / entrante"
+    },
+    "collocations": {
+      "en": [
+        "inbound flights",
+        "inbound tourism",
+        "inbound traffic",
+        "inbound calls",
+        "inbound logistics"
+      ],
+      "ja": [
+        "inbound flights — 到着便",
+        "inbound tourism — 国外からの旅行者による観光",
+        "inbound traffic — 中心部へ向かう交通",
+        "inbound calls — 着信、受電",
+        "inbound logistics — 調達物流、入荷物流"
+      ]
+    },
+    "example": {
+      "en": [
+        "Fog delayed inbound flights at Heathrow.",
+        "The bus was traveling inbound during rush hour.",
+        "Our team handles inbound calls from customers."
+      ],
+      "ja": [
+        "Fog delayed inbound flights at Heathrow. — 霧のためヒースロー空港への到着便が遅れた。",
+        "The bus was traveling inbound during rush hour. — バスはラッシュ時に中心街へ向かっていた。",
+        "Our team handles inbound calls from customers. — 私たちのチームは顧客からの電話に対応している。"
+      ]
+    }
+  },
+  {
+    "id": "outbound",
+    "sid": "2026-02814",
+    "word": "outbound",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "adverb",
+      "travel",
+      "business"
+    ],
+    "grammar": {
+      "pos": "adjective and adverb",
+      "forms": [
+        "outbound"
+      ],
+      "patterns": [
+        "outbound + noun",
+        "outbound flights to + destination",
+        "travel outbound",
+        "outbound tourism from + origin"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈaʊt.baʊnd/",
+        "uk": "/ˈaʊt.baʊnd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "traveling away from a particular place or center",
+        "going abroad or traveling on the first leg of a round trip",
+        "going out from an organization or system"
+      ],
+      "ja": [
+        "基準となる場所を出発する、中心部から外へ向かって。",
+        "国外へ向かう、往復の往路の。",
+        "組織やシステムから外へ出る、発信の。"
+      ]
+    },
+    "nuance": {
+      "en": "On a round-trip ticket, outbound usually describes the journey away from your starting point. For an airport, every departing flight is outbound, even if it takes you home. An outbound call is one you make.",
+      "ja": "往復航空券の outbound は通常、旅の出発地から目的地へ向かう往路。空港が基準なら、旅行者にとって帰りの便でもその空港を出る便は outbound。電話なら自分からかける側。"
+    },
+    "minimal": {
+      "en": [
+        "Our outbound flight was direct. / Our return flight was direct.",
+        "We made outbound calls. / We took inbound calls."
+      ],
+      "ja": [
+        "往復旅行で outbound flight は往路便、return flight は復路便。どちらの文も該当する便が直行便だったことを示す。",
+        "outbound calls はこちらからかけた電話。inbound calls は相手からかかってきてこちらが受けた電話。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "outgoing",
+        "note": {
+          "en": "Common for calls, mail and messages sent.",
+          "ja": "発信や発送に使う。人柄については「社交的な」の意味もある。"
+        }
+      },
+      {
+        "word": "departing",
+        "note": {
+          "en": "Leaving a station or airport.",
+          "ja": "駅や空港を出発する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From out and bound meaning “heading toward”. Compare homeward bound, “on the way home”.",
+      "ja": "out と方向を示す bound の組み合わせ。homeward bound は「家路について」。"
+    },
+    "equivalents": {
+      "de": "abgehend / ausgehend",
+      "it": "in partenza / in uscita",
+      "fr": "au départ / sortant",
+      "es": "de salida / saliente"
+    },
+    "collocations": {
+      "en": [
+        "an outbound flight",
+        "the outbound leg",
+        "outbound tourism",
+        "outbound traffic",
+        "outbound calls",
+        "outbound logistics"
+      ],
+      "ja": [
+        "an outbound flight — 出発便、往路便",
+        "the outbound leg — 往路の区間",
+        "outbound tourism — 自国の居住者による海外旅行",
+        "outbound traffic — 中心部から郊外へ向かう交通",
+        "outbound calls — 発信、架電",
+        "outbound logistics — 出荷物流"
+      ]
+    },
+    "example": {
+      "en": [
+        "Our outbound flight left Tokyo at noon.",
+        "Trains run outbound every ten minutes.",
+        "The sales team makes outbound calls to potential customers."
+      ],
+      "ja": [
+        "Our outbound flight left Tokyo at noon. — 往路便は正午に東京を出発した。",
+        "Trains run outbound every ten minutes. — 中心部から郊外へ向かう列車は10分おきに運行している。",
+        "The sales team makes outbound calls to potential customers. — 営業チームは見込み客に電話をかけている。"
+      ]
+    }
   }
 ]
