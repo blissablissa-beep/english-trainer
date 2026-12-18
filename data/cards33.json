@@ -7198,5 +7198,134 @@
         "The sales team makes outbound calls to potential customers. — 営業チームは見込み客に電話をかけている。"
       ]
     }
+  },
+  {
+    "id": "bogey",
+    "sid": "2026-02815",
+    "word": "bogey",
+    "level": "C2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb",
+      "sports"
+    ],
+    "grammar": {
+      "pos": "countable noun and transitive verb",
+      "forms": [
+        "bogey",
+        "bogeys",
+        "bogeyed",
+        "bogeying"
+      ],
+      "patterns": [
+        "make a bogey on + hole",
+        "bogey + hole",
+        "the bogey of + noun",
+        "a bogey team",
+        "a bogey on radar"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈboʊ.ɡi/",
+        "uk": "/ˈbəʊ.ɡi/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a score of one stroke over par on a golf hole",
+        "to play a hole in one stroke over par",
+        "something feared or persistently troublesome, especially in British English",
+        "a piece of dried mucus in the nose, in informal British English",
+        "an unidentified aircraft or missile, especially on radar"
+      ],
+      "ja": [
+        "ゴルフで１ホールを規定打数より１打多く終えること。ボギー。",
+        "あるホールをボギーで回る。",
+        "特に英国で、恐れの対象、悩みの種、苦手なもの。",
+        "英国のくだけた表現で、鼻くそ。",
+        "レーダーなどで捉えた正体不明の航空機やミサイル。"
+      ]
+    },
+    "nuance": {
+      "en": "In golf, bogey is both a noun and a verb. In British sports reporting, a bogey team is one you repeatedly struggle to beat, even when you expect to win. For the informal nose sense, Americans usually say booger.",
+      "ja": "ゴルフでは名詞にも動詞にもなる。英国のスポーツ記事でいう a bogey team は、勝てそうなのになぜかいつも苦戦する「相性の悪い相手」。鼻くその意味なら米語では普通 booger と言う。"
+    },
+    "minimal": {
+      "en": [
+        "She made a bogey on the par four. / She made a birdie on the par four.",
+        "They’re our bogey team. / They’re our biggest rivals."
+      ],
+      "ja": [
+        "パー４で bogey なら規定より１打多い５打、birdie なら１打少ない３打。",
+        "our bogey team はどうも勝てない苦手な相手。our biggest rivals は最大のライバルで、対戦成績が悪いとは限らない。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "one over par",
+        "note": {
+          "en": "Equivalent to a bogey when describing a single hole.",
+          "ja": "１ホールについて言えばボギーと同じ。ラウンド全体の合計にも使える。"
+        }
+      },
+      {
+        "word": "bugbear",
+        "note": {
+          "en": "Something that repeatedly annoys or troubles someone.",
+          "ja": "繰り返し人を悩ませる厄介なもの。"
+        }
+      },
+      {
+        "word": "booger",
+        "note": {
+          "en": "The usual informal American term for dried nasal mucus.",
+          "ja": "鼻くそを指す米国の口語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Related to bogeyman, an imaginary figure used to frighten children. The golfing sense developed from the idea of playing against an imaginary opponent called Colonel Bogey.",
+      "ja": "子どもを怖がらせる想像上の怪物 bogeyman と関連する。ゴルフの用法は Colonel Bogey（ボギー大佐）という架空の対戦相手とスコアを競う発想から発達した。"
+    },
+    "equivalents": {
+      "de": "Bogey / Angstgegner / Popel",
+      "it": "bogey / spauracchio / caccola",
+      "fr": "bogey / bête noire / crotte de nez",
+      "es": "bogey / bestia negra / moco seco"
+    },
+    "collocations": {
+      "en": [
+        "make a bogey",
+        "a double bogey",
+        "a bogey-free round",
+        "a bogey putt",
+        "a bogey team",
+        "the bogey of inflation"
+      ],
+      "ja": [
+        "make a bogey — ボギーをたたく",
+        "a double bogey — ダブルボギー（規定より２打多い）",
+        "a bogey-free round — ボギーなしのラウンド",
+        "a bogey putt — 入ればボギーとなるパット",
+        "a bogey team — 相性の悪いチーム",
+        "the bogey of inflation — インフレへの恐れ"
+      ]
+    },
+    "example": {
+      "en": [
+        "I bogeyed the last hole.",
+        "She finished with two birdies and three bogeys.",
+        "We finally beat our bogey team.",
+        "The pilot reported a bogey on radar."
+      ],
+      "ja": [
+        "I bogeyed the last hole. — 最終ホールはボギーだった。",
+        "She finished with two birdies and three bogeys. — 彼女は２バーディー、３ボギーで回り終えた。",
+        "We finally beat our bogey team. — とうとう苦手なチームに勝った。",
+        "The pilot reported a bogey on radar. — パイロットはレーダーに機影があり、正体は不明だと報告した。"
+      ]
+    }
   }
 ]
