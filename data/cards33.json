@@ -1675,5 +1675,128 @@
         "I suggested karaoke, but my friends vetoed the idea. — カラオケはどうかと提案したけど、友人たちにあっさり却下された。"
       ]
     }
+  },
+  {
+    "id": "forbid",
+    "sid": "2026-02770",
+    "word": "forbid",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "rules"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "forbid",
+        "forbids",
+        "forbade",
+        "forbidden",
+        "forbidding"
+      ],
+      "patterns": [
+        "forbid something",
+        "forbid doing something",
+        "forbid someone to do something",
+        "forbid someone from doing something",
+        "be forbidden to do something"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/fɚˈbɪd/",
+        "uk": "/fəˈbɪd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to order someone not to do something",
+        "to make an action unacceptable under a rule or law"
+      ],
+      "ja": [
+        "人に～しないよう命じる、禁じる。",
+        "規則や法律などが行為を禁止する。"
+      ]
+    },
+    "nuance": {
+      "en": "Forbid is a strong word. “I forbid you to go” sounds like a direct assertion of authority. In everyday conversation, “You can’t go” is more usual. To name the activity alone, use a noun or an -ing form. To name the person too, use “forbid someone to do” or “forbid someone from doing”.",
+      "ja": "I forbid you to go. は「行くことは許さない」と権限を強く打ち出す言い方。日常なら You can’t go. のほうが自然。禁止する行為だけを示すなら forbid smoking、相手も示すなら forbid visitors to smoke または forbid visitors from smoking。活用は forbid → forbade → forbidden。"
+    },
+    "minimal": {
+      "en": [
+        "The rules forbid smoking. / The rules forbid visitors to smoke.",
+        "The school forbade students to leave. / The school prevented students from leaving."
+      ],
+      "ja": [
+        "forbid smoking は喫煙という行為を禁止する。forbid visitors to smoke は禁止の対象が来訪者だと明示する。",
+        "forbade は学校が生徒に外出を禁じたという意味で、生徒が従ったかは不明。prevented は学校が実際に生徒の外出を阻止したことを表す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "prohibit",
+        "note": {
+          "en": "Formal, especially in laws and regulations. Use prohibit someone from doing something.",
+          "ja": "法令や規則でよく使う硬い語。人を続けるときは prohibit someone from doing の形。"
+        }
+      },
+      {
+        "word": "ban",
+        "note": {
+          "en": "Often describes an official or public restriction.",
+          "ja": "公的な禁止措置によく使い、ban someone from entering なら人を出入り禁止にする。"
+        }
+      },
+      {
+        "word": "not allow",
+        "note": {
+          "en": "A neutral everyday alternative.",
+          "ja": "日常的で中立的な「許可しない」。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English forbēodan, related to German verbieten. The second element is related to bid in the sense of “command”.",
+      "ja": "古英語 forbēodan に由来。ドイツ語の verbieten（禁じる）と同系。後半は「命じる」の意味の bid とつながる。"
+    },
+    "equivalents": {
+      "de": "verbieten",
+      "it": "vietare / proibire",
+      "fr": "interdire",
+      "es": "prohibir"
+    },
+    "collocations": {
+      "en": [
+        "strictly forbidden",
+        "expressly forbidden",
+        "forbidden by law",
+        "forbid entry",
+        "forbidden fruit",
+        "God forbid!"
+      ],
+      "ja": [
+        "strictly forbidden — 固く禁じられている",
+        "expressly forbidden — 明示的に禁止されている",
+        "forbidden by law — 法律で禁止されている",
+        "forbid entry — 立ち入りを禁じる",
+        "forbidden fruit — 禁断の果実",
+        "God forbid! — そんなことは起きてほしくない！"
+      ]
+    },
+    "example": {
+      "en": [
+        "My parents forbade me to ride my bike after dark.",
+        "The contract forbids us from sharing the data.",
+        "Photography is strictly forbidden inside the museum.",
+        "No one had told us that swimming was forbidden here."
+      ],
+      "ja": [
+        "My parents forbade me to ride my bike after dark. — 両親は私に暗くなってから自転車に乗ることを禁じた。",
+        "The contract forbids us from sharing the data. — 契約上、私たちはそのデータを共有できない。",
+        "Photography is strictly forbidden inside the museum. — 館内での撮影は固く禁じられています。",
+        "No one had told us that swimming was forbidden here. — ここが遊泳禁止だとは誰からも聞いていなかった。"
+      ]
+    }
   }
 ]
