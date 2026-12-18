@@ -1082,5 +1082,244 @@
         "Sales rose sharply. Costs, meanwhile, stayed flat. — 売上は急増した。一方、費用は横ばいだった。"
       ]
     }
+  },
+  {
+    "id": "except",
+    "sid": "2026-02765",
+    "word": "except",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "preposition",
+      "conjunction",
+      "exception"
+    ],
+    "grammar": {
+      "pos": "preposition and conjunction",
+      "forms": [
+        "except"
+      ],
+      "patterns": [
+        "except + noun / pronoun",
+        "except for + noun",
+        "except that + clause",
+        "except when + clause",
+        "do nothing except + base verb"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪkˈsept/",
+        "uk": "/ɪkˈsept/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "excluding someone or something from a group",
+        "introducing a detail or situation that limits a statement"
+      ],
+      "ja": [
+        "～を除いて、～以外は。",
+        "ただし～という点を除いて、～の場合を除いて。"
+      ]
+    },
+    "nuance": {
+      "en": "After everyone or everything, both except and except for are common. To qualify a general description at the start of a sentence, use except for, as in “Except for the traffic, the trip was perfect.” Use except that before a full clause.",
+      "ja": "everyone や everything の後では except と except for の両方が使える。全体の評価に例外を添えて文を始めるときは Except for the traffic, the trip was perfect.（渋滞さえなければ完璧な旅だった）のように except for が自然。例外を文で述べるなら except that を使う。"
+    },
+    "minimal": {
+      "en": [
+        "I invited everyone except Mia. / I invited two people besides Mia.",
+        "Everyone except Mia signed. / Everyone including Mia signed."
+      ],
+      "ja": [
+        "everyone except Mia はミアだけを招かなかった。two people besides Mia はミアに加えて２人、計３人を招いた。",
+        "except Mia ならミアだけが署名しなかった。including Mia ならミアも含めて全員が署名した。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "apart from",
+        "note": {
+          "en": "Can express either exclusion or addition.",
+          "ja": "文脈によって「～を除いて」にも「～に加えて」にもなる。"
+        }
+      },
+      {
+        "word": "excluding",
+        "note": {
+          "en": "Often used when stating what a figure leaves out.",
+          "ja": "金額などに含めない項目を明示するときによく使う。"
+        }
+      },
+      {
+        "word": "other than",
+        "note": {
+          "en": "Often follows a negative word such as nothing.",
+          "ja": "nothing other than など、否定語とよく組み合わせる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin exceptus, the past participle of excipere, “to take out”.",
+      "ja": "ラテン語の excipere（取り出す）の過去分詞 exceptus に由来。"
+    },
+    "equivalents": {
+      "de": "außer / bis auf",
+      "it": "tranne / eccetto",
+      "fr": "sauf / à l’exception de",
+      "es": "excepto / salvo"
+    },
+    "collocations": {
+      "en": [
+        "everyone except me",
+        "every day except Sunday",
+        "anything except fish",
+        "except for one detail",
+        "except in emergencies",
+        "do nothing except complain"
+      ],
+      "ja": [
+        "everyone except me — 私以外の全員",
+        "every day except Sunday — 日曜を除く毎日",
+        "anything except fish — 魚以外なら何でも",
+        "except for one detail — 一点を除けば",
+        "except in emergencies — 緊急時を除いて",
+        "do nothing except complain — 文句ばかり言う"
+      ]
+    },
+    "example": {
+      "en": [
+        "Everyone except Mia signed the form.",
+        "Except for a few typos, the draft was ready.",
+        "The rooms are identical except that one has a balcony.",
+        "I cycle to work except when it rains."
+      ],
+      "ja": [
+        "Everyone except Mia signed the form. — ミア以外は全員が用紙に署名した。",
+        "Except for a few typos, the draft was ready. — いくつか誤字があるほかは、原稿は仕上がっていた。",
+        "The rooms are identical except that one has a balcony. — 片方にバルコニーがある点を除けば、部屋はまったく同じだ。",
+        "I cycle to work except when it rains. — 雨の日以外は自転車で通勤する。"
+      ]
+    }
+  },
+  {
+    "id": "via",
+    "sid": "2026-02766",
+    "word": "via",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "preposition",
+      "travel",
+      "communication"
+    ],
+    "grammar": {
+      "pos": "preposition",
+      "forms": [
+        "via"
+      ],
+      "patterns": [
+        "to + destination + via + place",
+        "via + route",
+        "via + medium",
+        "via + intermediary"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈvaɪ.ə/ or /ˈviː.ə/",
+        "uk": "/ˈvaɪ.ə/ or /ˈviː.ə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "by way of a particular place or route",
+        "using a particular medium or intermediary"
+      ],
+      "ja": [
+        "～を経由して、～を通って。",
+        "～という手段で、～を介して。"
+      ]
+    },
+    "nuance": {
+      "en": "Via marks a point on a route or the channel through which something travels. A flight to Tokyo via Zurich stops in Zurich, but the wording alone does not tell you whether you change planes. In messages, via email and by email both work.",
+      "ja": "via は目的地までの通過点や、情報が届く経路を示す。a flight to Tokyo via Zurich はチューリヒ経由の東京行き。チューリヒで飛行機を乗り換えるかどうかまではわからない。メールで送る場合は via email も by email も自然。"
+    },
+    "minimal": {
+      "en": [
+        "We flew to Tokyo via Zurich. / We flew to Zurich via Tokyo.",
+        "I heard the news from Leo. / I heard the news via Leo."
+      ],
+      "ja": [
+        "to Tokyo via Zurich は東京が目的地でチューリヒが経由地。to Zurich via Tokyo はチューリヒが目的地で東京が経由地。",
+        "from Leo はレオ本人から聞いたことを示す。via Leo はレオが情報を取り次いだ経路に焦点を置く。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "by way of",
+        "note": {
+          "en": "A longer way to introduce a stop or route.",
+          "ja": "経由地や道筋を示す言い換え。"
+        }
+      },
+      {
+        "word": "through",
+        "note": {
+          "en": "Often used for an intermediary or organization.",
+          "ja": "仲介者や組織を通じて。"
+        }
+      },
+      {
+        "word": "by",
+        "note": {
+          "en": "Common with means of transport or communication.",
+          "ja": "by train や by email のように交通・通信手段を示す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin viā, “by way of”, the ablative of via, “road”.",
+      "ja": "ラテン語 via（道）の奪格 viā（道を通って）に由来。"
+    },
+    "equivalents": {
+      "de": "über / per",
+      "it": "via / tramite",
+      "fr": "via / par",
+      "es": "vía / a través de"
+    },
+    "collocations": {
+      "en": [
+        "via Zurich",
+        "via the main entrance",
+        "via email",
+        "via video link",
+        "via a mutual friend",
+        "via the app"
+      ],
+      "ja": [
+        "via Zurich — チューリヒ経由で",
+        "via the main entrance — 正面玄関を通って",
+        "via email — メールで",
+        "via video link — ビデオ回線を通じて",
+        "via a mutual friend — 共通の友人を介して",
+        "via the app — アプリを通じて"
+      ]
+    },
+    "example": {
+      "en": [
+        "We flew from Hamburg to Tokyo via Zurich.",
+        "You can reach the garden via the kitchen.",
+        "Please send the draft via email.",
+        "The two sides communicated via an interpreter."
+      ],
+      "ja": [
+        "We flew from Hamburg to Tokyo via Zurich. — ハンブルクからチューリヒ経由で東京まで飛んだ。",
+        "You can reach the garden via the kitchen. — キッチンを通って庭に出られる。",
+        "Please send the draft via email. — 原稿はメールで送ってください。",
+        "The two sides communicated via an interpreter. — 双方は通訳を介してやり取りした。"
+      ]
+    }
   }
 ]
