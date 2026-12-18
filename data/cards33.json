@@ -376,5 +376,255 @@
         "I smiled, but inside I was terrified. — 笑顔を見せたけれど、内心は怖くてたまらなかった。"
       ]
     }
+  },
+  {
+    "id": "before",
+    "sid": "2026-02759",
+    "word": "before",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "preposition",
+      "conjunction",
+      "adverb",
+      "time"
+    ],
+    "grammar": {
+      "pos": "preposition, conjunction and adverb",
+      "forms": [
+        "before"
+      ],
+      "patterns": [
+        "before + noun",
+        "before + subject + verb",
+        "before doing something",
+        "have done something before",
+        "time interval + before"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/bɪˈfɔːr/",
+        "uk": "/bɪˈfɔː/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "earlier than a time or event",
+        "earlier in a sequence or higher in priority",
+        "at some earlier time",
+        "in the presence of someone"
+      ],
+      "ja": [
+        "ある時点や出来事より前に。",
+        "順序が～より先に、～に優先して。",
+        "以前に、これまでに。",
+        "人の目の前で、～の面前に。"
+      ]
+    },
+    "nuance": {
+      "en": "Before takes a noun in “before dinner” and a clause in “before we eat”. For a future event, use the present tense in the time clause, as in “before you leave”. With no following phrase, before can refer to past experience.",
+      "ja": "before dinner（夕食前に）では前置詞、before we eat（食べる前に）では接続詞。未来のことでも、時を表す節では before you leave のように現在形を使う。I’ve been here before. の before は「以前に」という副詞。"
+    },
+    "minimal": {
+      "en": [
+        "I called Mia before I left. / I called Mia after I left.",
+        "Send it before noon. / Send it by noon."
+      ],
+      "ja": [
+        "before ならミアに電話してから出発した。after なら出発してからミアに電話した。",
+        "before noon は正午より前に送ること。by noon は正午が期限で、正午ちょうどでも間に合う。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "prior to",
+        "note": {
+          "en": "A formal alternative to before with a noun.",
+          "ja": "名詞の前で使う硬い表現。"
+        }
+      },
+      {
+        "word": "beforehand",
+        "note": {
+          "en": "Earlier, often in preparation for something.",
+          "ja": "準備などを「あらかじめ」しておくときに使う副詞。"
+        }
+      },
+      {
+        "word": "ago",
+        "note": {
+          "en": "Counts back from now.",
+          "ja": "今からさかのぼる。two days ago は今日の２日前、two days before は話題の時点の２日前。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English beforan, meaning “in front of” or “earlier than”.",
+      "ja": "古英語の beforan（目の前に、時間的に先に）に由来。"
+    },
+    "equivalents": {
+      "de": "vor / bevor / früher",
+      "it": "prima di / prima che / prima",
+      "fr": "avant / avant que / auparavant",
+      "es": "antes de / antes de que / antes"
+    },
+    "collocations": {
+      "en": [
+        "just before dawn",
+        "the day before yesterday",
+        "before long",
+        "as before",
+        "put safety before speed",
+        "appear before a judge"
+      ],
+      "ja": [
+        "just before dawn — 夜明けの直前に",
+        "the day before yesterday — おととい",
+        "before long — まもなく",
+        "as before — 以前と同じように",
+        "put safety before speed — 速さより安全を優先する",
+        "appear before a judge — 裁判官の前に出廷する"
+      ]
+    },
+    "example": {
+      "en": [
+        "Call me before you leave.",
+        "Check the address before sending the email.",
+        "Have we met before?",
+        "B comes before C in the alphabet."
+      ],
+      "ja": [
+        "Call me before you leave. — 出発する前に電話してね。",
+        "Check the address before sending the email. — メールを送る前に宛先を確認して。",
+        "Have we met before? — 以前どこかでお会いしましたか。",
+        "B comes before C in the alphabet. — アルファベットでは B は C の前に来る。"
+      ]
+    }
+  },
+  {
+    "id": "after",
+    "sid": "2026-02760",
+    "word": "after",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "preposition",
+      "conjunction",
+      "adverb",
+      "time"
+    ],
+    "grammar": {
+      "pos": "preposition, conjunction and adverb",
+      "forms": [
+        "after"
+      ],
+      "patterns": [
+        "after + noun",
+        "after + subject + verb",
+        "after doing something",
+        "time interval + after + event",
+        "shortly after"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈæf.tɚ/",
+        "uk": "/ˈɑːf.tə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "later than a time or event",
+        "following in order",
+        "following or pursuing someone or something",
+        "using someone or something as the source of a name"
+      ],
+      "ja": [
+        "ある時点や出来事の後に。",
+        "順序が～の次に。",
+        "～の後を追って。",
+        "名前などを～にちなんで。"
+      ]
+    },
+    "nuance": {
+      "en": "After lunch and after we eat both give a reference point. When that point is understood, shortly after is natural. To start a new sentence meaning “then”, use After that or Afterwards.",
+      "ja": "after lunch（昼食後に）では前置詞、after we eat（食べた後に）では接続詞。基準となる出来事が明らかなら shortly after（そのすぐ後に）のように副詞でも使える。文頭で「その後、」と話を続けるなら After that, や Afterwards, が自然。"
+    },
+    "minimal": {
+      "en": [
+        "I called Mia after I left. / I called Mia before I left.",
+        "I’ll call you after lunch. / I’ll call you in an hour."
+      ],
+      "ja": [
+        "after なら出発が先で、電話が後。before なら電話が先で、出発が後。",
+        "after lunch は昼食が終わった時点を基準にする。in an hour は今から１時間後を指す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "following",
+        "note": {
+          "en": "Often used in reports to mean after an event.",
+          "ja": "出来事の後を表し、報道や報告書でよく使う。"
+        }
+      },
+      {
+        "word": "afterwards",
+        "note": {
+          "en": "An adverb meaning later than an event already mentioned.",
+          "ja": "すでに述べた出来事を受けて「その後に」と言う副詞。"
+        }
+      },
+      {
+        "word": "later",
+        "note": {
+          "en": "Can follow a time interval, as in “two days later”.",
+          "ja": "two days later（その２日後）のように経過時間を前に置ける。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English æfter, meaning “behind” or “later than”.",
+      "ja": "古英語の æfter（後ろに、時間的に後に）に由来。"
+    },
+    "equivalents": {
+      "de": "nach / nachdem / danach",
+      "it": "dopo / dopo che",
+      "fr": "après / après que",
+      "es": "después de / después de que"
+    },
+    "collocations": {
+      "en": [
+        "right after dinner",
+        "the day after tomorrow",
+        "one after another",
+        "day after day",
+        "run after a bus",
+        "name a child after a relative"
+      ],
+      "ja": [
+        "right after dinner — 夕食の直後に",
+        "the day after tomorrow — あさって",
+        "one after another — 次々に",
+        "day after day — 来る日も来る日も",
+        "run after a bus — バスを追いかける",
+        "name a child after a relative — 親族にちなんで子どもに名前をつける"
+      ]
+    },
+    "example": {
+      "en": [
+        "Call me after you leave.",
+        "After reading the letter, she folded it carefully.",
+        "The train arrived at six, and we left shortly after.",
+        "She was named after her grandmother."
+      ],
+      "ja": [
+        "Call me after you leave. — 出発した後で電話してね。",
+        "After reading the letter, she folded it carefully. — 手紙を読み終えると、彼女はそれを丁寧に折りたたんだ。",
+        "The train arrived at six, and we left shortly after. — 列車は６時に着き、私たちはそのすぐ後に出発した。",
+        "She was named after her grandmother. — 彼女の名前は祖母にちなんでつけられた。"
+      ]
+    }
   }
 ]
