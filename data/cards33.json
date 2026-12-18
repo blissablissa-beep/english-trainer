@@ -4951,5 +4951,265 @@
         "May I be excused? — 席を外してもよろしいですか。"
       ]
     }
+  },
+  {
+    "id": "like",
+    "sid": "2026-02796",
+    "word": "like",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "preposition",
+      "conjunction",
+      "preference"
+    ],
+    "grammar": {
+      "pos": "verb, preposition, conjunction and noun",
+      "forms": [
+        "like",
+        "likes",
+        "liked",
+        "liking"
+      ],
+      "patterns": [
+        "like + noun / doing / to do",
+        "would like + noun / to do",
+        "would like someone to do something",
+        "be like + noun",
+        "look like + noun",
+        "it looks like + clause"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/laɪk/",
+        "uk": "/laɪk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to enjoy something or feel fond of someone",
+        "to want something, in the polite form would like",
+        "similar to someone or something, or in a similar way",
+        "such as, when giving examples",
+        "as if or as, especially in conversation",
+        "a sign of approval on social media"
+      ],
+      "ja": [
+        "人や物が好きだ、何かをするのが楽しい。",
+        "would like で、～が欲しい、～したいと丁寧に伝える。",
+        "～に似た、～のように。",
+        "例を挙げて、～のような。",
+        "会話で、まるで～のように、～するように。",
+        "SNSなどの「いいね」。"
+      ]
+    },
+    "nuance": {
+      "en": "Like expresses a positive feeling without ranking options. Both “I like swimming” and “I like to swim” are natural. The -ing form often highlights enjoyment, while the infinitive can describe a preferred routine. In “What’s she like?”, like asks for a description.",
+      "ja": "like は比較せずに好意を表せる。I like swimming. も I like to swim. も自然。動名詞は泳ぐ楽しさに、to 不定詞は I like to swim before work. のように好んでする習慣に焦点を当てることがある。What’s she like? の like は前置詞で、どんな人かを尋ねる。"
+    },
+    "minimal": {
+      "en": [
+        "I like tea. / I’d like some tea.",
+        "What does she like? / What’s she like?"
+      ],
+      "ja": [
+        "I like tea. は普段から紅茶が好き。I’d like some tea. は今、紅茶をいただきたいという希望。",
+        "What does she like? は彼女の好みを尋ねる。What’s she like? は性格や人柄など、彼女がどんな人かを尋ねる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "enjoy",
+        "note": {
+          "en": "Emphasizes pleasure. Use enjoy doing.",
+          "ja": "楽しさを強調する。動詞を続けるなら enjoy doing。"
+        }
+      },
+      {
+        "word": "be fond of",
+        "note": {
+          "en": "Expresses affection or a lasting liking.",
+          "ja": "愛着や長く続く好みを表す。"
+        }
+      },
+      {
+        "word": "similar to",
+        "note": {
+          "en": "Describes resemblance.",
+          "ja": "前置詞 like と同じく類似を表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The verb comes from Old English līcian, “to please”. Like meaning “similar to” goes back to Old English gelīc, related to German gleich.",
+      "ja": "動詞は古英語 līcian（喜ばせる）に由来。「似ている」の like は古英語 gelīc にさかのぼり、ドイツ語 gleich と同系。"
+    },
+    "equivalents": {
+      "de": "mögen / wie",
+      "it": "piacere / come",
+      "fr": "aimer / comme",
+      "es": "gustar / como"
+    },
+    "collocations": {
+      "en": [
+        "like something better",
+        "would like to know",
+        "feel like a walk",
+        "look like someone",
+        "sound like a good idea",
+        "likes and dislikes"
+      ],
+      "ja": [
+        "like something better — ～のほうが好きだ",
+        "would like to know — ～を知りたい",
+        "feel like a walk — 散歩したい気分だ",
+        "look like someone — 人に似ている",
+        "sound like a good idea — よい考えに聞こえる",
+        "likes and dislikes — 好き嫌い"
+      ]
+    },
+    "example": {
+      "en": [
+        "I like tea, especially Earl Grey.",
+        "Would you like me to open the window?",
+        "She sings like her mother.",
+        "It looks like we’re early.",
+        "The photo got a hundred likes."
+      ],
+      "ja": [
+        "I like tea, especially Earl Grey. — 紅茶が好きで、特にアールグレイが好きだ。",
+        "Would you like me to open the window? — 窓を開けましょうか。",
+        "She sings like her mother. — 彼女はお母さんのように歌う。",
+        "It looks like we’re early. — どうやら早く着いたみたいだ。",
+        "The photo got a hundred likes. — その写真に100件の「いいね」がついた。"
+      ]
+    }
+  },
+  {
+    "id": "prefer",
+    "sid": "2026-02797",
+    "word": "prefer",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "preference"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "prefer",
+        "prefers",
+        "preferred",
+        "preferring"
+      ],
+      "patterns": [
+        "prefer A to B",
+        "prefer doing A to doing B",
+        "prefer to do A rather than do B",
+        "would prefer + noun / to do",
+        "would prefer someone to do something",
+        "would prefer it if + past tense"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/prɪˈfɝː/",
+        "uk": "/prɪˈfɜː/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to like one option more than another",
+        "to want a particular option in a given situation"
+      ],
+      "ja": [
+        "ほかの選択肢より～のほうを好む。",
+        "その場の選択として～のほうがよい、～を希望する。"
+      ]
+    },
+    "nuance": {
+      "en": "The alternative can be implicit. If someone offers tea or coffee, “I prefer tea” is enough. In “I prefer walking to driving”, to is a preposition. In “I prefer to walk”, it introduces an infinitive. The final r doubles in preferred and preferring.",
+      "ja": "比較相手は文脈からわかれば省略できる。紅茶かコーヒーかと聞かれたら I prefer tea. だけで通じる。prefer walking to driving の to は比較相手を導く前置詞。prefer to walk の to は不定詞の一部。過去形 preferred と現在分詞 preferring は r を重ねる。"
+    },
+    "minimal": {
+      "en": [
+        "I like tea. / I prefer tea to coffee.",
+        "I prefer to walk. / I’d prefer to walk today."
+      ],
+      "ja": [
+        "like tea は紅茶が好きという意味。prefer tea to coffee はコーヒーより紅茶のほうが好きという意味で、コーヒーも好きかもしれない。",
+        "I prefer to walk. は普段の好みとして歩くほうが好き。I’d prefer to walk today. は今日の希望として歩くほうがいいと伝えている。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "like better",
+        "note": {
+          "en": "A conversational alternative with than, as in “I like tea better than coffee.”",
+          "ja": "会話で使いやすい表現。I like tea better than coffee. のように than で比べる。"
+        }
+      },
+      {
+        "word": "would rather",
+        "note": {
+          "en": "Use a bare verb, as in “I’d rather walk.”",
+          "ja": "I’d rather walk. のように直後に動詞の原形を置く。"
+        }
+      },
+      {
+        "word": "favor",
+        "note": {
+          "en": "Often implies support for a particular option or proposal.",
+          "ja": "案や選択肢を有力と考えて支持する場合によく使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin praeferre, “to carry in front” or “to put first”, from prae “before” and ferre “to carry”.",
+      "ja": "ラテン語 praeferre（前に運ぶ、優先する）に由来。prae（前に）と ferre（運ぶ）の組み合わせ。"
+    },
+    "equivalents": {
+      "de": "bevorzugen / lieber mögen",
+      "it": "preferire",
+      "fr": "préférer",
+      "es": "preferir"
+    },
+    "collocations": {
+      "en": [
+        "prefer tea to coffee",
+        "prefer A over B",
+        "strongly prefer",
+        "prefer not to say",
+        "if you prefer",
+        "would prefer it if ..."
+      ],
+      "ja": [
+        "prefer tea to coffee — コーヒーより紅茶が好きだ",
+        "prefer A over B — BよりAを好む",
+        "strongly prefer — 断然～のほうが好きだ",
+        "prefer not to say — 回答を控えたい",
+        "if you prefer — そちらのほうがよければ",
+        "would prefer it if ... — できれば～してほしい"
+      ]
+    },
+    "example": {
+      "en": [
+        "I like both, but I prefer tea.",
+        "I prefer reading on paper to reading on a screen.",
+        "I prefer to walk rather than wait for the bus.",
+        "I’d prefer it if you called first.",
+        "Which would you prefer, a window seat or an aisle seat?"
+      ],
+      "ja": [
+        "I like both, but I prefer tea. — どちらも好きだけど、紅茶のほうが好き。",
+        "I prefer reading on paper to reading on a screen. — 画面で読むより紙で読むほうが好きだ。",
+        "I prefer to walk rather than wait for the bus. — バスを待つより歩くほうが好きだ。",
+        "I’d prefer it if you called first. — できれば先に電話してほしいです。",
+        "Which would you prefer, a window seat or an aisle seat? — 窓側と通路側、どちらの席がよろしいですか。"
+      ]
+    }
   }
 ]
