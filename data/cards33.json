@@ -852,5 +852,235 @@
         "Only afterward did I realize what she meant. — 彼女の言いたかったことがわかったのは、後になってからだった。"
       ]
     }
+  },
+  {
+    "id": "during",
+    "sid": "2026-02763",
+    "word": "during",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "preposition",
+      "time"
+    ],
+    "grammar": {
+      "pos": "preposition",
+      "forms": [
+        "during"
+      ],
+      "patterns": [
+        "during + noun phrase",
+        "during the course of + noun",
+        "at some point during + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdʊr.ɪŋ/",
+        "uk": "/ˈdjʊə.rɪŋ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "at some point within a particular period or event",
+        "over the course of a period or event"
+      ],
+      "ja": [
+        "～の間のある時点で、～の最中に。",
+        "～の期間にわたって、～の間ずっと。"
+      ]
+    },
+    "nuance": {
+      "en": "During tells us when something happens. The verb and context tell us how much of the period it occupies. A phone can ring once during a film, while someone else may sleep through the whole film. Use throughout to stress the entire period.",
+      "ja": "during は出来事がどの期間に起きたかを示す。期間の一部か全体かは動詞や文脈で決まる。during the film なら、電話が一度鳴った場合にも、映画の間ずっと寝ていた場合にも使える。全期間を強調するなら throughout が明確。"
+    },
+    "minimal": {
+      "en": [
+        "I took notes during the meeting. / I took notes while we met.",
+        "I slept during the flight. / I slept for two hours."
+      ],
+      "ja": [
+        "during の後には the meeting という名詞句、while の後には we met という主語と動詞のある節が続く。",
+        "during the flight は「いつ寝たか」に、for two hours は「どれだけ長く寝たか」に答える。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "while",
+        "note": {
+          "en": "Introduces a clause describing a simultaneous event.",
+          "ja": "同時に起きていることを節で示す接続詞。"
+        }
+      },
+      {
+        "word": "throughout",
+        "note": {
+          "en": "Emphasizes the whole period or repeated events across it.",
+          "ja": "期間全体にわたる継続や反復を強調する。"
+        }
+      },
+      {
+        "word": "in the course of",
+        "note": {
+          "en": "Often used in more formal descriptions of a process.",
+          "ja": "「～の過程で」というやや硬い表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Originally the present participle of dure, meaning “to last”, from Latin durare via French.",
+      "ja": "「持続する」を意味する動詞 dure の現在分詞に由来。フランス語を経てラテン語の durare にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "während",
+      "it": "durante",
+      "fr": "pendant / au cours de",
+      "es": "durante"
+    },
+    "collocations": {
+      "en": [
+        "during the day",
+        "during the night",
+        "during rush hour",
+        "during the break",
+        "during the first week",
+        "at some point during the trip"
+      ],
+      "ja": [
+        "during the day — 日中に",
+        "during the night — 夜の間に",
+        "during rush hour — ラッシュ時に",
+        "during the break — 休憩中に",
+        "during the first week — 最初の１週間に",
+        "at some point during the trip — 旅行中のどこかの時点で"
+      ]
+    },
+    "example": {
+      "en": [
+        "During the meeting, Leo prepared lunch.",
+        "My phone rang twice during the film.",
+        "Please remain seated during takeoff.",
+        "I learned a lot during my stay in Hamburg."
+      ],
+      "ja": [
+        "During the meeting, Leo prepared lunch. — 会議中にレオが昼食を用意した。",
+        "My phone rang twice during the film. — 映画の最中に携帯が２回鳴った。",
+        "Please remain seated during takeoff. — 離陸中は座席にお座りください。",
+        "I learned a lot during my stay in Hamburg. — ハンブルク滞在中に多くのことを学んだ。"
+      ]
+    }
+  },
+  {
+    "id": "meanwhile",
+    "sid": "2026-02764",
+    "word": "meanwhile",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "adverb",
+      "time"
+    ],
+    "grammar": {
+      "pos": "adverb",
+      "forms": [
+        "meanwhile"
+      ],
+      "patterns": [
+        "Meanwhile, + clause",
+        "subject + meanwhile + verb",
+        "in the meanwhile"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈmiːn.waɪl/",
+        "uk": "/ˈmiːn.waɪl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "at the same time, often in another place",
+        "in the time before something else happens"
+      ],
+      "ja": [
+        "それと同時に、一方そのころ。",
+        "それまでの間に、待っている間に。"
+      ]
+    },
+    "nuance": {
+      "en": "Meanwhile shifts attention to a parallel event or fills a gap before the next event. It often starts a new sentence. When it means “at the same time”, it can also highlight a contrast between two situations.",
+      "ja": "meanwhile は同じ時間帯の別の出来事に話を移す副詞。別の場所に場面が切り替わるときは「一方そのころ」、次の予定までの時間を使うときは「それまでの間に」が自然。文頭で使うときは普通、後にコンマを置く。"
+    },
+    "minimal": {
+      "en": [
+        "During the meeting, Leo prepared lunch. / We were in a meeting. Meanwhile, Leo prepared lunch.",
+        "We were in a meeting. Meanwhile, Leo prepared lunch. / We were in a meeting. Afterward, Leo prepared lunch."
+      ],
+      "ja": [
+        "during the meeting は会議を時間の目印にしている。Meanwhile は会議中の私たちから、同じころ昼食を作っていたレオに話を移す。",
+        "Meanwhile ならレオが昼食を用意したのは会議中。Afterward なら会議が終わった後。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "in the meantime",
+        "note": {
+          "en": "Especially natural when waiting for the next event.",
+          "ja": "次の出来事を待つ間の話に特に自然。"
+        }
+      },
+      {
+        "word": "at the same time",
+        "note": {
+          "en": "Makes simultaneity explicit.",
+          "ja": "同時に起きることを明示する。"
+        }
+      },
+      {
+        "word": "while",
+        "note": {
+          "en": "Links two events within one sentence.",
+          "ja": "接続詞として２つの出来事を１文の中で結ぶ。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From mean in the sense “intermediate” and while meaning “a period of time”.",
+      "ja": "「中間の」という意味の mean と「しばらくの時間」を表す while が結びついた語。"
+    },
+    "equivalents": {
+      "de": "inzwischen / unterdessen",
+      "it": "nel frattempo / intanto",
+      "fr": "pendant ce temps / en attendant",
+      "es": "mientras tanto / entretanto"
+    },
+    "collocations": {
+      "en": [
+        "meanwhile, back at home",
+        "meanwhile, elsewhere",
+        "meanwhile, in Tokyo",
+        "in the meanwhile"
+      ],
+      "ja": [
+        "meanwhile, back at home — 一方そのころ、家では",
+        "meanwhile, elsewhere — 一方そのころ、別の場所では",
+        "meanwhile, in Tokyo — 一方そのころ、東京では",
+        "in the meanwhile — それまでの間に"
+      ]
+    },
+    "example": {
+      "en": [
+        "We were in a meeting. Meanwhile, Leo prepared lunch.",
+        "The train leaves in an hour. Meanwhile, let’s get some coffee.",
+        "Let the pasta cook. Meanwhile, grate the cheese.",
+        "Sales rose sharply. Costs, meanwhile, stayed flat."
+      ],
+      "ja": [
+        "We were in a meeting. Meanwhile, Leo prepared lunch. — 私たちは会議中だった。その間にレオが昼食を用意した。",
+        "The train leaves in an hour. Meanwhile, let’s get some coffee. — 列車の出発まで１時間ある。それまでコーヒーでも飲もう。",
+        "Let the pasta cook. Meanwhile, grate the cheese. — パスタをゆでている間にチーズをすりおろそう。",
+        "Sales rose sharply. Costs, meanwhile, stayed flat. — 売上は急増した。一方、費用は横ばいだった。"
+      ]
+    }
   }
 ]
