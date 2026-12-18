@@ -11321,5 +11321,245 @@
         "The old bookshop has plenty of atmosphere. — その古い書店には独特の風情がある。"
       ]
     }
+  },
+  {
+    "id": "temperature",
+    "sid": "2026-02724",
+    "word": "temperature",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "weather",
+      "health"
+    ],
+    "grammar": {
+      "pos": "countable and uncountable noun",
+      "forms": [
+        "temperature",
+        "temperatures"
+      ],
+      "patterns": [
+        "the temperature of + noun",
+        "at a temperature of + number + degrees",
+        "at room temperature",
+        "take someone’s temperature",
+        "have / run a temperature"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈtem.prə.tʃɚ/",
+        "uk": "/ˈtem.prə.tʃə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a measure of how hot or cold something is, including the air or a person’s body",
+        "a higher body temperature than usual, especially in ‘have a temperature’"
+      ],
+      "ja": [
+        "温度。天候の話では気温、人の体については体温。",
+        "特に have a temperature の形で、平熱より高い体温、発熱。"
+      ]
+    },
+    "nuance": {
+      "en": "Temperature can be high, normal, or low. ‘Take my temperature’ means to measure it. In ‘I’ve got a temperature’, especially in British English, the word implies a fever. When asking about the weather, ‘What’s the temperature?’ asks for a number.",
+      "ja": "temperature 自体は高温・平温・低温のどれにも使える。take my temperature は「私の体温を測る」。特にイギリス英語で I’ve got a temperature. と言うと「熱がある」という意味になる。天気の話で What’s the temperature? と聞くと、気温が何度かを尋ねている。"
+    },
+    "minimal": {
+      "en": [
+        "I took my temperature. / I had a temperature.",
+        "What’s the weather like? / What’s the temperature?"
+      ],
+      "ja": [
+        "took は体温を測ったという行為。had は熱があったという状態。",
+        "weather は晴れか雨かなど天気全般を、temperature は気温が何度かを尋ねている。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "fever",
+        "note": {
+          "en": "An unusually high body temperature, as in ‘have a fever’.",
+          "ja": "体温が通常より高い状態。have a temperature の意味で使える。"
+        }
+      },
+      {
+        "word": "reading",
+        "note": {
+          "en": "A value shown by an instrument, such as a thermometer.",
+          "ja": "温度計などの計器が示す測定値。"
+        }
+      },
+      {
+        "word": "heat",
+        "note": {
+          "en": "In everyday speech, the quality of being hot or a period of hot weather.",
+          "ja": "日常語では熱さや暑さを指す。気温の数値を尋ねるときは temperature を使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin temperatura ‘a due mixture, moderation’, from temperare ‘to mix or regulate’. The sense developed toward degrees of heat and cold.",
+      "ja": "ラテン語 temperare（混ぜ合わせる、調節する）から派生した temperatura（適切な配合、節度）に由来。のちに温冷の度合いを表すようになった。"
+    },
+    "equivalents": {
+      "de": "Temperatur / Körpertemperatur / Fieber",
+      "it": "temperatura / febbre",
+      "fr": "température / fièvre",
+      "es": "temperatura / fiebre"
+    },
+    "collocations": {
+      "en": [
+        "at room temperature",
+        "body temperature",
+        "take someone’s temperature",
+        "run a temperature",
+        "temperatures below freezing",
+        "a sharp drop in temperature"
+      ],
+      "ja": [
+        "at room temperature — 室温で",
+        "body temperature — 体温",
+        "take someone’s temperature — 人の体温を測る",
+        "run a temperature — 熱がある",
+        "temperatures below freezing — 氷点下の気温",
+        "a sharp drop in temperature — 急激な温度低下"
+      ]
+    },
+    "example": {
+      "en": [
+        "The temperature dropped below freezing overnight.",
+        "Let the butter come to room temperature.",
+        "I took my temperature, but it was normal.",
+        "I’ve got a temperature and a sore throat."
+      ],
+      "ja": [
+        "The temperature dropped below freezing overnight. — 夜のうちに気温が氷点下まで下がった。",
+        "Let the butter come to room temperature. — バターを室温に戻しておいて。",
+        "I took my temperature, but it was normal. — 体温を測ったけど、平熱だった。",
+        "I’ve got a temperature and a sore throat. — 熱があって喉も痛いんだ。"
+      ]
+    }
+  },
+  {
+    "id": "fever",
+    "sid": "2026-02725",
+    "word": "fever",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "health",
+      "emotions"
+    ],
+    "grammar": {
+      "pos": "countable and uncountable noun",
+      "forms": [
+        "fever",
+        "fevers"
+      ],
+      "patterns": [
+        "have / run a fever",
+        "come down with a fever",
+        "a fever of + noun",
+        "be in a fever of excitement",
+        "catch + noun + fever"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈfiː.vɚ/",
+        "uk": "/ˈfiː.və/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a condition in which body temperature is unusually high, especially during an illness",
+        "intense excitement or enthusiasm, often shared by many people"
+      ],
+      "ja": [
+        "病気のときなどに体温が通常より高くなること。発熱、熱。",
+        "人々の間に広がる熱狂、興奮、～熱。"
+      ]
+    },
+    "nuance": {
+      "en": "‘I have a fever’ is a common way to report a symptom. In a list of symptoms, fever often appears without an article. ‘The fever broke’ means the high temperature began to come down. In ‘football fever’, the image of heat conveys widespread excitement.",
+      "ja": "自分の症状を伝えるときは I have a fever. が自然。症状の列挙では fever と無冠詞でも使う。The fever broke. は「熱が下がり始めた」。football fever はサッカーに大勢が熱狂する様子を表す。"
+    },
+    "minimal": {
+      "en": [
+        "I took my temperature. / I was running a fever.",
+        "She had a fever. / She felt feverish."
+      ],
+      "ja": [
+        "体温を測っただけなら took my temperature。熱が出ていた状態は was running a fever。",
+        "had a fever は熱があったこと。felt feverish は本人が熱っぽく感じたことに焦点がある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "a high temperature",
+        "note": {
+          "en": "A common everyday expression for a fever.",
+          "ja": "体温が高いこと。日常的な「発熱」の言い方。"
+        }
+      },
+      {
+        "word": "pyrexia",
+        "note": {
+          "en": "A medical term for fever.",
+          "ja": "発熱を指す医学用語。"
+        }
+      },
+      {
+        "word": "frenzy",
+        "note": {
+          "en": "Intense excitement, often with uncontrolled activity.",
+          "ja": "激しい興奮。行動に歯止めが利かない含みもある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin febris ‘fever’, also the source of German Fieber, Italian febbre, French fièvre and Spanish fiebre.",
+      "ja": "ラテン語 febris（熱、発熱）に由来。ドイツ語 Fieber、イタリア語 febbre、フランス語 fièvre、スペイン語 fiebre も同じ語源を持つ。"
+    },
+    "equivalents": {
+      "de": "Fieber",
+      "it": "febbre",
+      "fr": "fièvre",
+      "es": "fiebre"
+    },
+    "collocations": {
+      "en": [
+        "a high fever",
+        "a low-grade fever",
+        "run a fever",
+        "the fever breaks",
+        "a fever of excitement",
+        "reach fever pitch"
+      ],
+      "ja": [
+        "a high fever — 高熱",
+        "a low-grade fever — 微熱",
+        "run a fever — 熱がある",
+        "the fever breaks — 熱が下がり始める",
+        "a fever of excitement — 興奮のるつぼ",
+        "reach fever pitch — 興奮が最高潮に達する"
+      ]
+    },
+    "example": {
+      "en": [
+        "I woke up with a fever this morning.",
+        "Her fever finally broke during the night.",
+        "World Cup fever swept through the city."
+      ],
+      "ja": [
+        "I woke up with a fever this morning. — 今朝起きたら熱があった。",
+        "Her fever finally broke during the night. — 夜のうちに彼女の熱がようやく下がり始めた。",
+        "World Cup fever swept through the city. — 街じゅうがワールドカップの熱気に包まれた。"
+      ]
+    }
   }
 ]
