@@ -12252,5 +12252,214 @@
         "Several balusters were missing from the staircase balustrade. — 階段の欄干は手すり子が何本か抜けていた。"
       ]
     }
+  },
+  {
+    "id": "baluster",
+    "sid": "2026-02856",
+    "word": "baluster",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "noun",
+      "architecture"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "baluster",
+        "balusters"
+      ],
+      "patterns": [
+        "a row of balusters",
+        "the gap between the balusters",
+        "a baluster supporting a handrail"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈbæl.ə.stɚ/",
+        "uk": "/ˈbæl.ə.stə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "one of a series of short upright posts that support a rail along a staircase, balcony or terrace"
+      ],
+      "ja": [
+        "手すり子。階段やバルコニー、テラスの欄干に並び、上の手すりを支える短い支柱の一本。"
+      ]
+    },
+    "nuance": {
+      "en": "A baluster is one of the repeated uprights under a rail. A larger post at the foot or turn of a staircase is called a newel post. The whole assembly is a balustrade.",
+      "ja": "手すりの下に同じような形で何本も並ぶ縦の部材が baluster。階段の上り口や曲がり角に立つ太い親柱は newel post。支柱と手すりを組み合わせた欄干全体は balustrade。"
+    },
+    "minimal": {
+      "en": [
+        "The carpenter replaced a baluster. / The carpenter replaced the handrail.",
+        "A baluster was cracked. / The balustrade was cracked."
+      ],
+      "ja": [
+        "a baluster は縦に並ぶ支柱のうち１本を交換した。the handrail は階段に沿って手でつかむ部分を交換した。",
+        "a baluster は支柱１本にひびがあった。the balustrade は欄干にひびがあったという意味で、どの部材かまでは特定していない。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "spindle",
+        "note": {
+          "en": "Often used for a slender wooden baluster on a staircase.",
+          "ja": "特に階段の細い木製の手すり子を指すことが多い。"
+        }
+      },
+      {
+        "word": "upright",
+        "note": {
+          "en": "A general term for a vertical support.",
+          "ja": "垂直に立つ支持材の総称。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Italian balaustro via French balustre. The name refers to the resemblance of a shaped post to a pomegranate flower.",
+      "ja": "イタリア語 balaustro からフランス語 balustre を経て英語に入った。ふくらみのある支柱の形をザクロの花に見立てた名称。"
+    },
+    "equivalents": {
+      "de": "Baluster / Geländerstab",
+      "it": "balaustro",
+      "fr": "balustre",
+      "es": "balaustre"
+    },
+    "collocations": {
+      "en": [
+        "a row of balusters",
+        "a turned wooden baluster",
+        "a carved stone baluster",
+        "baluster spacing"
+      ],
+      "ja": [
+        "a row of balusters — 一列に並んだ手すり子",
+        "a turned wooden baluster — 旋盤で削り出した木製の手すり子",
+        "a carved stone baluster — 彫刻を施した石の手すり子",
+        "baluster spacing — 手すり子の間隔"
+      ]
+    },
+    "example": {
+      "en": [
+        "One of the wooden balusters had come loose.",
+        "The cat peered through the gap between two balusters.",
+        "A row of stone balusters supported the rail."
+      ],
+      "ja": [
+        "One of the wooden balusters had come loose. — 木製の手すり子が１本ぐらついていた。",
+        "The cat peered through the gap between two balusters. — 猫が手すり子の隙間からのぞいていた。",
+        "A row of stone balusters supported the rail. — 石の手すり子が一列に並び、手すりを支えていた。"
+      ]
+    }
+  },
+  {
+    "id": "handrail",
+    "sid": "2026-02857",
+    "word": "handrail",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "architecture",
+      "daily life"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "handrail",
+        "handrails"
+      ],
+      "patterns": [
+        "hold on to the handrail",
+        "a handrail along + wall",
+        "a handrail on either side of + stairs"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈhænd.reɪl/",
+        "uk": "/ˈhænd.reɪl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a rail that people hold for support or balance, especially beside stairs, ramps or walkways"
+      ],
+      "ja": [
+        "階段やスロープ、通路などで、体を支えたりバランスを取ったりするために手でつかむ手すり。"
+      ]
+    },
+    "nuance": {
+      "en": "Handrail identifies the part you grip. It may sit on top of a row of balusters or be fixed directly to a wall. The moving strip you hold on an escalator is also a handrail.",
+      "ja": "handrail は手で握る部分を指す。手すり子（balusters）の上に載っているものも、壁に直接取り付けたものも含む。エスカレーターで手を置く動くベルトも handrail。"
+    },
+    "minimal": {
+      "en": [
+        "She gripped the handrail. / She leaned against the balustrade.",
+        "The handrail was loose. / A baluster was loose."
+      ],
+      "ja": [
+        "gripped the handrail は手で握る部分をつかんだ。leaned against the balustrade は欄干に体をもたせかけた。",
+        "the handrail は握る部分がぐらついていた。a baluster はその下に並ぶ縦の支柱の１本がぐらついていた。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "banister",
+        "note": {
+          "en": "Usually a handrail or the whole railing beside a staircase.",
+          "ja": "主に階段の手すり。支柱を含む全体を指すこともある。"
+        }
+      },
+      {
+        "word": "grab bar",
+        "note": {
+          "en": "Often a short fixed bar for support, especially in a bathroom.",
+          "ja": "浴室などで体を支えるための短い固定式の手すり。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A compound of hand and rail, named for the way the rail is used.",
+      "ja": "hand（手）と rail（横木、柵の棒）を組み合わせ、手でつかむ用途を示した語。"
+    },
+    "equivalents": {
+      "de": "Handlauf",
+      "it": "corrimano",
+      "fr": "main courante",
+      "es": "pasamanos"
+    },
+    "collocations": {
+      "en": [
+        "grip the handrail",
+        "run a hand along the handrail",
+        "a wall-mounted handrail",
+        "an escalator handrail",
+        "install a handrail"
+      ],
+      "ja": [
+        "grip the handrail — 手すりをしっかり握る",
+        "run a hand along the handrail — 手すりに沿って手を滑らせる",
+        "a wall-mounted handrail — 壁付けの手すり",
+        "an escalator handrail — エスカレーターの移動手すり",
+        "install a handrail — 手すりを取り付ける"
+      ]
+    },
+    "example": {
+      "en": [
+        "Please hold on to the handrail.",
+        "A wooden handrail ran along the wall beside the stairs.",
+        "The ramp has handrails on both sides."
+      ],
+      "ja": [
+        "Please hold on to the handrail. — 手すりにおつかまりください。",
+        "A wooden handrail ran along the wall beside the stairs. — 階段脇の壁に沿って木製の手すりが続いていた。",
+        "The ramp has handrails on both sides. — スロープの両側に手すりが付いている。"
+      ]
+    }
   }
 ]
