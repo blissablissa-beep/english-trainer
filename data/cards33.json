@@ -12677,5 +12677,129 @@
         "How did you get out of that predicament? — その窮地をどうやって切り抜けたの？"
       ]
     }
+  },
+  {
+    "id": "watershed",
+    "sid": "2026-02860",
+    "word": "watershed",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "geography",
+      "history"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "watershed",
+        "watersheds"
+      ],
+      "patterns": [
+        "a watershed in + field or history",
+        "a watershed for + group",
+        "mark a watershed",
+        "a watershed moment",
+        "the watershed between A and B",
+        "after the watershed"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈwɑː.t̬ɚ.ʃed/",
+        "uk": "/ˈwɔː.tə.ʃed/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "an event or point in time that marks a major change",
+        "a boundary separating areas that drain into different rivers or seas",
+        "an area of land that drains to a common outlet, especially in North American usage",
+        "in British broadcasting, the time after which programs unsuitable for children may be shown"
+      ],
+      "ja": [
+        "物事の流れが大きく変わる節目、画期的な転機、分水嶺。",
+        "雨水が異なる川や海へ流れる地域を分ける境界、分水界。",
+        "特に北米で、雨水などが同じ地点に集まる土地の範囲、流域。",
+        "英国の放送で、子ども向けでない番組を放送できる時間帯に切り替わる時刻。"
+      ]
+    },
+    "nuance": {
+      "en": "A watershed divides a story into a distinct before and after. In geography, look for clues about shape. A ridge can form a watershed between rivers, while a watershed measured in square miles is a drainage basin.",
+      "ja": "比喩では、出来事の前後で時代や状況をはっきり区切れるほどの転機を指す。地理では線か面かに注目。尾根が二つの川を隔てるなら「分水界」、面積を平方キロメートルで示しているなら「流域」と読める。"
+    },
+    "minimal": {
+      "en": [
+        "The ruling was a milestone in patent law. / The ruling was a watershed in patent law.",
+        "The trail follows the watershed. / The project protects the entire watershed."
+      ],
+      "ja": [
+        "milestone は特許法の歴史に残る重要な節目。watershed はその判決を境に特許法の流れが大きく変わったことまで示す。",
+        "follows the watershed は登山道が分水界に沿って延びること。protects the entire watershed は流域全体を保護すること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "turning point",
+        "note": {
+          "en": "A change of direction, also common for personal experiences.",
+          "ja": "個人の人生などにも広く使える転機。"
+        }
+      },
+      {
+        "word": "drainage divide",
+        "note": {
+          "en": "The boundary between drainage basins.",
+          "ja": "隣り合う流域の境界線、分水界。"
+        }
+      },
+      {
+        "word": "drainage basin",
+        "note": {
+          "en": "The land from which water drains to a common outlet.",
+          "ja": "水が同じ流出口に集まる土地の範囲、流域。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Modeled on German Wasserscheide, literally a divide between waters. The geographical boundary gave rise to the figurative sense of a historical divide.",
+      "ja": "ドイツ語 Wasserscheide（分水界）を手本にした語。水の流れる方向を分ける境界から、歴史の流れを分ける転機という比喩が生まれた。"
+    },
+    "equivalents": {
+      "de": "Wendepunkt / Wasserscheide / Einzugsgebiet",
+      "it": "svolta / spartiacque / bacino idrografico",
+      "fr": "tournant / ligne de partage des eaux / bassin versant",
+      "es": "punto de inflexión / divisoria de aguas / cuenca hidrográfica"
+    },
+    "collocations": {
+      "en": [
+        "a watershed moment",
+        "mark a watershed in",
+        "a watershed year for the industry",
+        "watershed management",
+        "after the watershed"
+      ],
+      "ja": [
+        "a watershed moment — 歴史的な転機",
+        "mark a watershed in — ～の大きな転機となる",
+        "a watershed year for the industry — 業界にとって転機となった年",
+        "watershed management — 流域管理",
+        "after the watershed — 英国で成人向けの内容も放送できる時刻を過ぎて"
+      ]
+    },
+    "example": {
+      "en": [
+        "The ruling marked a watershed in the history of patent law.",
+        "The ridge forms the watershed between the two rivers.",
+        "The river’s watershed covers three states.",
+        "The documentary aired after the watershed."
+      ],
+      "ja": [
+        "The ruling marked a watershed in the history of patent law. — その判決は特許法の歴史における分水嶺となった。",
+        "The ridge forms the watershed between the two rivers. — その尾根が二つの川の分水界になっている。",
+        "The river’s watershed covers three states. — その川の流域は３州にまたがっている。",
+        "The documentary aired after the watershed. — そのドキュメンタリーは子ども向けの放送時間帯が終わってから放映された。"
+      ]
+    }
   }
 ]
