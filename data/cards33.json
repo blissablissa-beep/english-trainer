@@ -10266,5 +10266,262 @@
         "The priest performed the rite of baptism. — 司祭が洗礼式を執り行った。"
       ]
     }
+  },
+  {
+    "id": "death",
+    "sid": "2026-02840",
+    "word": "death",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "life"
+    ],
+    "grammar": {
+      "pos": "countable and uncountable noun",
+      "forms": [
+        "death",
+        "deaths"
+      ],
+      "patterns": [
+        "the death of someone",
+        "someone’s death",
+        "a death in the family",
+        "death from + cause",
+        "at the time of someone’s death"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/deθ/",
+        "uk": "/deθ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the end of life as a general concept",
+        "an occasion on which a person or other living thing dies",
+        "the end or disappearance of something"
+      ],
+      "ja": [
+        "生命が終わること、死。",
+        "個々の死亡、死去。",
+        "物事の終焉、消滅。"
+      ]
+    },
+    "nuance": {
+      "en": "Death as a general idea is uncountable, as in life and death. Individual deaths can be counted. A death in the family is a discreet way to explain an absence. The final sound in death is /θ/, as in think.",
+      "ja": "life and death（生と死）のように概念としての死は不可算。個々の死亡は two deaths のように数えられる。a death in the family は誰が亡くなったかを明かさず「身内に不幸があった」と伝える言い方。語末は think の最初と同じ /θ/。"
+    },
+    "minimal": {
+      "en": [
+        "We mourned her death. / We mourned the dead.",
+        "He died in May. / His death came as a shock."
+      ],
+      "ja": [
+        "her death は彼女が亡くなったこと。the dead は亡くなった人々を指す。",
+        "died は「亡くなった」という動詞で、亡くなった時期を伝える。His death は「彼の死」という名詞句で、周囲に衝撃を与えた出来事を主語にしている。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "passing",
+        "note": {
+          "en": "A gentler way to refer to someone’s death.",
+          "ja": "人の死をやわらかく伝える「逝去」。"
+        }
+      },
+      {
+        "word": "demise",
+        "note": {
+          "en": "Formal for death and also common for the end of an institution or practice.",
+          "ja": "人の死を表す硬い語。組織や慣習の消滅にもよく使う。"
+        }
+      },
+      {
+        "word": "fatality",
+        "note": {
+          "en": "A death resulting from an event such as an accident.",
+          "ja": "事故などによる死亡や死亡者。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English dēaþ, related to German Tod and English dead.",
+      "ja": "古英語 dēaþ に由来。ドイツ語の Tod（死）や英語の dead と同系。"
+    },
+    "equivalents": {
+      "de": "Tod / Todesfall",
+      "it": "morte / decesso",
+      "fr": "mort / décès",
+      "es": "muerte / fallecimiento"
+    },
+    "collocations": {
+      "en": [
+        "life and death",
+        "the cause of death",
+        "a sudden death",
+        "the anniversary of her death",
+        "mourn someone’s death",
+        "a matter of life and death",
+        "be scared to death"
+      ],
+      "ja": [
+        "life and death — 生と死",
+        "the cause of death — 死因",
+        "a sudden death — 突然の死",
+        "the anniversary of her death — 彼女の命日",
+        "mourn someone’s death — 人の死を悼む",
+        "a matter of life and death — 生死にかかわる問題",
+        "be scared to death — 死ぬほど怖がる"
+      ]
+    },
+    "example": {
+      "en": [
+        "There’s been a death in the family.",
+        "The novel was published after the author’s death.",
+        "The report recorded three deaths.",
+        "Some predicted the death of the printed book."
+      ],
+      "ja": [
+        "There’s been a death in the family. — 身内に不幸がありました。",
+        "The novel was published after the author’s death. — その小説は作者の死後に出版された。",
+        "The report recorded three deaths. — 報告書には３人の死亡が記録されていた。",
+        "Some predicted the death of the printed book. — 紙の本の時代が終わると予想した人もいた。"
+      ]
+    }
+  },
+  {
+    "id": "dead",
+    "sid": "2026-02841",
+    "word": "dead",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "adjective",
+      "adverb",
+      "life"
+    ],
+    "grammar": {
+      "pos": "adjective and adverb",
+      "forms": [
+        "dead"
+      ],
+      "patterns": [
+        "be dead",
+        "have been dead for + period",
+        "the dead + plural verb",
+        "a dead battery",
+        "dead + adjective",
+        "stop dead"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ded/",
+        "uk": "/ded/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "no longer alive",
+        "no longer working or out of power",
+        "without activity or lively interest",
+        "people who have died, in the expression the dead",
+        "completely, exactly or abruptly, depending on the expression"
+      ],
+      "ja": [
+        "死んでいる、すでに亡くなっている。",
+        "機器が動かない、電池が切れている。",
+        "活気がない、閑散とした。",
+        "the dead で、亡くなった人々。",
+        "副詞で、まったく、ちょうど、ぴたりと。"
+      ]
+    },
+    "nuance": {
+      "en": "Die describes the event and dead describes the state that follows. “He’s dead” is direct. When breaking the news gently, people often say “He’s passed away.” In “My phone is dead”, the battery may simply need charging.",
+      "ja": "die は亡くなるという出来事、dead はその後の状態を表す。He’s dead. は直接的な響き。訃報をやわらかく伝えるなら He’s passed away. などを使う。My phone is dead. は単にスマホの充電が切れた場合にも使える。"
+    },
+    "minimal": {
+      "en": [
+        "He died ten years ago. / He’s been dead for ten years.",
+        "My phone died. / My phone is dead."
+      ],
+      "ja": [
+        "died ten years ago は10年前に亡くなったと時点を示す。has been dead for ten years は亡くなってから10年たつと経過期間を示す。",
+        "My phone died. はスマホの電源が落ちた瞬間に、My phone is dead. は今使えない状態に焦点がある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "deceased",
+        "note": {
+          "en": "A formal word for a person who has died.",
+          "ja": "亡くなった人について使う公的で硬い表現。"
+        }
+      },
+      {
+        "word": "late",
+        "note": {
+          "en": "Used before a name or title, as in “my late father”.",
+          "ja": "my late father（亡き父）のように名詞の前に置く。"
+        }
+      },
+      {
+        "word": "lifeless",
+        "note": {
+          "en": "Showing no sign of life or energy.",
+          "ja": "生命の兆しや活気が見られない。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English dēad, related to German tot and English death.",
+      "ja": "古英語 dēad に由来。ドイツ語の tot（死んでいる）や英語の death と同系。"
+    },
+    "equivalents": {
+      "de": "tot / leer / völlig",
+      "it": "morto / scarico / del tutto",
+      "fr": "mort / à plat / complètement",
+      "es": "muerto / descargado / completamente"
+    },
+    "collocations": {
+      "en": [
+        "dead leaves",
+        "a dead battery",
+        "a dead end",
+        "dead silence",
+        "dead tired",
+        "dead serious",
+        "dead center",
+        "stop dead in your tracks"
+      ],
+      "ja": [
+        "dead leaves — 枯れ葉",
+        "a dead battery — 切れた電池、上がったバッテリー",
+        "a dead end — 行き止まり、行き詰まり",
+        "dead silence — 水を打ったような静けさ",
+        "dead tired — へとへとで",
+        "dead serious — 大まじめで",
+        "dead center — ど真ん中",
+        "stop dead in your tracks — その場でぴたりと足を止める"
+      ]
+    },
+    "example": {
+      "en": [
+        "The tree looks dead, but there are new buds on it.",
+        "The dead were remembered at a ceremony.",
+        "My phone’s dead. Can I borrow your charger?",
+        "The town is dead after nine.",
+        "I’m dead serious."
+      ],
+      "ja": [
+        "The tree looks dead, but there are new buds on it. — その木は枯れたように見えるが、新しい芽が出ている。",
+        "The dead were remembered at a ceremony. — 式典で亡くなった人々を追悼した。",
+        "My phone’s dead. Can I borrow your charger? — スマホの充電が切れちゃった。充電器を借りてもいい？",
+        "The town is dead after nine. — その町は９時を過ぎるとひっそりしている。",
+        "I’m dead serious. — 本気で言ってるんだよ。"
+      ]
+    }
   }
 ]
