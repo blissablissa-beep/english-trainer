@@ -10773,5 +10773,253 @@
         "We missed the last train and ended up walking home. — 終電を逃し、結局歩いて帰ることになった。"
       ]
     }
+  },
+  {
+    "id": "die",
+    "sid": "2026-02844",
+    "word": "die",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun",
+      "life"
+    ],
+    "grammar": {
+      "pos": "intransitive verb and countable noun",
+      "forms": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dice"
+      ],
+      "patterns": [
+        "die of / from + cause",
+        "die in + event",
+        "die at the age of + number",
+        "be dying to do something",
+        "be dying for something",
+        "roll a die"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/daɪ/",
+        "uk": "/daɪ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to stop living",
+        "to stop working, especially when power runs out",
+        "to fade or disappear",
+        "in be dying to or for, to want something very much",
+        "a small object rolled in games to produce a random result",
+        "a tool used to cut or shape material"
+      ],
+      "ja": [
+        "人や動物が死ぬ、植物が枯れる。",
+        "機器などが動かなくなる、電池が切れる。",
+        "音や光などが消える、慣習などが廃れる。",
+        "be dying to / for で、～したくてたまらない、～が欲しくてたまらない。",
+        "名詞で、さいころ１個。",
+        "名詞で、材料の打ち抜きや成形に使う金型。"
+      ]
+    },
+    "nuance": {
+      "en": "Die marks an event. Be dead describes a state. Die of is common with diseases and die from with injuries, though the two overlap. The -ing form is dying. Dyeing means adding color. The traditional plural for the game piece is dice, while tools are dies.",
+      "ja": "die は生命が終わる出来事、be dead はその後の状態を表す。病気には die of、けがには die from がよく使われるが、重なる場合もある。die の進行形は dying。dyeing は「染めている」。名詞の複数形はさいころなら伝統的に dice、金型なら dies。"
+    },
+    "minimal": {
+      "en": [
+        "He died three years ago. / He has been dead for three years.",
+        "My phone died. / My phone is dying."
+      ],
+      "ja": [
+        "died three years ago は亡くなった時点を示す。has been dead for three years は亡くなってからの期間を示す。",
+        "My phone died. はスマホが動かなくなった。My phone is dying. は充電が切れそうなど、まだかろうじて使える状態。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "pass away",
+        "note": {
+          "en": "A gentler expression for a person’s death.",
+          "ja": "人の死をやわらかく伝える「亡くなる」。"
+        }
+      },
+      {
+        "word": "perish",
+        "note": {
+          "en": "Often used for deaths in disasters or harsh conditions.",
+          "ja": "災害や過酷な状況で命を落とす。"
+        }
+      },
+      {
+        "word": "fade",
+        "note": {
+          "en": "Gradually become weaker, as a sound or light does.",
+          "ja": "音や光などが徐々に弱まる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The verb comes from Old Norse deyja. The noun came separately through Old French dé, a gaming piece.",
+      "ja": "動詞は古ノルド語 deyja に由来。名詞は別の系統で、古フランス語 dé（さいころ）を経て英語に入った。"
+    },
+    "equivalents": {
+      "de": "sterben / eingehen / Würfel",
+      "it": "morire / dado",
+      "fr": "mourir / dé",
+      "es": "morir / dado"
+    },
+    "collocations": {
+      "en": [
+        "die of old age",
+        "die in one’s sleep",
+        "die down",
+        "die out",
+        "be dying to know",
+        "roll a die"
+      ],
+      "ja": [
+        "die of old age — 老衰で亡くなる",
+        "die in one’s sleep — 眠っている間に亡くなる",
+        "die down — 風や騒ぎが収まる",
+        "die out — 絶滅する、廃れる",
+        "be dying to know — 知りたくてたまらない",
+        "roll a die — さいころを１個振る"
+      ]
+    },
+    "example": {
+      "en": [
+        "My grandfather died last spring.",
+        "The plant died while I was away.",
+        "The engine suddenly died.",
+        "I’m dying to hear what happened next."
+      ],
+      "ja": [
+        "My grandfather died last spring. — 祖父は去年の春に亡くなった。",
+        "The plant died while I was away. — 留守の間に植物が枯れてしまった。",
+        "The engine suddenly died. — 突然エンジンが止まった。",
+        "I’m dying to hear what happened next. — その後どうなったのか聞きたくてたまらない。"
+      ]
+    }
+  },
+  {
+    "id": "pass away",
+    "sid": "2026-02845",
+    "word": "pass away",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "phrasal verb",
+      "life"
+    ],
+    "grammar": {
+      "pos": "intransitive phrasal verb",
+      "forms": [
+        "pass away",
+        "passes away",
+        "passed away",
+        "passing away"
+      ],
+      "patterns": [
+        "pass away peacefully",
+        "pass away at + age",
+        "pass away in one’s sleep",
+        "pass away after + illness"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌpæs əˈweɪ/",
+        "uk": "/ˌpɑːs əˈweɪ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to die, expressed in a gentle or indirect way"
+      ],
+      "ja": [
+        "亡くなる、息を引き取る。死を婉曲に伝える言い方。"
+      ]
+    },
+    "nuance": {
+      "en": "Pass away is common when sharing news of a death or writing an obituary. It can also be used for a beloved pet. Die is direct and can be perfectly respectful. Pass away alone does not tell us whether the death was peaceful.",
+      "ja": "家族の訃報を伝えるときや死亡記事などで使う。大切なペットにも使える。die は直接的だが、それだけで失礼になるわけではない。pass away 自体は最期の様子を示さないので、「安らかに」と伝えるには peacefully を添える。"
+    },
+    "minimal": {
+      "en": [
+        "My grandfather died last spring. / My grandfather passed away last spring.",
+        "He passed away. / He passed out."
+      ],
+      "ja": [
+        "died は祖父の死を直接伝える。passed away は同じ事実を聞き手に配慮してやわらかく伝える。",
+        "passed away は亡くなったこと。passed out は気を失ったこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "die",
+        "note": {
+          "en": "The direct, general verb for the end of life.",
+          "ja": "生物の死を広く表す基本語。"
+        }
+      },
+      {
+        "word": "pass on",
+        "note": {
+          "en": "Another euphemism for dying. It can also mean handing something to someone else.",
+          "ja": "死を婉曲に表す。「人に伝える、譲る」という別の意味もある。"
+        }
+      },
+      {
+        "word": "breathe one’s last",
+        "note": {
+          "en": "A literary expression for dying.",
+          "ja": "「最期の息を引き取る」という文学的な表現。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Pass and away evoke the image of departing, a familiar indirect way of speaking about death.",
+      "ja": "pass と away が表す「去っていく」というイメージで、死を間接的に表す。"
+    },
+    "equivalents": {
+      "de": "versterben / von uns gehen",
+      "it": "venire a mancare / spegnersi",
+      "fr": "décéder / nous quitter",
+      "es": "fallecer"
+    },
+    "collocations": {
+      "en": [
+        "pass away peacefully",
+        "pass away at home",
+        "pass away unexpectedly",
+        "pass away after a long illness",
+        "the anniversary of someone’s passing"
+      ],
+      "ja": [
+        "pass away peacefully — 安らかに息を引き取る",
+        "pass away at home — 自宅で亡くなる",
+        "pass away unexpectedly — 突然亡くなる",
+        "pass away after a long illness — 長い闘病の末に亡くなる",
+        "the anniversary of someone’s passing — 故人の命日"
+      ]
+    },
+    "example": {
+      "en": [
+        "My grandfather passed away last spring.",
+        "She passed away peacefully at the age of 92.",
+        "I was sorry to hear that your father had passed away."
+      ],
+      "ja": [
+        "My grandfather passed away last spring. — 祖父は昨年の春に他界しました。",
+        "She passed away peacefully at the age of 92. — 彼女は92歳で安らかに息を引き取りました。",
+        "I was sorry to hear that your father had passed away. — お父様のご逝去を伺い、心よりお悔やみ申し上げます。"
+      ]
+    }
   }
 ]
