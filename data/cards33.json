@@ -14185,5 +14185,119 @@
         "The midwife explained the options for analgesia during labor. — 助産師は陣痛を和らげるためにどんな方法があるか説明した。"
       ]
     }
+  },
+  {
+    "id": "anesthesia",
+    "sid": "2026-02873",
+    "word": "anesthesia",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "medicine"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "anesthesia",
+        "anaesthesia"
+      ],
+      "patterns": [
+        "under local anesthesia",
+        "under general anesthesia",
+        "administer anesthesia to someone",
+        "recover from anesthesia"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌæn.əsˈθiː.ʒə/",
+        "uk": "/ˌæn.əsˈθiː.zi.ə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the use of drugs to prevent pain during a medical procedure by causing loss of sensation, consciousness, or both",
+        "loss of sensation in part of the body"
+      ],
+      "ja": [
+        "麻酔。手術や処置の際に薬で感覚や意識を一時的に失わせ、痛みを防ぐこと。",
+        "体の一部の感覚がなくなること。感覚消失。"
+      ]
+    },
+    "nuance": {
+      "en": "Anesthesia is the US spelling and anaesthesia is the British spelling. To describe how a procedure was performed, use under followed by the type of anesthesia, usually without an article.",
+      "ja": "米国では anesthesia、英国では anaesthesia と綴る。「局所麻酔で手術を受けた」は I had surgery under local anesthesia. のように、under の後に通常は冠詞を付けずに麻酔の種類を置く。"
+    },
+    "minimal": {
+      "en": [
+        "She had the procedure under local anesthesia. / She had the procedure under general anesthesia.",
+        "The patient needed analgesia. / The patient needed anesthesia.",
+        "The dentist administered a local anesthetic. / The dentist used local anesthesia."
+      ],
+      "ja": [
+        "local anesthesia（局所麻酔）は処置する狭い範囲の感覚をなくす。general anesthesia（全身麻酔）では意識がなくなる。",
+        "analgesia は痛みを和らげること。anesthesia は感覚や意識を失わせる麻酔を指し、痛み以外の感覚にも影響しうる。",
+        "a local anesthetic は歯科医が投与した局所麻酔薬。local anesthesia は局所麻酔という方法を指す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "loss of sensation",
+        "note": {
+          "en": "Describes the loss of feeling, whatever its cause.",
+          "ja": "原因を問わず、感覚がなくなること。"
+        }
+      },
+      {
+        "word": "numbing",
+        "note": {
+          "en": "A plain way to describe the effect of local anesthesia.",
+          "ja": "局所麻酔で感覚を鈍らせることを表す日常語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Greek an- “without” and aisthēsis “sensation”. Compare analgesia, where the Greek root refers specifically to pain.",
+      "ja": "ギリシャ語の an-（〜がない）と aisthēsis（感覚）に由来。analgesia の algos（痛み）と比べると、語源からも「感覚」と「痛み」の違いがわかる。"
+    },
+    "equivalents": {
+      "de": "Anästhesie / Betäubung",
+      "it": "anestesia",
+      "fr": "anesthésie",
+      "es": "anestesia"
+    },
+    "collocations": {
+      "en": [
+        "local anesthesia",
+        "regional anesthesia",
+        "general anesthesia",
+        "administer anesthesia",
+        "under anesthesia",
+        "recover from anesthesia",
+        "the anesthesia wears off"
+      ],
+      "ja": [
+        "local anesthesia — 局所麻酔",
+        "regional anesthesia — 区域麻酔",
+        "general anesthesia — 全身麻酔",
+        "administer anesthesia — 麻酔をかける",
+        "under anesthesia — 麻酔がかかった状態で",
+        "recover from anesthesia — 麻酔から覚める",
+        "the anesthesia wears off — 麻酔が切れる"
+      ]
+    },
+    "example": {
+      "en": [
+        "I was awake while the doctor removed the mole under local anesthesia.",
+        "The operation was performed under general anesthesia.",
+        "As the anesthesia wore off, I could feel my lower lip again."
+      ],
+      "ja": [
+        "I was awake while the doctor removed the mole under local anesthesia. — 医師が局所麻酔でほくろを取っている間、私はずっと意識があった。",
+        "The operation was performed under general anesthesia. — 手術は全身麻酔で行われた。",
+        "As the anesthesia wore off, I could feel my lower lip again. — 麻酔が切れるにつれて、下唇の感覚が戻ってきた。"
+      ]
+    }
   }
 ]
