@@ -10523,5 +10523,255 @@
         "I’m dead serious. — 本気で言ってるんだよ。"
       ]
     }
+  },
+  {
+    "id": "dead end",
+    "sid": "2026-02842",
+    "word": "dead end",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "adjective",
+      "movement"
+    ],
+    "grammar": {
+      "pos": "countable noun and attributive adjective",
+      "forms": [
+        "dead end",
+        "dead ends",
+        "dead-end"
+      ],
+      "patterns": [
+        "come to a dead end",
+        "hit a dead end",
+        "lead to a dead end",
+        "a dead-end + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌded ˈend/",
+        "uk": "/ˌded ˈend/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a road or passage with no way through",
+        "a situation in which further progress is impossible",
+        "offering no prospect of advancement, especially of a job"
+      ],
+      "ja": [
+        "先に通り抜けられない道や通路、行き止まり。",
+        "それ以上進展が見込めない状況、行き詰まり。",
+        "形容詞で、仕事などに昇進や発展の見込みがない。"
+      ]
+    },
+    "nuance": {
+      "en": "Write the noun as two words, as in “a dead end”. Before a noun, use a hyphen, as in “a dead-end job”. A dead end can mean that one approach has failed even if other options remain.",
+      "ja": "名詞は a dead end と２語で書く。名詞を前から修飾するときは a dead-end job のようにハイフンでつなぐ。調査で hit a dead end と言っても、その手がかりでは先に進めないだけで、別の道が残っていることもある。"
+    },
+    "minimal": {
+      "en": [
+        "We reached the end of the road. / We reached a dead end.",
+        "I left a dead-end job. / I left my job at the end of May."
+      ],
+      "ja": [
+        "the end of the road は道の終点。a dead end は通り抜けられず、引き返す必要がある場所。",
+        "a dead-end job は先の見込みがない仕事。at the end of May は仕事を辞めた時期が５月末だったことを示す。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "cul-de-sac",
+        "note": {
+          "en": "A street closed at one end, often in a residential area.",
+          "ja": "住宅街などにある袋小路。"
+        }
+      },
+      {
+        "word": "impasse",
+        "note": {
+          "en": "A point where negotiations or discussions cannot progress.",
+          "ja": "交渉や議論が進まなくなった状態。"
+        }
+      },
+      {
+        "word": "blind alley",
+        "note": {
+          "en": "An approach that turns out to lead nowhere.",
+          "ja": "進めてみたものの成果につながらない道筋。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Dead in the sense of “inactive” combines with end. The image of a blocked route also describes a lack of progress.",
+      "ja": "先への動きが止まったことを表す dead と end の組み合わせ。道の行き止まりから、物事の行き詰まりにも使う。"
+    },
+    "equivalents": {
+      "de": "Sackgasse",
+      "it": "vicolo cieco",
+      "fr": "impasse",
+      "es": "callejón sin salida"
+    },
+    "collocations": {
+      "en": [
+        "a dead-end street",
+        "hit a dead end",
+        "turn out to be a dead end",
+        "a dead-end job"
+      ],
+      "ja": [
+        "a dead-end street — 行き止まりの道",
+        "hit a dead end — 行き詰まる",
+        "turn out to be a dead end — 結局は行き止まりだとわかる",
+        "a dead-end job — 先の見込みがない仕事"
+      ]
+    },
+    "example": {
+      "en": [
+        "The alley came to a dead end at a brick wall.",
+        "Our patent search hit a dead end, so we tried different keywords.",
+        "She felt trapped in a dead-end job."
+      ],
+      "ja": [
+        "The alley came to a dead end at a brick wall. — 路地はレンガの壁で行き止まりになっていた。",
+        "Our patent search hit a dead end, so we tried different keywords. — 特許調査が行き詰まったので、別のキーワードを試した。",
+        "She felt trapped in a dead-end job. — 彼女は将来性のない仕事から抜け出せずにいると感じていた。"
+      ]
+    }
+  },
+  {
+    "id": "end",
+    "sid": "2026-02843",
+    "word": "end",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "time"
+    ],
+    "grammar": {
+      "pos": "noun and verb",
+      "forms": [
+        "end",
+        "ends",
+        "ended",
+        "ending"
+      ],
+      "patterns": [
+        "at the end of + noun",
+        "by the end of + period",
+        "in the end",
+        "end with + noun",
+        "end in + result",
+        "end up doing something",
+        "put an end to something"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/end/",
+        "uk": "/end/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the final part or point of something",
+        "either of the two outermost points of something long",
+        "a purpose or goal",
+        "to stop or to cause something to stop"
+      ],
+      "ja": [
+        "時間や出来事の終わり、最後の部分。",
+        "細長いものの両端の一方、端。",
+        "目的、目標。",
+        "終わる、終わらせる。"
+      ]
+    },
+    "nuance": {
+      "en": "At the end locates something in time or space. In the end gives the outcome after events unfold. By the end sets a deadline. End can take an object, as in “The chair ended the meeting”, or stand alone, as in “The meeting ended”.",
+      "ja": "at the end は時間や場所の終点を示す。in the end はいろいろあった末の「結局」。by the end は「終わりまでに」と期限を示す。The chair ended the meeting. なら議長が会議を終え、The meeting ended. なら会議が終わった。"
+    },
+    "minimal": {
+      "en": [
+        "At the end of the meeting, we voted. / In the end, we voted.",
+        "I’ll send it at the end of the week. / I’ll send it by the end of the week."
+      ],
+      "ja": [
+        "At the end of the meeting は会議の最後に投票したというタイミング。In the end は話し合いなどを経て結局投票したという結末。",
+        "at the end は週の終わりごろに送る予定。by the end は週の終わりが期限で、それより早く送ってもよい。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "finish",
+        "note": {
+          "en": "Often emphasizes completing a task.",
+          "ja": "仕事などを最後までやり遂げることに重点を置く。"
+        }
+      },
+      {
+        "word": "conclusion",
+        "note": {
+          "en": "The final part of a speech, text or event.",
+          "ja": "話や文章、出来事の締めくくり。"
+        }
+      },
+      {
+        "word": "aim",
+        "note": {
+          "en": "A purpose someone wants to achieve.",
+          "ja": "達成しようとする目的。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English ende, related to German Ende.",
+      "ja": "古英語 ende に由来。ドイツ語の Ende と同系。"
+    },
+    "equivalents": {
+      "de": "Ende / Zweck / enden / beenden",
+      "it": "fine / scopo / finire",
+      "fr": "fin / but / terminer",
+      "es": "fin / extremo / terminar"
+    },
+    "collocations": {
+      "en": [
+        "come to an end",
+        "bring something to an end",
+        "from beginning to end",
+        "at either end",
+        "for hours on end",
+        "a means to an end",
+        "make ends meet"
+      ],
+      "ja": [
+        "come to an end — 終わりを迎える",
+        "bring something to an end — ～を終わらせる",
+        "from beginning to end — 最初から最後まで",
+        "at either end — 両端に",
+        "for hours on end — 何時間もぶっ通しで",
+        "a means to an end — 目的を達成するための手段",
+        "make ends meet — 収入の範囲でやりくりする"
+      ]
+    },
+    "example": {
+      "en": [
+        "The café is at the end of the street.",
+        "Hold the other end of the rope.",
+        "The concert ended with an encore.",
+        "The talks ended in failure.",
+        "We missed the last train and ended up walking home."
+      ],
+      "ja": [
+        "The café is at the end of the street. — カフェは通りの突き当たりにある。",
+        "Hold the other end of the rope. — ロープの反対側の端を持って。",
+        "The concert ended with an encore. — コンサートはアンコールで幕を閉じた。",
+        "The talks ended in failure. — 交渉は失敗に終わった。",
+        "We missed the last train and ended up walking home. — 終電を逃し、結局歩いて帰ることになった。"
+      ]
+    }
   }
 ]
