@@ -22456,5 +22456,105 @@
         "She chose a coral dress for the wedding. — 彼女は結婚式に着ていく服にサンゴ色のワンピースを選んだ。"
       ]
     }
+  },
+  {
+    "id": "sepsis",
+    "sid": "2026-02942",
+    "word": "sepsis",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "noun",
+      "medicine"
+    ],
+    "grammar": {
+      "pos": "uncountable noun",
+      "forms": [
+        "sepsis"
+      ],
+      "patterns": [
+        "develop sepsis",
+        "be diagnosed with sepsis",
+        "be treated for sepsis",
+        "a case of sepsis"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsepsɪs/",
+        "uk": "/ˈsepsɪs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a life-threatening condition in which the body’s response to an infection disrupts the functioning of its own organs"
+      ],
+      "ja": [
+        "敗血症。感染に対する体の反応がうまく調節されず、臓器の働きが損なわれて命に関わる状態。"
+      ]
+    },
+    "nuance": {
+      "en": "Sepsis ends in -s but takes a singular verb. Say “sepsis is” and count individual cases with “cases of sepsis”. The related adjective is septic, as in septic shock.",
+      "ja": "語末に s があっても複数形ではなく、動詞は sepsis is と単数扱い。症例を数えるときは two cases of sepsis（敗血症２例）のように言う。関連する形容詞は septic で、septic shock は「敗血症性ショック」。"
+    },
+    "minimal": {
+      "en": [
+        "The patient developed an infection. / The patient developed sepsis.",
+        "Doctors suspected sepsis. / Doctors diagnosed sepsis."
+      ],
+      "ja": [
+        "an infection は感染症を発症したこと。sepsis は感染に対する体の反応で命に関わる臓器障害が生じたこと。",
+        "suspected sepsis は医師が敗血症の可能性を考えた段階。diagnosed sepsis は敗血症と診断した段階。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "blood poisoning",
+        "note": {
+          "en": "An informal and imprecise term sometimes used for sepsis. Use sepsis in medical writing.",
+          "ja": "敗血症を指して使われることがある通俗的な表現。意味が曖昧なので、医学的な記述では sepsis を使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Greek sēpsis “decay”, related to sēpein “to cause to rot”.",
+      "ja": "ギリシャ語 sēpsis（腐敗）に由来し、sēpein（腐らせる）と同系。"
+    },
+    "equivalents": {
+      "de": "Sepsis",
+      "it": "sepsi",
+      "fr": "sepsis",
+      "es": "sepsis"
+    },
+    "collocations": {
+      "en": [
+        "develop sepsis",
+        "suspected sepsis",
+        "early recognition of sepsis",
+        "signs of sepsis",
+        "sepsis due to pneumonia",
+        "septic shock"
+      ],
+      "ja": [
+        "develop sepsis — 敗血症を発症する",
+        "suspected sepsis — 敗血症の疑い",
+        "early recognition of sepsis — 敗血症の早期発見",
+        "signs of sepsis — 敗血症の兆候",
+        "sepsis due to pneumonia — 肺炎に起因する敗血症",
+        "septic shock — 敗血症性ショック"
+      ]
+    },
+    "example": {
+      "en": [
+        "Sepsis is a medical emergency.",
+        "The patient developed sepsis after surgery.",
+        "The researchers reviewed 50 cases of sepsis."
+      ],
+      "ja": [
+        "Sepsis is a medical emergency. — 敗血症は緊急の医療対応を要する。",
+        "The patient developed sepsis after surgery. — 患者は手術後に敗血症を発症した。",
+        "The researchers reviewed 50 cases of sepsis. — 研究者らは敗血症の症例を50例検討した。"
+      ]
+    }
   }
 ]
