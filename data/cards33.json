@@ -18705,5 +18705,238 @@
         "The red scarf became his trademark. — 赤いマフラーが彼のトレードマークになった。"
       ]
     }
+  },
+  {
+    "id": "trade secret",
+    "sid": "2026-02910",
+    "word": "trade secret",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "law",
+      "business"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "trade secret",
+        "trade secrets"
+      ],
+      "patterns": [
+        "protect something as a trade secret",
+        "qualify as a trade secret",
+        "disclose a trade secret to someone"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈtreɪd ˌsiːkrət/",
+        "uk": "/ˈtreɪd ˌsiːkrət/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "business or technical information that has commercial value because it is secret and that its holder takes reasonable steps to keep secret",
+        "a trick or method that someone jokingly declines to reveal"
+      ],
+      "ja": [
+        "営業秘密。一般に、秘密であることに商業的な価値があり、保有者が秘密を守るための合理的な措置を講じている業務上・技術上の情報。",
+        "（冗談めかして）人には教えられない秘訣、企業秘密。"
+      ]
+    },
+    "nuance": {
+      "en": "Trade secret is a legal term whose precise requirements vary by jurisdiction. In conversation, “That’s a trade secret!” is also a playful way to keep a personal trick to yourself.",
+      "ja": "知的財産の文脈では「営業秘密」。具体的な保護要件は国や地域によって異なる。料理のコツなどを聞かれて That’s a trade secret! と返せば「それは企業秘密！」と冗談めかしてはぐらかせる。"
+    },
+    "minimal": {
+      "en": [
+        "The file contains confidential information. / The file contains trade secrets.",
+        "They patented the process. / They kept the process as a trade secret."
+      ],
+      "ja": [
+        "confidential information は秘密として扱う情報を広く指す。trade secrets は法的な文脈では営業秘密の要件を満たす情報を指す。",
+        "patented は製法について特許を取得したこと。kept the process as a trade secret は製法を営業秘密として管理したこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "confidential information",
+        "note": {
+          "en": "A broader term for information intended for limited circulation.",
+          "ja": "開示先を限定した秘密情報を広く指す。"
+        }
+      },
+      {
+        "word": "know-how",
+        "note": {
+          "en": "Practical expertise that may or may not be secret.",
+          "ja": "実務上の知識や技術。秘密とは限らない。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Trade “business or occupation” + secret. A method known only to someone in a particular line of work illustrates the link.",
+      "ja": "trade（商売、職業）と secret（秘密）の複合語。同業者にも明かさない仕事上の秘訣を思い浮かべると覚えやすい。"
+    },
+    "equivalents": {
+      "de": "Geschäftsgeheimnis",
+      "it": "segreto commerciale",
+      "fr": "secret des affaires",
+      "es": "secreto empresarial"
+    },
+    "collocations": {
+      "en": [
+        "protect trade secrets",
+        "trade secret protection",
+        "trade secret misappropriation",
+        "disclose a trade secret",
+        "a closely guarded trade secret"
+      ],
+      "ja": [
+        "protect trade secrets — 営業秘密を保護する",
+        "trade secret protection — 営業秘密の保護",
+        "trade secret misappropriation — 営業秘密の不正取得・使用・開示",
+        "disclose a trade secret — 営業秘密を開示する",
+        "a closely guarded trade secret — 厳重に守られた企業秘密"
+      ]
+    },
+    "example": {
+      "en": [
+        "The company protects its formula as a trade secret.",
+        "The parties disagree over whether the customer list qualifies as a trade secret.",
+        "“How do you get the crust so crisp?” “That’s a trade secret!”"
+      ],
+      "ja": [
+        "The company protects its formula as a trade secret. — 同社は配合を営業秘密として保護している。",
+        "The parties disagree over whether the customer list qualifies as a trade secret. — その顧客名簿が営業秘密に該当するかをめぐって当事者の見解が分かれている。",
+        "“How do you get the crust so crisp?” “That’s a trade secret!” — 「どうやったら生地がそんなにパリッと焼けるの？」「それは企業秘密！」"
+      ]
+    }
+  },
+  {
+    "id": "secret",
+    "sid": "2026-02911",
+    "word": "secret",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "adjective",
+      "communication"
+    ],
+    "grammar": {
+      "pos": "countable noun / adjective",
+      "forms": [
+        "secret",
+        "secrets"
+      ],
+      "patterns": [
+        "keep a secret",
+        "keep something secret from someone",
+        "the secret to + noun / -ing",
+        "It’s no secret that …",
+        "in secret"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsiːkrət/",
+        "uk": "/ˈsiːkrət/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "something deliberately kept from others",
+        "the key to achieving a result",
+        "kept hidden or known only to a few people"
+      ],
+      "ja": [
+        "（名詞）人に知られないようにしていること、秘密。",
+        "（名詞）うまくいくための秘訣、こつ。",
+        "（形容詞）秘密の、内緒の、ひそかな。"
+      ]
+    },
+    "nuance": {
+      "en": "In “keep a secret”, secret is a noun. In “keep it secret”, the adjective describes how you want the information to stay. In “the secret to staying calm”, to is a preposition, so a verb after it takes the -ing form.",
+      "ja": "keep a secret の secret は名詞で「秘密を守る」。keep it secret では形容詞で「そのことを内緒にしておく」。the secret to staying calm（冷静さを保つ秘訣）の to は前置詞なので、後ろに動詞を置くときは -ing 形にする。"
+    },
+    "minimal": {
+      "en": [
+        "Can you keep a secret? / Can you keep it secret?",
+        "They met in secret. / They met in private."
+      ],
+      "ja": [
+        "keep a secret は秘密を守れるかどうかを尋ねる定番の前置き。keep it secret は「このことを内緒にしてくれる？」と具体的に頼む言い方。",
+        "in secret は会った事実自体を隠す含みがある。in private は他人を交えずに会ったことを表し、会った事実は知られていてもよい。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "confidential",
+        "note": {
+          "en": "Intended only for authorized people.",
+          "ja": "関係者だけに開示される、機密扱いの。"
+        }
+      },
+      {
+        "word": "hidden",
+        "note": {
+          "en": "Out of sight or difficult to notice.",
+          "ja": "隠れた、目に見えない。"
+        }
+      },
+      {
+        "word": "key",
+        "note": {
+          "en": "The most important factor in achieving something.",
+          "ja": "成功などを左右する鍵。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin secretus “set apart”, from secernere “to separate”.",
+      "ja": "ラテン語 secernere（切り離す）の過去分詞 secretus（分けておいた）に由来。人目から遠ざけておくイメージ。"
+    },
+    "equivalents": {
+      "de": "Geheimnis / geheim",
+      "it": "segreto",
+      "fr": "secret",
+      "es": "secreto"
+    },
+    "collocations": {
+      "en": [
+        "tell someone a secret",
+        "give away a secret",
+        "an open secret",
+        "a secret ingredient",
+        "a secret admirer",
+        "the secret to success",
+        "make no secret of something"
+      ],
+      "ja": [
+        "tell someone a secret — 人に秘密を打ち明ける",
+        "give away a secret — 秘密を漏らす",
+        "an open secret — 公然の秘密",
+        "a secret ingredient — 隠し味",
+        "a secret admirer — ひそかに思いを寄せる人",
+        "the secret to success — 成功の秘訣",
+        "make no secret of something — 〜を公然と認める"
+      ]
+    },
+    "example": {
+      "en": [
+        "We kept the trip secret from the kids.",
+        "What’s the secret to remembering new words?",
+        "It’s no secret that she wants the job.",
+        "My secret ingredient is fresh dill."
+      ],
+      "ja": [
+        "We kept the trip secret from the kids. — 旅行のことは子どもたちに内緒にしておいた。",
+        "What’s the secret to remembering new words? — 新しい単語を覚えるこつは何？",
+        "It’s no secret that she wants the job. — 彼女がその仕事に就きたがっているのは周知の事実だ。",
+        "My secret ingredient is fresh dill. — 私の隠し味は生のディルだよ。"
+      ]
+    }
   }
 ]
