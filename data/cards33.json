@@ -21491,5 +21491,133 @@
         "You can often guess a word’s meaning from the surrounding text. — 前後の文章から単語の意味を推測できることは多い。"
       ]
     }
+  },
+  {
+    "id": "environment",
+    "sid": "2026-02934",
+    "word": "environment",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "environment",
+      "technology"
+    ],
+    "grammar": {
+      "pos": "countable noun / usually singular",
+      "forms": [
+        "environment",
+        "environments"
+      ],
+      "patterns": [
+        "the environment",
+        "an environment for someone to do something",
+        "an environment in which …",
+        "in a … environment"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˈvaɪrənmənt/",
+        "uk": "/ɪnˈvaɪrənmənt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the natural world, especially as affected by human activity",
+        "the physical and social conditions in which someone lives, works or learns",
+        "the conditions in which an organism lives or a process takes place",
+        "the hardware, software and settings used to develop or run a program"
+      ],
+      "ja": [
+        "（通例 the environment）自然環境。特に人間の活動による影響を受ける自然界。",
+        "生活・仕事・学習を取り巻く物理的、社会的な環境。",
+        "生物が暮らす環境や、ある現象が起きる条件。",
+        "（コンピューター）プログラムの開発や実行に使う機器、ソフトウェア、設定などの環境。"
+      ]
+    },
+    "nuance": {
+      "en": "The environment on its own often means the natural world. Use a or an to describe a particular kind of setting, as in “a supportive work environment”. Surroundings usually brings the immediate physical setting to mind. Environment can also include relationships, rules and expectations.",
+      "ja": "文脈なしで the environment と言うと自然環境を指すことが多い。どんな環境かを述べるときは a supportive work environment（周りの支えがある職場環境）のように数えられる。surroundings は身近な風景や設備を連想させやすく、environment は人間関係や規則、周囲からの期待まで含められる。"
+    },
+    "minimal": {
+      "en": [
+        "We work in pleasant surroundings. / We work in a supportive environment.",
+        "We want to protect the environment. / We want to create an environment where people can speak up."
+      ],
+      "ja": [
+        "pleasant surroundings は眺めや内装など、働く場所の心地よさに注目する。supportive environment は困ったときに同僚が助けてくれるような職場の雰囲気に注目する。",
+        "protect the environment は自然環境を守ること。create an environment where … は、ここでは誰もが意見を言えるような条件を整えること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "surroundings",
+        "note": {
+          "en": "The places and things immediately around someone.",
+          "ja": "人のすぐ周りにある場所や物。複数形で使う。"
+        }
+      },
+      {
+        "word": "setting",
+        "note": {
+          "en": "The place or circumstances in which something happens.",
+          "ja": "出来事の舞台や状況。"
+        }
+      },
+      {
+        "word": "habitat",
+        "note": {
+          "en": "The natural home of a plant or animal.",
+          "ja": "動植物が自然に生息・生育する場所。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Environ “to surround” + -ment. The verb comes from French environner, related to environ “around”.",
+      "ja": "environ（取り囲む）に名詞語尾 -ment が付いた語。動詞はフランス語 environner（取り囲む）に由来し、surround と意味が重なる。"
+    },
+    "equivalents": {
+      "de": "Umwelt / Umfeld / Umgebung",
+      "it": "ambiente",
+      "fr": "environnement / milieu",
+      "es": "medio ambiente / entorno"
+    },
+    "collocations": {
+      "en": [
+        "protect the environment",
+        "the impact on the environment",
+        "a healthy work environment",
+        "a safe learning environment",
+        "adapt to a new environment",
+        "a business environment",
+        "a development environment",
+        "a production environment"
+      ],
+      "ja": [
+        "protect the environment — 自然環境を守る",
+        "the impact on the environment — 自然環境への影響",
+        "a healthy work environment — 健全な職場環境",
+        "a safe learning environment — 安心して学べる環境",
+        "adapt to a new environment — 新しい環境に適応する",
+        "a business environment — 事業を取り巻く環境",
+        "a development environment — 開発環境",
+        "a production environment — 本番環境"
+      ]
+    },
+    "example": {
+      "en": [
+        "How does packaging affect the environment?",
+        "We need an environment where people can ask questions without feeling embarrassed.",
+        "These plants thrive in dry environments.",
+        "The app worked in the test environment but crashed in production."
+      ],
+      "ja": [
+        "How does packaging affect the environment? — 包装は自然環境にどんな影響を与えるのだろう。",
+        "We need an environment where people can ask questions without feeling embarrassed. — 恥ずかしがらずに質問できる環境が必要だ。",
+        "These plants thrive in dry environments. — こうした植物は乾燥した環境でよく育つ。",
+        "The app worked in the test environment but crashed in production. — アプリはテスト環境では動いたのに、本番環境では異常終了した。"
+      ]
+    }
   }
 ]
