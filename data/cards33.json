@@ -17958,5 +17958,250 @@
         "We compiled a bilingual glossary to keep our patent translations consistent. — 特許翻訳で訳語を統一するために対訳用語集を作った。"
       ]
     }
+  },
+  {
+    "id": "word",
+    "sid": "2026-02904",
+    "word": "word",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "language",
+      "communication"
+    ],
+    "grammar": {
+      "pos": "noun / transitive verb",
+      "forms": [
+        "word",
+        "words",
+        "worded",
+        "wording"
+      ],
+      "patterns": [
+        "a word for something",
+        "have a word with someone",
+        "get word that …",
+        "give someone your word",
+        "word something carefully"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/wɝːd/",
+        "uk": "/wɜːd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a single unit of language with meaning",
+        "a brief conversation or remark",
+        "news or a message",
+        "a promise or assurance",
+        "to choose how to express something in words"
+      ],
+      "ja": [
+        "単語、言葉。",
+        "短い話、ひと言。",
+        "（不可算）知らせ、連絡。",
+        "約束、確約。",
+        "（他動詞）言葉を選んで表現する、文面を作る。"
+      ]
+    },
+    "nuance": {
+      "en": "A word can mean a short conversation. Words in “have words with someone” usually suggests an argument. Word without an article can mean news. As a verb, word focuses on how something is expressed.",
+      "ja": "have a word with は「ちょっと話す」。have words with と複数形にすると「言い争う」意味になることが多い。知らせの意味では any word from …?（〜から何か連絡は？）のように使う。動詞では内容をどう言い表すかに焦点がある。"
+    },
+    "minimal": {
+      "en": [
+        "I had a word with him. / I had words with him.",
+        "How do you spell that word? / How would you word that question?"
+      ],
+      "ja": [
+        "had a word with him は彼と少し話したこと。had words with him は彼と口論したこと。",
+        "that word の word は名詞で、単語の綴りを尋ねている。word that question の word は動詞で、質問をどう表現するか尋ねている。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "term",
+        "note": {
+          "en": "A word or phrase with a specific meaning in a particular context.",
+          "ja": "ある文脈で特定の意味を持つ用語。複数の単語から成ることもある。"
+        }
+      },
+      {
+        "word": "phrase",
+        "note": {
+          "en": "As a verb, to put something into words in a particular way.",
+          "ja": "動詞で、ある言い方で表現する。"
+        }
+      },
+      {
+        "word": "news",
+        "note": {
+          "en": "Information about a recent development.",
+          "ja": "新しい知らせ。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English word, related to German Wort and Dutch woord.",
+      "ja": "古英語 word に由来。ドイツ語 Wort、オランダ語 woord と同系。"
+    },
+    "equivalents": {
+      "de": "Wort / formulieren",
+      "it": "parola / formulare",
+      "fr": "mot / formuler",
+      "es": "palabra / formular"
+    },
+    "collocations": {
+      "en": [
+        "look up a word",
+        "in other words",
+        "in your own words",
+        "word for word",
+        "keep your word",
+        "take someone’s word for it",
+        "spread the word",
+        "word a request politely"
+      ],
+      "ja": [
+        "look up a word — 単語を調べる",
+        "in other words — 言い換えれば",
+        "in your own words — 自分の言葉で",
+        "word for word — 一言一句そのまま",
+        "keep your word — 約束を守る",
+        "take someone’s word for it — 人の言うことを信じる",
+        "spread the word — 広く知らせる",
+        "word a request politely — 依頼を丁寧な言葉で表す"
+      ]
+    },
+    "example": {
+      "en": [
+        "What’s the German word for “patent”?",
+        "Could I have a word with you in private?",
+        "Any word from the client yet?",
+        "You have my word.",
+        "I’m not sure how to word the email."
+      ],
+      "ja": [
+        "What’s the German word for “patent”? — 「特許」はドイツ語で何と言いますか。",
+        "Could I have a word with you in private? — 二人だけで少しお話しできますか。",
+        "Any word from the client yet? — 依頼人からもう何か連絡はあった？",
+        "You have my word. — 約束するよ。",
+        "I’m not sure how to word the email. — メールをどういう文面にしたらいいか迷っている。"
+      ]
+    }
+  },
+  {
+    "id": "wording",
+    "sid": "2026-02905",
+    "word": "wording",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "language",
+      "writing"
+    ],
+    "grammar": {
+      "pos": "usually uncountable noun",
+      "forms": [
+        "wording",
+        "wordings"
+      ],
+      "patterns": [
+        "the wording of something",
+        "agree on the wording",
+        "a change in wording",
+        "alternative wording for something"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈwɝːdɪŋ/",
+        "uk": "/ˈwɜːdɪŋ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the particular words chosen and the way they are arranged to express something"
+      ],
+      "ja": [
+        "文言、言い回し、表現の仕方。ある内容を伝えるために、どの言葉を選び、どう組み合わせたか。"
+      ]
+    },
+    "nuance": {
+      "en": "Use “the wording” for the exact language of a specific text. “Suggest alternative wording” asks for another way to express the idea. The plural “wordings” is possible when comparing distinct versions.",
+      "ja": "特定の文書の文言なら the wording。suggest alternative wording は「別の言い回しを提案する」。通常は不可算だが、複数の文案を比べるときは two possible wordings（考えられる２通りの表現）のように数えることもある。"
+    },
+    "minimal": {
+      "en": [
+        "We changed one word in the claim. / We revised the wording of the claim.",
+        "I agree with the substance. / I agree with the wording."
+      ],
+      "ja": [
+        "one word は請求項の中の１語。the wording は請求項の表現の仕方を指し、何語変えたかまでは示さない。",
+        "the substance は提案などの実質的な内容。the wording はそれを表す文言。内容に賛成でも言い回しに異論がある場合は両者を区別できる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "phrasing",
+        "note": {
+          "en": "The way words are put together, often with attention to tone or style.",
+          "ja": "語句の組み立て方。響きや語調に注目するときにも使う。"
+        }
+      },
+      {
+        "word": "formulation",
+        "note": {
+          "en": "A precise way of expressing an idea, especially in formal writing.",
+          "ja": "考えを明確に言い表したもの。特に硬い文章で使う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from the verb word “to express in words” and -ing. It can refer to the resulting text.",
+      "ja": "動詞 word（言葉で表現する）に -ing が付いた名詞。言葉を選んだ結果としての「文言」を指す。"
+    },
+    "equivalents": {
+      "de": "Wortlaut / Formulierung",
+      "it": "formulazione",
+      "fr": "libellé / formulation",
+      "es": "redacción / formulación"
+    },
+    "collocations": {
+      "en": [
+        "the exact wording",
+        "the wording of a patent claim",
+        "ambiguous wording",
+        "revise the wording",
+        "soften the wording",
+        "agree on the final wording"
+      ],
+      "ja": [
+        "the exact wording — 正確な文言",
+        "the wording of a patent claim — 特許請求項の文言",
+        "ambiguous wording — 曖昧な表現",
+        "revise the wording — 文言を練り直す",
+        "soften the wording — 言い回しを和らげる",
+        "agree on the final wording — 最終的な文言について合意する"
+      ]
+    },
+    "example": {
+      "en": [
+        "I agree with the idea, but could we soften the wording?",
+        "Could you check the exact wording of claim 1?",
+        "A slight change in wording made the question much clearer."
+      ],
+      "ja": [
+        "I agree with the idea, but could we soften the wording? — 趣旨には賛成ですが、もう少し表現を和らげられませんか。",
+        "Could you check the exact wording of claim 1? — 請求項１の正確な文言を確認してもらえますか。",
+        "A slight change in wording made the question much clearer. — 言い回しを少し変えたら、質問がずっとわかりやすくなった。"
+      ]
+    }
   }
 ]
