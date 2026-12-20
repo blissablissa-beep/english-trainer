@@ -19169,5 +19169,114 @@
         "She sounded confident even though she was nervous. — 彼女は緊張していたが、話しぶりは自信に満ちていた。"
       ]
     }
+  },
+  {
+    "id": "carbon neutral",
+    "sid": "2026-02914",
+    "word": "carbon neutral",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "environment",
+      "climate"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "carbon neutral",
+        "carbon-neutral"
+      ],
+      "patterns": [
+        "be carbon neutral",
+        "become carbon neutral by + year",
+        "go carbon neutral",
+        "a carbon-neutral + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌkɑːrbən ˈnuːtrəl/",
+        "uk": "/ˌkɑːbən ˈnjuːtrəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "having net carbon dioxide emissions of zero within a defined scope and period, with any remaining emissions balanced by removals or offsets"
+      ],
+      "ja": [
+        "カーボンニュートラルな。対象範囲と期間を定め、残る二酸化炭素の排出量を除去やオフセットで相殺し、実質ゼロにした状態。"
+      ]
+    },
+    "nuance": {
+      "en": "Before a noun, the hyphen is usual, as in “a carbon-neutral factory”. After be or become, “carbon neutral” is common. A claim may cover only part of a business, so check which activities and gases it includes.",
+      "ja": "名詞の前では a carbon-neutral factory のようにハイフンでつなぐのが一般的。be や become の後では carbon neutral と２語でも書く。工場の操業だけを対象とする場合もあるので、どの活動や温室効果ガスまで含むかは文脈で確認する。"
+    },
+    "minimal": {
+      "en": [
+        "The company aims to become carbon neutral. / The company aims to achieve carbon neutrality.",
+        "The factory is carbon neutral. / The factory emits no CO₂."
+      ],
+      "ja": [
+        "become carbon neutral は形容詞で「実質ゼロの状態になる」。achieve carbon neutrality は名詞で「カーボンニュートラルを達成する」。目標は同じ。",
+        "carbon neutral は相殺後に実質ゼロという意味で、排出自体はありうる。emits no CO₂ は工場から二酸化炭素が出ていないと述べている。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "net-zero CO₂ emissions",
+        "note": {
+          "en": "A closely related noun phrase that makes the gas and the net balance explicit.",
+          "ja": "「二酸化炭素の排出量が実質ゼロ」と対象のガスと収支を明示する名詞句。"
+        }
+      },
+      {
+        "word": "low-carbon",
+        "note": {
+          "en": "Describes relatively low emissions without promising a net balance of zero.",
+          "ja": "「低炭素の」。排出量が比較的少ないことを表し、実質ゼロまでは意味しない。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Carbon refers here to carbon dioxide emissions. Neutral describes a balance in which the net effect is zero.",
+      "ja": "carbon はここでは二酸化炭素の排出を指す。neutral は差し引きするとゼロになる、という収支のつり合いを表す。"
+    },
+    "equivalents": {
+      "de": "CO₂-neutral",
+      "it": "a emissioni nette di CO₂ pari a zero",
+      "fr": "neutre en carbone",
+      "es": "neutro en carbono"
+    },
+    "collocations": {
+      "en": [
+        "go carbon neutral",
+        "become carbon neutral by 2050",
+        "a carbon-neutral building",
+        "carbon-neutral operations",
+        "achieve carbon neutrality",
+        "offset remaining emissions"
+      ],
+      "ja": [
+        "go carbon neutral — カーボンニュートラルに移行する",
+        "become carbon neutral by 2050 — 2050年までにカーボンニュートラルになる",
+        "a carbon-neutral building — 二酸化炭素排出量が実質ゼロの建物",
+        "carbon-neutral operations — 二酸化炭素排出量が実質ゼロの事業活動",
+        "achieve carbon neutrality — カーボンニュートラルを達成する",
+        "offset remaining emissions — 残った排出量を相殺する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The factory aims to become carbon neutral by 2035.",
+        "The organizers are planning a carbon-neutral event.",
+        "When you say the event was carbon neutral, does that include travel to and from the venue?"
+      ],
+      "ja": [
+        "The factory aims to become carbon neutral by 2035. — その工場は2035年までに二酸化炭素の排出量を実質ゼロにすることを目指している。",
+        "The organizers are planning a carbon-neutral event. — 主催者はカーボンニュートラルなイベントを計画している。",
+        "When you say the event was carbon neutral, does that include travel to and from the venue? — イベントがカーボンニュートラルだったというのは、会場までの往復の移動も含めてですか。"
+      ]
+    }
   }
 ]
