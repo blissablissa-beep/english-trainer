@@ -21619,5 +21619,120 @@
         "The app worked in the test environment but crashed in production. — アプリはテスト環境では動いたのに、本番環境では異常終了した。"
       ]
     }
+  },
+  {
+    "id": "environ",
+    "sid": "2026-02935",
+    "word": "environ",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "verb",
+      "literary",
+      "location"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "environ",
+        "environs",
+        "environed",
+        "environing"
+      ],
+      "patterns": [
+        "environ a place",
+        "be environed by something",
+        "be environed with something"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˈvaɪrən/",
+        "uk": "/ɪnˈvaɪrən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to surround a person or place on all sides",
+        "to envelop someone or something, as in mist or darkness"
+      ],
+      "ja": [
+        "（文語）人や場所を四方から取り囲む。",
+        "霧や闇などが人や物を包み込む。"
+      ]
+    },
+    "nuance": {
+      "en": "Environ sounds literary or old-fashioned today. Surround is the usual choice in conversation. In “the environs of Paris”, environs is a plural noun meaning the area around the city.",
+      "ja": "現在の英語で動詞 environ は古風で文学的な響きがある。日常会話では surround が自然。the environs of Paris（パリ近郊）の environs は「周辺地域」を意味する複数名詞。"
+    },
+    "minimal": {
+      "en": [
+        "Woods environed the abbey. / Woods surrounded the abbey.",
+        "A forest environs the town. / We explored the environs of the town."
+      ],
+      "ja": [
+        "environed は森に囲まれた修道院を古風な筆致で描く語。surrounded は同じ風景を日常的な言葉で述べている。",
+        "A forest environs … の environs は「森が町を囲む」という動詞の三人称単数形。the environs of the town は「町の近郊」という名詞句。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "surround",
+        "note": {
+          "en": "The usual word for being all around something.",
+          "ja": "周囲を取り囲むことを表す一般的な語。"
+        }
+      },
+      {
+        "word": "encircle",
+        "note": {
+          "en": "To form a ring around someone or something.",
+          "ja": "輪を描くように囲む。"
+        }
+      },
+      {
+        "word": "envelop",
+        "note": {
+          "en": "To cover or wrap something completely.",
+          "ja": "霧や闇などがすっぽりと包む。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French environner “to surround”, from environ “around”. English environment adds the noun suffix -ment to environ.",
+      "ja": "古フランス語の environ（周りに）から派生した environner（取り囲む）に由来。英語の environ に名詞語尾 -ment を付けたのが environment（環境）。"
+    },
+    "equivalents": {
+      "de": "umgeben / umringen",
+      "it": "circondare",
+      "fr": "entourer / environner",
+      "es": "rodear / circundar"
+    },
+    "collocations": {
+      "en": [
+        "the hills that environ the town",
+        "be environed by mountains",
+        "be environed with high walls",
+        "be environed by mist"
+      ],
+      "ja": [
+        "the hills that environ the town — 町を取り囲む丘陵",
+        "be environed by mountains — 山々に囲まれている",
+        "be environed with high walls — 高い塀に囲まれている",
+        "be environed by mist — 霧に包まれている"
+      ]
+    },
+    "example": {
+      "en": [
+        "High walls environed the garden.",
+        "At dawn the castle was environed by mist.",
+        "From the tower we could see the hills that environ the town."
+      ],
+      "ja": [
+        "High walls environed the garden. — 高い塀が庭をぐるりと囲んでいた。",
+        "At dawn the castle was environed by mist. — 夜明けには城は霧に包まれていた。",
+        "From the tower we could see the hills that environ the town. — 塔からは町を取り囲む丘陵が見渡せた。"
+      ]
+    }
   }
 ]
