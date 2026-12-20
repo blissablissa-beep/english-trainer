@@ -22087,5 +22087,131 @@
         "Apply a thin bead of sealant along the joint. — 継ぎ目に沿ってシーリング材を細い筋状に塗布してください。"
       ]
     }
+  },
+  {
+    "id": "substitute",
+    "sid": "2026-02939",
+    "word": "substitute",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "noun",
+      "adjective"
+    ],
+    "grammar": {
+      "pos": "transitive and intransitive verb / countable noun / adjective",
+      "forms": [
+        "substitute",
+        "substitutes",
+        "substituted",
+        "substituting"
+      ],
+      "patterns": [
+        "substitute A for B",
+        "substitute for someone",
+        "use A as a substitute for B",
+        "there is no substitute for something"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsʌbstətuːt/",
+        "uk": "/ˈsʌbstɪtjuːt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to use one person or thing in place of another",
+        "to take someone else’s place, often temporarily",
+        "a person or thing that takes the place of another",
+        "serving in place of someone or something else"
+      ],
+      "ja": [
+        "（他動詞）ある人や物を別の人や物の代わりに使う。",
+        "（自動詞）人の代役を務める、代理で仕事をする。",
+        "（名詞）代用品、代役、スポーツの交代要員。",
+        "（形容詞）代理の、代用の。"
+      ]
+    },
+    "nuance": {
+      "en": "In “substitute A for B”, A is what you use and B is what you leave out. The noun follows the same pattern. If yogurt is a substitute for cream, yogurt goes into the dish.",
+      "ja": "substitute A for B は「B の代わりに A を使う」。新たに使うものが先に来る。名詞でも A is a substitute for B と同じ順序。yogurt is a substitute for cream なら、料理に入れるのはヨーグルト。"
+    },
+    "minimal": {
+      "en": [
+        "Substitute yogurt for cream. / Replace cream with yogurt.",
+        "I substituted for the teacher. / I found a substitute for the teacher."
+      ],
+      "ja": [
+        "substitute の直後は新たに使うヨーグルト。replace の直後は元の材料のクリーム。どちらも「クリームの代わりにヨーグルトを使って」。",
+        "substituted for は私自身が先生の代役を務めたこと。found a substitute for は私が代わりの先生を見つけたこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "replace",
+        "note": {
+          "en": "The object is the person or thing being replaced.",
+          "ja": "交代する元の人や物を目的語に取る。"
+        }
+      },
+      {
+        "word": "fill in for",
+        "note": {
+          "en": "To do someone’s job temporarily.",
+          "ja": "一時的に人の代わりを務めるという会話表現。"
+        }
+      },
+      {
+        "word": "stand-in",
+        "note": {
+          "en": "A person who temporarily takes another person’s place.",
+          "ja": "一時的な代役、代理人。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin substituere “to put in place of”, formed from sub- and statuere “to set, place”.",
+      "ja": "ラテン語の sub- と statuere（置く、立てる）から成る substituere（代わりに置く）に由来。"
+    },
+    "equivalents": {
+      "de": "ersetzen / einspringen / Ersatz",
+      "it": "sostituire / sostituto",
+      "fr": "substituer / remplacer / substitut",
+      "es": "sustituir / sustituto"
+    },
+    "collocations": {
+      "en": [
+        "a substitute for butter",
+        "a sugar substitute",
+        "a substitute teacher",
+        "come on as a substitute",
+        "an adequate substitute",
+        "no substitute for experience"
+      ],
+      "ja": [
+        "a substitute for butter — バターの代用品",
+        "a sugar substitute — 砂糖の代替甘味料",
+        "a substitute teacher — 代わりに授業を担当する先生",
+        "come on as a substitute — 交代選手として途中出場する",
+        "an adequate substitute — 代わりとして十分なもの",
+        "no substitute for experience — 経験に代わるものはない"
+      ]
+    },
+    "example": {
+      "en": [
+        "Can I substitute parsley for dill in this recipe?",
+        "Could you substitute for me at tomorrow’s meeting?",
+        "She came on as a substitute in the second half.",
+        "There’s no substitute for practice."
+      ],
+      "ja": [
+        "Can I substitute parsley for dill in this recipe? — このレシピではディルの代わりにパセリを使ってもいい？",
+        "Could you substitute for me at tomorrow’s meeting? — 明日の会議に私の代わりに出てもらえますか。",
+        "She came on as a substitute in the second half. — 彼女は後半に交代で出場した。",
+        "There’s no substitute for practice. — 練習に代わるものはない。"
+      ]
+    }
   }
 ]
