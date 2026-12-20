@@ -19870,5 +19870,248 @@
         "The examiner raised an objection based on lack of inventive step. — 審査官は進歩性の欠如を理由に拒絶理由を示した。"
       ]
     }
+  },
+  {
+    "id": "discuss",
+    "sid": "2026-02920",
+    "word": "discuss",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "communication",
+      "business"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "discuss",
+        "discusses",
+        "discussed",
+        "discussing"
+      ],
+      "patterns": [
+        "discuss something with someone",
+        "discuss doing something",
+        "discuss whether to do something",
+        "discuss how to do something"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/dɪˈskʌs/",
+        "uk": "/dɪˈskʌs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to exchange ideas or opinions about something",
+        "to examine a subject in detail in writing or speech"
+      ],
+      "ja": [
+        "人と意見を交わす、話し合う、相談する。",
+        "文章や講演などで、あるテーマを詳しく論じる。"
+      ]
+    },
+    "nuance": {
+      "en": "Put the topic directly after discuss and introduce the other person with with. Say “discuss the proposal with the client”. For a possible action, use “discuss doing” or “discuss whether to do”.",
+      "ja": "話題は discuss の直後に置き、相手は with で示す。「依頼人と提案について話し合う」は discuss the proposal with the client。何かをする案なら discuss doing、するかどうかなら discuss whether to do が使える。"
+    },
+    "minimal": {
+      "en": [
+        "We discussed the proposal. / We talked about the proposal.",
+        "We discussed revising the claim. / We agreed to revise the claim."
+      ],
+      "ja": [
+        "discuss は他動詞なので話題の前に about を置かない。talk は話題を about で導く。どちらも「提案について話し合った」。",
+        "discussed revising は請求項の修正を検討した段階。agreed to revise は修正することで合意した段階。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "talk over",
+        "note": {
+          "en": "To consider something together, often before deciding.",
+          "ja": "決める前にじっくり相談する。"
+        }
+      },
+      {
+        "word": "debate",
+        "note": {
+          "en": "To examine different sides of a question.",
+          "ja": "賛否や異なる立場を取り上げて議論する。"
+        }
+      },
+      {
+        "word": "examine",
+        "note": {
+          "en": "To consider a topic carefully, especially in writing.",
+          "ja": "論文などでテーマを詳しく検討する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin discutere “to shake apart”, later “to examine”. The sense of examining a question survives in academic writing.",
+      "ja": "ラテン語 discutere（振り分ける、振り散らす）に由来。「吟味する」という意味に発展し、論文で「詳しく論じる」という用法にもつながった。"
+    },
+    "equivalents": {
+      "de": "besprechen / erörtern",
+      "it": "discutere / trattare",
+      "fr": "discuter de / examiner",
+      "es": "hablar de / debatir"
+    },
+    "collocations": {
+      "en": [
+        "discuss the details",
+        "discuss a proposal",
+        "discuss the matter further",
+        "discuss possible solutions",
+        "discuss something in depth",
+        "as discussed"
+      ],
+      "ja": [
+        "discuss the details — 詳細を詰めるために話し合う",
+        "discuss a proposal — 提案を検討する",
+        "discuss the matter further — その件をさらに話し合う",
+        "discuss possible solutions — 考えられる解決策を話し合う",
+        "discuss something in depth — ある事柄を掘り下げて論じる",
+        "as discussed — 先ほどお話ししたとおり"
+      ]
+    },
+    "example": {
+      "en": [
+        "We discussed the wording of claim 1 with the client.",
+        "We discussed whether to file an appeal.",
+        "The next chapter discusses the origins of the patent system."
+      ],
+      "ja": [
+        "We discussed the wording of claim 1 with the client. — 依頼人と請求項１の文言について話し合った。",
+        "We discussed whether to file an appeal. — 不服申立てをするかどうか話し合った。",
+        "The next chapter discusses the origins of the patent system. — 次章では特許制度の起源を論じる。"
+      ]
+    }
+  },
+  {
+    "id": "discussion",
+    "sid": "2026-02921",
+    "word": "discussion",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "communication",
+      "business"
+    ],
+    "grammar": {
+      "pos": "countable and uncountable noun",
+      "forms": [
+        "discussion",
+        "discussions"
+      ],
+      "patterns": [
+        "have a discussion with someone about something",
+        "a discussion of something",
+        "a discussion on something",
+        "be under discussion",
+        "be open to discussion"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/dɪˈskʌʃən/",
+        "uk": "/dɪˈskʌʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "an exchange of ideas or opinions",
+        "the process of considering something together",
+        "a detailed treatment of a subject in writing or speech"
+      ],
+      "ja": [
+        "（可算）話し合い、意見交換、協議。",
+        "（不可算）話し合って検討すること、議論。",
+        "論文や講演などでの詳しい論述、考察。"
+      ]
+    },
+    "nuance": {
+      "en": "A discussion often means one conversation. After much discussion focuses on the process. About is common for a conversation, while of is especially useful for an analysis in a book or paper.",
+      "ja": "a discussion はひとまとまりの話し合い。after much discussion は話し合う過程に焦点を当てた「十分に議論した末に」。会話の話題には about、論文などでの考察対象には of がよく使われる。"
+    },
+    "minimal": {
+      "en": [
+        "We discussed the proposal. / We had a discussion about the proposal.",
+        "The price is under discussion. / The price is open to discussion."
+      ],
+      "ja": [
+        "動詞 discuss は the proposal を直接続ける。名詞 discussion なら about the proposal と話題を示せる。",
+        "under discussion は価格を現在協議していること。open to discussion は価格に交渉の余地があること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "conversation",
+        "note": {
+          "en": "A general exchange that may be casual.",
+          "ja": "雑談も含む広い意味の会話。"
+        }
+      },
+      {
+        "word": "debate",
+        "note": {
+          "en": "Often emphasizes opposing views.",
+          "ja": "異なる意見をぶつけ合う討論。"
+        }
+      },
+      {
+        "word": "talks",
+        "note": {
+          "en": "Often used for formal negotiations between parties.",
+          "ja": "組織や政府などの間の交渉、会談。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin discussio “examination”, related to discutere, the source of discuss. The final /s/ of discuss becomes /ʃ/ in discussion.",
+      "ja": "discuss と同じラテン語 discutere に由来する discussio（吟味、検討）から。discuss の語末の /s/ は discussion では /ʃ/ になる。"
+    },
+    "equivalents": {
+      "de": "Diskussion / Besprechung",
+      "it": "discussione",
+      "fr": "discussion",
+      "es": "debate / conversación"
+    },
+    "collocations": {
+      "en": [
+        "a lively discussion",
+        "a panel discussion",
+        "spark a discussion",
+        "join the discussion",
+        "after much discussion",
+        "the matter under discussion",
+        "a discussion of the findings"
+      ],
+      "ja": [
+        "a lively discussion — 活発な議論",
+        "a panel discussion — パネル討論",
+        "spark a discussion — 議論のきっかけになる",
+        "join the discussion — 議論に加わる",
+        "after much discussion — 十分に話し合った末に",
+        "the matter under discussion — 現在の議題",
+        "a discussion of the findings — 研究結果の考察"
+      ]
+    },
+    "example": {
+      "en": [
+        "We had a discussion with the client about the wording of claim 1.",
+        "After much discussion, we decided to keep the original wording.",
+        "The paper includes a detailed discussion of the findings."
+      ],
+      "ja": [
+        "We had a discussion with the client about the wording of claim 1. — 依頼人と請求項１の文言について話し合った。",
+        "After much discussion, we decided to keep the original wording. — 何度も意見を交わした末、元の文言を残すことにした。",
+        "The paper includes a detailed discussion of the findings. — その論文には研究結果についての詳しい考察が含まれている。"
+      ]
+    }
   }
 ]
