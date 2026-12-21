@@ -8726,5 +8726,114 @@
         "The dialogue was remarkably free of contrivance. — その会話には驚くほどわざとらしさがなかった。"
       ]
     }
+  },
+  {
+    "id": "circumnavigate",
+    "sid": "2026-03004",
+    "word": "circumnavigate",
+    "level": "C1",
+    "freq": "rare",
+    "tags": [
+      "verb",
+      "travel",
+      "geography"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "circumnavigate",
+        "circumnavigates",
+        "circumnavigated",
+        "circumnavigating"
+      ],
+      "patterns": [
+        "circumnavigate the globe",
+        "circumnavigate an island",
+        "circumnavigate something by boat",
+        "it takes someone … to circumnavigate something"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌsɝːkəmˈnævəɡeɪt/",
+        "uk": "/ˌsɜːkəmˈnævɪɡeɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to travel all the way around a place, especially by sea or air"
+      ],
+      "ja": [
+        "地球や島などをぐるりと一周する。特に船や飛行機で一周する。"
+      ]
+    },
+    "nuance": {
+      "en": "The key idea is completing a circuit. You can circumnavigate a small island as well as the globe. Put the place directly after the verb. The prefix circum- already means “around”.",
+      "ja": "ポイントはぐるりと一周すること。地球だけでなく、小さな島にも使える。circum- に「周りを」の意味があるので、circumnavigate the island と場所を直接続ける。名詞は circumnavigation（一周航海、世界一周など）。"
+    },
+    "minimal": {
+      "en": [
+        "We circumnavigated the island. / We sailed past the island.",
+        "They circumnavigated the globe. / They circumvented the rules."
+      ],
+      "ja": [
+        "circumnavigated は島をぐるりと一周したこと。sailed past は船で島のそばを通り過ぎたこと。",
+        "circumnavigate は地球などを一周する。circumvent は規則の抜け道を見つけるなどして制約を回避する。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "sail around",
+        "note": {
+          "en": "For a full circuit by boat, say “sail all the way around”.",
+          "ja": "船で周る。一周したことを明示するなら sail all the way around。"
+        }
+      },
+      {
+        "word": "circle",
+        "note": {
+          "en": "To move around something, often in a circular path.",
+          "ja": "周りを回る。上空を旋回する場合にも使える。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin circum “around” and navigare “to sail”. The same prefix appears in circumference.",
+      "ja": "ラテン語の circum（周りを）と navigare（航海する）に由来。circumference（円周）にも同じ接頭辞がある。"
+    },
+    "equivalents": {
+      "de": "umrunden / umsegeln",
+      "it": "circumnavigare",
+      "fr": "faire le tour de",
+      "es": "circunnavegar"
+    },
+    "collocations": {
+      "en": [
+        "circumnavigate the globe",
+        "circumnavigate the world solo",
+        "circumnavigate an island by kayak",
+        "circumnavigate the Earth by air",
+        "circumnavigate the globe nonstop"
+      ],
+      "ja": [
+        "circumnavigate the globe — 地球を一周する",
+        "circumnavigate the world solo — 単独で世界一周する",
+        "circumnavigate an island by kayak — カヤックで島を一周する",
+        "circumnavigate the Earth by air — 飛行機で地球を一周する",
+        "circumnavigate the globe nonstop — 無寄港・無着陸で地球を一周する"
+      ]
+    },
+    "example": {
+      "en": [
+        "It took us three hours to circumnavigate the island by kayak.",
+        "She dreams of circumnavigating the globe in a small plane.",
+        "The crew circumnavigated the world without stopping at a single port."
+      ],
+      "ja": [
+        "It took us three hours to circumnavigate the island by kayak. — カヤックで島を一周するのに３時間かかった。",
+        "She dreams of circumnavigating the globe in a small plane. — 彼女は小型飛行機で世界を一周するのが夢だ。",
+        "The crew circumnavigated the world without stopping at a single port. — 乗組員たちは一度も寄港せずに世界一周を果たした。"
+      ]
+    }
   }
 ]
