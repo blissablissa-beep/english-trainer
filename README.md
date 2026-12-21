@@ -145,3 +145,16 @@ const CACHE_NAME = "english-trainer-v1";
 ```javascript
 const CACHE_NAME = "english-trainer-v2";
 ```
+
+## id と重複チェック
+
+新規カードの `id` は、見出し語 `word` と同じ綴りにします。複数語はアンダースコアやハイフンで繋がず、空白のままにします（例: `"id": "bring up"`, `"word": "bring up"`）。同じ見出し語を品詞で分ける場合だけ、`close (verb)` のように品詞を添えます。既存カードの id はブックマークと理解度の保存キーのため、原則として変更しません。
+
+重複チェックでは、アンダースコア・ハイフン・空白・大文字小文字の違いを無視します。全カードを目視やLLMで読み直す必要はありません。候補語を渡すと既存カードと照合するスクリプトがあります。
+
+```bash
+python3 tools/check_duplicates.py "climate change" algorithm
+python3 tools/check_duplicates.py   # 既存カード同士の重複だけを確認
+```
+
+アプリ起動時にも同じ正規化で重複を検出し、品詞で分かれた同綴異義語（close など）以外は画面上部に警告を表示します。

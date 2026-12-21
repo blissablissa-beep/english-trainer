@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-12-21-1";
+const CARDS_VERSION = "2026-12-21-2";
 
 const STORAGE = {
   language: "et_language",
@@ -464,9 +464,40 @@ function validateCards(cards) {
     }
   });
 
+  // Normalized duplicate check: underscores, hyphens, spaces, case and
+  // trailing punctuation do not make a headword different. Homographs
+  // split by part of speech (e.g. close adjective vs verb) are allowed.
+  const normalizeHeadword = value => String(value || "")
+    .toLowerCase()
+    .replace(/[\u2019]/g, "'")
+    .replace(/[_-]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/[.!?]+$/, "");
+  const warnings = [];
+  const byHeadword = new Map();
+  for (const card of cards) {
+    if (!card || !isNonEmptyString(card.word)) continue;
+    const key = normalizeHeadword(card.word);
+    if (!byHeadword.has(key)) byHeadword.set(key, []);
+    byHeadword.get(key).push(card);
+  }
+  for (const [key, group] of byHeadword) {
+    if (group.length < 2) continue;
+    const poses = new Set(group.map(
+      card => normalizeHeadword(card.grammar?.pos || "")
+    ));
+    if (poses.size === group.length && !poses.has("")) continue;
+    warnings.push(
+      `duplicate headword "${key}": ` +
+      group.map(card => `${card.id} (${card.sid})`).join(", ")
+    );
+  }
+
   return {
     ok: errors.length === 0,
-    errors
+    errors,
+    warnings
   };
 }
 
@@ -530,7 +561,13 @@ async function loadCards() {
   }
 
   CARDS = allCards;
-  if (failures.length) {
+  if (result.warnings?.length) {
+    console.warn("Duplicate headwords:", result.warnings);
+    showError(
+      "重複している見出し語があります。\n\n" +
+      result.warnings.map(warning => `・${warning}`).join("\n")
+    );
+  } else if (failures.length) {
     const summary = allCards.length
       ? "一部のカードデータを読み込めませんでした。読み込めたカードを表示しています。"
       : "カードデータを読み込めませんでした。";
