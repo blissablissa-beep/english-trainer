@@ -7128,5 +7128,233 @@
         "I lowkey miss studying for the German exam. — 実はドイツ語の試験勉強をしていた頃がちょっと懐かしい。"
       ]
     }
+  },
+  {
+    "id": "bail",
+    "sid": "2026-02990",
+    "word": "bail",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb",
+      "law",
+      "informal"
+    ],
+    "grammar": {
+      "pos": "uncountable noun / verb",
+      "forms": [
+        "bail",
+        "bails",
+        "bailed",
+        "bailing"
+      ],
+      "patterns": [
+        "be released on bail",
+        "set bail at an amount",
+        "bail someone out",
+        "bail on someone",
+        "bail goods to someone"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/beɪl/",
+        "uk": "/beɪl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "release from custody pending further proceedings, or security for a person’s return to court",
+        "to secure someone’s release or rescue them from trouble, usually with out",
+        "to leave or cancel plans, especially at short notice",
+        "to transfer possession of goods to someone without transferring ownership",
+        "to scoop water out of a boat"
+      ],
+      "ja": [
+        "保釈。出廷を確保するための保釈保証金。",
+        "（主に bail out で）保釈金を出して人を保釈させる。窮地から救う。",
+        "（口語）その場を抜ける、急に約束をキャンセルする。",
+        "（法律）動産の所有権を移さずに占有を他人に移す。",
+        "船などから水をくみ出す。"
+      ]
+    },
+    "nuance": {
+      "en": "Grant bail refers to the decision to allow release. Post bail refers to providing security. Outside court, bail on someone often implies letting them down by backing out.",
+      "ja": "grant bail は保釈を認めること、post bail は保釈保証金などを差し入れること。口語の bail on someone には、約束を反故にして相手を困らせる響きがある。"
+    },
+    "minimal": {
+      "en": [
+        "She bailed me out. / She bailed on me.",
+        "The judge granted bail. / The judge set bail at $5,000."
+      ],
+      "ja": [
+        "bailed me out は彼女が私を窮地から救ったこと。bailed on me は彼女が急に手を引いたり約束をすっぽかしたりしたこと。",
+        "granted bail は保釈を許可したこと。set bail at $5,000 は保釈保証金を5,000ドルに設定したこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "back out",
+        "note": {
+          "en": "To withdraw from a commitment.",
+          "ja": "約束や計画から手を引く。"
+        }
+      },
+      {
+        "word": "rescue",
+        "note": {
+          "en": "To help someone out of trouble, like bail someone out.",
+          "ja": "困っている人を救う。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Legal bail comes from Old French baillier “to hand over”. The same idea of entrusting something to another person appears in bailment.",
+      "ja": "法律用語の bail は古フランス語 baillier（引き渡す）に由来。他人に託すという意味は bailment にも残る。"
+    },
+    "equivalents": {
+      "de": "Kaution / abspringen",
+      "it": "cauzione / tirarsi indietro",
+      "fr": "caution / se désister",
+      "es": "fianza / echarse atrás"
+    },
+    "collocations": {
+      "en": [
+        "grant bail",
+        "deny bail",
+        "post bail",
+        "out on bail",
+        "jump bail",
+        "bail out a company",
+        "bail water out of a boat"
+      ],
+      "ja": [
+        "grant bail — 保釈を認める",
+        "deny bail — 保釈を認めない",
+        "post bail — 保釈保証金を納める",
+        "out on bail — 保釈中で",
+        "jump bail — 保釈中に逃亡して出廷しない",
+        "bail out a company — 企業を救済する",
+        "bail water out of a boat — 船の水をくみ出す"
+      ]
+    },
+    "example": {
+      "en": [
+        "The defendant was released on bail.",
+        "Sorry to bail on you at the last minute.",
+        "We took turns bailing water out of the boat."
+      ],
+      "ja": [
+        "The defendant was released on bail. — 被告人は保釈された。",
+        "Sorry to bail on you at the last minute. — 土壇場でキャンセルしてごめんね。",
+        "We took turns bailing water out of the boat. — 私たちは交代で船の中の水をくみ出した。"
+      ]
+    }
+  },
+  {
+    "id": "bailment",
+    "sid": "2026-02991",
+    "word": "bailment",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "noun",
+      "law",
+      "property"
+    ],
+    "grammar": {
+      "pos": "countable and uncountable noun",
+      "forms": [
+        "bailment",
+        "bailments"
+      ],
+      "patterns": [
+        "create a bailment",
+        "a bailment of goods",
+        "under a bailment",
+        "the law of bailment"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈbeɪlmənt/",
+        "uk": "/ˈbeɪlmənt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a common-law relationship in which one party takes possession of another’s personal property without acquiring ownership"
+      ],
+      "ja": [
+        "（英米法）動産の所有権を移さず、占有を他人に移すことで生じる法律関係。動産の寄託、占有移転を伴う委託。"
+      ]
+    },
+    "nuance": {
+      "en": "The bailor hands over the property and the bailee receives it. Think of leaving a watch with a repairer. Bailment covers more than safekeeping, so the best translation depends on the arrangement.",
+      "ja": "物を引き渡す側が bailor、受け取る側が bailee。時計を修理店に預ける場面が一例。保管以外に修理や貸し借りなども含みうるため、日本法の「寄託」と常に一対一で対応するわけではない。"
+    },
+    "minimal": {
+      "en": [
+        "She left her watch with the shop for repair. / She sold her watch to the shop.",
+        "The court granted bail. / The court found that a bailment existed."
+      ],
+      "ja": [
+        "修理のために時計を預けると、店に占有が移っても時計の所有者は彼女のまま。これが bailment の一例。売却では所有権も店に移る。",
+        "granted bail は刑事手続で保釈を認めたこと。a bailment existed は動産を預ける法律関係が成立していたと認めたこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "safekeeping",
+        "note": {
+          "en": "One possible purpose of a bailment.",
+          "ja": "安全に保管すること。bailment の目的の一つ。"
+        }
+      },
+      {
+        "word": "entrustment",
+        "note": {
+          "en": "A broader term for placing something in another person’s care.",
+          "ja": "人に何かを託すことを広く表す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From bail in the sense “to hand over” and the noun suffix -ment.",
+      "ja": "「引き渡す」という意味の動詞 bail に名詞語尾 -ment を付けた語。"
+    },
+    "equivalents": {
+      "de": "Besitzübertragung ohne Eigentumsübertragung",
+      "it": "consegna senza trasferimento di proprietà",
+      "fr": "remise sans transfert de propriété",
+      "es": "entrega sin transmisión de la propiedad"
+    },
+    "collocations": {
+      "en": [
+        "a bailment agreement",
+        "gratuitous bailment",
+        "bailment for reward",
+        "the duties of a bailee",
+        "bailed goods"
+      ],
+      "ja": [
+        "a bailment agreement — 動産の引渡し・返還に関する契約",
+        "gratuitous bailment — 無償の寄託など",
+        "bailment for reward — 有償の寄託など",
+        "the duties of a bailee — 受寄者などの負う義務",
+        "bailed goods — 預けられた動産"
+      ]
+    },
+    "example": {
+      "en": [
+        "Leaving a watch with a jeweler for repair is an example of bailment.",
+        "The parties disagreed about when the bailment began."
+      ],
+      "ja": [
+        "Leaving a watch with a jeweler for repair is an example of bailment. — 時計を修理のために宝飾店に預けるのは、bailment の一例だ。",
+        "The parties disagreed about when the bailment began. — 動産の預かり関係がいつ始まったかについて、当事者の見解が分かれた。"
+      ]
+    }
   }
 ]
