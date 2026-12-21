@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-11-28-1";
+const CARDS_VERSION = "2026-12-21-1";
 
 const STORAGE = {
   language: "et_language",
@@ -1576,6 +1576,24 @@ function speak(word, status) {
 // Rendering
 // ==================================================
 
+function displayWord(card) {
+  const duplicated = CARDS.some(
+    other => other !== card && other.word === card.word
+  );
+  if (!duplicated) return card.word;
+  const pos = String(card.grammar?.pos || "")
+    .split(/[;,()]/)[0]
+    .trim();
+  return pos ? `${card.word} (${pos})` : card.word;
+}
+
+function displayWordHtml(card) {
+  const label = displayWord(card);
+  if (label === card.word) return highlight(card.word);
+  return highlight(card.word) +
+    escapeHtml(label.slice(card.word.length));
+}
+
 function renderCard(card) {
   const language = getLanguage();
 
@@ -1590,7 +1608,7 @@ function renderCard(card) {
       <div class="card-main">
 
         <h2 class="word">
-          ${highlight(card.word)}
+          ${displayWordHtml(card)}
         </h2>
 
         ${renderPronunciation(card)}
@@ -1735,7 +1753,7 @@ function renderWordDetail(
 ) {
   document.getElementById(
     "screenTitle"
-  ).textContent = card.word;
+  ).textContent = displayWord(card);
 
   const backButton =
     document.createElement("button");
@@ -1805,7 +1823,7 @@ function renderWordIndex(list) {
 
       button.className = "word-link";
       button.type = "button";
-      button.innerHTML = highlight(card.word) + (gradeOf(card) ? ` <span class="grade-badge">${GRADE_LABELS[gradeOf(card)]}</span>` : "");
+      button.innerHTML = displayWordHtml(card) + (gradeOf(card) ? ` <span class="grade-badge">${GRADE_LABELS[gradeOf(card)]}</span>` : "");
 
       button.addEventListener(
         "click",
