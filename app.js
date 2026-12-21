@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-12-21-17";
+const CARDS_VERSION = "2026-12-21-18";
 
 const STORAGE = {
   language: "et_language",
