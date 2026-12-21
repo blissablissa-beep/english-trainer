@@ -495,3 +495,14 @@ footer {
   }
 }
 .grade-box{display:flex;gap:8px;align-items:center;margin:10px 0;flex-wrap:wrap}.grades{display:flex;gap:6px}.grade{padding:6px 10px;border-radius:999px;border:1px solid #888;background:transparent;color:inherit}.grade.active{background:#2563eb;color:#fff}.grade-badge{font-size:.75em;opacity:.75}
+
+.quiz-scopes{display:grid;gap:8px;margin-top:14px}
+.quiz-scopes .btn{padding:12px;text-align:left}
+.quiz-scopes .btn:disabled{opacity:.45;cursor:default}
+.quiz-prompt{margin-top:8px;line-height:1.45}
+.quiz-choices{display:grid;gap:8px;margin-top:16px}
+.quiz-choice{padding:13px;text-align:left;line-height:1.45}
+.quiz-choice:disabled{cursor:default;opacity:.85}
+.quiz-choice.quiz-correct{background:var(--green-soft);border-color:var(--green);color:var(--green);font-weight:750}
+.quiz-choice.quiz-wrong{background:var(--error-bg);border-color:var(--error-line);color:var(--error-ink)}
+.quiz-feedback{margin-top:14px}

@@ -1,7 +1,7 @@
 "use strict";
 
 const CACHE_NAME =
-  "english-trainer-v10";
+  "english-trainer-v11";
 
 const APP_FILES = [
   "./",
@@ -9,7 +9,10 @@ const APP_FILES = [
   "./styles.css",
   "./app.js",
   "./cards.json",
-  "./manifest.webmanifest"
+  "./manifest.webmanifest",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
+  "./icons/apple-touch-icon.png"
 ];
 
 self.addEventListener(

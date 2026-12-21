@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-12-21-5";
+const CARDS_VERSION = "2026-12-21-6";
 
 const STORAGE = {
   language: "et_language",
@@ -13,7 +13,8 @@ const STORAGE = {
   bookmarkOnly: "et_bookmark_only",
   theme: "et_theme",
   seed: "et_seed",
-  progress: "et_progress"
+  progress: "et_progress",
+  quizHistory: "et_quiz_history"
 };
 
 const UI = {
@@ -23,8 +24,10 @@ const UI = {
 
     todayTab: "Today",
     wordsTab: "Words",
+    quizTab: "Quiz",
 
     todayTitle: "今日の5語",
+    quizTitle: "クイズ",
     wordsTitle: "単語一覧",
     searchTitle: "検索結果",
 
@@ -78,8 +81,10 @@ const UI = {
 
     todayTab: "Today",
     wordsTab: "Words",
+    quizTab: "Quiz",
 
     todayTitle: "Today's 5 words",
+    quizTitle: "Quiz",
     wordsTitle: "Word index",
     searchTitle: "Search results",
 
@@ -1963,6 +1968,325 @@ function renderToday(list) {
   updateBookmarkButton(cards.length);
 }
 
+// ==================================================
+// Quiz
+// ==================================================
+
+const QUIZ = {
+  scope: "all",
+  questions: [],
+  index: 0,
+  score: 0,
+  answered: false,
+  finished: false,
+  wrong: []
+};
+
+function quizShuffle(items) {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function quizGloss(card) {
+  const ja = normalizeText(card.meaning?.ja)[0] || "";
+  const first = ja.split("。")[0].trim();
+  return first || ja;
+}
+
+function quizSynonymWords(card) {
+  return new Set(
+    (Array.isArray(card.synonyms) ? card.synonyms : [])
+      .map(item => normalizeSearch(item.word))
+  );
+}
+
+function quizDistractors(card, keyOf) {
+  const synonyms = quizSynonymWords(card);
+  const ownKey = keyOf(card);
+  const usable = CARDS.filter(other =>
+    other !== card &&
+    normalizeSearch(other.word) !== normalizeSearch(card.word) &&
+    !synonyms.has(normalizeSearch(other.word)) &&
+    keyOf(other) &&
+    keyOf(other) !== ownKey
+  );
+  const posKeys = cardPartOfSpeechKeys(card);
+  const tiers = [
+    usable.filter(other =>
+      other.level === card.level &&
+      cardPartOfSpeechKeys(other).some(key => posKeys.includes(key))),
+    usable.filter(other => other.level === card.level),
+    usable
+  ];
+  const picked = [];
+  const seen = new Set([ownKey]);
+  for (const tier of tiers) {
+    for (const other of quizShuffle(tier)) {
+      const key = keyOf(other);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      picked.push(other);
+      if (picked.length === 3) return picked;
+    }
+  }
+  return picked;
+}
+
+function quizCloze(card) {
+  const examples = normalizeText(card.example?.en);
+  if (!examples.length) return null;
+  const forms = new Set([card.word]);
+  for (const form of normalizeText(card.grammar?.forms)) {
+    for (const part of form.split("/")) {
+      const cleaned = part.replace(/\([^)]*\)/g, "").trim();
+      if (cleaned && !cleaned.includes("+")) forms.add(cleaned);
+    }
+  }
+  const candidates = [...forms]
+    .filter(form => form.length >= 2 && !form.includes("something"))
+    .sort((a, b) => b.length - a.length);
+  for (const example of examples) {
+    for (const form of candidates) {
+      const pattern = new RegExp(
+        `(?<![A-Za-z])${escapeRegExp(form)}(?![A-Za-z])`, "i"
+      );
+      if (pattern.test(example)) {
+        return {
+          sentence: example.replace(pattern, "_____"),
+          full: example
+        };
+      }
+    }
+  }
+  return null;
+}
+
+function buildQuizQuestion(card, preferCloze) {
+  const cloze = preferCloze ? quizCloze(card) : null;
+  if (cloze) {
+    const distractors = quizDistractors(card, other => other.word);
+    if (distractors.length === 3) {
+      return {
+        type: "cloze",
+        card,
+        prompt: cloze.sentence,
+        full: cloze.full,
+        choices: quizShuffle([
+          { label: displayWord(card), correct: true },
+          ...distractors.map(other => ({
+            label: displayWord(other), correct: false
+          }))
+        ])
+      };
+    }
+  }
+  const distractors = quizDistractors(card, quizGloss);
+  if (distractors.length < 3) return null;
+  return {
+    type: "meaning",
+    card,
+    prompt: displayWord(card),
+    choices: quizShuffle([
+      { label: quizGloss(card), correct: true },
+      ...distractors.map(other => ({
+        label: quizGloss(other), correct: false
+      }))
+    ])
+  };
+}
+
+function quizPool(scope) {
+  if (scope === "weak") {
+    return CARDS.filter(card =>
+      ["again", "hard"].includes(gradeOf(card)));
+  }
+  if (scope === "bookmarks") {
+    const bookmarks = new Set(loadBookmarks());
+    return CARDS.filter(card => bookmarks.has(card.id));
+  }
+  return CARDS;
+}
+
+function startQuiz(scope) {
+  QUIZ.scope = scope;
+  const pool = quizShuffle(quizPool(scope));
+  QUIZ.questions = [];
+  for (const card of pool) {
+    if (QUIZ.questions.length >= 10) break;
+    const question = buildQuizQuestion(
+      card, QUIZ.questions.length % 2 === 1
+    );
+    if (question) QUIZ.questions.push(question);
+  }
+  QUIZ.index = 0;
+  QUIZ.score = 0;
+  QUIZ.answered = false;
+  QUIZ.finished = false;
+  QUIZ.wrong = [];
+  render();
+}
+
+function saveQuizHistory() {
+  try {
+    const history = JSON.parse(
+      localStorage.getItem(STORAGE.quizHistory) || "[]"
+    );
+    const list = Array.isArray(history) ? history : [];
+    list.push({
+      date: new Date().toISOString(),
+      score: QUIZ.score,
+      total: QUIZ.questions.length,
+      scope: QUIZ.scope
+    });
+    localStorage.setItem(
+      STORAGE.quizHistory, JSON.stringify(list.slice(-50))
+    );
+  } catch {
+    // History is optional; ignore storage failures.
+  }
+}
+
+function lastQuizHistory() {
+  try {
+    const history = JSON.parse(
+      localStorage.getItem(STORAGE.quizHistory) || "[]"
+    );
+    return Array.isArray(history) && history.length
+      ? history[history.length - 1]
+      : null;
+  } catch {
+    return null;
+  }
+}
+
+function renderQuiz(list) {
+  const ja = getLanguage() === "ja";
+  updateScreenCount(QUIZ.questions.length);
+  updateBookmarkButton();
+
+  const box = document.createElement("section");
+  box.className = "card quiz-card";
+
+  if (!QUIZ.questions.length || QUIZ.finished) {
+    const last = lastQuizHistory();
+    const weakCount = quizPool("weak").length;
+    const bookmarkCount = quizPool("bookmarks").length;
+    box.innerHTML = `
+      ${QUIZ.finished ? `
+        <h2 class="word">${ja ? "結果" : "Result"}: ${QUIZ.score} / ${QUIZ.questions.length}</h2>
+        ${QUIZ.wrong.length ? `
+          <div class="label">${ja ? "間違えた語" : "Missed words"}</div>
+          <ul class="text">${QUIZ.wrong.map(card =>
+            `<li><strong>${escapeHtml(displayWord(card))}</strong> — ${escapeHtml(quizGloss(card))}</li>`
+          ).join("")}</ul>` : `<p class="text">${ja ? "全問正解だね。" : "Perfect score."}</p>`}
+      ` : `
+        <h2 class="word">${ja ? "10問クイズ" : "10-question quiz"}</h2>
+        <p class="text">${ja
+          ? "意味4択と例文穴埋めを半々で出題するよ。"
+          : "Half meaning questions, half example cloze questions."}</p>
+      `}
+      ${last && !QUIZ.finished ? `<p class="muted">${ja ? "前回" : "Last"}: ${last.score} / ${last.total}</p>` : ""}
+      <div class="quiz-scopes">
+        <button class="btn primary" type="button" data-quiz-scope="all">
+          ${ja ? "全カードから" : "All cards"}
+        </button>
+        <button class="btn" type="button" data-quiz-scope="weak" ${weakCount < 4 ? "disabled" : ""}>
+          ${ja ? `苦手な語から（${weakCount}）` : `Weak words (${weakCount})`}
+        </button>
+        <button class="btn" type="button" data-quiz-scope="bookmarks" ${bookmarkCount < 4 ? "disabled" : ""}>
+          ${ja ? `ブックマークから（${bookmarkCount}）` : `Bookmarks (${bookmarkCount})`}
+        </button>
+      </div>
+    `;
+    box.querySelectorAll("[data-quiz-scope]").forEach(button =>
+      button.addEventListener("click", () =>
+        startQuiz(button.dataset.quizScope)));
+    list.appendChild(box);
+    return;
+  }
+
+  const question = QUIZ.questions[QUIZ.index];
+  const card = question.card;
+  box.innerHTML = `
+    <div class="muted">${QUIZ.index + 1} / ${QUIZ.questions.length} ・ ${ja ? "スコア" : "Score"} ${QUIZ.score}</div>
+    <div class="label">${question.type === "cloze"
+      ? (ja ? "例文の空欄に入る語は？" : "Which word fills the blank?")
+      : (ja ? "この語の意味は？" : "What does this word mean?")}</div>
+    <h2 class="word quiz-prompt">${escapeHtml(question.prompt)}</h2>
+    <div class="quiz-choices"></div>
+    <div class="quiz-feedback"></div>
+  `;
+
+  const choicesBox = box.querySelector(".quiz-choices");
+  const feedback = box.querySelector(".quiz-feedback");
+
+  question.choices.forEach(choice => {
+    const button = document.createElement("button");
+    button.className = "btn quiz-choice";
+    button.type = "button";
+    button.textContent = choice.label;
+    button.addEventListener("click", () => {
+      if (QUIZ.answered) return;
+      QUIZ.answered = true;
+      if (choice.correct) {
+        QUIZ.score += 1;
+      } else {
+        QUIZ.wrong.push(card);
+      }
+      choicesBox.querySelectorAll("button").forEach((other, i) => {
+        other.disabled = true;
+        if (question.choices[i].correct) {
+          other.classList.add("quiz-correct");
+        } else if (other === button) {
+          other.classList.add("quiz-wrong");
+        }
+      });
+      const isLast = QUIZ.index === QUIZ.questions.length - 1;
+      feedback.innerHTML = `
+        <p class="text">${choice.correct
+          ? (ja ? "正解。" : "Correct.")
+          : (ja ? "残念。" : "Not quite.")}
+          <strong>${escapeHtml(displayWord(card))}</strong> — ${escapeHtml(quizGloss(card))}
+        </p>
+        ${question.full ? `<p class="text muted">${escapeHtml(question.full)}</p>` : ""}
+        <div class="grade-box">
+          <span class="muted">${ja ? "理解度" : "Grade"}</span>
+          <span class="grades">${["again", "hard", "good", "known"].map(grade =>
+            `<button class="grade${gradeOf(card) === grade ? " active" : ""}" type="button" data-quiz-grade="${grade}">${GRADE_LABELS[grade]}</button>`
+          ).join("")}</span>
+        </div>
+        <button class="btn primary" type="button" data-quiz-next>
+          ${isLast ? (ja ? "結果を見る" : "See result") : (ja ? "次の問題" : "Next")}
+        </button>
+      `;
+      feedback.querySelectorAll("[data-quiz-grade]").forEach(gradeButton =>
+        gradeButton.addEventListener("click", () => {
+          setGrade(card.id, gradeButton.dataset.quizGrade);
+          feedback.querySelectorAll("[data-quiz-grade]").forEach(other =>
+            other.classList.toggle("active", other === gradeButton));
+        }));
+      feedback.querySelector("[data-quiz-next]").addEventListener(
+        "click", () => {
+          if (isLast) {
+            QUIZ.finished = true;
+            saveQuizHistory();
+          } else {
+            QUIZ.index += 1;
+            QUIZ.answered = false;
+          }
+          render();
+        });
+    });
+    choicesBox.appendChild(button);
+  });
+
+  list.appendChild(box);
+}
+
 function render() {
   const language = getLanguage();
   const view = getView();
@@ -2011,6 +2335,11 @@ function render() {
     text("wordsTab");
 
   document.getElementById(
+    "quizButton"
+  ).textContent =
+    text("quizTab");
+
+  document.getElementById(
     "shuffleButton"
   ).textContent =
     `↻ ${text("shuffle")}`;
@@ -2039,6 +2368,13 @@ function render() {
     view === "words"
   );
 
+  document.getElementById(
+    "quizButton"
+  ).classList.toggle(
+    "primary",
+    view === "quiz"
+  );
+
   const list =
     document.getElementById(
       "cardList"
@@ -2052,7 +2388,9 @@ function render() {
     ? text("searchTitle")
     : view === "words"
       ? text("wordsTitle")
-      : text("todayTitle");
+      : view === "quiz"
+        ? text("quizTitle")
+        : text("todayTitle");
 
   if (view === "words") {
     const openCard = CARDS.find(
@@ -2069,6 +2407,11 @@ function render() {
       renderWordIndex(list);
     }
 
+    return;
+  }
+
+  if (view === "quiz") {
+    renderQuiz(list);
     return;
   }
 
@@ -2131,6 +2474,17 @@ document.getElementById(
     WORDS_LIMIT =
       WORDS_PAGE_SIZE;
 
+    render();
+  }
+);
+
+document.getElementById(
+  "quizButton"
+).addEventListener(
+  "click",
+  () => {
+    setView("quiz");
+    setOpenCardId("");
     render();
   }
 );
