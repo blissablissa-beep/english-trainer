@@ -4314,5 +4314,248 @@
         "Can you turn this metaphor into a simile? — この隠喩を直喩に書き換えられる？"
       ]
     }
+  },
+  {
+    "id": "impress",
+    "sid": "2026-03050",
+    "word": "impress",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "verb",
+      "communication",
+      "perception"
+    ],
+    "grammar": {
+      "pos": "verb",
+      "forms": [
+        "impress",
+        "impresses",
+        "impressed",
+        "impressing"
+      ],
+      "patterns": [
+        "impress someone with something",
+        "be impressed by something",
+        "be impressed with someone",
+        "impress something on someone",
+        "impress on someone that ..."
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪmˈpres/",
+        "uk": "/ɪmˈpres/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to make someone admire a person or thing",
+        "to make someone understand and remember something important",
+        "to press a mark or design into a surface"
+      ],
+      "ja": [
+        "人を感心させる、感銘を与える。",
+        "（impress ... on/upon 人）大切なことを人の心に刻み込む、強く言い聞かせる。",
+        "模様や印を押し付けて刻む。"
+      ]
+    },
+    "nuance": {
+      "en": "The person who feels admiration is the object of impress. “She impressed me” and “I was impressed by her” describe the same reaction.",
+      "ja": "感心した人を目的語にする。She impressed me. は「彼女に感心した」。自分を主語にするなら I was impressed by her.。「人に強く言い聞かせる」の意味では相手の前に on や upon を置く。"
+    },
+    "minimal": {
+      "en": [
+        "She impressed me. / She made an impression on me.",
+        "She impressed me with her research. / She impressed on me the importance of research."
+      ],
+      "ja": [
+        "impressed me は彼女に感心した。made an impression on me は彼女が印象に残った。良い印象かどうかは文脈次第。",
+        "impressed me with は彼女の研究に私が感心した。impressed on me は研究の大切さを彼女が私に説いた。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "wow",
+        "note": {
+          "en": "An informal way to say someone inspired great admiration.",
+          "ja": "人をあっと言わせる。くだけた言い方。"
+        }
+      },
+      {
+        "word": "drive home",
+        "note": {
+          "en": "Make a point clear and memorable.",
+          "ja": "大事な点を強く印象づけて理解させる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin imprimere, formed from in- and premere “to press.” Think of pressing a mark into wax or an idea into someone’s mind.",
+      "ja": "ラテン語 imprimere に由来。in-（中へ）と premere（押す）から。ろうに印を押すように、心にも印を残すイメージ。"
+    },
+    "equivalents": {
+      "de": "beeindrucken / einschärfen",
+      "it": "impressionare / fare colpo su",
+      "fr": "impressionner",
+      "es": "impresionar"
+    },
+    "collocations": {
+      "en": [
+        "impress the judges",
+        "try to impress someone",
+        "be deeply impressed by",
+        "fail to impress",
+        "impress upon someone the need for caution",
+        "impress a pattern into clay"
+      ],
+      "ja": [
+        "impress the judges — 審査員をうならせる",
+        "try to impress someone — 人にいいところを見せようとする",
+        "be deeply impressed by — ～に深い感銘を受ける",
+        "fail to impress — 期待したほどの評価を得られない",
+        "impress upon someone the need for caution — 慎重さが必要だと人に念を押す",
+        "impress a pattern into clay — 粘土に模様を押し付けて刻む"
+      ]
+    },
+    "example": {
+      "en": [
+        "She impressed the panel with her presentation.",
+        "I was impressed by how clearly she explained the invention.",
+        "My mentor impressed on me the importance of checking every figure."
+      ],
+      "ja": [
+        "She impressed the panel with her presentation. — 彼女はプレゼンで審査員たちをうならせた。",
+        "I was impressed by how clearly she explained the invention. — 彼女が発明を実にわかりやすく説明したのに感心した。",
+        "My mentor impressed on me the importance of checking every figure. — 指導役の先輩から、数字を一つずつ確認する大切さを強く説かれた。"
+      ]
+    }
+  },
+  {
+    "id": "impression",
+    "sid": "2026-03051",
+    "word": "impression",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "communication",
+      "perception"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "impression",
+        "impressions"
+      ],
+      "patterns": [
+        "make an impression on someone",
+        "get the impression that ...",
+        "give someone the impression that ...",
+        "be under the impression that ...",
+        "do an impression of someone"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪmˈpreʃ.ən/",
+        "uk": "/ɪmˈpreʃ.ən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "an effect that someone or something has on your mind",
+        "a feeling or belief based on incomplete information",
+        "an imitation of someone’s voice or mannerisms",
+        "a mark left by pressing something into a surface"
+      ],
+      "ja": [
+        "印象、心に残るもの。",
+        "見聞きしたことから抱いた感じ、思い込み。",
+        "声やしぐさの物まね。",
+        "押し付けてできた跡、型。"
+      ]
+    },
+    "nuance": {
+      "en": "Make an impression focuses on the effect you have on someone. Get the impression focuses on what you infer. “I was under the impression that ...” often introduces a belief you now suspect was mistaken.",
+      "ja": "make an impression は相手に残す印象、get the impression は自分が受ける印象。I was under the impression that ... は「～だとばかり思っていました」と、認識の食い違いに気づいたときによく使う。"
+    },
+    "minimal": {
+      "en": [
+        "She impressed the panel. / She made a bad impression on the panel.",
+        "I got the impression that he agreed. / I gave him the impression that I agreed."
+      ],
+      "ja": [
+        "impressed the panel は審査員を感心させた。名詞なら a bad impression のように悪い印象も表せる。",
+        "I got the impression は私が彼の賛成を感じ取った。I gave him the impression は私が賛成していると彼に思わせた。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "sense",
+        "note": {
+          "en": "An intuitive feeling about a situation.",
+          "ja": "状況から直感的に受ける感じ。"
+        }
+      },
+      {
+        "word": "impersonation",
+        "note": {
+          "en": "An imitation of a particular person.",
+          "ja": "特定の人物になりきって行う物まね。"
+        }
+      },
+      {
+        "word": "imprint",
+        "note": {
+          "en": "A mark left by pressure.",
+          "ja": "押し付けた跡や刻印。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin impressio “a pressing into.” A physical mark and a lasting memory share the idea of a trace left behind.",
+      "ja": "ラテン語 impressio（押し付けること）に由来。物に残った跡と心に残った印象は、どちらも何かが痕跡を残すという発想。"
+    },
+    "equivalents": {
+      "de": "Eindruck / Abdruck",
+      "it": "impressione / imitazione",
+      "fr": "impression / imitation",
+      "es": "impresión / imitación"
+    },
+    "collocations": {
+      "en": [
+        "a first impression",
+        "make a good impression on someone",
+        "leave a lasting impression",
+        "give the wrong impression",
+        "get the impression that ...",
+        "do an impression of someone",
+        "a dental impression"
+      ],
+      "ja": [
+        "a first impression — 第一印象",
+        "make a good impression on someone — 人に好印象を与える",
+        "leave a lasting impression — いつまでも印象に残る",
+        "give the wrong impression — 誤解を招く",
+        "get the impression that ... — ～という印象を受ける",
+        "do an impression of someone — 人の物まねをする",
+        "a dental impression — 歯型"
+      ]
+    },
+    "example": {
+      "en": [
+        "Her presentation made a lasting impression on the panel.",
+        "I was under the impression that the meeting was tomorrow.",
+        "He does a great impression of our boss.",
+        "The key left an impression in the soft wax."
+      ],
+      "ja": [
+        "Her presentation made a lasting impression on the panel. — 彼女のプレゼンは審査員たちの心に長く残った。",
+        "I was under the impression that the meeting was tomorrow. — 会議は明日だとばかり思っていました。",
+        "He does a great impression of our boss. — 彼はうちの上司の物まねが抜群にうまい。",
+        "The key left an impression in the soft wax. — 柔らかいろうに鍵の跡が残った。"
+      ]
+    }
   }
 ]
