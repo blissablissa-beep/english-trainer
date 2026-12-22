@@ -2961,5 +2961,132 @@
         "One of his latest enthusiasms is baking sourdough bread. — 彼が最近夢中になっていることの一つは、サワードウブレッドを焼くことだ。"
       ]
     }
+  },
+  {
+    "id": "emphasize",
+    "sid": "2026-03038",
+    "word": "emphasize",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "communication",
+      "writing"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "emphasize",
+        "emphasizes",
+        "emphasized",
+        "emphasizing",
+        "emphasise",
+        "emphasises",
+        "emphasised",
+        "emphasising"
+      ],
+      "patterns": [
+        "emphasize something",
+        "emphasize that ...",
+        "emphasize how important something is",
+        "emphasize the need for something",
+        "emphasize to someone that ..."
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈem.fə.saɪz/",
+        "uk": "/ˈem.fə.saɪz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to make it clear that something is especially important",
+        "to make a word or feature stand out through sound or appearance"
+      ],
+      "ja": [
+        "～の重要性を強調する、～を重視する。",
+        "（語を）強く発音する、（色や形などを）際立たせる。"
+      ]
+    },
+    "nuance": {
+      "en": "Emphasize takes a direct object. Say “emphasize accuracy” or “place emphasis on accuracy.” To name the listener, use “emphasize to someone that ...”. The spelling emphasise is common in British English.",
+      "ja": "他動詞なので「正確さを重視する」は emphasize accuracy。名詞 emphasis を使うと place emphasis on accuracy となる。誰に強調したかを示すなら emphasize to someone that ...。英国では emphasise という綴りも一般的。"
+    },
+    "minimal": {
+      "en": [
+        "We emphasized this point. / We put emphasis on this point.",
+        "She emphasized the risks. / She exaggerated the risks."
+      ],
+      "ja": [
+        "emphasized は動詞で、直後に this point を置く。put emphasis on は名詞を使った表現で、on の後に this point を置く。どちらも「この点を強調した」。",
+        "emphasized the risks はリスクに注意を向けさせた。exaggerated the risks はリスクを実際より大きく見せた。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "stress",
+        "note": {
+          "en": "A close equivalent when stating what matters most.",
+          "ja": "大事な点を念押しするときに使える近い表現。"
+        }
+      },
+      {
+        "word": "highlight",
+        "note": {
+          "en": "To draw attention to a particular detail.",
+          "ja": "特定の点に光を当てて注目させる。"
+        }
+      },
+      {
+        "word": "accentuate",
+        "note": {
+          "en": "To make a feature more noticeable, often visually.",
+          "ja": "輪郭などの特徴をくっきりと際立たせる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from emphasis and the verb suffix -ize. The Greek verb behind emphasis meant to show or make apparent.",
+      "ja": "名詞 emphasis に動詞を作る接尾辞 -ize が付いた語。emphasis は「示す、明らかにする」という意味のギリシャ語の動詞にさかのぼる。"
+    },
+    "equivalents": {
+      "de": "betonen / hervorheben",
+      "it": "sottolineare / mettere in risalto",
+      "fr": "souligner / mettre en évidence",
+      "es": "destacar / hacer hincapié en"
+    },
+    "collocations": {
+      "en": [
+        "emphasize a point",
+        "emphasize the importance of accuracy",
+        "emphasize the need for caution",
+        "emphasize the difference between A and B",
+        "emphasize a word",
+        "I can’t emphasize this enough."
+      ],
+      "ja": [
+        "emphasize a point — 論点を強調する",
+        "emphasize the importance of accuracy — 正確さの重要性を強調する",
+        "emphasize the need for caution — 慎重さが必要だと念を押す",
+        "emphasize the difference between A and B — AとBの違いを際立たせる",
+        "emphasize a word — 語を強く発音する",
+        "I can’t emphasize this enough. — この点はいくら強調してもしすぎることはない。"
+      ]
+    },
+    "example": {
+      "en": [
+        "I’d like to emphasize that this is still a draft.",
+        "The translator emphasized the difference between “may” and “must.”",
+        "Try saying the sentence again, but emphasize the word “you.”",
+        "The dark frame emphasizes the bright colors of the painting."
+      ],
+      "ja": [
+        "I’d like to emphasize that this is still a draft. — これはまだ草案だという点を強調しておきたいと思います。",
+        "The translator emphasized the difference between “may” and “must.” — 翻訳者は may と must の違いを強調した。",
+        "Try saying the sentence again, but emphasize the word “you.” — 今度は you を強く発音して、もう一度その文を言ってみて。",
+        "The dark frame emphasizes the bright colors of the painting. — 暗い色の額縁が絵の鮮やかな色彩を引き立てている。"
+      ]
+    }
   }
 ]
