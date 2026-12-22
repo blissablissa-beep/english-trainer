@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-12-22-26";
+const CARDS_VERSION = "2026-12-22-27";
 
 const STORAGE = {
   language: "et_language",
@@ -1998,6 +1998,47 @@ function quizGloss(card) {
   return first || ja;
 }
 
+function quizGlossAll(card) {
+  const senses = normalizeText(card.meaning?.ja)
+    .map(text => text.replace(/。$/, "").trim())
+    .filter(Boolean);
+  return senses.length ? senses.join(" ／ ") : quizGloss(card);
+}
+
+function quizInflectChoice(label, matched, word) {
+  const lowerMatched = matched.toLowerCase();
+  const lowerWord = word.toLowerCase();
+  if (lowerMatched === lowerWord) return label;
+  // "be sour on" appears as "sour on" after is/are/was...
+  if (lowerWord.startsWith("be ") && lowerMatched === lowerWord.slice(3)) {
+    return label.toLowerCase().startsWith("be ") ? label.slice(3) : label;
+  }
+  if (label.includes(" ") || label.includes("-")) return label;
+  const base = label;
+  if (lowerMatched === lowerWord + "s" || lowerMatched === lowerWord + "es") {
+    return /(s|x|z|ch|sh)$/.test(base) ? base + "es" : base + "s";
+  }
+  if (lowerWord.endsWith("y") && lowerMatched === lowerWord.slice(0, -1) + "ies") {
+    return base.endsWith("y") ? base.slice(0, -1) + "ies" : base + "s";
+  }
+  if (lowerMatched === lowerWord + "ed" || lowerMatched === lowerWord + "d") {
+    return base.endsWith("e") ? base + "d" : base + "ed";
+  }
+  if (lowerWord.endsWith("y") && lowerMatched === lowerWord.slice(0, -1) + "ied") {
+    return base.endsWith("y") ? base.slice(0, -1) + "ied" : base + "ed";
+  }
+  if (lowerMatched === lowerWord + "ing" ||
+      (lowerWord.endsWith("e") && lowerMatched === lowerWord.slice(0, -1) + "ing")) {
+    return base.endsWith("e") && !base.endsWith("ee")
+      ? base.slice(0, -1) + "ing" : base + "ing";
+  }
+  if (lowerMatched === lowerWord + "er" || lowerMatched === lowerWord + "est") {
+    const suffix = lowerMatched.slice(lowerWord.length);
+    return base.endsWith("e") ? base + suffix.slice(1) : base + suffix;
+  }
+  return label;
+}
+
 function quizSynonymWords(card) {
   return new Set(
     (Array.isArray(card.synonyms) ? card.synonyms : [])
@@ -2055,10 +2096,12 @@ function quizCloze(card) {
       const pattern = new RegExp(
         `(?<![A-Za-z])${escapeRegExp(form)}(?![A-Za-z])`, "i"
       );
-      if (pattern.test(example)) {
+      const match = example.match(pattern);
+      if (match) {
         return {
           sentence: example.replace(pattern, "_____"),
-          full: example
+          full: example,
+          matched: match[0]
         };
       }
     }
@@ -2077,9 +2120,9 @@ function buildQuizQuestion(card, preferCloze) {
         prompt: cloze.sentence,
         full: cloze.full,
         choices: quizShuffle([
-          { label: displayWord(card), correct: true },
+          { label: quizInflectChoice(displayWord(card), cloze.matched, card.word), correct: true },
           ...distractors.map(other => ({
-            label: displayWord(other), correct: false
+            label: quizInflectChoice(displayWord(other), cloze.matched, card.word), correct: false
           }))
         ])
       };
@@ -2182,7 +2225,7 @@ function renderQuiz(list) {
         ${QUIZ.wrong.length ? `
           <div class="label">${ja ? "間違えた語" : "Missed words"}</div>
           <ul class="text">${QUIZ.wrong.map(card =>
-            `<li><strong>${escapeHtml(displayWord(card))}</strong> — ${escapeHtml(quizGloss(card))}</li>`
+            `<li><strong>${escapeHtml(displayWord(card))}</strong> — ${escapeHtml(quizGlossAll(card))}</li>`
           ).join("")}</ul>` : `<p class="text">${ja ? "全問正解だね。" : "Perfect score."}</p>`}
       ` : `
         <h2 class="word">${ja ? "10問クイズ" : "10-question quiz"}</h2>
@@ -2217,6 +2260,7 @@ function renderQuiz(list) {
     <div class="label">${question.type === "cloze"
       ? (ja ? "例文の空欄に入る語は？" : "Which word fills the blank?")
       : (ja ? "この語の意味は？" : "What does this word mean?")}</div>
+    ${question.type === "cloze" ? `<div class="muted">${ja ? "選択肢は空欄の形に合わせてあります（不規則な活用では辞書形の場合があります）" : "Choices are adjusted to the blank where possible."}</div>` : ""}
     <h2 class="word quiz-prompt">${escapeHtml(question.prompt)}</h2>
     <div class="quiz-choices"></div>
     <div class="quiz-feedback"></div>
@@ -2251,7 +2295,7 @@ function renderQuiz(list) {
         <p class="text">${choice.correct
           ? (ja ? "正解。" : "Correct.")
           : (ja ? "残念。" : "Not quite.")}
-          <strong>${escapeHtml(displayWord(card))}</strong> — ${escapeHtml(quizGloss(card))}
+          <strong>${escapeHtml(displayWord(card))}</strong> — ${escapeHtml(quizGlossAll(card))}
         </p>
         ${question.full ? `<p class="text muted">${escapeHtml(question.full)}</p>` : ""}
         <div class="grade-box">
