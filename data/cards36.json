@@ -9190,5 +9190,835 @@
         "She woke up with a stomachache and decided to stay home. — 彼女は腹痛を感じて目が覚め、家にいることにした。"
       ]
     }
+  },
+  {
+    "id": "gastric",
+    "sid": "2026-03092",
+    "word": "gastric",
+    "level": "C1",
+    "freq": "rare",
+    "tags": [
+      "adjective",
+      "medical",
+      "anatomy"
+    ],
+    "grammar": {
+      "pos": "relational adjective (normally not gradable)",
+      "forms": [
+        "gastric"
+      ],
+      "patterns": [
+        "gastric + medical/anatomical noun",
+        "gastric and intestinal + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈɡæs.trɪk/",
+        "uk": "/ˈɡæs.trɪk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "relating to the stomach, especially in anatomical or medical descriptions"
+      ],
+      "ja": [
+        "胃の、胃に関する。特に解剖学・医学の文脈で使われる。"
+      ]
+    },
+    "nuance": {
+      "en": "Gastric is a technical adjective modifying nouns such as gastric acid, gastric ulcer and gastric cancer. In ordinary conversation, stomach acid, stomach ulcer and stomach cancer are often more familiar. Gastric refers specifically to the stomach; abdominal refers to the broader region of the abdomen, and gastrointestinal covers the stomach and intestines. Gastric is not itself a disease name.",
+      "ja": "gastric は gastric acid（胃酸）、gastric ulcer（胃潰瘍）、gastric cancer（胃がん）などの名詞を修飾する専門的な形容詞。日常会話では stomach acid、stomach ulcer、stomach cancer などが身近。gastric は胃に限定され、abdominal は腹部全般、gastrointestinal は胃と腸に関する。gastric 自体は病名ではない。"
+    },
+    "minimal": {
+      "en": [
+        "gastric pain / abdominal pain",
+        "gastric cancer / stomach cancer"
+      ],
+      "ja": [
+        "gastric pain は胃に関する痛み。abdominal pain は胃以外も含む腹部の痛み。",
+        "どちらも胃がん。前者は医学的な表現、後者は日常語としても一般的。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "stomach (attributive)",
+        "note": {
+          "en": "The everyday noun used before another noun, as in stomach acid.",
+          "ja": "stomach acid のように名詞を修飾する日常的な stomach。"
+        }
+      },
+      {
+        "word": "gastrointestinal",
+        "note": {
+          "en": "Relating to the stomach and intestines; broader than gastric.",
+          "ja": "胃と腸に関する。gastric より広い。"
+        }
+      },
+      {
+        "word": "abdominal",
+        "note": {
+          "en": "Relating to the abdomen rather than specifically to the stomach.",
+          "ja": "胃に限定しない腹部全般の形容詞。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From French gastrique and Greek gastēr (genitive gastros), 'stomach, belly', with the adjectival suffix -ic. The same root appears in gastritis, gastroenteritis and gastronomy; it is distinct from the root of stomach.",
+      "ja": "フランス語 gastrique、ギリシャ語 gastēr（属格 gastros、胃・腹）に由来する語根と形容詞語尾 -ic。gastritis、gastroenteritis、gastronomy（美食学）も同じ語根を持つ。stomach とは語源が異なる。"
+    },
+    "equivalents": {
+      "de": "gastrisch / den Magen betreffend",
+      "it": "gastrico",
+      "fr": "gastrique",
+      "es": "gástrico"
+    },
+    "collocations": {
+      "en": [
+        "gastric acid",
+        "gastric juice",
+        "gastric mucosa",
+        "gastric ulcer",
+        "gastric cancer",
+        "gastric emptying"
+      ],
+      "ja": [
+        "gastric acid — 胃酸",
+        "gastric juice — 胃液",
+        "gastric mucosa — 胃粘膜",
+        "gastric ulcer — 胃潰瘍",
+        "gastric cancer — 胃がん",
+        "gastric emptying — 胃内容排出"
+      ]
+    },
+    "example": {
+      "en": [
+        "The diagram shows the gastric mucosa in cross section.",
+        "The medical text uses the term gastric ulcer rather than stomach ulcer.",
+        "Gastric and intestinal disorders are discussed in separate chapters."
+      ],
+      "ja": [
+        "The diagram shows the gastric mucosa in cross section. — 図は胃粘膜の断面を示している。",
+        "The medical text uses the term gastric ulcer rather than stomach ulcer. — その医学書は stomach ulcer ではなく gastric ulcer という用語を使っている。",
+        "Gastric and intestinal disorders are discussed in separate chapters. — 胃の疾患と腸の疾患は別々の章で論じられている。"
+      ]
+    }
+  },
+  {
+    "id": "gastritis",
+    "sid": "2026-03093",
+    "word": "gastritis",
+    "level": "C1",
+    "freq": "rare",
+    "tags": [
+      "noun",
+      "medical"
+    ],
+    "grammar": {
+      "pos": "uncountable noun (disease name)",
+      "forms": [
+        "gastritis"
+      ],
+      "patterns": [
+        "have gastritis",
+        "be diagnosed with gastritis",
+        "acute/chronic gastritis",
+        "inflammation of the gastric mucosa"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɡæˈstraɪ.t̬əs/",
+        "uk": "/ɡæˈstraɪ.tɪs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "inflammation of the lining of the stomach"
+      ],
+      "ja": [
+        "胃の粘膜の炎症。胃炎。"
+      ]
+    },
+    "nuance": {
+      "en": "A specific medical term, not a synonym for every stomachache or upset stomach. Gastritis concerns the stomach lining; gastroenteritis refers to inflammation involving the gastrointestinal tract. Gastritis is normally uncountable in ordinary usage: diagnosed with gastritis, not diagnosed with a gastritis. The ending -itis denotes inflammation, not necessarily infection.",
+      "ja": "特定の医学用語で、あらゆる胃痛や胃の不調と同義ではない。gastritis は胃粘膜の炎症、gastroenteritis は胃腸の炎症を指す。通常は不可算で diagnosed with gastritis と言う。接尾辞 -itis は炎症を表し、必ずしも感染を意味しない。"
+    },
+    "minimal": {
+      "en": [
+        "She complained of a stomachache. / She was diagnosed with gastritis.",
+        "gastritis / gastroenteritis"
+      ],
+      "ja": [
+        "stomachache は腹痛という症状の表現。gastritis は胃炎という病名。",
+        "前者は胃炎、後者は胃腸炎。gastroenteritis には腸を意味する enter- が含まれる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "inflammation of the stomach lining",
+        "note": {
+          "en": "A plain-language explanation of gastritis.",
+          "ja": "胃粘膜の炎症という説明的な言い換え。"
+        }
+      },
+      {
+        "word": "gastric inflammation",
+        "note": {
+          "en": "A descriptive medical phrase, less specific in form than gastritis.",
+          "ja": "胃の炎症を示す説明的な医学表現。"
+        }
+      },
+      {
+        "word": "stomachache",
+        "note": {
+          "en": "Pain in the stomach or abdomen; a symptom term, not a synonym for gastritis.",
+          "ja": "胃痛や腹痛という症状の表現で、胃炎と同義ではない。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From gastr- (Greek gastēr, stomach) and -itis, a medical suffix meaning inflammation. Compare arthritis (joint inflammation), dermatitis (skin inflammation) and enteritis (intestinal inflammation).",
+      "ja": "ギリシャ語 gastēr（胃）に由来する gastr- と、炎症を意味する医学接尾辞 -itis。arthritis（関節炎）、dermatitis（皮膚炎）、enteritis（腸炎）と同じ接尾辞。"
+    },
+    "equivalents": {
+      "de": "die Gastritis / die Magenschleimhautentzündung",
+      "it": "la gastrite",
+      "fr": "la gastrite",
+      "es": "la gastritis"
+    },
+    "collocations": {
+      "en": [
+        "acute gastritis",
+        "chronic gastritis",
+        "a diagnosis of gastritis",
+        "be diagnosed with gastritis",
+        "gastritis research"
+      ],
+      "ja": [
+        "acute gastritis — 急性胃炎",
+        "chronic gastritis — 慢性胃炎",
+        "a diagnosis of gastritis — 胃炎の診断",
+        "be diagnosed with gastritis — 胃炎と診断される",
+        "gastritis research — 胃炎に関する研究"
+      ]
+    },
+    "example": {
+      "en": [
+        "The medical glossary defines gastritis as inflammation of the stomach lining.",
+        "The report distinguished acute gastritis from chronic gastritis.",
+        "He told his colleague that he had been diagnosed with gastritis."
+      ],
+      "ja": [
+        "The medical glossary defines gastritis as inflammation of the stomach lining. — その医学用語集は胃炎を胃粘膜の炎症と定義している。",
+        "The report distinguished acute gastritis from chronic gastritis. — その報告書は急性胃炎と慢性胃炎を区別していた。",
+        "He told his colleague that he had been diagnosed with gastritis. — 彼は同僚に胃炎と診断されたことを話した。"
+      ]
+    }
+  },
+  {
+    "id": "gastroenteritis",
+    "sid": "2026-03094",
+    "word": "gastroenteritis",
+    "level": "C1",
+    "freq": "rare",
+    "tags": [
+      "noun",
+      "medical"
+    ],
+    "grammar": {
+      "pos": "uncountable noun (disease name)",
+      "forms": [
+        "gastroenteritis"
+      ],
+      "patterns": [
+        "have gastroenteritis",
+        "be diagnosed with gastroenteritis",
+        "a case of gastroenteritis",
+        "an outbreak of gastroenteritis"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌɡæs.troʊˌen.təˈraɪ.t̬əs/",
+        "uk": "/ˌɡæs.trəʊˌen.təˈraɪ.tɪs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "inflammation of the gastrointestinal tract, commonly described as inflammation of the stomach and intestines"
+      ],
+      "ja": [
+        "胃腸の炎症、胃腸炎。"
+      ]
+    },
+    "nuance": {
+      "en": "Gastroenteritis is a formal medical term. Stomach bug and stomach flu are colloquial expressions often used for acute infectious gastroenteritis; despite flu, stomach flu is not the same as influenza. Gastroenteritis itself does not identify the precise cause. The disease name is normally uncountable; an individual occurrence is a case of gastroenteritis. Compare gastritis, which concerns the stomach lining.",
+      "ja": "gastroenteritis は正式な医学用語。stomach bug と stomach flu は急性の感染性胃腸炎などを指す口語表現で、stomach flu は flu という語を含むがインフルエンザとは別物。この病名自体は原因を特定しない。通常は不可算で、個々の発症例は a case of gastroenteritis と言う。gastritis は胃粘膜の炎症を指す。"
+    },
+    "minimal": {
+      "en": [
+        "He had a stomach bug. / He had gastroenteritis.",
+        "gastritis / gastroenteritis"
+      ],
+      "ja": [
+        "前者は胃腸の感染症を指す日常的な言い方。後者は胃腸炎という正式な医学用語。",
+        "胃炎と胃腸炎。後者の entero- は腸を意味する。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "stomach bug",
+        "note": {
+          "en": "Informal term often used for infectious gastroenteritis.",
+          "ja": "感染性胃腸炎などを指す口語。"
+        }
+      },
+      {
+        "word": "stomach flu",
+        "note": {
+          "en": "Informal term for gastroenteritis; not influenza.",
+          "ja": "胃腸炎を指す俗称。インフルエンザではない。"
+        }
+      },
+      {
+        "word": "enteritis",
+        "note": {
+          "en": "Inflammation of the intestine, especially the small intestine.",
+          "ja": "腸炎、特に小腸の炎症。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From gastro- (Greek gastēr, stomach), enter- (Greek enteron, intestine) and -itis (inflammation). Gastroenterology shares the first two roots and adds -logy, study or specialty.",
+      "ja": "gastro-（ギリシャ語 gastēr、胃）、enter-（enteron、腸）、-itis（炎症）からなる。gastroenterology（消化器病学）は最初の二つの語根に -logy（学問・専門分野）を加えた語。"
+    },
+    "equivalents": {
+      "de": "die Gastroenteritis / die Magen-Darm-Entzündung",
+      "it": "la gastroenterite",
+      "fr": "la gastro-entérite",
+      "es": "la gastroenteritis"
+    },
+    "collocations": {
+      "en": [
+        "viral gastroenteritis",
+        "bacterial gastroenteritis",
+        "acute gastroenteritis",
+        "a case of gastroenteritis",
+        "an outbreak of gastroenteritis"
+      ],
+      "ja": [
+        "viral gastroenteritis — ウイルス性胃腸炎",
+        "bacterial gastroenteritis — 細菌性胃腸炎",
+        "acute gastroenteritis — 急性胃腸炎",
+        "a case of gastroenteritis — 胃腸炎の一症例",
+        "an outbreak of gastroenteritis — 胃腸炎の集団発生"
+      ]
+    },
+    "example": {
+      "en": [
+        "The health report described an outbreak of gastroenteritis.",
+        "The translator rendered gastroenteritis as 胃腸炎.",
+        "The textbook has separate entries for gastritis and gastroenteritis."
+      ],
+      "ja": [
+        "The health report described an outbreak of gastroenteritis. — 保健報告書は胃腸炎の集団発生について記述していた。",
+        "The translator rendered gastroenteritis as 胃腸炎. — 翻訳者は gastroenteritis を「胃腸炎」と訳した。",
+        "The textbook has separate entries for gastritis and gastroenteritis. — 教科書には胃炎と胃腸炎が別々の項目として載っている。"
+      ]
+    }
+  },
+  {
+    "id": "abdomen",
+    "sid": "2026-03095",
+    "word": "abdomen",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "anatomy",
+      "body"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "abdomen",
+        "abdomens",
+        "abdomina (technical plural)"
+      ],
+      "patterns": [
+        "the abdomen",
+        "upper/lower abdomen",
+        "pain in the abdomen",
+        "examine the abdomen"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈæb.də.mən/",
+        "uk": "/ˈæb.də.mən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the region of the body between the chest and pelvis containing many internal organs",
+        "the rear main body section of an insect or other arthropod, following the thorax in insects"
+      ],
+      "ja": [
+        "胸部と骨盤の間の腹部。",
+        "（動物学）昆虫などの腹部。昆虫では胸部の後ろの主要な体節群。"
+      ]
+    },
+    "nuance": {
+      "en": "Abdomen is a formal and anatomical alternative to belly or tummy but does not mean the stomach organ itself. It may refer to the whole region, not just its outward shape. In medical contexts upper abdomen and lower abdomen specify location. For insects, abdomen names a distinct body region; belly is not the usual technical term.",
+      "ja": "abdomen は belly や tummy に対応する正式・解剖学的な語だが、胃そのものを指すわけではない。外見だけでなく腹部全体を表す。医学では upper abdomen（上腹部）、lower abdomen（下腹部）のように部位を特定する。昆虫では腹部という独立した体の区分で、専門語として belly は普通使わない。"
+    },
+    "minimal": {
+      "en": [
+        "My stomach hurts. / I have pain in my lower abdomen.",
+        "a bee's abdomen / a person's belly"
+      ],
+      "ja": [
+        "前者は日常的なおなかの痛み。後者は下腹部という位置を明示。",
+        "前者は昆虫の解剖学的な腹部、後者は人の腹を指す日常語。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "belly",
+        "note": {
+          "en": "Everyday or informal word for the abdominal area, often its outer shape.",
+          "ja": "腹部、特に外から見たおなかの日常語。"
+        }
+      },
+      {
+        "word": "tummy",
+        "note": {
+          "en": "Informal and child-friendly word for the belly or stomach.",
+          "ja": "おなかを指す親しみのある子ども向け表現。"
+        }
+      },
+      {
+        "word": "midsection",
+        "note": {
+          "en": "The middle region of the body, including the waist and abdominal area.",
+          "ja": "胴体の中央部。腰回りや腹部を含む。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Borrowed from Latin abdomen, meaning the belly or abdominal region. The adjective abdominal derives from the Latin stem abdomin-. The deeper origin of the Latin word is uncertain.",
+      "ja": "ラテン語 abdomen（腹部）を借用。形容詞 abdominal はラテン語の語幹 abdomin- に由来する。それ以前の語源は確定していない。"
+    },
+    "equivalents": {
+      "de": "der Bauch / das Abdomen / der Hinterleib (Insekt)",
+      "it": "l’addome",
+      "fr": "l’abdomen",
+      "es": "el abdomen"
+    },
+    "collocations": {
+      "en": [
+        "upper abdomen",
+        "lower abdomen",
+        "pain in the abdomen",
+        "examine the abdomen",
+        "the abdomen of an insect",
+        "the abdominal wall"
+      ],
+      "ja": [
+        "upper abdomen — 上腹部",
+        "lower abdomen — 下腹部",
+        "pain in the abdomen — 腹部の痛み",
+        "examine the abdomen — 腹部を診察する",
+        "the abdomen of an insect — 昆虫の腹部",
+        "the abdominal wall — 腹壁（関連語）"
+      ]
+    },
+    "example": {
+      "en": [
+        "The anatomical illustration labels the chest, abdomen and pelvis.",
+        "She pointed to the lower part of her abdomen.",
+        "An insect's body is divided into the head, thorax and abdomen."
+      ],
+      "ja": [
+        "The anatomical illustration labels the chest, abdomen and pelvis. — その解剖図には胸部、腹部、骨盤が明記されている。",
+        "She pointed to the lower part of her abdomen. — 彼女は下腹部を指さした。",
+        "An insect's body is divided into the head, thorax and abdomen. — 昆虫の体は頭部、胸部、腹部に分かれている。"
+      ]
+    }
+  },
+  {
+    "id": "abdominal",
+    "sid": "2026-03096",
+    "word": "abdominal",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "anatomy",
+      "medical"
+    ],
+    "grammar": {
+      "pos": "relational adjective (normally not gradable); abdominals is a plural noun",
+      "forms": [
+        "abdominal",
+        "abdominals (plural noun)"
+      ],
+      "patterns": [
+        "abdominal + noun",
+        "upper/lower abdominal + noun",
+        "the abdominals"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/æbˈdɑː.mə.nəl/",
+        "uk": "/æbˈdɒm.ɪ.nəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "relating to the abdomen"
+      ],
+      "ja": [
+        "腹部の、腹部に関する。"
+      ]
+    },
+    "nuance": {
+      "en": "Abdominal is the adjectival form of abdomen. It covers the abdominal region and is not interchangeable with gastric, which specifically refers to the stomach. Abdominal muscles are often shortened to abs in everyday fitness language; the abdominals is also a plural noun for these muscles. Abdominal is common in medical and anatomical descriptions rather than casual phrases such as tummy ache.",
+      "ja": "abdomen（腹部）の形容詞。腹部全般に関する語で、胃に特化する gastric と同義ではない。abdominal muscles（腹筋）は日常の運動関連の言葉では abs と略されることが多く、the abdominals も腹筋を指す複数名詞。tummy ache のような日常語より医学・解剖学的記述に多い。"
+    },
+    "minimal": {
+      "en": [
+        "abdominal pain / gastric pain",
+        "abdominal muscles / abs"
+      ],
+      "ja": [
+        "abdominal pain は腹部全般の痛み。gastric pain は胃に関する痛み。",
+        "前者は正式な解剖学的表現。後者は日常的な略称。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "of the abdomen",
+        "note": {
+          "en": "A direct explanatory paraphrase of the adjective.",
+          "ja": "腹部の、という説明的表現。"
+        }
+      },
+      {
+        "word": "gastric",
+        "note": {
+          "en": "Relating specifically to the stomach, not the whole abdomen.",
+          "ja": "腹部全般でなく胃に特化した形容詞。"
+        }
+      },
+      {
+        "word": "intestinal",
+        "note": {
+          "en": "Relating specifically to the intestines.",
+          "ja": "腸の、腸に関する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From the Latin stem abdomin- of abdomen and the adjective-forming suffix -al. Compare the base noun abdomen and the abbreviated plural noun abs.",
+      "ja": "ラテン語 abdomen の語幹 abdomin- と形容詞を作る接尾辞 -al。名詞 abdomen、腹筋の略称 abs と対比。"
+    },
+    "equivalents": {
+      "de": "abdominal / den Bauch betreffend",
+      "it": "addominale",
+      "fr": "abdominal",
+      "es": "abdominal"
+    },
+    "collocations": {
+      "en": [
+        "abdominal pain",
+        "abdominal muscles",
+        "abdominal cavity",
+        "abdominal wall",
+        "abdominal surgery",
+        "abdominal examination"
+      ],
+      "ja": [
+        "abdominal pain — 腹痛、腹部痛",
+        "abdominal muscles — 腹筋",
+        "abdominal cavity — 腹腔",
+        "abdominal wall — 腹壁",
+        "abdominal surgery — 腹部手術",
+        "abdominal examination — 腹部診察"
+      ]
+    },
+    "example": {
+      "en": [
+        "The diagram highlights the abdominal muscles.",
+        "The report uses abdominal pain rather than stomachache.",
+        "The abdominal cavity is shown in the next illustration."
+      ],
+      "ja": [
+        "The diagram highlights the abdominal muscles. — その図は腹筋を強調して示している。",
+        "The report uses abdominal pain rather than stomachache. — その報告書は stomachache ではなく abdominal pain という語を使用している。",
+        "The abdominal cavity is shown in the next illustration. — 次の図には腹腔が描かれている。"
+      ]
+    }
+  },
+  {
+    "id": "belly",
+    "sid": "2026-03097",
+    "word": "belly",
+    "level": "B1",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "verb",
+      "body",
+      "informal"
+    ],
+    "grammar": {
+      "pos": "countable noun; intransitive verb (often with out)",
+      "forms": [
+        "belly",
+        "bellies",
+        "bellied",
+        "bellying"
+      ],
+      "patterns": [
+        "a big/round belly",
+        "the belly of + animal/object",
+        "lie on one's belly",
+        "belly out (verb)",
+        "a full/empty belly"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈbel.i/",
+        "uk": "/ˈbel.i/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(noun) the front part of the body between the chest and hips, especially its outward shape; informally the stomach",
+        "(noun) the underside or rounded hollow part of an animal or object",
+        "(verb) to swell or bulge outward"
+      ],
+      "ja": [
+        "（名詞）胸と腰の間のおなか、腹。特に外から見た腹部。口語では胃も指す。",
+        "（名詞）動物や物体の下側・丸くふくらんだ部分。",
+        "（動詞）ふくらむ、外側に張り出す。"
+      ]
+    },
+    "nuance": {
+      "en": "Belly is everyday and informal but not necessarily childish. It often evokes the visible or rounded abdomen, while stomach is a digestive organ and abdomen is the formal anatomical region. A pregnant belly is a natural phrase. Some compounds have independent meanings: belly laugh is a hearty laugh, belly-up can mean failed or bankrupt, and a belly flop is a particular kind of awkward dive. The verb belly out describes something swelling outwards.",
+      "ja": "日常的な口語だが、必ずしも幼児語ではない。外から見える丸いおなかを連想させることが多い。stomach は消化器官としての胃、abdomen は正式な腹部。a pregnant belly は妊娠したおなかを表す自然な言い方。belly laugh（腹の底からの笑い）、belly-up（事業などの失敗・倒産）、belly flop（腹から水に落ちる飛び込み）は独自の意味を持つ複合表現。動詞 belly out は外にふくらむこと。"
+    },
+    "minimal": {
+      "en": [
+        "The cat rolled onto its back and showed its belly. / Food passes into the stomach.",
+        "The sail bellied out in the wind. / Her stomach was rumbling.",
+        "a baby's tummy / a bear's belly"
+      ],
+      "ja": [
+        "前者は猫の外から見える腹部、後者は消化器官としての胃。",
+        "前者の belly は外に丸くふくらむ動詞。後者は stomach を主語にした腹鳴り。",
+        "tummy は優しく子どもに語りかけるような語。belly は動物の腹にも自然に使える。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "stomach",
+        "note": {
+          "en": "Everyday word for the abdomen, also the digestive organ itself.",
+          "ja": "日常的なおなかの呼称でもあり、胃という器官も指す。"
+        }
+      },
+      {
+        "word": "tummy",
+        "note": {
+          "en": "Affectionate or child-friendly informal word for the stomach or belly.",
+          "ja": "おなかを指す親しみのある幼児語・口語。"
+        }
+      },
+      {
+        "word": "abdomen",
+        "note": {
+          "en": "Formal anatomical region between chest and pelvis.",
+          "ja": "胸部と骨盤の間の腹部を指す正式語。"
+        }
+      },
+      {
+        "word": "bulge",
+        "note": {
+          "en": "As a verb, protrude or swell outward; closer to the verbal sense of belly.",
+          "ja": "動詞では外に張り出す、ふくらむ。belly の動詞用法に近い。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English belig or bælg, referring to a bag or pouch, also the belly. The idea of something rounded like a bag underlies the bodily and figurative senses; bellows is historically related.",
+      "ja": "古英語 belig／bælg（袋、腹）から。袋のように丸くふくらんだものというイメージが身体・比喩用法に共通する。bellows（ふいご）も歴史的に関連する。"
+    },
+    "equivalents": {
+      "de": "der Bauch / sich wölben",
+      "it": "la pancia / gonfiarsi",
+      "fr": "le ventre / se gonfler",
+      "es": "la barriga / el vientre / abombarse"
+    },
+    "collocations": {
+      "en": [
+        "a round belly",
+        "a full belly",
+        "a pregnant belly",
+        "rub a dog's belly",
+        "belly fat",
+        "a belly laugh",
+        "go belly-up",
+        "the belly of a plane",
+        "belly out in the wind"
+      ],
+      "ja": [
+        "a round belly — 丸いおなか",
+        "a full belly — 満腹のおなか",
+        "a pregnant belly — 妊娠したおなか",
+        "rub a dog's belly — 犬のおなかをなでる",
+        "belly fat — 腹部の脂肪",
+        "a belly laugh — 腹の底からの笑い",
+        "go belly-up — 失敗する、倒産する",
+        "the belly of a plane — 飛行機の胴体の下部",
+        "belly out in the wind — 風で外側にふくらむ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The dog rolled over and waited for me to rub its belly.",
+        "She rested her hand on her pregnant belly.",
+        "The sail bellied out as the wind picked up.",
+        "That joke gave us all a good belly laugh."
+      ],
+      "ja": [
+        "The dog rolled over and waited for me to rub its belly. — 犬は仰向けになって、おなかをなでてもらうのを待った。",
+        "She rested her hand on her pregnant belly. — 彼女は妊娠したおなかに手を置いた。",
+        "The sail bellied out as the wind picked up. — 風が強くなると帆が大きくふくらんだ。",
+        "That joke gave us all a good belly laugh. — その冗談にみんな腹の底から笑った。"
+      ]
+    }
+  },
+  {
+    "id": "tummy",
+    "sid": "2026-03098",
+    "word": "tummy",
+    "level": "A2",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "body",
+      "informal",
+      "child-directed"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "tummy",
+        "tummies"
+      ],
+      "patterns": [
+        "my/your tummy",
+        "a tummy ache",
+        "have a sore tummy",
+        "rub someone's tummy",
+        "tummy time"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈtʌm.i/",
+        "uk": "/ˈtʌm.i/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "an informal, often affectionate or child-directed word for the stomach or belly"
+      ],
+      "ja": [
+        "（親しみを込めた口語・幼児語）おなか、胃。"
+      ]
+    },
+    "nuance": {
+      "en": "Tummy is particularly natural with children or in affectionate, playful speech. Adults may use it about themselves or pets, but it can sound too cute in a formal report or medical conversation. Belly is informal without necessarily sounding child-directed; stomach is the usual neutral conversational word. Tummy time commonly refers to supervised awake time a baby spends on their stomach. This is a vocabulary distinction, not a medical recommendation.",
+      "ja": "tummy は特に子どもに話すときや、優しくおどけた会話で自然。大人が自分やペットについて使うこともあるが、正式な報告や医学的な会話では可愛らしすぎることがある。belly は口語でも必ずしも幼児語的ではなく、stomach は中立的な日常語。tummy time は一般に、赤ちゃんが起きているときに見守りのもとうつ伏せで過ごす時間の呼称。"
+    },
+    "minimal": {
+      "en": [
+        "Does your tummy hurt? / Do you have abdominal pain?",
+        "My tummy is rumbling. / My stomach is rumbling."
+      ],
+      "ja": [
+        "前者は子どもに優しく「おなか痛い？」と聞く表現。後者はより医学的・正式な質問。",
+        "どちらもおなかが鳴っているという意味。前者は親しみや可愛らしさが強い。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "belly",
+        "note": {
+          "en": "Informal word for the abdomen, often its outward shape.",
+          "ja": "おなか、腹。外見としての腹部にも使う。"
+        }
+      },
+      {
+        "word": "stomach",
+        "note": {
+          "en": "Neutral everyday word for the stomach or abdominal area.",
+          "ja": "胃、おなかを指す中立的な日常語。"
+        }
+      },
+      {
+        "word": "abdomen",
+        "note": {
+          "en": "Formal anatomical term for the abdominal region.",
+          "ja": "腹部の解剖学的な正式語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A familiar childish alteration of stomach, with the affectionate ending -y. Compare other child-friendly forms such as mommy and daddy, although these have different bases.",
+      "ja": "stomach が幼児語・親しみのある形に変化した語で、末尾の -y に可愛らしい響きがある。mommy、daddy なども親しみを込めた -y の例だが語基は異なる。"
+    },
+    "equivalents": {
+      "de": "das Bäuchlein / der Bauch",
+      "it": "il pancino / la pancia",
+      "fr": "le petit ventre / le ventre",
+      "es": "la pancita / la barriguita"
+    },
+    "collocations": {
+      "en": [
+        "a tummy ache",
+        "a full tummy",
+        "rub your tummy",
+        "tummy rumbling",
+        "tummy time",
+        "a ticklish tummy"
+      ],
+      "ja": [
+        "a tummy ache — おなかの痛み",
+        "a full tummy — いっぱいになったおなか",
+        "rub your tummy — おなかをさする",
+        "tummy rumbling — おなかがグーグー鳴ること",
+        "tummy time — 赤ちゃんが起きてうつ伏せで過ごす時間",
+        "a ticklish tummy — くすぐったがりのおなか"
+      ]
+    },
+    "example": {
+      "en": [
+        "Does your tummy hurt, sweetheart?",
+        "My tummy is rumbling already, and lunch is still an hour away.",
+        "The picture book shows a baby during tummy time."
+      ],
+      "ja": [
+        "Does your tummy hurt, sweetheart? — おなかが痛いのかな？",
+        "My tummy is rumbling already, and lunch is still an hour away. — もうおなかが鳴っているのに、昼食まではまだ一時間あるよ。",
+        "The picture book shows a baby during tummy time. — その絵本にはうつ伏せで過ごす赤ちゃんが描かれている。"
+      ]
+    }
   }
 ]
