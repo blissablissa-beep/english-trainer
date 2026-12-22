@@ -5798,5 +5798,229 @@
         "The cashier voided the duplicate charge. — レジ係は二重に計上した分を取り消した。"
       ]
     }
+  },
+  {
+    "id": "valid",
+    "sid": "2026-03063",
+    "word": "valid",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "adjective",
+      "logic",
+      "documents"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "valid"
+      ],
+      "patterns": [
+        "valid for a period of time",
+        "valid until a date",
+        "valid in a country",
+        "a valid reason for doing something"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈvæl.ɪd/",
+        "uk": "/ˈvæl.ɪd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "officially accepted or meeting the relevant requirements",
+        "reasonable and worth taking seriously",
+        "in deductive logic, having a conclusion that must follow if the premises are true"
+      ],
+      "ja": [
+        "（券・書類・データなどが）有効な、所定の要件を満たす。",
+        "（理由・指摘などが）もっともな、妥当な。",
+        "（演繹論理で）前提がすべて真なら結論も必ず真になる、妥当な。"
+      ]
+    },
+    "nuance": {
+      "en": "“That’s a valid point” acknowledges that a point deserves consideration. You can say it even if you disagree with the speaker’s conclusion. In logic, validity concerns the link between premises and conclusion.",
+      "ja": "That’s a valid point. は「それはもっともな指摘ですね」。相手の結論には反対でも、一理あると認めるときに使える。論理学では前提から結論を導く筋道に注目する。"
+    },
+    "minimal": {
+      "en": [
+        "The pass is valid for a month. / The pass is valid until June 30.",
+        "a valid argument / a sound argument"
+      ],
+      "ja": [
+        "valid for は「1か月間」という期間、valid until は「6月30日まで」という期限を示す。",
+        "演繹論理で valid は前提から結論が必然的に導けること。sound はそれに加えて前提もすべて真であること。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "reasonable",
+        "note": {
+          "en": "Describes a view that makes sense in the circumstances.",
+          "ja": "事情に照らして納得できる。"
+        }
+      },
+      {
+        "word": "in force",
+        "note": {
+          "en": "Used of a rule or agreement that currently applies.",
+          "ja": "規則や協定などが現に効力を持っている。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin validus “strong,” from valere “to be strong.”",
+      "ja": "ラテン語 valere（強い、力がある）から派生した validus（強い）に由来。"
+    },
+    "equivalents": {
+      "de": "gültig / berechtigt",
+      "it": "valido / fondato",
+      "fr": "valide / fondé",
+      "es": "válido / fundado"
+    },
+    "collocations": {
+      "en": [
+        "a valid passport",
+        "a valid reason",
+        "a valid objection",
+        "a valid email address",
+        "remain valid",
+        "a logically valid argument"
+      ],
+      "ja": [
+        "a valid passport — 有効な旅券",
+        "a valid reason — 正当な理由",
+        "a valid objection — もっともな異議",
+        "a valid email address — 有効なメールアドレス",
+        "remain valid — 引き続き有効である",
+        "a logically valid argument — 論理的に妥当な論証"
+      ]
+    },
+    "example": {
+      "en": [
+        "This ticket is valid for 24 hours after activation.",
+        "That’s a valid point, but I still disagree with your conclusion.",
+        "An argument can be valid even if one of its premises is false."
+      ],
+      "ja": [
+        "This ticket is valid for 24 hours after activation. — この券は利用開始から24時間有効です。",
+        "That’s a valid point, but I still disagree with your conclusion. — それはもっともな指摘ですが、やはり結論には賛成できません。",
+        "An argument can be valid even if one of its premises is false. — 前提の一つが偽でも、論証が妥当なことはある。"
+      ]
+    }
+  },
+  {
+    "id": "invalid",
+    "sid": "2026-03064",
+    "word": "invalid",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "adjective",
+      "logic",
+      "documents"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "invalid"
+      ],
+      "patterns": [
+        "be invalid for a particular use",
+        "declare something invalid",
+        "render something invalid",
+        "an invalid argument"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˈvæl.ɪd/",
+        "uk": "/ɪnˈvæl.ɪd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "not accepted because a requirement is not met",
+        "based on faulty reasoning or lacking adequate justification",
+        "in deductive logic, allowing true premises and a false conclusion"
+      ],
+      "ja": [
+        "（券・書類・入力などが）無効な、要件を満たさない。",
+        "（理由・推論などが）根拠を欠く、妥当でない。",
+        "（演繹論理で）前提がすべて真でも結論が偽となる場合がある、妥当でない。"
+      ]
+    },
+    "nuance": {
+      "en": "Invalid describes a problem with validity. An invalid date may have the wrong format or refer to a day that does not exist. Stress the second syllable in this adjective. The dated noun invalid for a sick or disabled person has first-syllable stress.",
+      "ja": "invalid date は日付の書式が違う場合にも、2月30日のように日付自体が存在しない場合にも使う。「無効な」は第2音節に強勢。病気や障害のある人を指した古い名詞 invalid は第1音節に強勢があり、今では失礼に響くことがある。"
+    },
+    "minimal": {
+      "en": [
+        "The ticket is invalid. / The ticket has expired.",
+        "an invalid entry / a void contract"
+      ],
+      "ja": [
+        "invalid は何らかの理由で券が使えないこと。expired は有効期限が切れたことを明示する。",
+        "入力が要件に合わないときは invalid entry。契約が効力を持たないことを表す定型的な言い方は void contract。契約には invalid も使える。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "void",
+        "note": {
+          "en": "Often used when an agreement or transaction has no effect.",
+          "ja": "契約や取引などが効力を持たないことを表す。"
+        }
+      },
+      {
+        "word": "flawed",
+        "note": {
+          "en": "Points to a defect in reasoning or design.",
+          "ja": "推論や設計などに欠陥がある。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The negative prefix in- plus valid. The stress stays on val.",
+      "ja": "否定の接頭辞 in- と valid の組み合わせ。強勢は valid と同じく val に置く。"
+    },
+    "equivalents": {
+      "de": "ungültig / unzulässig",
+      "it": "non valido / infondato",
+      "fr": "invalide / non valable",
+      "es": "inválido / no válido"
+    },
+    "collocations": {
+      "en": [
+        "an invalid ticket",
+        "invalid input",
+        "an invalid date",
+        "an invalid assumption",
+        "declare a vote invalid",
+        "render a result invalid"
+      ],
+      "ja": [
+        "an invalid ticket — 無効な券",
+        "invalid input — 不正な入力",
+        "an invalid date — 無効な日付",
+        "an invalid assumption — 妥当性を欠く前提",
+        "declare a vote invalid — 投票を無効と宣言する",
+        "render a result invalid — 結果を無効にする"
+      ]
+    },
+    "example": {
+      "en": [
+        "The app rejected February 30 as an invalid date.",
+        "My ticket was invalid on that route.",
+        "The argument is invalid because the conclusion does not follow from the premises."
+      ],
+      "ja": [
+        "The app rejected February 30 as an invalid date. — アプリは2月30日を無効な日付として受け付けなかった。",
+        "My ticket was invalid on that route. — 私の切符はその路線では使えなかった。",
+        "The argument is invalid because the conclusion does not follow from the premises. — 前提から結論が導けないので、この論証は妥当ではない。"
+      ]
+    }
   }
 ]
