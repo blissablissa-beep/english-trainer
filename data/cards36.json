@@ -4665,5 +4665,120 @@
         "The company used “rightsizing” as a euphemism for cutting jobs. — 会社は人員削減を「適正規模化」と言い換えた。"
       ]
     }
+  },
+  {
+    "id": "rightsize",
+    "sid": "2026-03053",
+    "word": "rightsize",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "business",
+      "technology"
+    ],
+    "grammar": {
+      "pos": "transitive / intransitive verb",
+      "forms": [
+        "rightsize",
+        "rightsizes",
+        "rightsized",
+        "rightsizing",
+        "right-size",
+        "right-sizes",
+        "right-sized",
+        "right-sizing"
+      ],
+      "patterns": [
+        "rightsize the workforce",
+        "rightsize something to meet demand",
+        "rightsize a business",
+        "need to rightsize"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈraɪt.saɪz/",
+        "uk": "/ˈraɪt.saɪz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to adjust the size or capacity of something to match actual needs",
+        "to reduce staff or shrink an organization, often expressed in deliberately positive terms"
+      ],
+      "ja": [
+        "需要や用途に合わせて規模・容量を適正化する。",
+        "（企業などが婉曲的に）人員を削減する、組織を縮小する。"
+      ]
+    },
+    "nuance": {
+      "en": "Right implies that the new size is appropriate. When management talks about rightsizing the workforce, employees may hear a euphemism for job cuts. In computing, rightsizing can mean adding capacity to an overloaded server or reducing unused capacity.",
+      "ja": "right には変更後の規模が「適切だ」という評価が込められる。経営陣が rightsize the workforce と言うと、従業員には人員削減の婉曲表現と聞こえることがある。ITでは負荷に応じてサーバーの容量を増やす場合にも減らす場合にも使える。"
+    },
+    "minimal": {
+      "en": [
+        "We need to downsize. / We need to rightsize.",
+        "We rightsized the team. / We laid off five people."
+      ],
+      "ja": [
+        "downsize は規模を小さくすると明言する。rightsize は規模を適切にすると述べ、縮小するかどうかは文脈に委ねる。",
+        "rightsized the team はチームの規模を調整したという説明。laid off five people は実際に5人を解雇したことを明示する。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "downsize",
+        "note": {
+          "en": "Explicitly means to reduce size, often by cutting jobs.",
+          "ja": "規模を縮小する。人員削減を伴うことが多い。"
+        }
+      },
+      {
+        "word": "resize",
+        "note": {
+          "en": "A neutral term for changing size in either direction.",
+          "ja": "大きさや規模を変更する。その規模が適切かどうかには触れない。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from right in the sense of “appropriate” and size. The verb turns the idea of “the right size” into an action.",
+      "ja": "right（適切な）と size（規模）から。the right size（ちょうどよい規模）にすることを一語の動詞で表す。"
+    },
+    "equivalents": {
+      "de": "bedarfsgerecht anpassen / Personal abbauen",
+      "it": "adeguare le dimensioni / ridurre il personale",
+      "fr": "adapter la taille aux besoins / réduire les effectifs",
+      "es": "ajustar el tamaño / reducir la plantilla"
+    },
+    "collocations": {
+      "en": [
+        "rightsize the workforce",
+        "rightsize operations",
+        "rightsize a fleet",
+        "rightsize cloud resources",
+        "a rightsizing exercise"
+      ],
+      "ja": [
+        "rightsize the workforce — 人員規模を適正化する",
+        "rightsize operations — 事業規模を調整する",
+        "rightsize a fleet — 保有車両数を需要に合わせる",
+        "rightsize cloud resources — クラウドのリソースを利用状況に合わせて調整する",
+        "a rightsizing exercise — 規模の適正化を図る取り組み"
+      ]
+    },
+    "example": {
+      "en": [
+        "Management called it a plan to rightsize the workforce.",
+        "The company said it needed to rightsize after losing its biggest client.",
+        "We rightsized our servers by adding memory to some and cutting it back on others."
+      ],
+      "ja": [
+        "Management called it a plan to rightsize the workforce. — 経営陣はそれを「人員規模の適正化計画」と呼んだ。",
+        "The company said it needed to rightsize after losing its biggest client. — 最大の顧客を失った同社は、規模の適正化が必要だと説明した。",
+        "We rightsized our servers by adding memory to some and cutting it back on others. — 一部のサーバーではメモリを増やし、ほかでは減らして、容量を適正化した。"
+      ]
+    }
   }
 ]
