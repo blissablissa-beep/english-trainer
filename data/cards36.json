@@ -4780,5 +4780,221 @@
         "We rightsized our servers by adding memory to some and cutting it back on others. — 一部のサーバーではメモリを増やし、ほかでは減らして、容量を適正化した。"
       ]
     }
+  },
+  {
+    "id": "resize",
+    "sid": "2026-03054",
+    "word": "resize",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "technology",
+      "design"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "forms": [
+        "resize",
+        "resizes",
+        "resized",
+        "resizing"
+      ],
+      "patterns": [
+        "resize an image",
+        "resize something to fit ...",
+        "resize something to a width of ...",
+        "have a ring resized"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌriːˈsaɪz/",
+        "uk": "/ˌriːˈsaɪz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to change the dimensions of something, making it larger or smaller"
+      ],
+      "ja": [
+        "画像やウィンドウ、指輪などのサイズを変更する。拡大にも縮小にも使う。"
+      ]
+    },
+    "nuance": {
+      "en": "Resize tells you the dimensions change. To gives the final size. Resizing an image to 80% of its original width makes it 20% narrower.",
+      "ja": "resize だけでは拡大か縮小かは決まらない。to の後には変更後のサイズを置く。元の幅の80％にするなら resize the image to 80% of its original width で、幅は20％小さくなる。"
+    },
+    "minimal": {
+      "en": [
+        "Resize the photo. / Crop the photo.",
+        "Resize the image. / Compress the image."
+      ],
+      "ja": [
+        "resize は写真の寸法を変える。crop は写真の一部を切り取って構図を変える。",
+        "resize は画像の縦横のサイズを変える。compress はデータを圧縮する。画素数を保ったまま圧縮することもできる。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "scale",
+        "note": {
+          "en": "Often used with up or down to indicate direction.",
+          "ja": "scale up で拡大、scale down で縮小。"
+        }
+      },
+      {
+        "word": "adjust the size of",
+        "note": {
+          "en": "A general way to describe changing size to suit a purpose.",
+          "ja": "目的に合わせて大きさを調整する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Re- “again” plus size as a verb.",
+      "ja": "re-（もう一度）と動詞 size（寸法を決める）から。"
+    },
+    "equivalents": {
+      "de": "die Größe ändern",
+      "it": "ridimensionare",
+      "fr": "redimensionner",
+      "es": "cambiar el tamaño de"
+    },
+    "collocations": {
+      "en": [
+        "resize an image",
+        "resize a window",
+        "resize to fit the screen",
+        "have a ring resized"
+      ],
+      "ja": [
+        "resize an image — 画像のサイズを変更する",
+        "resize a window — ウィンドウの大きさを変える",
+        "resize to fit the screen — 画面に収まるようにサイズを調整する",
+        "have a ring resized — 指輪のサイズを直してもらう"
+      ]
+    },
+    "example": {
+      "en": [
+        "Please resize the image to 800 pixels wide.",
+        "Drag a corner to resize the window.",
+        "I had my wedding ring resized."
+      ],
+      "ja": [
+        "Please resize the image to 800 pixels wide. — 画像の幅を800ピクセルに変更してください。",
+        "Drag a corner to resize the window. — 角をドラッグするとウィンドウの大きさを変えられます。",
+        "I had my wedding ring resized. — 結婚指輪のサイズを直してもらった。"
+      ]
+    }
+  },
+  {
+    "id": "downsize",
+    "sid": "2026-03055",
+    "word": "downsize",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "business",
+      "housing"
+    ],
+    "grammar": {
+      "pos": "transitive / intransitive verb",
+      "forms": [
+        "downsize",
+        "downsizes",
+        "downsized",
+        "downsizing"
+      ],
+      "patterns": [
+        "downsize a company",
+        "downsize the workforce",
+        "downsize from A to B",
+        "downsize to a smaller home"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdaʊn.saɪz/",
+        "uk": "/ˈdaʊn.saɪz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to reduce the size of an organization or business, often by cutting jobs",
+        "to move to a smaller home or switch to a smaller version of something"
+      ],
+      "ja": [
+        "会社や事業の規模を縮小する。人員削減を伴うことが多い。",
+        "より小さな家に住み替える、小型のものに替える。"
+      ]
+    },
+    "nuance": {
+      "en": "A company can downsize without specifying how many jobs it will cut. In everyday conversation, “We’re downsizing” often means moving to a smaller home, especially after the children have moved out.",
+      "ja": "会社が downsize すると言えば規模縮小を指すが、具体的な削減人数まではわからない。家族の話で We’re downsizing. と言えば、子どもの独立などを機に小さな家に住み替える意味になることが多い。"
+    },
+    "minimal": {
+      "en": [
+        "We downsized to a two-bedroom apartment. / We upsized to a two-bedroom apartment.",
+        "The company downsized. / The company rightsized."
+      ],
+      "ja": [
+        "downsized なら以前より小さな寝室二つの部屋に移った。upsized なら同じ寝室二つの部屋でも、以前より広い住まいに移った。",
+        "downsized は会社が規模を縮小したと明言する。rightsized は規模を適正化したという言い方で、縮小を婉曲に表す場合もある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "scale back",
+        "note": {
+          "en": "To reduce the extent of an activity or plan.",
+          "ja": "活動や計画の範囲を縮小する。"
+        }
+      },
+      {
+        "word": "cut jobs",
+        "note": {
+          "en": "Specifies that positions are being eliminated.",
+          "ja": "雇用を削減することを明示する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Down indicates a reduction in size. The opposite is upsize.",
+      "ja": "down が規模や大きさの減少を示す。反対の方向は upsize。"
+    },
+    "equivalents": {
+      "de": "verkleinern / sich verkleinern",
+      "it": "ridimensionare / trasferirsi in una casa più piccola",
+      "fr": "réduire les effectifs / déménager dans un logement plus petit",
+      "es": "reducir la plantilla / mudarse a una casa más pequeña"
+    },
+    "collocations": {
+      "en": [
+        "downsize the workforce",
+        "downsize operations",
+        "downsize to an apartment",
+        "downsize after retirement"
+      ],
+      "ja": [
+        "downsize the workforce — 人員を削減する",
+        "downsize operations — 事業規模を縮小する",
+        "downsize to an apartment — 小さめの集合住宅の一室に住み替える",
+        "downsize after retirement — 退職後に小さな家に住み替える"
+      ]
+    },
+    "example": {
+      "en": [
+        "The firm downsized its sales team from twenty people to twelve.",
+        "Once the kids had moved out, we decided to downsize.",
+        "We downsized from a house to a small apartment."
+      ],
+      "ja": [
+        "The firm downsized its sales team from twenty people to twelve. — その会社は営業チームを20人から12人に縮小した。",
+        "Once the kids had moved out, we decided to downsize. — 子どもたちが独立したので、小さな家に引っ越すことにした。",
+        "We downsized from a house to a small apartment. — 一戸建てから小さなマンションに住み替えた。"
+      ]
+    }
   }
 ]
