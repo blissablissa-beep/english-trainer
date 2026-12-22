@@ -1481,5 +1481,111 @@
         "Thanks, Pop. — ありがとう、父さん。"
       ]
     }
+  },
+  {
+    "id": "vice versa",
+    "sid": "2026-03025",
+    "word": "vice versa",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "adverb",
+      "phrase",
+      "logic"
+    ],
+    "grammar": {
+      "pos": "adverbial phrase",
+      "forms": [
+        "vice versa"
+      ],
+      "patterns": [
+        "and vice versa",
+        "or vice versa",
+        "but not vice versa",
+        "but not necessarily vice versa"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌvaɪs ˈvɝː.sə/",
+        "uk": "/ˌvaɪs ˈvɜː.sə/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "with the roles, positions or direction in the preceding statement reversed"
+      ],
+      "ja": [
+        "逆もまたしかり。直前に述べた二者の立場や方向を入れ替えて、同じ内容を繰り返す代わりに使う。"
+      ]
+    },
+    "nuance": {
+      "en": "In “I trust her, and vice versa,” the missing words are “she trusts me.” The verb stays the same in meaning, while the two people switch roles. English writes vice versa as two words.",
+      "ja": "I trust her, and vice versa. は I trust her, and she trusts me. のこと。「信頼する」という関係はそのままで、誰が誰を信頼するかを入れ替える。英語では vice versa と二語で書き、イタリア語では viceversa と一語で書く。"
+    },
+    "minimal": {
+      "en": [
+        "I help her, and vice versa. / I help her, but not vice versa.",
+        "Did art influence life, or vice versa? / Art influenced life, and vice versa."
+      ],
+      "ja": [
+        "and vice versa なら私も彼女を助け、彼女も私を助ける。but not vice versa なら私が彼女を助けるだけで、彼女は私を助けない。",
+        "or vice versa は「芸術が人生に影響したのか、それとも人生が芸術に影響したのか」と方向を問う。and vice versa は互いに影響したと述べている。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "the other way around",
+        "note": {
+          "en": "A conversational way to reverse the roles or direction.",
+          "ja": "「逆に」「あべこべに」。会話で使いやすく、英国では the other way round とも言う。"
+        }
+      },
+      {
+        "word": "the reverse is also true",
+        "note": {
+          "en": "An explicit way to say that a statement holds in both directions.",
+          "ja": "「逆も成り立つ」と一文で明示する言い方。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Latin vice versa literally means “with the position reversed.”",
+      "ja": "ラテン語の vice versa（立場を逆にして）に由来。versa は「向きを変える」を意味する動詞 vertere に由来する。"
+    },
+    "equivalents": {
+      "de": "und umgekehrt",
+      "it": "e viceversa",
+      "fr": "et vice versa",
+      "es": "y viceversa"
+    },
+    "collocations": {
+      "en": [
+        "and vice versa",
+        "or vice versa",
+        "but not vice versa",
+        "but not necessarily vice versa"
+      ],
+      "ja": [
+        "and vice versa — 逆もまたしかり",
+        "or vice versa — あるいはその逆",
+        "but not vice versa — ただし逆は成り立たない",
+        "but not necessarily vice versa — ただし逆も成り立つとは限らない"
+      ]
+    },
+    "example": {
+      "en": [
+        "I trust her, and vice versa.",
+        "This app translates from English into Japanese and vice versa.",
+        "Did the book inspire the film, or vice versa?",
+        "Every square is a rectangle, but not vice versa."
+      ],
+      "ja": [
+        "I trust her, and vice versa. — 僕は彼女を信頼しているし、彼女も僕を信頼している。",
+        "This app translates from English into Japanese and vice versa. — このアプリは英語から日本語にも、日本語から英語にも翻訳できる。",
+        "Did the book inspire the film, or vice versa? — 本をもとに映画が作られたの？ それとも映画が先？",
+        "Every square is a rectangle, but not vice versa. — 正方形はすべて長方形だけれど、長方形がすべて正方形というわけではない。"
+      ]
+    }
   }
 ]
