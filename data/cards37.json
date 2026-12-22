@@ -278,5 +278,549 @@
         "The famous Latin expression 'cogito, ergo sum' is often translated as 'I think, therefore I am.' — 有名なラテン語の表現 cogito, ergo sum は「我思う、ゆえに我あり」と訳されることが多い。"
       ]
     }
+  },
+  {
+    "id": "consequence",
+    "sid": "2026-03101",
+    "word": "consequence",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "logic",
+      "cause and effect"
+    ],
+    "grammar": {
+      "pos": "countable noun (result); uncountable noun (importance)",
+      "forms": [
+        "consequence",
+        "consequences"
+      ],
+      "patterns": [
+        "a consequence of + noun/gerund",
+        "as a consequence (of + noun/gerund)",
+        "have consequences for + noun",
+        "face/suffer the consequences (of + noun)",
+        "be of little/no/great consequence",
+        "take/accept the consequences"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈkɑːn.sə.kwens/",
+        "uk": "/ˈkɒn.sɪ.kwəns/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a result or effect of an action, event or condition, often one that is significant or unwelcome",
+        "importance or significance, especially in the expression of consequence"
+      ],
+      "ja": [
+        "行為・出来事・状況から生じる結果、影響、帰結。特に重大な、または望ましくない結果を指すことが多い。",
+        "重要性、重大性。特に of consequence という表現で使う。"
+      ]
+    },
+    "nuance": {
+      "en": "Consequence often directs attention to what follows from an action and what one must deal with afterward. It frequently appears in the plural and in negative contexts, but the consequence itself may be positive, negative or neutral. Result is more neutral and general; outcome focuses on how a process or event turns out, while effect focuses on the change produced by a cause. Repercussion often suggests an indirect or extended adverse consequence. As a consequence of means because of/as a result of; in consequence is a formal connector. Of no consequence describes something unimportant, not something without any causal effect.",
+      "ja": "consequence はある行為などから何が生じ、その後どんな影響に向き合うかに注目する。複数形や否定的文脈が多いが、結果自体は良くも悪くも中立的でもありうる。result はより一般的・中立的。outcome は過程や出来事がどういう結末になったか、effect は原因がもたらす変化に焦点がある。repercussion は間接的・波及的な悪影響を示すことが多い。as a consequence of は「～の結果として」、in consequence は改まった接続表現。of no consequence は「重要でない」であって、「因果的影響が全くない」とは限らない。"
+    },
+    "minimal": {
+      "en": [
+        "The experiment produced unexpected results. / The decision had unexpected consequences.",
+        "The outcome of the trial was uncertain. / The consequences of the ruling were far-reaching.",
+        "The delay was of no consequence. / The delay had no consequences."
+      ],
+      "ja": [
+        "result は実験などの結果を中立的に指す。consequence は決断から生じる影響や帰結に焦点がある。",
+        "outcome は裁判がどう終わるか。consequences は判決から広がる影響。",
+        "前者は遅延が重要でなかったこと。後者は遅延による影響がなかったこと。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "result",
+        "note": {
+          "en": "A broad, neutral term for what follows from a cause, action or process.",
+          "ja": "原因・行為・過程から生じる結果を広く中立的に指す。"
+        }
+      },
+      {
+        "word": "outcome",
+        "note": {
+          "en": "The eventual result of a situation or process.",
+          "ja": "状況や過程の最終的な結末。"
+        }
+      },
+      {
+        "word": "effect",
+        "note": {
+          "en": "A change or influence produced by a cause.",
+          "ja": "原因によって生じる変化・影響。"
+        }
+      },
+      {
+        "word": "repercussion",
+        "note": {
+          "en": "An often unwelcome secondary or wider effect.",
+          "ja": "二次的・波及的な、しばしば望ましくない影響。"
+        }
+      },
+      {
+        "word": "implication",
+        "note": {
+          "en": "A possible consequence or significance of a fact or decision; may concern future effects.",
+          "ja": "事実・判断が含意する意味や生じうる影響。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin consequentia, from consequī 'to follow closely, follow as a result', formed with con- and sequī 'to follow'. The image is of something following a prior cause. Sequence, subsequent and sequel share the follow-root. Consequent, consequential and consequently belong to the same word family.",
+      "ja": "ラテン語 consequentia、consequī（後に続く、結果として生じる）に由来。con- と sequī（続く）からなる。先行する原因の後に続くものというイメージ。sequence、subsequent、sequel も「続く」の語根を共有する。consequent、consequential、consequently は同じ語族。"
+    },
+    "equivalents": {
+      "de": "die Folge / die Konsequenz / die Tragweite",
+      "it": "la conseguenza / l’importanza",
+      "fr": "la conséquence / l’importance",
+      "es": "la consecuencia / la importancia"
+    },
+    "collocations": {
+      "en": [
+        "unintended consequences",
+        "far-reaching consequences",
+        "serious consequences",
+        "legal consequences",
+        "face the consequences",
+        "suffer the consequences",
+        "as a consequence of",
+        "of little consequence",
+        "a natural consequence"
+      ],
+      "ja": [
+        "unintended consequences — 意図しない結果",
+        "far-reaching consequences — 広範囲に及ぶ影響",
+        "serious consequences — 深刻な結果",
+        "legal consequences — 法的な帰結",
+        "face the consequences — 結果を引き受ける",
+        "suffer the consequences — 結果として不利益を被る",
+        "as a consequence of — ～の結果として",
+        "of little consequence — 大した重要性のない",
+        "a natural consequence — 当然の帰結"
+      ]
+    },
+    "example": {
+      "en": [
+        "Every design decision has consequences for the usability of the application.",
+        "The new policy had several unintended consequences.",
+        "She accepted the decision and was prepared to face the consequences.",
+        "The discrepancy is of little consequence in this particular discussion."
+      ],
+      "ja": [
+        "Every design decision has consequences for the usability of the application. — 設計上のあらゆる判断は、アプリの使いやすさに影響を及ぼす。",
+        "The new policy had several unintended consequences. — 新方針にはいくつかの意図しない結果が生じた。",
+        "She accepted the decision and was prepared to face the consequences. — 彼女は決定を受け入れ、その結果を引き受ける覚悟だった。",
+        "The discrepancy is of little consequence in this particular discussion. — この議論に限れば、その食い違いはさほど重要ではない。"
+      ]
+    }
+  },
+  {
+    "id": "consequent",
+    "sid": "2026-03102",
+    "word": "consequent",
+    "level": "C1",
+    "freq": "rare",
+    "tags": [
+      "adjective",
+      "noun",
+      "logic",
+      "formal"
+    ],
+    "grammar": {
+      "pos": "adjective; countable noun (logic)",
+      "forms": [
+        "consequent",
+        "consequents (noun)"
+      ],
+      "patterns": [
+        "consequent + noun",
+        "be consequent on/upon + noun/gerund",
+        "the consequent of a conditional",
+        "antecedent and consequent"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈkɑːn.sə.kwənt/",
+        "uk": "/ˈkɒn.sɪ.kwənt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(adjective) following as a result of something preceding it",
+        "(noun, logic) the conclusion or second component of a conditional statement, in the form if P, then Q"
+      ],
+      "ja": [
+        "（形容詞）先行する出来事や状況の結果として生じる、付随する。",
+        "（名詞、論理学）条件命題「もし P ならば Q」における後件 Q。"
+      ]
+    },
+    "nuance": {
+      "en": "Consequent is relatively formal and most often modifies a noun after the cause has been mentioned, as in the closure and consequent loss of jobs. The predicate construction consequent on/upon something is also possible. Unlike consequential, consequent normally describes the causal relationship itself and does not mean important. In logic the antecedent is the if-part and the consequent is the then-part; the consequent is not necessarily true independently of the antecedent or other assumptions. The musical noun consequent can also denote the answering phrase of a musical period.",
+      "ja": "比較的改まった語で、the closure and consequent loss of jobs（閉鎖とそれに伴う雇用喪失）のように原因を述べた後の名詞を修飾することが多い。be consequent on/upon ～ の形もある。consequential と異なり、通常は因果関係そのものを表して「重大な」の意味にはならない。論理学では antecedent が前件（if 節）、consequent が後件（then 節）であり、後件が独立に真であることを意味するわけではない。音楽理論では楽節の応答側の句（後楽句）を指す名詞用法もある。"
+    },
+    "minimal": {
+      "en": [
+        "The closure led to a consequent loss of revenue. / The closure was a consequential decision.",
+        "The subsequent meeting was postponed. / The consequent delay affected the schedule.",
+        "If P, then Q: P is the antecedent and Q is the consequent."
+      ],
+      "ja": [
+        "consequent loss は閉鎖の結果としての減収。consequential decision は重大な決定。",
+        "subsequent は時間的に後に続くこと。consequent は原因から生じたこと。",
+        "条件命題における前件と後件の対比。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "resulting",
+        "note": {
+          "en": "The most natural general adjective for something produced by an earlier cause.",
+          "ja": "先行する原因によって生じた、という一般的で自然な形容詞。"
+        }
+      },
+      {
+        "word": "ensuing",
+        "note": {
+          "en": "Following an event, often as a consequence; can emphasize the period that follows.",
+          "ja": "出来事の後に続く。結果として生じる場合もあるが、その後の期間にも重点を置く。"
+        }
+      },
+      {
+        "word": "subsequent",
+        "note": {
+          "en": "Coming later in time or sequence, without necessarily implying a causal relationship.",
+          "ja": "時間・順序上で後に続く。因果関係を必ずしも示さない。"
+        }
+      },
+      {
+        "word": "consequential",
+        "note": {
+          "en": "Can mean resulting from something, but also significant or important.",
+          "ja": "結果として生じる意味もあるが、重大な、重要なという意味も持つ。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin consequēns (genitive consequentis), the present participle of consequī, 'to follow as a result'. See consequence for the shared Latin root sequī, 'to follow'. The logical noun is based on the idea of what follows from an if-clause.",
+      "ja": "ラテン語 consequī（結果として続く）の現在分詞 consequēns（属格 consequentis）に由来。「続く」という語根 sequī は consequence のカードを参照。論理学の名詞用法も、条件節に続くものという発想に基づく。"
+    },
+    "equivalents": {
+      "de": "daraus folgend / die Konsequenz (Logik) / der Konsequens (Logik)",
+      "it": "conseguente / il conseguente (logica)",
+      "fr": "qui en résulte / le conséquent (logique)",
+      "es": "consiguiente / el consecuente (lógica)"
+    },
+    "collocations": {
+      "en": [
+        "the consequent delay",
+        "the consequent loss of revenue",
+        "consequent changes",
+        "be consequent upon a decision",
+        "the antecedent and the consequent"
+      ],
+      "ja": [
+        "the consequent delay — それに伴う遅延",
+        "the consequent loss of revenue — 結果として生じる減収",
+        "consequent changes — それに伴う変化",
+        "be consequent upon a decision — 決定の結果として生じる",
+        "the antecedent and the consequent — 前件と後件"
+      ]
+    },
+    "example": {
+      "en": [
+        "The unexpected shutdown and consequent delay disrupted our schedule.",
+        "The increase in costs was consequent upon a change in the supply chain.",
+        "In the conditional 'if P, then Q', Q is called the consequent."
+      ],
+      "ja": [
+        "The unexpected shutdown and consequent delay disrupted our schedule. — 予期せぬ停止とそれに伴う遅延が、予定を乱した。",
+        "The increase in costs was consequent upon a change in the supply chain. — 費用の増加はサプライチェーンの変更に伴って生じた。",
+        "In the conditional 'if P, then Q', Q is called the consequent. — 条件命題「PならばQ」において、Qは後件と呼ばれる。"
+      ]
+    }
+  },
+  {
+    "id": "consequential",
+    "sid": "2026-03103",
+    "word": "consequential",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "formal",
+      "cause and effect",
+      "law"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "consequential",
+        "more consequential",
+        "most consequential"
+      ],
+      "patterns": [
+        "a consequential + decision/event/change",
+        "consequential + loss/damage/effect",
+        "be consequential for + noun",
+        "a highly consequential + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌkɑːn.səˈkwen.ʃəl/",
+        "uk": "/ˌkɒn.sɪˈkwen.ʃəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "having important or far-reaching effects; significant",
+        "following as a consequence of another event or action; resulting, sometimes indirectly"
+      ],
+      "ja": [
+        "重大な、重要な、後々に大きな影響を及ぼす。",
+        "結果として生じる、付随する、場合によっては間接的な。"
+      ]
+    },
+    "nuance": {
+      "en": "In general English, consequential often means important because of its effects, as in a consequential decision. The adjective consequent more narrowly expresses that something results from a preceding event. In legal and business terminology consequential damages and consequential loss are specialized expressions often contrasted with direct damages/loss; their precise meaning varies with legal context, contract wording and jurisdiction. Inconsequential means unimportant or insignificant, not necessarily unrelated or without effects. Consequentialism is the name of a family of ethical theories centered on consequences.",
+      "ja": "一般英語では a consequential decision（重大な決定）のように、影響が大きいため重要なことを表すことが多い。consequent はより限定的に先行する出来事の結果であることを表す。法律・商取引の consequential damages（結果的損害・間接損害）や consequential loss は direct damages/loss と対比されることのある専門表現で、具体的な範囲は法的文脈、契約文言、法域によって異なる。inconsequential は「取るに足らない」で、無関係・影響が全くないという意味とは限らない。consequentialism は結果に着目する倫理学上の諸理論を指す。"
+    },
+    "minimal": {
+      "en": [
+        "The consequent delays were minor. / The decision was highly consequential.",
+        "A significant amendment / a consequential amendment.",
+        "Direct losses / consequential losses."
+      ],
+      "ja": [
+        "前者は結果として生じた遅延が小さかったこと。後者は決定が大きな影響を及ぼす重大なものだったこと。",
+        "significant は重要・顕著という広い意味。consequential は重大な影響という意味のほか、文脈によって先行する変更に伴う修正を意味することもある。",
+        "直接的な損失と、結果として生じる損失を表す専門的な対比。具体的な法的分類は文脈による。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "significant",
+        "note": {
+          "en": "Important, notable or large enough to merit attention.",
+          "ja": "重要な、目立つ、注目に値する。"
+        }
+      },
+      {
+        "word": "momentous",
+        "note": {
+          "en": "Of exceptionally great importance, often historically or personally.",
+          "ja": "歴史的・個人的に極めて重大な。"
+        }
+      },
+      {
+        "word": "far-reaching",
+        "note": {
+          "en": "Having effects extending over a wide area, group or period.",
+          "ja": "影響が広範囲・長期間に及ぶ。"
+        }
+      },
+      {
+        "word": "resulting",
+        "note": {
+          "en": "Produced by a preceding cause; does not imply importance.",
+          "ja": "先行する原因から生じた。重大性は含意しない。"
+        }
+      },
+      {
+        "word": "indirect",
+        "note": {
+          "en": "Not immediate or direct; may describe a causal effect through intermediate steps.",
+          "ja": "直接的でない。途中の段階を介した因果的影響などを示す。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From consequence and the adjective-forming suffix -al, with the form consequential influenced by the Latin stem consequenti-. Compare consequence for the shared root sequī, 'to follow'. Its sense of importance reflects the idea of having substantial consequences.",
+      "ja": "consequence と形容詞を作る -al に由来し、ラテン語系の語幹 consequenti- が語形に反映されている。「続く」という語根 sequī は consequence のカードを参照。重大性の意味は大きな結果・影響を伴うという発想から生じる。"
+    },
+    "equivalents": {
+      "de": "folgenreich / bedeutsam / mittelbar",
+      "it": "rilevante / di grande portata / conseguente",
+      "fr": "lourd de conséquences / important / consécutif",
+      "es": "trascendental / importante / consiguiente"
+    },
+    "collocations": {
+      "en": [
+        "a consequential decision",
+        "a consequential change",
+        "a highly consequential event",
+        "consequential amendments",
+        "consequential damages",
+        "consequential loss",
+        "consequential effects"
+      ],
+      "ja": [
+        "a consequential decision — 重大な決定",
+        "a consequential change — 大きな影響を伴う変化",
+        "a highly consequential event — 非常に重大な出来事",
+        "consequential amendments — 結果として必要となる修正（文脈依存）",
+        "consequential damages — 結果的・間接損害（法的文脈依存）",
+        "consequential loss — 結果的損失、間接損害（文脈依存）",
+        "consequential effects — 重大な影響、付随的な影響（文脈依存）"
+      ]
+    },
+    "example": {
+      "en": [
+        "Choosing the underlying architecture was one of our most consequential decisions.",
+        "What appeared to be a small change turned out to be highly consequential.",
+        "The contract refers to direct and consequential losses in separate provisions."
+      ],
+      "ja": [
+        "Choosing the underlying architecture was one of our most consequential decisions. — 基盤となるアーキテクチャを選択することは、最も重大な決定の一つだった。",
+        "What appeared to be a small change turned out to be highly consequential. — 小さな変更に見えたものが、実は極めて重大な影響をもたらした。",
+        "The contract refers to direct and consequential losses in separate provisions. — その契約書は直接損失と結果的損失について別々の条項で言及している。"
+      ]
+    }
+  },
+  {
+    "id": "consequently",
+    "sid": "2026-03104",
+    "word": "consequently",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "adverb",
+      "connector",
+      "cause and effect"
+    ],
+    "grammar": {
+      "pos": "sentence adverb; adverb of result",
+      "forms": [
+        "consequently"
+      ],
+      "patterns": [
+        "cause; consequently, result",
+        "cause. Consequently, result",
+        "and consequently + clause/phrase",
+        "subject + consequently + verb"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈkɑːn.sə.kwənt.li/",
+        "uk": "/ˈkɒn.sɪ.kwənt.li/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "as a result of something previously stated; therefore, as a consequence"
+      ],
+      "ja": [
+        "先に述べた事柄の結果として、したがって、そのために。"
+      ]
+    },
+    "nuance": {
+      "en": "Consequently introduces a consequence of a preceding fact, circumstance or action. It is common in academic, explanatory and professional writing, and more formal than so. Therefore emphasizes the inference or conclusion drawn from premises, while consequently often emphasizes an actual outcome or causal consequence; the two overlap. Ergo sounds more conspicuously learned or mock-serious. As a conjunctive adverb, consequently does not by itself coordinate two independent clauses; in formal writing use a semicolon, a full stop, or a coordinating conjunction where appropriate. It can also appear mid-clause: demand consequently fell.",
+      "ja": "先に述べた事実・状況・行為の帰結を導く接続副詞。学術的・説明的・実務的な文章で自然で、so より改まっている。therefore は前提から導く論理的な結論、consequently は実際の結果・因果的帰結に重点を置くことが多いが、用法は重なる。ergo はより学識的・冗談めかした響き。接続副詞で、それだけで独立節同士を等位接続できるわけではないので、正式な文章ではセミコロン、ピリオド、適切な等位接続詞などを使う。demand consequently fell のように節の途中にも置ける。"
+    },
+    "minimal": {
+      "en": [
+        "The server failed; consequently, the app became unavailable. / The premises are true; therefore, the conclusion follows.",
+        "The train was cancelled, so we took a bus. / The train was cancelled; consequently, we took a bus.",
+        "He consequently lost access. / He subsequently lost access."
+      ],
+      "ja": [
+        "consequently はサーバー停止から生じた実際の結果。therefore は前提から導く論理的な結論。",
+        "意味は同様。so は日常会話的、consequently はより改まった説明的な語。",
+        "consequently は先行する原因の結果として。subsequently はその後にという時間順序（因果関係は必ずしもない）。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "therefore",
+        "note": {
+          "en": "A widely used formal or neutral connector introducing an inference or result.",
+          "ja": "推論・帰結を示す中立的・改まった接続副詞。"
+        }
+      },
+      {
+        "word": "as a result",
+        "note": {
+          "en": "A natural phrase introducing a causal outcome; works in many registers.",
+          "ja": "原因から生じる結果を示す自然な句。さまざまな文体で使える。"
+        }
+      },
+      {
+        "word": "accordingly",
+        "note": {
+          "en": "Introduces a response or consequence appropriate to preceding circumstances.",
+          "ja": "先行事情に応じた対応や帰結を示す。"
+        }
+      },
+      {
+        "word": "hence",
+        "note": {
+          "en": "A concise, relatively formal connector for a result or inference.",
+          "ja": "結果・推論を示す簡潔でやや改まった語。"
+        }
+      },
+      {
+        "word": "ergo",
+        "note": {
+          "en": "A learned or sometimes playful connector for a conclusion.",
+          "ja": "結論を表す学識的・場合によって冗談めかした接続語。"
+        }
+      },
+      {
+        "word": "so",
+        "note": {
+          "en": "An ordinary, conversational connector.",
+          "ja": "日常会話で一般的な接続語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From consequent plus the adverb-forming suffix -ly. See consequence for the original Latin root sequī, 'to follow'. The adverb expresses something following as a result rather than just coming later chronologically.",
+      "ja": "consequent（結果として生じる）と副詞語尾 -ly から。語源のラテン語 sequī（続く）は consequence のカードを参照。時間的に後に続くことだけでなく、結果として続くことを表す。"
+    },
+    "equivalents": {
+      "de": "folglich / infolgedessen / daher",
+      "it": "di conseguenza / pertanto",
+      "fr": "par conséquent / en conséquence",
+      "es": "por consiguiente / en consecuencia"
+    },
+    "collocations": {
+      "en": [
+        "and consequently",
+        "consequently increased",
+        "consequently decreased",
+        "consequently affected",
+        "consequently, it follows that"
+      ],
+      "ja": [
+        "and consequently — そしてその結果",
+        "consequently increased — その結果増加した",
+        "consequently decreased — その結果減少した",
+        "consequently affected — その結果影響を受けた",
+        "consequently, it follows that — したがって、～という帰結になる"
+      ]
+    },
+    "example": {
+      "en": [
+        "The database was temporarily unavailable; consequently, some requests failed.",
+        "The wording was ambiguous, and consequently the parties interpreted it differently.",
+        "The team simplified the interface. Consequently, new users found it easier to navigate."
+      ],
+      "ja": [
+        "The database was temporarily unavailable; consequently, some requests failed. — データベースが一時的に利用不能だった。そのため、一部のリクエストが失敗した。",
+        "The wording was ambiguous, and consequently the parties interpreted it differently. — 文言が曖昧だったため、当事者はそれを異なる意味に解釈した。",
+        "The team simplified the interface. Consequently, new users found it easier to navigate. — チームがインターフェースを簡素化した。その結果、新規ユーザーは操作しやすいと感じた。"
+      ]
+    }
   }
 ]
