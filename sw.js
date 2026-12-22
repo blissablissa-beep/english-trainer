@@ -1,7 +1,7 @@
 "use strict";
 
 const CACHE_NAME =
-  "english-trainer-v53";
+  "english-trainer-v54";
 
 const APP_FILES = [
   "./",
