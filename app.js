@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-12-23-2";
+const CARDS_VERSION = "2026-12-23-3";
 
 const STORAGE = {
   language: "et_language",
@@ -2285,7 +2285,7 @@ function renderQuiz(list) {
         </button>
         ${["A1","A2","B1","B2","C1","C2"].map(level => {
           const count = quizPool("level:" + level).length;
-          return `<button class="btn" type="button" data-quiz-scope="level:${level}" ${count < 4 ? "disabled" : ""}>${level}（${count}）</button>`;
+          return `<button class="btn" type="button" data-quiz-scope="level:${level}" ${count < 4 ? "disabled" : ""}>${level}${ja ? "から" : ""}（${count}）</button>`;
         }).join("")}
       </div>
     `;
