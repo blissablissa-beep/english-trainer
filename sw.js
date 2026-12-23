@@ -10,9 +10,11 @@ const APP_FILES = [
   "./app.js",
   "./cards.json",
   "./manifest.webmanifest",
+  "./manifest.webmanifest?v=3",
   "./icons/icon-192.svg",
   "./icons/icon-512.svg",
-  "./icons/apple-touch-icon.svg"
+  "./icons/apple-touch-icon.svg",
+  "./icons/apple-touch-icon.png?v=3"
 ];
 
 self.addEventListener(
