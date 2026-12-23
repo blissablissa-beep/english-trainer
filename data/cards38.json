@@ -8976,5 +8976,360 @@
     "We powered through the remaining paperwork before the deadline. — 締切前に残りの書類作業をなんとかやり遂げた。"
    ]
   }
+ },
+ {
+  "id": "empower",
+  "sid": "2026-03226",
+  "word": "empower",
+  "level": "C1",
+  "freq": "sometimes",
+  "tags": [
+   "verb",
+   "legal",
+   "business",
+   "politics",
+   "social issues"
+  ],
+  "grammar": {
+   "pos": "transitive verb",
+   "transitivity": "transitive; often passive in the legal sense",
+   "forms": {
+    "base": "empower",
+    "third_person": "empowers",
+    "past": "empowered",
+    "past_participle": "empowered",
+    "gerund": "empowering"
+   },
+   "patterns": [
+    "empower + person / body + to-infinitive",
+    "be empowered to do something",
+    "empower + person / community",
+    "empower someone through + noun / gerund",
+    "feel empowered to do something",
+    "an empowering experience (participial adjective)"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ɪmˈpaʊər/",
+    "uk": "/ɪmˈpaʊə(r)/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "to formally confer authority or legal competence on a person or body to act",
+    "to enable people to exercise greater control over their own lives or circumstances",
+    "to foster someone's ability, resources, confidence or independence so that they can act effectively"
+   ],
+   "ja": [
+    "（法律・行政）権限を付与する、行為する権能を与える",
+    "（社会・組織）主体的に意思決定・行動できるようにする",
+    "能力・資源・自信を高め、自立した行動を促す"
+   ]
+  },
+  "nuance": {
+   "en": "Empower has two important uses. In legal drafting, empower A to do B confers official authority, and be empowered to do is common; it does not mean that A is automatically required to act. Authorize may refer to permission for a particular act or the conferral of authority; delegate focuses on transferring or assigning responsibility or decision-making authority. In social and managerial contexts, empower focuses on meaningful agency: people gain the resources, knowledge, opportunity or discretion to make their own decisions. Merely encouraging someone does not necessarily empower them; enable is broader and can refer to any enabling condition without shifting control. Empower is not the same as overpower (overcome by superior force). Empowered describes having authority or feeling capable of acting; empowering describes something that fosters that experience. It is an often positive term, but in corporate or political rhetoric it can be vague unless the practical change is specified.",
+   "ja": "empower には重要な二つの系統の意味がある。法律上の empower A to do B はAにBする公的・法的権限を付与すること。受動態 be empowered to do がよく使われ、通常は行為の義務付けそのものを意味しない。authorize は特定行為の許可・権限付与、delegate は責任・意思決定権などの委譲に重点。社会・組織では当事者が自ら判断できるよう資源・知識・機会・裁量を得ることに焦点を置く。励ますだけで empower になるとは限らず、enable はもっと広く実行可能にすること。overpower（力で圧倒する）とは異なる。empowered は権限や主体性を得た状態、empowering はそれを促す性質。肯定的な語として使われるが、企業・政策の文脈では具体的に何が変わるか不明だと抽象的な標語にもなる。"
+  },
+  "minimal": {
+   "en": [
+    "empower an employee / encourage an employee",
+    "empower a committee to act / authorize a payment",
+    "empower users / enable users to log in",
+    "empower staff / delegate a task to staff",
+    "empowered / empowering"
+   ],
+   "ja": [
+    "empower an employee / encourage an employee — 裁量・能力を与えることと、励ますこと。",
+    "empower a committee to act / authorize a payment — 組織に行為する権限を与えることと、特定の支払いを許可すること（用法は重なる）。",
+    "empower users / enable users to log in — 利用者の主体性を高めることと、ログインを可能にすること。",
+    "empower staff / delegate a task to staff — 自ら判断できるようにすることと、特定の仕事を委ねること。",
+    "empowered / empowering — 権限や自信を得た側と、それを促す側。"
+   ]
+  },
+  "synonyms": [
+   {
+    "word": "authorize",
+    "note": {
+     "en": "grant official permission or authority",
+     "ja": "公的な許可・権限を与える"
+    }
+   },
+   {
+    "word": "enable",
+    "note": {
+     "en": "make an action or outcome possible",
+     "ja": "行為や結果を可能にする"
+    }
+   },
+   {
+    "word": "delegate",
+    "note": {
+     "en": "assign a task or authority to another person",
+     "ja": "仕事や権限を委譲する"
+    }
+   },
+   {
+    "word": "entrust",
+    "note": {
+     "en": "place responsibility or something valuable in someone's care",
+     "ja": "責任や大切なものを託す"
+    }
+   },
+   {
+    "word": "equip",
+    "note": {
+     "en": "provide tools, resources or skills for action",
+     "ja": "行動に必要な道具・資源・能力を与える"
+    }
+   },
+   {
+    "word": "encourage",
+    "note": {
+     "en": "give confidence or motivation to act",
+     "ja": "励ます・促す（権限付与とは限らない）"
+    }
+   },
+   {
+    "word": "liberate",
+    "note": {
+     "en": "free someone from restraint or oppression",
+     "ja": "制約・抑圧から解放する"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "Recorded in English in the seventeenth century, formed from em- (a form of the causative prefix en- before a labial consonant) and power. An earlier spelling impower also occurred. Initial use concerned granting authority, especially in formal or legal settings; modern social and organizational use developed toward agency, participation and self-determination. Compare enable, enrich and embolden for related prefix functions. Power itself comes through French from a Romance family of words for being able; see the power card.",
+   "ja": "17世紀の英語に記録があり、en-（〜にする・与える）が唇音の前で em- となった接頭辞と power から成る。impower という異綴りもあった。当初はとりわけ法的・公的な権限付与に関係し、現代では社会参加・裁量・自己決定を促す意味にも発達。enable、enrich、embolden などの接頭辞と比較。power 自体の語源は power カード参照。"
+  },
+  "equivalents": {
+   "de": "ermächtigen / befähigen / stärken",
+   "it": "autorizzare / conferire potere / rendere autonomo",
+   "fr": "habiliter / donner les moyens d'agir / autonomiser",
+   "es": "facultar / autorizar / empoderar"
+  },
+  "collocations": {
+   "en": [
+    "empower a court to act",
+    "be empowered by law",
+    "empower local authorities",
+    "empower employees",
+    "empower women",
+    "empower communities",
+    "empower individuals",
+    "empower users to make informed choices",
+    "empower through education",
+    "feel empowered",
+    "an empowering experience",
+    "empower staff to make decisions"
+   ],
+   "ja": [
+    "empower a court to act — 裁判所に行為する権限を付与する",
+    "be empowered by law — 法律上の権限を与えられている",
+    "empower local authorities — 地方当局に権限を与える",
+    "empower employees — 従業員に裁量と主体性を与える",
+    "empower women — 女性の主体性・権利行使を促す",
+    "empower communities — 地域社会の自立・自己決定を促す",
+    "empower individuals — 個人の主体性を高める",
+    "empower users to make informed choices — 利用者が情報に基づく選択をできるようにする",
+    "empower through education — 教育を通じて主体性を高める",
+    "feel empowered — 自ら行動できると感じる",
+    "an empowering experience — 自信や主体性を得られる経験",
+    "empower staff to make decisions — 職員に意思決定の裁量を与える"
+   ]
+  },
+  "example": {
+   "en": [
+    "The proposed statute would empower the agency to issue administrative orders.",
+    "Under the new policy, team leaders are empowered to make routine decisions independently.",
+    "Access to reliable information empowers consumers to make informed choices.",
+    "The programme aims to empower local communities rather than make decisions on their behalf.",
+    "I felt empowered to raise concerns after the workshop.",
+    "Giving employees more responsibilities without discretion does not necessarily empower them."
+   ],
+   "ja": [
+    "The proposed statute would empower the agency to issue administrative orders. — その法律案は当局に行政命令を発する権限を付与することになる。",
+    "Under the new policy, team leaders are empowered to make routine decisions independently. — 新方針の下ではチーム責任者が日常的な意思決定を独立して行う権限を持つ。",
+    "Access to reliable information empowers consumers to make informed choices. — 信頼できる情報にアクセスできることで、消費者は情報に基づいた選択ができる。",
+    "The programme aims to empower local communities rather than make decisions on their behalf. — その事業は地域住民の代わりに決めるのではなく、住民が自ら決められるようにすることを目指す。",
+    "I felt empowered to raise concerns after the workshop. — 研修の後、懸念を提起する自信がついた。",
+    "Giving employees more responsibilities without discretion does not necessarily empower them. — 従業員に裁量を与えず責任だけを増やしても、彼らの主体性が高まるとは限らない。"
+   ]
+  }
+ },
+ {
+  "id": "empowerment",
+  "sid": "2026-03227",
+  "word": "empowerment",
+  "level": "C1",
+  "freq": "sometimes",
+  "tags": [
+   "noun",
+   "business",
+   "politics",
+   "social issues",
+   "legal",
+   "psychology"
+  ],
+  "grammar": {
+   "pos": "noun",
+   "countability": "usually uncountable",
+   "patterns": [
+    "the empowerment of + person / group",
+    "employee / community / women's empowerment",
+    "empowerment through + noun / gerund",
+    "promote / foster / support empowerment",
+    "a sense of empowerment",
+    "a means of / a strategy for empowerment",
+    "economic / political / psychological empowerment"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ɪmˈpaʊərmənt/",
+    "uk": "/ɪmˈpaʊəmənt/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "the process or result of obtaining authority, discretion or greater control over one's circumstances",
+    "social or economic development that increases people's ability to participate and act independently",
+    "the experience of increased confidence, agency and ability to act"
+   ],
+   "ja": [
+    "権限・裁量・自己決定力の獲得や付与",
+    "（社会・経済）当事者の主体性・社会参加・権利行使を高めること、エンパワーメント",
+    "（心理・教育）自信・主体性・行動力の向上"
+   ]
+  },
+  "nuance": {
+   "en": "Empowerment can describe the process of granting authority, people gaining control for themselves, or the resulting experience of agency. Employee empowerment is more than motivation: it may involve information, resources and decision-making discretion. In social policy, women's empowerment or economic empowerment concerns access to opportunities, participation, rights and control over resources, not merely outsiders helping a passive recipient. Autonomy emphasizes self-governance; agency emphasizes the ability to make choices and act; delegation emphasizes an assignment of authority or work; capacity building develops skills and systems but need not change who makes decisions. Empowerment can combine these elements. A sense of empowerment describes a subjective experience, which need not imply a formal transfer of power. Usually uncountable; the empowerment of a group uses the because a specific process is identified. Empowerment is a broad concept, so concrete context matters.",
+   "ja": "empowerment は権限を付与する過程、当事者が自ら力を得る過程、その結果得られる主体性・自己効力感を表す。employee empowerment は単なるやる気向上ではなく、情報・資源・意思決定の裁量などを含みうる。社会政策における women's empowerment や economic empowerment は機会・参加・権利・資源に対する自己決定に関係し、受動的な対象に外部から支援を施すことだけではない。autonomy は自律性、agency は選択して行動する能力、delegation は権限・仕事の委譲、capacity building は能力や組織基盤の開発に重点。empowerment はこれらを組み合わせることがある。a sense of empowerment は主観的に力を得た感覚で、法的権限付与を伴うとは限らない。通常不可算名詞。具体的な特定の過程を示す the empowerment of + 集団では定冠詞を取ることが自然。何をもって主体性が増したか、具体的な文脈が重要。"
+  },
+  "minimal": {
+   "en": [
+    "empowerment / delegation",
+    "empowerment / motivation",
+    "empowerment / autonomy",
+    "empowerment / agency",
+    "empowerment / capacity building"
+   ],
+   "ja": [
+    "empowerment / delegation — 主体性・裁量を高める過程と、具体的権限・仕事の委譲。",
+    "empowerment / motivation — 意思決定能力や力を得ることと、意欲の向上。",
+    "empowerment / autonomy — 自律できるようになる過程・結果と、自律的な状態。",
+    "empowerment / agency — 主体性を高める過程と、選択し行動する能力。",
+    "empowerment / capacity building — 自己決定・影響力の獲得と、能力・組織基盤の開発。"
+   ]
+  },
+  "synonyms": [
+   {
+    "word": "autonomy",
+    "note": {
+     "en": "the ability or right to govern oneself",
+     "ja": "自律性・自己決定権"
+    }
+   },
+   {
+    "word": "agency",
+    "note": {
+     "en": "capacity to choose and act intentionally",
+     "ja": "主体的に行動する能力"
+    }
+   },
+   {
+    "word": "self-determination",
+    "note": {
+     "en": "freedom to determine one's own course",
+     "ja": "自己決定"
+    }
+   },
+   {
+    "word": "enablement",
+    "note": {
+     "en": "the act of making something possible",
+     "ja": "実行を可能にすること"
+    }
+   },
+   {
+    "word": "delegation",
+    "note": {
+     "en": "assignment of responsibility or authority",
+     "ja": "権限・責任の委譲"
+    }
+   },
+   {
+    "word": "capacity building",
+    "note": {
+     "en": "development of skills, resources or institutional capacity",
+     "ja": "能力・組織基盤の開発"
+    }
+   },
+   {
+    "word": "emancipation",
+    "note": {
+     "en": "release from restrictions or oppression",
+     "ja": "制約・抑圧からの解放"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "Formed from empower and the noun-forming suffix -ment, recorded in the early nineteenth century. Early usage concerned authorization; twentieth-century use expanded into spiritual and social contexts. By the 1960s the term was used in discussions of collective civil rights and economic self-determination. Later organizational usage emphasizes discretion and participation in decision-making. This history helps explain why empowerment can mean gaining power actively rather than simply receiving permission. For the deeper root, see empower and power.",
+   "ja": "empower＋名詞を作る接尾辞 -ment から成り、19世紀初頭に記録がある。初期は権限付与に関係し、20世紀には精神・社会的文脈へ広がった。1960年代には市民権や経済的自己決定に関する議論でも使われ、後の組織論では裁量と意思決定への参加を強調する。この変遷が単なる許可の受領ではなく、当事者自身による力の獲得という意味を理解する手がかりになる。詳しい語根は empower・power のカード参照。"
+  },
+  "equivalents": {
+   "de": "die Ermächtigung / die Befähigung / die Selbstbestimmung / das Empowerment",
+   "it": "l'empowerment / l'autodeterminazione / l'acquisizione di potere",
+   "fr": "l'autonomisation / le renforcement du pouvoir d'agir / l'habilitation",
+   "es": "el empoderamiento / la autonomía / la habilitación"
+  },
+  "collocations": {
+   "en": [
+    "employee empowerment",
+    "women's empowerment",
+    "community empowerment",
+    "economic empowerment",
+    "political empowerment",
+    "psychological empowerment",
+    "youth empowerment",
+    "the empowerment of individuals",
+    "promote empowerment",
+    "empowerment through education",
+    "a sense of empowerment",
+    "an empowerment strategy"
+   ],
+   "ja": [
+    "employee empowerment — 従業員の裁量・主体性の向上",
+    "women's empowerment — 女性の主体性・権利行使の向上",
+    "community empowerment — 地域社会の自己決定力向上",
+    "economic empowerment — 経済的な自立・意思決定力の向上",
+    "political empowerment — 政治参加・影響力の向上",
+    "psychological empowerment — 心理的な主体性・自己効力感の向上",
+    "youth empowerment — 若者の主体性向上",
+    "the empowerment of individuals — 個人の主体性の向上",
+    "promote empowerment — エンパワーメントを促進する",
+    "empowerment through education — 教育を通じた主体性の向上",
+    "a sense of empowerment — 主体性・自信を得た感覚",
+    "an empowerment strategy — 主体性や裁量を高める方策"
+   ]
+  },
+  "example": {
+   "en": [
+    "Employee empowerment requires access to information as well as decision-making authority.",
+    "The initiative focuses on women's economic empowerment.",
+    "Education can be a means of empowerment.",
+    "The workshop gave participants a sense of empowerment.",
+    "The policy aims to promote community empowerment without imposing outside priorities.",
+    "Empowerment is difficult to assess if no one specifies what decisions employees can actually make."
+   ],
+   "ja": [
+    "Employee empowerment requires access to information as well as decision-making authority. — 従業員のエンパワーメントには意思決定権限だけでなく情報へのアクセスも必要だ。",
+    "The initiative focuses on women's economic empowerment. — その取り組みは女性の経済的な自立と主体性の向上に重点を置いている。",
+    "Education can be a means of empowerment. — 教育は主体性を高める手段となりうる。",
+    "The workshop gave participants a sense of empowerment. — その研修によって参加者は自分で行動できるという感覚を得た。",
+    "The policy aims to promote community empowerment without imposing outside priorities. — その政策は外部の優先事項を押し付けず、地域社会の自己決定力を高めることを目指す。",
+    "Empowerment is difficult to assess if no one specifies what decisions employees can actually make. — 従業員が実際にどのような意思決定をできるか明示しなければ、エンパワーメントの評価は難しい。"
+   ]
+  }
  }
 ]
