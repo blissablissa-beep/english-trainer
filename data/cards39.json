@@ -1,514 +1,991 @@
 [
- {
-  "id": "disempower",
-  "sid": "2026-03228",
-  "word": "disempower",
-  "level": "C1",
-  "freq": "rare",
-  "tags": [
-   "verb",
-   "politics",
-   "business",
-   "social issues",
-   "psychology"
-  ],
-  "grammar": {
-   "pos": "transitive verb",
-   "transitivity": "transitive; frequently passive",
-   "forms": {
-    "base": "disempower",
-    "third_person": "disempowers",
-    "past": "disempowered",
-    "past_participle": "disempowered",
-    "gerund": "disempowering"
-   },
-   "patterns": [
-    "disempower + person / group / institution",
-    "be disempowered by + noun",
-    "feel disempowered",
-    "disempower someone by doing something",
-    "disempowering + policy / experience",
-    "disempowerment (derived noun)"
-   ]
-  },
-  "pronunciation": {
-   "ipa": {
-    "us": "/ˌdɪsɪmˈpaʊər/",
-    "uk": "/ˌdɪsɪmˈpaʊə(r)/"
-   }
-  },
-  "meaning": {
-   "en": [
-    "to diminish or remove someone's authority, influence or ability to shape decisions",
-    "to reduce someone's confidence, agency or sense of control over their circumstances"
-   ],
-   "ja": [
-    "権限・影響力・意思決定力を奪う、弱める",
-    "自信・主体性・自己決定感を損なう、無力感を抱かせる"
-   ]
-  },
-  "nuance": {
-   "en": "Disempower is the antonym of empower and emphasizes a loss or reduction of agency rather than merely being physically weakened. It can describe formal centralization of decision-making, exclusion from participation, or interpersonal practices that undermine confidence. Disempower does not necessarily mean a complete removal of power, nor does it require deliberate intent. Disenfranchise has the specific sense of depriving someone of voting rights and can be extended figuratively; marginalize emphasizes exclusion from a central position; undermine stresses gradual or indirect weakening; incapacitate means render unable to function, often physically or legally. Overpower means prevail through superior force, not necessarily deprive someone of continuing agency. Feel disempowered emphasizes a subjective experience rather than proof that formal authority has changed. Often used in social policy, organizational studies, education and critical discussion.",
-   "ja": "disempower は empower の反意語で、単なる体力低下ではなく主体性・権限・発言力の喪失または減少を強調する。意思決定権の中央集権化、参加機会からの排除、自信を損なう対人関係などに使う。力を完全に奪うことや意図的な行為を必ずしも意味しない。disenfranchise は本来選挙権を奪うこと（比喩的用法もある）、marginalize は周縁へ追いやること、undermine は徐々に・間接的に弱体化させること、incapacitate は身体的・法的などに行為不能にすること。overpower は優勢な力で圧倒すること。feel disempowered は主観的な無力感に焦点があり、正式な権限変更があった証明とは限らない。社会政策・組織論・教育などの批判的文脈でよく使われる。"
-  },
-  "minimal": {
-   "en": [
-    "empower / disempower",
-    "disempower citizens / disenfranchise voters",
-    "disempower a team / undermine a team",
-    "disempower someone / overpower someone",
-    "feel disempowered / be powerless"
-   ],
-   "ja": [
-    "empower / disempower — 主体性や権限を高める／奪う。",
-    "disempower citizens / disenfranchise voters — 市民の意思決定力を弱める／有権者の選挙権を奪う。",
-    "disempower a team / undermine a team — チームの裁量を奪う／機能や信頼を徐々に損なう。",
-    "disempower someone / overpower someone — 主体性を弱める／優勢な力で圧倒する。",
-    "feel disempowered / be powerless — 無力にされたと感じる／能力・権限がない状態にある。"
-   ]
-  },
-  "synonyms": [
-   {
-    "word": "deprive someone of power",
-    "note": {
-     "en": "explicitly take away power or authority",
-     "ja": "権力・権限を奪う"
+  {
+    "id": "disempower",
+    "sid": "2026-03228",
+    "word": "disempower",
+    "level": "C1",
+    "freq": "rare",
+    "tags": [
+      "verb",
+      "politics",
+      "business",
+      "social issues",
+      "psychology"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "transitivity": "transitive; frequently passive",
+      "forms": {
+        "base": "disempower",
+        "third_person": "disempowers",
+        "past": "disempowered",
+        "past_participle": "disempowered",
+        "gerund": "disempowering"
+      },
+      "patterns": [
+        "disempower + person / group / institution",
+        "be disempowered by + noun",
+        "feel disempowered",
+        "disempower someone by doing something",
+        "disempowering + policy / experience",
+        "disempowerment (derived noun)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌdɪsɪmˈpaʊər/",
+        "uk": "/ˌdɪsɪmˈpaʊə(r)/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to diminish or remove someone's authority, influence or ability to shape decisions",
+        "to reduce someone's confidence, agency or sense of control over their circumstances"
+      ],
+      "ja": [
+        "権限・影響力・意思決定力を奪う、弱める",
+        "自信・主体性・自己決定感を損なう、無力感を抱かせる"
+      ]
+    },
+    "nuance": {
+      "en": "Disempower is the antonym of empower and emphasizes a loss or reduction of agency rather than merely being physically weakened. It can describe formal centralization of decision-making, exclusion from participation, or interpersonal practices that undermine confidence. Disempower does not necessarily mean a complete removal of power, nor does it require deliberate intent. Disenfranchise has the specific sense of depriving someone of voting rights and can be extended figuratively; marginalize emphasizes exclusion from a central position; undermine stresses gradual or indirect weakening; incapacitate means render unable to function, often physically or legally. Overpower means prevail through superior force, not necessarily deprive someone of continuing agency. Feel disempowered emphasizes a subjective experience rather than proof that formal authority has changed. Often used in social policy, organizational studies, education and critical discussion.",
+      "ja": "disempower は empower の反意語で、単なる体力低下ではなく主体性・権限・発言力の喪失または減少を強調する。意思決定権の中央集権化、参加機会からの排除、自信を損なう対人関係などに使う。力を完全に奪うことや意図的な行為を必ずしも意味しない。disenfranchise は本来選挙権を奪うこと（比喩的用法もある）、marginalize は周縁へ追いやること、undermine は徐々に・間接的に弱体化させること、incapacitate は身体的・法的などに行為不能にすること。overpower は優勢な力で圧倒すること。feel disempowered は主観的な無力感に焦点があり、正式な権限変更があった証明とは限らない。社会政策・組織論・教育などの批判的文脈でよく使われる。"
+    },
+    "minimal": {
+      "en": [
+        "empower / disempower",
+        "disempower citizens / disenfranchise voters",
+        "disempower a team / undermine a team",
+        "disempower someone / overpower someone",
+        "feel disempowered / be powerless"
+      ],
+      "ja": [
+        "empower / disempower — 主体性や権限を高める／奪う。",
+        "disempower citizens / disenfranchise voters — 市民の意思決定力を弱める／有権者の選挙権を奪う。",
+        "disempower a team / undermine a team — チームの裁量を奪う／機能や信頼を徐々に損なう。",
+        "disempower someone / overpower someone — 主体性を弱める／優勢な力で圧倒する。",
+        "feel disempowered / be powerless — 無力にされたと感じる／能力・権限がない状態にある。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "deprive someone of power",
+        "note": {
+          "en": "explicitly take away power or authority",
+          "ja": "権力・権限を奪う"
+        }
+      },
+      {
+        "word": "undermine",
+        "note": {
+          "en": "weaken gradually or indirectly",
+          "ja": "徐々にまたは間接的に弱める"
+        }
+      },
+      {
+        "word": "marginalize",
+        "note": {
+          "en": "push people to the edge of social participation",
+          "ja": "周縁化する"
+        }
+      },
+      {
+        "word": "disenfranchise",
+        "note": {
+          "en": "remove voting rights, or figuratively exclude from power",
+          "ja": "選挙権を剥奪する、比喩的に排除する"
+        }
+      },
+      {
+        "word": "weaken",
+        "note": {
+          "en": "reduce strength or effectiveness broadly",
+          "ja": "広く力・効果を弱める"
+        }
+      },
+      {
+        "word": "subordinate",
+        "note": {
+          "en": "place in a lower position of authority",
+          "ja": "従属させる"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from the reversative or negative prefix dis- and empower (em- + power). Dis- can express reversal, removal or negation, as in disarm and disconnect. The word extends the established senses of empower into the loss of formal authority or personal agency. For the history of the base, see empower and power. The noun disempowerment adds -ment.",
+      "ja": "逆転・除去・否定を表す接頭辞 dis- と empower（em-＋power）から成る。disarm、disconnect などの dis- と同様、既存の状態を取り除くイメージ。empower の公的権限・主体性の意味に対応し、それらを奪うことを表す。基本語の歴史は empower と power を参照。名詞形 disempowerment は -ment を加えた形。"
+    },
+    "equivalents": {
+      "de": "entmachten / in seiner Selbstbestimmung schwächen",
+      "it": "privare di potere / indebolire l'autonomia",
+      "fr": "priver de pouvoir / réduire le pouvoir d'agir",
+      "es": "privar de poder / desempoderar"
+    },
+    "collocations": {
+      "en": [
+        "disempower local communities",
+        "disempower employees",
+        "disempower ordinary citizens",
+        "disempower vulnerable groups",
+        "disempower representative institutions",
+        "feel disempowered",
+        "become increasingly disempowered",
+        "be disempowered by a system",
+        "a disempowering experience",
+        "a disempowering policy"
+      ],
+      "ja": [
+        "disempower local communities — 地域社会の自己決定力を奪う",
+        "disempower employees — 従業員の裁量を奪う",
+        "disempower ordinary citizens — 一般市民の影響力を弱める",
+        "disempower vulnerable groups — 弱い立場の集団の主体性を損なう",
+        "disempower representative institutions — 代表機関の権限を弱める",
+        "feel disempowered — 無力感を抱く",
+        "become increasingly disempowered — ますます主体性を失う",
+        "be disempowered by a system — 制度により権限・主体性を奪われる",
+        "a disempowering experience — 自信や主体性を損なう経験",
+        "a disempowering policy — 当事者の裁量を奪う政策"
+      ]
+    },
+    "example": {
+      "en": [
+        "Centralizing every approval may disempower local managers.",
+        "The reform risks disempowering the very communities it intends to support.",
+        "Students may feel disempowered when they have no say in decisions that affect them.",
+        "A confusing interface can disempower users by making simple choices unnecessarily difficult.",
+        "The aim is to empower staff, not disempower them through excessive oversight."
+      ],
+      "ja": [
+        "Centralizing every approval may disempower local managers. — あらゆる承認を中央に集めると現場責任者の裁量を奪うおそれがある。",
+        "The reform risks disempowering the very communities it intends to support. — その改革は支援するはずの地域社会の主体性を逆に弱めるおそれがある。",
+        "Students may feel disempowered when they have no say in decisions that affect them. — 自分に関わる決定について発言権がないと、生徒は無力感を抱くことがある。",
+        "A confusing interface can disempower users by making simple choices unnecessarily difficult. — 分かりにくい画面は簡単な選択を不必要に難しくして利用者の主体性を損なうことがある。",
+        "The aim is to empower staff, not disempower them through excessive oversight. — 目的は従業員の主体性を高めることであり、過度な監督で裁量を奪うことではない。"
+      ]
     }
-   },
-   {
-    "word": "undermine",
-    "note": {
-     "en": "weaken gradually or indirectly",
-     "ja": "徐々にまたは間接的に弱める"
-    }
-   },
-   {
-    "word": "marginalize",
-    "note": {
-     "en": "push people to the edge of social participation",
-     "ja": "周縁化する"
-    }
-   },
-   {
-    "word": "disenfranchise",
-    "note": {
-     "en": "remove voting rights, or figuratively exclude from power",
-     "ja": "選挙権を剥奪する、比喩的に排除する"
-    }
-   },
-   {
-    "word": "weaken",
-    "note": {
-     "en": "reduce strength or effectiveness broadly",
-     "ja": "広く力・効果を弱める"
-    }
-   },
-   {
-    "word": "subordinate",
-    "note": {
-     "en": "place in a lower position of authority",
-     "ja": "従属させる"
-    }
-   }
-  ],
-  "etymology": {
-   "en": "Formed from the reversative or negative prefix dis- and empower (em- + power). Dis- can express reversal, removal or negation, as in disarm and disconnect. The word extends the established senses of empower into the loss of formal authority or personal agency. For the history of the base, see empower and power. The noun disempowerment adds -ment.",
-   "ja": "逆転・除去・否定を表す接頭辞 dis- と empower（em-＋power）から成る。disarm、disconnect などの dis- と同様、既存の状態を取り除くイメージ。empower の公的権限・主体性の意味に対応し、それらを奪うことを表す。基本語の歴史は empower と power を参照。名詞形 disempowerment は -ment を加えた形。"
   },
-  "equivalents": {
-   "de": "entmachten / in seiner Selbstbestimmung schwächen",
-   "it": "privare di potere / indebolire l'autonomia",
-   "fr": "priver de pouvoir / réduire le pouvoir d'agir",
-   "es": "privar de poder / desempoderar"
+  {
+    "id": "superpower",
+    "sid": "2026-03229",
+    "word": "superpower",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "politics",
+      "international relations",
+      "fiction",
+      "informal"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable in the principal modern senses",
+      "plural": "superpowers",
+      "patterns": [
+        "a global / military / economic superpower",
+        "emerge as / become a superpower",
+        "superpower rivalry / status",
+        "possess / have a superpower",
+        "one's superpower is + noun / gerund"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsuːpərˌpaʊər/",
+        "uk": "/ˈsuːpəˌpaʊə(r)/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a state with exceptional international reach and influence across multiple regions or domains",
+        "a country or entity exceptionally dominant in a particular sphere",
+        "an extraordinary or supernatural ability, especially in superhero fiction",
+        "a distinctive personal talent seen as exceptionally useful (playful metaphor)"
+      ],
+      "ja": [
+        "超大国、世界規模で非常に強い影響力を持つ国家",
+        "特定分野で卓越した力を持つ国・勢力",
+        "（創作）超能力・超人的能力",
+        "（比喩・口語）自分のとびきりの強み・得意技"
+      ]
+    },
+    "nuance": {
+      "en": "In international relations, superpower is generally stronger than great power or major power and suggests sustained influence on a global scale; it is not a legally defined rank or a universally agreed classification. The Cold War is a classic historical context. A regional power mainly exerts influence within its region; a hegemon holds a dominant position within a particular system, not necessarily globally. An economic or technological superpower may be a narrower domain-specific description. In fiction, a superpower is an ability (telepathy, for example), not the superhero who possesses it. Informally, my superpower is listening can be a playful way of naming a distinctive personal strength, often in interviews or teamwork. The two principal senses are countable, unlike general uncountable power. Superpowered is a related adjective, whereas overpowered often criticizes excessive strength or imbalance in games.",
+      "ja": "国際関係の superpower は一般に great power や major power より強い概念で、持続的な世界規模の影響力を示唆する。ただし法的に定められた地位や万人が合意する分類ではない。冷戦が典型的歴史文脈。regional power は主に特定地域で影響力を持ち、hegemon は特定の秩序内で支配的な存在（必ずしも世界規模ではない）。economic/technological superpower は特定分野に限定した表現にもなる。創作では superpower は超能力そのもので、それを持つ superhero とは別。口語では my superpower is listening のように、とりわけ得意な能力を冗談めかして表す（面接やチーム活動でも）。一般的な不可算名詞 power とは異なり、主要語義では可算。superpowered は関連形容詞、overpowered はゲームなどで強すぎてバランスを崩すことを批判する場合が多い。"
+    },
+    "minimal": {
+      "en": [
+        "a superpower / a great power",
+        "a superpower / a regional power",
+        "a superhero / a superpower",
+        "superpower / supremacy",
+        "a superpowered character / an overpowered character"
+      ],
+      "ja": [
+        "a superpower / a great power — 世界規模で卓越した影響力を有する超大国と、国際的に有力な大国。",
+        "a superpower / a regional power — 世界規模の超大国と、地域規模の有力国。",
+        "a superhero / a superpower — 超人的な英雄と、その能力そのもの。",
+        "superpower / supremacy — 力を持つ国・能力と、優越・覇権という状態。",
+        "a superpowered character / an overpowered character — 超能力を持つキャラクターと、ゲームバランス上強すぎるキャラクター。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "great power",
+        "note": {
+          "en": "a state with major international influence",
+          "ja": "国際的影響力を持つ大国"
+        }
+      },
+      {
+        "word": "world power",
+        "note": {
+          "en": "an influential state in international affairs",
+          "ja": "世界的な有力国"
+        }
+      },
+      {
+        "word": "hegemon",
+        "note": {
+          "en": "a dominant actor in a particular political or economic system",
+          "ja": "ある秩序内で覇権を握る存在"
+        }
+      },
+      {
+        "word": "major power",
+        "note": {
+          "en": "a significant influential country",
+          "ja": "主要な有力国"
+        }
+      },
+      {
+        "word": "supernatural ability",
+        "note": {
+          "en": "a power beyond ordinary natural human capabilities",
+          "ja": "超自然的能力"
+        }
+      },
+      {
+        "word": "special talent",
+        "note": {
+          "en": "an unusual aptitude, without necessarily being supernatural",
+          "ja": "特別な才能"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A compound of super- (from Latin super, above or beyond) and power. Early twentieth-century uses referred to exceptional power and high-powered electrical or broadcasting arrangements; the geopolitical sense is attested by 1944 and became particularly prominent during the Cold War. The superhero sense uses the transparent image of a power beyond ordinary human ability. Compare superhuman and superhero. For power's Romance ancestry, see power.",
+      "ja": "ラテン語 super（上に・超えて）由来の super- と power の複合語。20世紀初頭には格段に大きい力や電力・放送関連の用例があり、地政学的意味は1944年には確認され、冷戦期に広く使われた。創作の意味は常人の能力を超えた力という構成から理解できる。superhuman、superhero と比較。power のロマンス諸語系の語源は power カード参照。"
+    },
+    "equivalents": {
+      "de": "die Supermacht / die Superkraft",
+      "it": "la superpotenza / il superpotere",
+      "fr": "la superpuissance / le superpouvoir",
+      "es": "la superpotencia / el superpoder"
+    },
+    "collocations": {
+      "en": [
+        "a global superpower",
+        "an economic superpower",
+        "a military superpower",
+        "a technological superpower",
+        "emerge as a superpower",
+        "aspire to superpower status",
+        "superpower rivalry",
+        "superpower competition",
+        "possess a superpower",
+        "discover one's superpowers",
+        "a hidden superpower",
+        "one's own superpower"
+      ],
+      "ja": [
+        "a global superpower — 世界的な超大国",
+        "an economic superpower — 経済超大国",
+        "a military superpower — 軍事超大国",
+        "a technological superpower — 技術分野の超大国",
+        "emerge as a superpower — 超大国として台頭する",
+        "aspire to superpower status — 超大国の地位を目指す",
+        "superpower rivalry — 超大国間の対立",
+        "superpower competition — 超大国間の競争",
+        "possess a superpower — 超能力を持つ",
+        "discover one's superpowers — 自分の超能力に気づく",
+        "a hidden superpower — 隠れた超能力・才能",
+        "one's own superpower — 自分ならではの強み"
+      ]
+    },
+    "example": {
+      "en": [
+        "The Cold War was shaped by rivalry between two superpowers.",
+        "The report examines what it takes for a country to become an economic superpower.",
+        "The character discovers that her superpower is the ability to become invisible.",
+        "If patience were a superpower, my colleague would be a superhero.",
+        "Our team's superpower is its ability to explain complex ideas clearly."
+      ],
+      "ja": [
+        "The Cold War was shaped by rivalry between two superpowers. — 冷戦は二つの超大国の対立によって形作られた。",
+        "The report examines what it takes for a country to become an economic superpower. — その報告書は国家が経済超大国になるための条件を検討している。",
+        "The character discovers that her superpower is the ability to become invisible. — その登場人物は自分の超能力が透明になることだと気づく。",
+        "If patience were a superpower, my colleague would be a superhero. — 忍耐力が超能力なら、同僚は超人だろう。",
+        "Our team's superpower is its ability to explain complex ideas clearly. — 私たちのチームの際立った強みは、複雑な考えを分かりやすく説明できることだ。"
+      ]
+    }
   },
-  "collocations": {
-   "en": [
-    "disempower local communities",
-    "disempower employees",
-    "disempower ordinary citizens",
-    "disempower vulnerable groups",
-    "disempower representative institutions",
-    "feel disempowered",
-    "become increasingly disempowered",
-    "be disempowered by a system",
-    "a disempowering experience",
-    "a disempowering policy"
-   ],
-   "ja": [
-    "disempower local communities — 地域社会の自己決定力を奪う",
-    "disempower employees — 従業員の裁量を奪う",
-    "disempower ordinary citizens — 一般市民の影響力を弱める",
-    "disempower vulnerable groups — 弱い立場の集団の主体性を損なう",
-    "disempower representative institutions — 代表機関の権限を弱める",
-    "feel disempowered — 無力感を抱く",
-    "become increasingly disempowered — ますます主体性を失う",
-    "be disempowered by a system — 制度により権限・主体性を奪われる",
-    "a disempowering experience — 自信や主体性を損なう経験",
-    "a disempowering policy — 当事者の裁量を奪う政策"
-   ]
+  {
+    "id": "overpower",
+    "sid": "2026-03230",
+    "word": "overpower",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "verb",
+      "emotion",
+      "sensory",
+      "sports",
+      "gaming"
+    ],
+    "grammar": {
+      "pos": "transitive verb",
+      "transitivity": "transitive; common passive construction",
+      "forms": {
+        "base": "overpower",
+        "third_person": "overpowers",
+        "past": "overpowered",
+        "past_participle": "overpowered",
+        "gerund": "overpowering"
+      },
+      "patterns": [
+        "overpower + opponent / person / resistance",
+        "be overpowered by + feeling / smell / force",
+        "overpower a delicate flavour",
+        "an overpowering + smell / emotion (adjective)",
+        "overpowered + character / engine (adjective)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌoʊvərˈpaʊər/",
+        "uk": "/ˌəʊvəˈpaʊə(r)/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to overcome resistance or defeat someone by superior force or strength",
+        "to affect someone so intensely that they struggle to resist or cope",
+        "to dominate another flavour, sound or feature so that it becomes difficult to perceive",
+        "to provide excessive power for a particular purpose (technical, less central as a verb)"
+      ],
+      "ja": [
+        "優勢な力で圧倒する、制圧する、打ち負かす",
+        "感情・匂い・感覚などが人を圧倒する",
+        "味・音などが強くて他の要素をかき消す",
+        "用途に対して過大な出力を与える（技術的用法）"
+      ]
+    },
+    "nuance": {
+      "en": "Overpower emphasizes one force prevailing over another, often through a clear advantage in strength. Overwhelm is broader: an excessive amount of work, information, emotion or force can exceed someone's capacity. Overcome focuses on successfully surmounting a difficulty, while outclass means demonstrate superior skill or quality. Overpower is also natural when a flavour dominates a dish or a smell becomes intolerably intense. Be overpowered by emotion describes the effect on the person. The adjective overpowering describes an intensely dominating smell, feeling or sensation; overpowered can be a passive participle (the opponent was defeated), but also an independent adjective meaning excessively powerful for a purpose. In games, an overpowered (OP) character or ability may upset game balance; it does not mean that the character was defeated. Contrast empower (give authority or agency) and disempower (diminish it).",
+      "ja": "overpower は一方の力が他方の抵抗を上回ることを強調し、力の差による圧倒・制圧などに使う。overwhelm はより広く、仕事量・情報・感情・力などが処理能力を超えること。overcome は困難を乗り越える結果、outclass は能力・品質の優位に重点。料理の味が他の風味をかき消す、匂いが耐え難いほど強い場面にも自然。be overpowered by emotion は感情に圧倒されること。形容詞 overpowering は圧倒的に強い匂い・感情・感覚を表す。overpowered は受動態で「圧倒された」の意味にもなるが、独立した形容詞としては「用途に比べて強すぎる」。ゲームでは overpowered（OP）なキャラクターや能力はバランスを崩すほど強いという意味で、倒されたという意味ではない。empower（権限・主体性を高める）、disempower（それを弱める）と対比。"
+    },
+    "minimal": {
+      "en": [
+        "overpower an opponent / outclass an opponent",
+        "overpower someone / overwhelm someone with information",
+        "overpower resistance / overcome a difficulty",
+        "be overpowered by an emotion / an overpowering emotion",
+        "an overpowered character / a character was overpowered"
+      ],
+      "ja": [
+        "overpower an opponent / outclass an opponent — 力で圧倒する／能力の差を見せつける。",
+        "overpower someone / overwhelm someone with information — 優勢な力で圧倒する／情報量で処理能力を超える。",
+        "overpower resistance / overcome a difficulty — 抵抗を力で打ち破る／困難を乗り越える。",
+        "be overpowered by an emotion / an overpowering emotion — 感情に圧倒された側／圧倒的に強い感情。",
+        "an overpowered character / a character was overpowered — 強すぎるキャラ／キャラが圧倒された（形容詞と受動態）。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "overwhelm",
+        "note": {
+          "en": "exceed the capacity to resist or cope",
+          "ja": "処理能力や抵抗力を超えて圧倒する"
+        }
+      },
+      {
+        "word": "subdue",
+        "note": {
+          "en": "bring under control by restraining resistance",
+          "ja": "抵抗を抑え制圧する"
+        }
+      },
+      {
+        "word": "overcome",
+        "note": {
+          "en": "successfully surmount a difficulty or obstacle",
+          "ja": "困難・障害を克服する"
+        }
+      },
+      {
+        "word": "outclass",
+        "note": {
+          "en": "prove much superior in quality or ability",
+          "ja": "実力・品質で大きく上回る"
+        }
+      },
+      {
+        "word": "dominate",
+        "note": {
+          "en": "exercise control or predominate over others",
+          "ja": "支配する、卓越する"
+        }
+      },
+      {
+        "word": "defeat",
+        "note": {
+          "en": "prevail against someone in a contest",
+          "ja": "競争・勝負で相手を負かす"
+        }
+      },
+      {
+        "word": "drown out",
+        "note": {
+          "en": "make another sound inaudible through greater volume",
+          "ja": "より大きな音でかき消す"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From over- and power, recorded in the late sixteenth century for overcoming through superior strength. Over- comes from Old English ofer and can denote superiority, excess or position above; the compound allows both the idea of prevailing by force and, in related modern adjectives, excessive power. The Latin-derived super- is historically related at the Indo-European level to Germanic over-, although their modern compounds differ in usage. Compare overpowering, overpowered and underpowered.",
+      "ja": "over-＋power。16世紀末には優勢な力で打ち勝つ意味が記録される。over- は古英語 ofer に由来し、上位・優越・過剰などを表す。力で上回る意味と、関連する現代の形容詞では過大な力という意味につながる。ラテン語由来の super- とゲルマン語系の over- は印欧語の段階で同系だが、現代の複合語では用法が異なる。overpowering、overpowered、underpowered と比較。"
+    },
+    "equivalents": {
+      "de": "überwältigen / überwinden / überdecken",
+      "it": "sopraffare / dominare / coprire (un sapore)",
+      "fr": "maîtriser / submerger / dominer / couvrir (une saveur)",
+      "es": "dominar / vencer / abrumar / enmascarar (un sabor)"
+    },
+    "collocations": {
+      "en": [
+        "overpower an opponent",
+        "overpower resistance",
+        "be overpowered by emotion",
+        "be overpowered by grief",
+        "overpower the other flavours",
+        "overpower the delicate aroma",
+        "an overpowering smell",
+        "an overpowering sense of guilt",
+        "an overpowering heat",
+        "an overpowered engine",
+        "an overpowered character",
+        "an overpowered ability"
+      ],
+      "ja": [
+        "overpower an opponent — 相手を力で圧倒する",
+        "overpower resistance — 抵抗を打ち破る",
+        "be overpowered by emotion — 感情に圧倒される",
+        "be overpowered by grief — 悲しみに打ちのめされる",
+        "overpower the other flavours — 他の風味をかき消す",
+        "overpower the delicate aroma — 繊細な香りをかき消す",
+        "an overpowering smell — 鼻をつく強烈な匂い",
+        "an overpowering sense of guilt — 耐え難い罪悪感",
+        "an overpowering heat — 圧倒されるほどの暑さ",
+        "an overpowered engine — 用途に対して強すぎるエンジン",
+        "an overpowered character — 強すぎてゲームバランスを崩すキャラ",
+        "an overpowered ability — 強すぎる能力"
+      ]
+    },
+    "example": {
+      "en": [
+        "The stronger team overpowered its opponents in the second half.",
+        "She was overpowered by a sudden wave of emotion.",
+        "Too much garlic can overpower the delicate flavour of the fish.",
+        "An overpowering scent of perfume filled the small room.",
+        "Players complained that the new character was overpowered.",
+        "The developer adjusted the overpowered ability to improve game balance."
+      ],
+      "ja": [
+        "The stronger team overpowered its opponents in the second half. — 強い方のチームが後半に相手を圧倒した。",
+        "She was overpowered by a sudden wave of emotion. — 彼女は突然こみ上げた感情に圧倒された。",
+        "Too much garlic can overpower the delicate flavour of the fish. — ニンニクを入れすぎると魚の繊細な風味をかき消してしまう。",
+        "An overpowering scent of perfume filled the small room. — 狭い部屋には強烈な香水の匂いが充満していた。",
+        "Players complained that the new character was overpowered. — プレイヤーは新キャラクターが強すぎると不満を述べた。",
+        "The developer adjusted the overpowered ability to improve game balance. — 開発者はゲームバランスを改善するために強すぎる能力を調整した。"
+      ]
+    }
   },
-  "example": {
-   "en": [
-    "Centralizing every approval may disempower local managers.",
-    "The reform risks disempowering the very communities it intends to support.",
-    "Students may feel disempowered when they have no say in decisions that affect them.",
-    "A confusing interface can disempower users by making simple choices unnecessarily difficult.",
-    "The aim is to empower staff, not disempower them through excessive oversight."
-   ],
-   "ja": [
-    "Centralizing every approval may disempower local managers. — あらゆる承認を中央に集めると現場責任者の裁量を奪うおそれがある。",
-    "The reform risks disempowering the very communities it intends to support. — その改革は支援するはずの地域社会の主体性を逆に弱めるおそれがある。",
-    "Students may feel disempowered when they have no say in decisions that affect them. — 自分に関わる決定について発言権がないと、生徒は無力感を抱くことがある。",
-    "A confusing interface can disempower users by making simple choices unnecessarily difficult. — 分かりにくい画面は簡単な選択を不必要に難しくして利用者の主体性を損なうことがある。",
-    "The aim is to empower staff, not disempower them through excessive oversight. — 目的は従業員の主体性を高めることであり、過度な監督で裁量を奪うことではない。"
-   ]
+  {
+    "id": "powerless",
+    "sid": "2026-03231",
+    "word": "powerless",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "emotion",
+      "politics",
+      "social issues"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "be / feel / seem / remain powerless",
+        "powerless to + infinitive",
+        "powerless against + noun",
+        "powerless in the face of + noun",
+        "the powerless (collective, plural)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈpaʊərləs/",
+        "uk": "/ˈpaʊələs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "unable to influence, prevent or change a situation",
+        "having little or no authority, agency or effective influence"
+      ],
+      "ja": [
+        "どうすることもできない、無力な、なすすべがない",
+        "権限・発言力・影響力を持たない"
+      ]
+    },
+    "nuance": {
+      "en": "Powerless emphasizes the lack of effective means to act or exercise control, often in a particular situation. Someone may be strong, resourceful or officially powerful yet be powerless to change a particular outcome. Helpless often suggests dependence on assistance or inability to protect oneself; weak concerns inadequate strength, resolve or effectiveness; impotent can sound stronger or more formal and also has a separate sexual sense. In political or social discussion, the powerless refers collectively to people with little influence. Be powerless to do something states inability; feel powerless describes a subjective experience, not necessarily the objective absence of choices. Unlike underpowered, which describes insufficient capacity relative to a task, powerless normally concerns the inability to exercise effective control. Opposite: powerful (in the relevant sense).",
+      "ja": "powerless はある状況で有効な手段・権限がなく、物事を動かせないことを強調する。体力や実力のある人、組織上の権限がある人でも、特定の結果を変えられなければ powerless と言える。helpless は助けを必要とする状態や自分を守れない状態に焦点。weak は体力・意志・実効性などの弱さ。impotent はより強い無力さや硬い語感を持ち、性的な別義もある。the powerless は社会的発言力の乏しい人々を集合的に指す。be powerless to do は実行できないこと、feel powerless は主観的な無力感を表し、実際に選択肢がないとは限らない。underpowered は要求水準に対する出力・能力不足であり、powerless とは区別する。対義語は該当する意味で powerful。"
+    },
+    "minimal": {
+      "en": [
+        "powerless to act / unable to act",
+        "feel powerless / feel helpless",
+        "a powerless committee / a weak committee",
+        "powerless / disempowered",
+        "powerless / underpowered"
+      ],
+      "ja": [
+        "powerless to act / unable to act — 有効な手段・権限がなく行動できない／理由を限定せず行動できない",
+        "feel powerless / feel helpless — 状況を変えられないと感じる／自分だけでは対処できないと感じる",
+        "a powerless committee / a weak committee — 実効的な権限がない委員会／能力や影響力が弱い委員会",
+        "powerless / disempowered — 現在の無力な状態／権限・主体性を奪われた状態",
+        "powerless / underpowered — 力を行使できない／必要な能力・出力に達していない"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "helpless",
+        "note": {
+          "en": "unable to manage or protect oneself",
+          "ja": "自力で対処できない、無力な"
+        }
+      },
+      {
+        "word": "impotent",
+        "note": {
+          "en": "unable to exert effective influence",
+          "ja": "実効力のない、無力な（硬め）"
+        }
+      },
+      {
+        "word": "ineffectual",
+        "note": {
+          "en": "failing to produce the intended outcome",
+          "ja": "効果を発揮できない"
+        }
+      },
+      {
+        "word": "unable",
+        "note": {
+          "en": "not able to perform an action",
+          "ja": "〜できない"
+        }
+      },
+      {
+        "word": "disempowered",
+        "note": {
+          "en": "deprived of authority or agency",
+          "ja": "権限・主体性を奪われた"
+        }
+      },
+      {
+        "word": "voiceless",
+        "note": {
+          "en": "without an effective opportunity to express one's interests",
+          "ja": "発言力を持たない"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Power + -less, an adjective-forming suffix meaning absence or lack, inherited from Old English -lēas. Compare helpless, hopeless and speechless. Powerlessness adds the noun-forming suffix -ness. See power for the history of the base word.",
+      "ja": "power＋-less（欠如を表す形容詞接尾辞。古英語 -lēas に由来）。helpless、hopeless、speechless と同じ構造。powerlessness はさらに名詞接尾辞 -ness を加えた形。power 自体の語源は power カード参照。"
+    },
+    "equivalents": {
+      "de": "machtlos / ohnmächtig / hilflos",
+      "it": "impotente / privo di potere / senza mezzi",
+      "fr": "impuissant / sans pouvoir",
+      "es": "impotente / sin poder / indefenso"
+    },
+    "collocations": {
+      "en": [
+        "feel utterly powerless",
+        "be powerless to intervene",
+        "be powerless to prevent something",
+        "be powerless to change the outcome",
+        "remain powerless against something",
+        "powerless in the face of injustice",
+        "a powerless institution",
+        "politically powerless groups",
+        "give a voice to the powerless",
+        "render someone powerless"
+      ],
+      "ja": [
+        "feel utterly powerless — 完全に無力だと感じる",
+        "be powerless to intervene — 介入する手段がない",
+        "be powerless to prevent something — 何かを防ぐことができない",
+        "be powerless to change the outcome — 結果を変えるすべがない",
+        "remain powerless against something — 何かに対して無力なままでいる",
+        "powerless in the face of injustice — 不正を前に無力な",
+        "a powerless institution — 実効的な権限のない機関",
+        "politically powerless groups — 政治的影響力のない集団",
+        "give a voice to the powerless — 発言力を持たない人々に声を与える",
+        "render someone powerless — 人を無力にする"
+      ]
+    },
+    "example": {
+      "en": [
+        "I felt powerless to change a decision that had already been made.",
+        "Even the chairperson was powerless to override the rules.",
+        "The community is not powerless; it can demand greater transparency.",
+        "Without access to the necessary information, staff felt powerless.",
+        "The law was designed to protect people who were politically powerless."
+      ],
+      "ja": [
+        "I felt powerless to change a decision that had already been made. — すでに下された決定を変えるすべがないと感じた。",
+        "Even the chairperson was powerless to override the rules. — 委員長でさえ規則を覆す権限がなかった。",
+        "The community is not powerless; it can demand greater transparency. — 地域社会は無力ではない。より高い透明性を求めることができる。",
+        "Without access to the necessary information, staff felt powerless. — 必要な情報を得られず、職員は無力感を抱いた。",
+        "The law was designed to protect people who were politically powerless. — その法律は政治的発言力を持たない人々を保護するために作られた。"
+      ]
+    }
+  },
+  {
+    "id": "powerlessness",
+    "sid": "2026-03232",
+    "word": "powerlessness",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "emotion",
+      "psychology",
+      "politics",
+      "social issues"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "uncountable",
+      "patterns": [
+        "a sense / feeling of powerlessness",
+        "the powerlessness of + noun",
+        "powerlessness in the face of + noun",
+        "experience / overcome powerlessness",
+        "a sense of powerlessness among + group"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈpaʊərləsnəs/",
+        "uk": "/ˈpaʊələsnəs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a condition in which a person or group lacks effective authority or influence",
+        "the subjective experience of being unable to control or change events"
+      ],
+      "ja": [
+        "無力である状態、権限・影響力の欠如",
+        "無力感、物事を変えられないという感覚"
+      ]
+    },
+    "nuance": {
+      "en": "Powerlessness can refer to an objective lack of power or a person's perception that their actions make no difference. A sense of powerlessness is particularly natural when discussing emotions, workplace autonomy or social inequality. It is usually uncountable: a feeling of powerlessness, not ordinarily a powerlessness. Helplessness often emphasizes inability to cope independently; weakness may concern physical strength or a specific deficiency. Disempowerment emphasizes the process or result of losing agency or influence, whereas powerlessness emphasizes the condition itself. Learned helplessness is a specific psychological concept, not a synonym for every experience of powerlessness. The opposite depends on the context: agency, control, autonomy or empowerment.",
+      "ja": "powerlessness は実際に権限・影響力がない状態と、自分の行動では何も変えられないという主観的感覚の両方を表す。a sense of powerlessness は感情・職場の裁量・社会的不平等を述べる際に自然。通常不可算で a feeling of powerlessness と表す。helplessness は自力では対処できないこと、weakness は身体的な弱さや個別の欠点にも使う。disempowerment は主体性や発言力を奪われる過程・結果に、powerlessness は無力という状態そのものに重点を置く。learned helplessness（学習性無力感）は心理学の特定概念で、あらゆる無力感と同義ではない。文脈上の対概念は agency、control、autonomy、empowerment など。"
+    },
+    "minimal": {
+      "en": [
+        "powerlessness / helplessness",
+        "powerlessness / weakness",
+        "powerlessness / disempowerment",
+        "powerlessness / hopelessness",
+        "powerlessness / learned helplessness"
+      ],
+      "ja": [
+        "powerlessness / helplessness — 状況や意思決定に影響を及ぼせないこと／自力で対処できないこと",
+        "powerlessness / weakness — 実効的な力を行使できない状態／強さの不足・弱点",
+        "powerlessness / disempowerment — 無力な状態／主体性・権限を奪う過程または結果",
+        "powerlessness / hopelessness — 自分に変える力がないと感じること／将来に希望がないと感じること",
+        "powerlessness / learned helplessness — 一般的な無力さ・無力感／経験から行動しても無駄だと学習する特定の心理学的概念"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "helplessness",
+        "note": {
+          "en": "inability to cope without help",
+          "ja": "自力で対処できないこと"
+        }
+      },
+      {
+        "word": "impotence",
+        "note": {
+          "en": "absence of effective influence or capacity",
+          "ja": "無力、実効力の欠如（別義に性的不能）"
+        }
+      },
+      {
+        "word": "lack of agency",
+        "note": {
+          "en": "absence of effective freedom to choose and act",
+          "ja": "主体的に選択・行動する力の欠如"
+        }
+      },
+      {
+        "word": "lack of control",
+        "note": {
+          "en": "inability to direct events",
+          "ja": "状況を制御できないこと"
+        }
+      },
+      {
+        "word": "disempowerment",
+        "note": {
+          "en": "loss or removal of agency or authority",
+          "ja": "主体性・権限の喪失"
+        }
+      },
+      {
+        "word": "voicelessness",
+        "note": {
+          "en": "lack of effective representation or expression",
+          "ja": "発言力の欠如"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Powerless + -ness, a productive noun-forming suffix inherited from Old English -nes(s). The suffix turns an adjective into a state or quality, as in weakness and helplessness. The full structure is power + -less + -ness. See power and powerless.",
+      "ja": "powerless＋-ness（古英語 -nes(s) に由来する名詞接尾辞）。weakness、helplessness と同様、形容詞の表す状態・性質を名詞化する。形態構造は power＋-less＋-ness。基本語の語源は power、powerless を参照。"
+    },
+    "equivalents": {
+      "de": "die Machtlosigkeit / die Ohnmacht / das Gefühl der Ohnmacht",
+      "it": "l'impotenza / il senso di impotenza / la mancanza di potere",
+      "fr": "l'impuissance / le sentiment d'impuissance",
+      "es": "la impotencia / la sensación de impotencia / la falta de poder"
+    },
+    "collocations": {
+      "en": [
+        "a sense of powerlessness",
+        "a feeling of powerlessness",
+        "utter powerlessness",
+        "political powerlessness",
+        "a state of powerlessness",
+        "powerlessness in the face of uncertainty",
+        "experience powerlessness",
+        "feelings of frustration and powerlessness",
+        "overcome a sense of powerlessness",
+        "reinforce a sense of powerlessness"
+      ],
+      "ja": [
+        "a sense of powerlessness — 無力感",
+        "a feeling of powerlessness — 無力感",
+        "utter powerlessness — 完全な無力さ",
+        "political powerlessness — 政治的無力さ",
+        "a state of powerlessness — 無力な状態",
+        "powerlessness in the face of uncertainty — 不確実性を前にした無力感",
+        "experience powerlessness — 無力感を経験する",
+        "feelings of frustration and powerlessness — 苛立ちと無力感",
+        "overcome a sense of powerlessness — 無力感を克服する",
+        "reinforce a sense of powerlessness — 無力感を強める"
+      ]
+    },
+    "example": {
+      "en": [
+        "The lack of consultation created a sense of powerlessness among employees.",
+        "Political powerlessness is not the same as indifference.",
+        "She struggled with feelings of anger and powerlessness.",
+        "Clear information can help reduce a sense of powerlessness.",
+        "The research examines the relationship between poverty and political powerlessness."
+      ],
+      "ja": [
+        "The lack of consultation created a sense of powerlessness among employees. — 意見を聞く機会がなかったことで従業員の間に無力感が生じた。",
+        "Political powerlessness is not the same as indifference. — 政治的に無力であることと無関心であることは同じではない。",
+        "She struggled with feelings of anger and powerlessness. — 彼女は怒りと無力感に苦しんだ。",
+        "Clear information can help reduce a sense of powerlessness. — 明確な情報は無力感を和らげる助けになる。",
+        "The research examines the relationship between poverty and political powerlessness. — その研究は貧困と政治的無力さの関係を検討している。"
+      ]
+    }
+  },
+  {
+    "id": "underpowered",
+    "sid": "2026-03233",
+    "word": "underpowered",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "technology",
+      "engineering",
+      "statistics",
+      "gaming"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "patterns": [
+        "an underpowered + engine / computer / character / study",
+        "be / feel / seem underpowered",
+        "underpowered for + noun / gerund",
+        "too underpowered to + infinitive",
+        "statistically / severely / slightly underpowered",
+        "underpowered to detect + effect"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌʌndərˈpaʊərd/",
+        "uk": "/ˌʌndəˈpaʊəd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "having inadequate output, performance or capacity for the intended task",
+        "(gaming) lacking sufficient strength or effectiveness relative to other options",
+        "(statistics) having insufficient statistical power to reliably detect a specified effect under the assumed conditions",
+        "(figurative) lacking impact, energy or expressive force"
+      ],
+      "ja": [
+        "用途に対して出力・処理能力・性能が不足している",
+        "（ゲーム）他の選択肢と比べて弱すぎる、性能不足の",
+        "（統計）想定する効果を検出するための統計的検出力が不足している",
+        "（比喩）迫力・活力・表現力に欠ける"
+      ]
+    },
+    "nuance": {
+      "en": "Underpowered is relative to a demand or benchmark: a computer can be adequate for browsing but underpowered for complex rendering. It does not mean completely without electricity or authority. Low-powered describes comparatively low output without necessarily judging suitability; weak is more general; understaffed specifically means having too few staff. In games, an underpowered character or ability is less effective than its alternatives or intended balance; the antonym overpowered (OP) means excessively effective. In statistics, an underpowered study has a low chance of obtaining a statistically significant result for a specified real effect under the assumptions of its design. Sample size, variability, effect size and significance threshold matter. A nonsignificant finding from such a study does not establish that the effect is absent. Underpowered is conventionally spelled as one word.",
+      "ja": "underpowered は要求水準や比較基準に対する不足。Web閲覧には十分なPCでも複雑なレンダリングには underpowered になり得る。電力や権限が全くないという意味ではない。low-powered は出力が低いという比較的中立な表現で適否まで判断するとは限らない。weak はより広い弱さ、understaffed は人員不足に限る。ゲームでは他の選択肢や想定バランスに比べ性能が劣るキャラ・能力を指し、overpowered（OP）が対義語。統計では、研究設計上の仮定のもと、特定の効果が実際に存在する場合に統計的有意差として検出できる確率が低いこと。標本数、ばらつき、効果量、有意水準などが関係する。検出力の低い研究で有意差が出なかったことだけでは、効果が存在しないとは言えない。通常は一語で綴る。"
+    },
+    "minimal": {
+      "en": [
+        "an underpowered engine / a low-powered engine",
+        "an underpowered computer / a powerless person",
+        "underpowered / unpowered",
+        "underpowered character / overpowered character",
+        "an underpowered study / an inconclusive study"
+      ],
+      "ja": [
+        "an underpowered engine / a low-powered engine — 用途に対して力不足のエンジン／出力が比較的低いエンジン",
+        "an underpowered computer / a powerless person — 性能不足のPC／物事を動かす手段がない人",
+        "underpowered / unpowered — 必要な出力が不足している／動力が供給されていない",
+        "underpowered character / overpowered character — 弱すぎるキャラ／強すぎるキャラ",
+        "an underpowered study / an inconclusive study — 検出力が不足した研究／結論が得られない研究（原因は限定しない）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "low-powered",
+        "note": {
+          "en": "having relatively low output",
+          "ja": "低出力の（不足とは限らない）"
+        }
+      },
+      {
+        "word": "weak",
+        "note": {
+          "en": "lacking strength or effectiveness",
+          "ja": "弱い、効果が乏しい"
+        }
+      },
+      {
+        "word": "inadequate",
+        "note": {
+          "en": "insufficient for the intended purpose",
+          "ja": "目的に対して不十分な"
+        }
+      },
+      {
+        "word": "underperforming",
+        "note": {
+          "en": "performing below expectations",
+          "ja": "期待を下回る成績・性能の"
+        }
+      },
+      {
+        "word": "insufficiently powered",
+        "note": {
+          "en": "having too little power for a specified task or test",
+          "ja": "出力・検出力が不足した"
+        }
+      },
+      {
+        "word": "low-power",
+        "note": {
+          "en": "having low power consumption, output or statistical power, depending on context",
+          "ja": "低消費電力・低出力・低検出力の（文脈依存）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Under- (from Old English under, below) + powered (past participle of power, to supply with energy or driving force). Under- often denotes falling short of a required level, as in underfunded, understaffed and underdeveloped. Compare overpowered. Statistical use extends the specialized sense of power, the probability of rejecting the null hypothesis under a specified alternative.",
+      "ja": "under-（古英語 under「下に」由来）＋powered（動力などを供給する動詞 power の過去分詞）。under- は underfunded、understaffed、underdeveloped などで必要水準に届かないことを表す。overpowered と対比。統計用法は、特定の対立仮説のもとで帰無仮説を棄却する確率という power の専門的意味から派生する。"
+    },
+    "equivalents": {
+      "de": "zu leistungsschwach / untermotorisiert (Fahrzeug) / mit zu geringer Teststärke (Statistik)",
+      "it": "poco potente / sottodimensionato / con potenza statistica insufficiente",
+      "fr": "pas assez puissant / sous-motorisé (véhicule) / de puissance statistique insuffisante",
+      "es": "de potencia insuficiente / poco potente / con potencia estadística insuficiente"
+    },
+    "collocations": {
+      "en": [
+        "an underpowered engine",
+        "underpowered hardware",
+        "an underpowered laptop",
+        "underpowered for video editing",
+        "feel woefully underpowered",
+        "an underpowered character",
+        "an underpowered ability",
+        "an underpowered study",
+        "a statistically underpowered trial",
+        "underpowered to detect small effects",
+        "an emotionally underpowered performance"
+      ],
+      "ja": [
+        "an underpowered engine — 出力不足のエンジン",
+        "underpowered hardware — 性能不足のハードウェア",
+        "an underpowered laptop — 用途に対して性能不足のノートPC",
+        "underpowered for video editing — 動画編集には性能不足の",
+        "feel woefully underpowered — ひどく力不足に感じられる",
+        "an underpowered character — 性能が弱すぎるキャラ",
+        "an underpowered ability — 弱すぎる能力",
+        "an underpowered study — 統計的検出力が不足した研究",
+        "a statistically underpowered trial — 統計的検出力不足の試験",
+        "underpowered to detect small effects — 小さい効果を検出するには検出力が不足した",
+        "an emotionally underpowered performance — 感情表現の迫力に欠ける演技"
+      ]
+    },
+    "example": {
+      "en": [
+        "The laptop is fine for writing but underpowered for 3D rendering.",
+        "The engine felt underpowered on steep hills.",
+        "The latest patch made several underpowered characters more competitive.",
+        "The study was underpowered to detect a small difference between the groups.",
+        "A nonsignificant result in an underpowered study does not prove that there is no effect.",
+        "The film had a promising script, but its final scene felt emotionally underpowered."
+      ],
+      "ja": [
+        "The laptop is fine for writing but underpowered for 3D rendering. — そのノートPCは文章を書くには十分だが、3Dレンダリングには性能不足だ。",
+        "The engine felt underpowered on steep hills. — 急な坂ではエンジンの力不足を感じた。",
+        "The latest patch made several underpowered characters more competitive. — 最新のパッチによって弱すぎたキャラクター数体が他と渡り合えるようになった。",
+        "The study was underpowered to detect a small difference between the groups. — その研究は群間の小さな差を検出するには統計的検出力が不足していた。",
+        "A nonsignificant result in an underpowered study does not prove that there is no effect. — 検出力の低い研究で有意差が出ないことは、効果がないことの証明にはならない。",
+        "The film had a promising script, but its final scene felt emotionally underpowered. — その映画は脚本に期待できたが、最後の場面は感情的な迫力に欠けていた。"
+      ]
+    }
   }
- },
- {
-  "id": "superpower",
-  "sid": "2026-03229",
-  "word": "superpower",
-  "level": "B2",
-  "freq": "sometimes",
-  "tags": [
-   "noun",
-   "politics",
-   "international relations",
-   "fiction",
-   "informal"
-  ],
-  "grammar": {
-   "pos": "noun",
-   "countability": "countable in the principal modern senses",
-   "plural": "superpowers",
-   "patterns": [
-    "a global / military / economic superpower",
-    "emerge as / become a superpower",
-    "superpower rivalry / status",
-    "possess / have a superpower",
-    "one's superpower is + noun / gerund"
-   ]
-  },
-  "pronunciation": {
-   "ipa": {
-    "us": "/ˈsuːpərˌpaʊər/",
-    "uk": "/ˈsuːpəˌpaʊə(r)/"
-   }
-  },
-  "meaning": {
-   "en": [
-    "a state with exceptional international reach and influence across multiple regions or domains",
-    "a country or entity exceptionally dominant in a particular sphere",
-    "an extraordinary or supernatural ability, especially in superhero fiction",
-    "a distinctive personal talent seen as exceptionally useful (playful metaphor)"
-   ],
-   "ja": [
-    "超大国、世界規模で非常に強い影響力を持つ国家",
-    "特定分野で卓越した力を持つ国・勢力",
-    "（創作）超能力・超人的能力",
-    "（比喩・口語）自分のとびきりの強み・得意技"
-   ]
-  },
-  "nuance": {
-   "en": "In international relations, superpower is generally stronger than great power or major power and suggests sustained influence on a global scale; it is not a legally defined rank or a universally agreed classification. The Cold War is a classic historical context. A regional power mainly exerts influence within its region; a hegemon holds a dominant position within a particular system, not necessarily globally. An economic or technological superpower may be a narrower domain-specific description. In fiction, a superpower is an ability (telepathy, for example), not the superhero who possesses it. Informally, my superpower is listening can be a playful way of naming a distinctive personal strength, often in interviews or teamwork. The two principal senses are countable, unlike general uncountable power. Superpowered is a related adjective, whereas overpowered often criticizes excessive strength or imbalance in games.",
-   "ja": "国際関係の superpower は一般に great power や major power より強い概念で、持続的な世界規模の影響力を示唆する。ただし法的に定められた地位や万人が合意する分類ではない。冷戦が典型的歴史文脈。regional power は主に特定地域で影響力を持ち、hegemon は特定の秩序内で支配的な存在（必ずしも世界規模ではない）。economic/technological superpower は特定分野に限定した表現にもなる。創作では superpower は超能力そのもので、それを持つ superhero とは別。口語では my superpower is listening のように、とりわけ得意な能力を冗談めかして表す（面接やチーム活動でも）。一般的な不可算名詞 power とは異なり、主要語義では可算。superpowered は関連形容詞、overpowered はゲームなどで強すぎてバランスを崩すことを批判する場合が多い。"
-  },
-  "minimal": {
-   "en": [
-    "a superpower / a great power",
-    "a superpower / a regional power",
-    "a superhero / a superpower",
-    "superpower / supremacy",
-    "a superpowered character / an overpowered character"
-   ],
-   "ja": [
-    "a superpower / a great power — 世界規模で卓越した影響力を有する超大国と、国際的に有力な大国。",
-    "a superpower / a regional power — 世界規模の超大国と、地域規模の有力国。",
-    "a superhero / a superpower — 超人的な英雄と、その能力そのもの。",
-    "superpower / supremacy — 力を持つ国・能力と、優越・覇権という状態。",
-    "a superpowered character / an overpowered character — 超能力を持つキャラクターと、ゲームバランス上強すぎるキャラクター。"
-   ]
-  },
-  "synonyms": [
-   {
-    "word": "great power",
-    "note": {
-     "en": "a state with major international influence",
-     "ja": "国際的影響力を持つ大国"
-    }
-   },
-   {
-    "word": "world power",
-    "note": {
-     "en": "an influential state in international affairs",
-     "ja": "世界的な有力国"
-    }
-   },
-   {
-    "word": "hegemon",
-    "note": {
-     "en": "a dominant actor in a particular political or economic system",
-     "ja": "ある秩序内で覇権を握る存在"
-    }
-   },
-   {
-    "word": "major power",
-    "note": {
-     "en": "a significant influential country",
-     "ja": "主要な有力国"
-    }
-   },
-   {
-    "word": "supernatural ability",
-    "note": {
-     "en": "a power beyond ordinary natural human capabilities",
-     "ja": "超自然的能力"
-    }
-   },
-   {
-    "word": "special talent",
-    "note": {
-     "en": "an unusual aptitude, without necessarily being supernatural",
-     "ja": "特別な才能"
-    }
-   }
-  ],
-  "etymology": {
-   "en": "A compound of super- (from Latin super, above or beyond) and power. Early twentieth-century uses referred to exceptional power and high-powered electrical or broadcasting arrangements; the geopolitical sense is attested by 1944 and became particularly prominent during the Cold War. The superhero sense uses the transparent image of a power beyond ordinary human ability. Compare superhuman and superhero. For power's Romance ancestry, see power.",
-   "ja": "ラテン語 super（上に・超えて）由来の super- と power の複合語。20世紀初頭には格段に大きい力や電力・放送関連の用例があり、地政学的意味は1944年には確認され、冷戦期に広く使われた。創作の意味は常人の能力を超えた力という構成から理解できる。superhuman、superhero と比較。power のロマンス諸語系の語源は power カード参照。"
-  },
-  "equivalents": {
-   "de": "die Supermacht / die Superkraft",
-   "it": "la superpotenza / il superpotere",
-   "fr": "la superpuissance / le superpouvoir",
-   "es": "la superpotencia / el superpoder"
-  },
-  "collocations": {
-   "en": [
-    "a global superpower",
-    "an economic superpower",
-    "a military superpower",
-    "a technological superpower",
-    "emerge as a superpower",
-    "aspire to superpower status",
-    "superpower rivalry",
-    "superpower competition",
-    "possess a superpower",
-    "discover one's superpowers",
-    "a hidden superpower",
-    "one's own superpower"
-   ],
-   "ja": [
-    "a global superpower — 世界的な超大国",
-    "an economic superpower — 経済超大国",
-    "a military superpower — 軍事超大国",
-    "a technological superpower — 技術分野の超大国",
-    "emerge as a superpower — 超大国として台頭する",
-    "aspire to superpower status — 超大国の地位を目指す",
-    "superpower rivalry — 超大国間の対立",
-    "superpower competition — 超大国間の競争",
-    "possess a superpower — 超能力を持つ",
-    "discover one's superpowers — 自分の超能力に気づく",
-    "a hidden superpower — 隠れた超能力・才能",
-    "one's own superpower — 自分ならではの強み"
-   ]
-  },
-  "example": {
-   "en": [
-    "The Cold War was shaped by rivalry between two superpowers.",
-    "The report examines what it takes for a country to become an economic superpower.",
-    "The character discovers that her superpower is the ability to become invisible.",
-    "If patience were a superpower, my colleague would be a superhero.",
-    "Our team's superpower is its ability to explain complex ideas clearly."
-   ],
-   "ja": [
-    "The Cold War was shaped by rivalry between two superpowers. — 冷戦は二つの超大国の対立によって形作られた。",
-    "The report examines what it takes for a country to become an economic superpower. — その報告書は国家が経済超大国になるための条件を検討している。",
-    "The character discovers that her superpower is the ability to become invisible. — その登場人物は自分の超能力が透明になることだと気づく。",
-    "If patience were a superpower, my colleague would be a superhero. — 忍耐力が超能力なら、同僚は超人だろう。",
-    "Our team's superpower is its ability to explain complex ideas clearly. — 私たちのチームの際立った強みは、複雑な考えを分かりやすく説明できることだ。"
-   ]
-  }
- },
- {
-  "id": "overpower",
-  "sid": "2026-03230",
-  "word": "overpower",
-  "level": "C1",
-  "freq": "sometimes",
-  "tags": [
-   "verb",
-   "emotion",
-   "sensory",
-   "sports",
-   "gaming"
-  ],
-  "grammar": {
-   "pos": "transitive verb",
-   "transitivity": "transitive; common passive construction",
-   "forms": {
-    "base": "overpower",
-    "third_person": "overpowers",
-    "past": "overpowered",
-    "past_participle": "overpowered",
-    "gerund": "overpowering"
-   },
-   "patterns": [
-    "overpower + opponent / person / resistance",
-    "be overpowered by + feeling / smell / force",
-    "overpower a delicate flavour",
-    "an overpowering + smell / emotion (adjective)",
-    "overpowered + character / engine (adjective)"
-   ]
-  },
-  "pronunciation": {
-   "ipa": {
-    "us": "/ˌoʊvərˈpaʊər/",
-    "uk": "/ˌəʊvəˈpaʊə(r)/"
-   }
-  },
-  "meaning": {
-   "en": [
-    "to overcome resistance or defeat someone by superior force or strength",
-    "to affect someone so intensely that they struggle to resist or cope",
-    "to dominate another flavour, sound or feature so that it becomes difficult to perceive",
-    "to provide excessive power for a particular purpose (technical, less central as a verb)"
-   ],
-   "ja": [
-    "優勢な力で圧倒する、制圧する、打ち負かす",
-    "感情・匂い・感覚などが人を圧倒する",
-    "味・音などが強くて他の要素をかき消す",
-    "用途に対して過大な出力を与える（技術的用法）"
-   ]
-  },
-  "nuance": {
-   "en": "Overpower emphasizes one force prevailing over another, often through a clear advantage in strength. Overwhelm is broader: an excessive amount of work, information, emotion or force can exceed someone's capacity. Overcome focuses on successfully surmounting a difficulty, while outclass means demonstrate superior skill or quality. Overpower is also natural when a flavour dominates a dish or a smell becomes intolerably intense. Be overpowered by emotion describes the effect on the person. The adjective overpowering describes an intensely dominating smell, feeling or sensation; overpowered can be a passive participle (the opponent was defeated), but also an independent adjective meaning excessively powerful for a purpose. In games, an overpowered (OP) character or ability may upset game balance; it does not mean that the character was defeated. Contrast empower (give authority or agency) and disempower (diminish it).",
-   "ja": "overpower は一方の力が他方の抵抗を上回ることを強調し、力の差による圧倒・制圧などに使う。overwhelm はより広く、仕事量・情報・感情・力などが処理能力を超えること。overcome は困難を乗り越える結果、outclass は能力・品質の優位に重点。料理の味が他の風味をかき消す、匂いが耐え難いほど強い場面にも自然。be overpowered by emotion は感情に圧倒されること。形容詞 overpowering は圧倒的に強い匂い・感情・感覚を表す。overpowered は受動態で「圧倒された」の意味にもなるが、独立した形容詞としては「用途に比べて強すぎる」。ゲームでは overpowered（OP）なキャラクターや能力はバランスを崩すほど強いという意味で、倒されたという意味ではない。empower（権限・主体性を高める）、disempower（それを弱める）と対比。"
-  },
-  "minimal": {
-   "en": [
-    "overpower an opponent / outclass an opponent",
-    "overpower someone / overwhelm someone with information",
-    "overpower resistance / overcome a difficulty",
-    "be overpowered by an emotion / an overpowering emotion",
-    "an overpowered character / a character was overpowered"
-   ],
-   "ja": [
-    "overpower an opponent / outclass an opponent — 力で圧倒する／能力の差を見せつける。",
-    "overpower someone / overwhelm someone with information — 優勢な力で圧倒する／情報量で処理能力を超える。",
-    "overpower resistance / overcome a difficulty — 抵抗を力で打ち破る／困難を乗り越える。",
-    "be overpowered by an emotion / an overpowering emotion — 感情に圧倒された側／圧倒的に強い感情。",
-    "an overpowered character / a character was overpowered — 強すぎるキャラ／キャラが圧倒された（形容詞と受動態）。"
-   ]
-  },
-  "synonyms": [
-   {
-    "word": "overwhelm",
-    "note": {
-     "en": "exceed the capacity to resist or cope",
-     "ja": "処理能力や抵抗力を超えて圧倒する"
-    }
-   },
-   {
-    "word": "subdue",
-    "note": {
-     "en": "bring under control by restraining resistance",
-     "ja": "抵抗を抑え制圧する"
-    }
-   },
-   {
-    "word": "overcome",
-    "note": {
-     "en": "successfully surmount a difficulty or obstacle",
-     "ja": "困難・障害を克服する"
-    }
-   },
-   {
-    "word": "outclass",
-    "note": {
-     "en": "prove much superior in quality or ability",
-     "ja": "実力・品質で大きく上回る"
-    }
-   },
-   {
-    "word": "dominate",
-    "note": {
-     "en": "exercise control or predominate over others",
-     "ja": "支配する、卓越する"
-    }
-   },
-   {
-    "word": "defeat",
-    "note": {
-     "en": "prevail against someone in a contest",
-     "ja": "競争・勝負で相手を負かす"
-    }
-   },
-   {
-    "word": "drown out",
-    "note": {
-     "en": "make another sound inaudible through greater volume",
-     "ja": "より大きな音でかき消す"
-    }
-   }
-  ],
-  "etymology": {
-   "en": "From over- and power, recorded in the late sixteenth century for overcoming through superior strength. Over- comes from Old English ofer and can denote superiority, excess or position above; the compound allows both the idea of prevailing by force and, in related modern adjectives, excessive power. The Latin-derived super- is historically related at the Indo-European level to Germanic over-, although their modern compounds differ in usage. Compare overpowering, overpowered and underpowered.",
-   "ja": "over-＋power。16世紀末には優勢な力で打ち勝つ意味が記録される。over- は古英語 ofer に由来し、上位・優越・過剰などを表す。力で上回る意味と、関連する現代の形容詞では過大な力という意味につながる。ラテン語由来の super- とゲルマン語系の over- は印欧語の段階で同系だが、現代の複合語では用法が異なる。overpowering、overpowered、underpowered と比較。"
-  },
-  "equivalents": {
-   "de": "überwältigen / überwinden / überdecken",
-   "it": "sopraffare / dominare / coprire (un sapore)",
-   "fr": "maîtriser / submerger / dominer / couvrir (une saveur)",
-   "es": "dominar / vencer / abrumar / enmascarar (un sabor)"
-  },
-  "collocations": {
-   "en": [
-    "overpower an opponent",
-    "overpower resistance",
-    "be overpowered by emotion",
-    "be overpowered by grief",
-    "overpower the other flavours",
-    "overpower the delicate aroma",
-    "an overpowering smell",
-    "an overpowering sense of guilt",
-    "an overpowering heat",
-    "an overpowered engine",
-    "an overpowered character",
-    "an overpowered ability"
-   ],
-   "ja": [
-    "overpower an opponent — 相手を力で圧倒する",
-    "overpower resistance — 抵抗を打ち破る",
-    "be overpowered by emotion — 感情に圧倒される",
-    "be overpowered by grief — 悲しみに打ちのめされる",
-    "overpower the other flavours — 他の風味をかき消す",
-    "overpower the delicate aroma — 繊細な香りをかき消す",
-    "an overpowering smell — 鼻をつく強烈な匂い",
-    "an overpowering sense of guilt — 耐え難い罪悪感",
-    "an overpowering heat — 圧倒されるほどの暑さ",
-    "an overpowered engine — 用途に対して強すぎるエンジン",
-    "an overpowered character — 強すぎてゲームバランスを崩すキャラ",
-    "an overpowered ability — 強すぎる能力"
-   ]
-  },
-  "example": {
-   "en": [
-    "The stronger team overpowered its opponents in the second half.",
-    "She was overpowered by a sudden wave of emotion.",
-    "Too much garlic can overpower the delicate flavour of the fish.",
-    "An overpowering scent of perfume filled the small room.",
-    "Players complained that the new character was overpowered.",
-    "The developer adjusted the overpowered ability to improve game balance."
-   ],
-   "ja": [
-    "The stronger team overpowered its opponents in the second half. — 強い方のチームが後半に相手を圧倒した。",
-    "She was overpowered by a sudden wave of emotion. — 彼女は突然こみ上げた感情に圧倒された。",
-    "Too much garlic can overpower the delicate flavour of the fish. — ニンニクを入れすぎると魚の繊細な風味をかき消してしまう。",
-    "An overpowering scent of perfume filled the small room. — 狭い部屋には強烈な香水の匂いが充満していた。",
-    "Players complained that the new character was overpowered. — プレイヤーは新キャラクターが強すぎると不満を述べた。",
-    "The developer adjusted the overpowered ability to improve game balance. — 開発者はゲームバランスを改善するために強すぎる能力を調整した。"
-   ]
-  }
- }
 ]
