@@ -7851,7 +7851,9 @@
    "adjective",
    "body",
    "quality",
-   "daily life"
+   "daily life",
+   "business",
+   "grammar"
   ],
   "grammar": {
    "pos": "adjective",
@@ -7862,11 +7864,13 @@
    ],
    "patterns": [
     "be strong enough to do",
-    "strong in + subject/area (good at)",
-    "strong at + activity",
-    "strong against + opponent/currency",
+    "be strong in / at + subject or activity",
+    "be strong on + aspect (well supplied or skilled in it)",
+    "strong support for / opposition to + noun",
+    "strong against + opponent / currency",
     "a strong + noun",
-    "number + strong (e.g. fifty strong)"
+    "number + strong (predicative); number-strong + noun (attributive)",
+    "the strong + plural verb"
    ]
   },
   "pronunciation": {
@@ -7877,133 +7881,165 @@
   },
   "meaning": {
    "en": [
-    "physically powerful; able to lift, move or resist force",
-    "not easily broken or damaged; sturdy",
-    "intense in taste, smell, sound or effect",
-    "convincing or likely to succeed; firmly held (evidence, argument, feeling)",
-    "good at something; performing well",
-    "having power or influence; financially sound (economy, currency, leader)"
+    "having considerable physical power or recovering physical energy",
+    "able to withstand force, damage or disruption",
+    "high in intensity, concentration or effect; easily perceived",
+    "mentally resilient, determined or firmly committed",
+    "persuasive, well supported or difficult to challenge",
+    "highly probable (of a chance or possibility)",
+    "skilled, competitive or performing to a high standard",
+    "influential, successful or financially robust; high in relative currency value",
+    "firmly established or enduring (of relationships and ties)",
+    "after a number, indicating the size of a group",
+    "specialized senses in grammar, phonetics, chemistry and British baking"
    ],
    "ja": [
-    "体力がある、力が強い",
-    "壊れにくい、丈夫な",
-    "味・匂い・音・効き目が強い、濃い",
-    "説得力がある、可能性が高い、固い（証拠・主張・感情）",
-    "得意な、成績・出来が良い",
-    "力・影響力がある、財政的に堅調な（経済・通貨・指導者）"
+    "身体的に力がある、元気な",
+    "丈夫な、頑強な、容易には壊れない",
+    "強烈な、濃い、効き目が強い、はっきり感じられる",
+    "精神的に強い、意志が固い、確固たる",
+    "説得力がある、根拠が確かで反論しにくい",
+    "可能性が高い",
+    "得意な、競争力がある、出来がよい",
+    "有力な、経済的に堅調な、相対的に通貨価値が高い",
+    "絆や関係が強固な、長続きする",
+    "人数・規模を示す、〜人からなる",
+    "文法の強変化、音声学の強形、化学の強酸・強塩基、英国の強力粉など"
    ]
   },
   "nuance": {
-   "en": "Strong is the general word for force, intensity and firmness, from muscles to coffee to evidence. Powerful suggests greater, often more formal or impressive power, and suits engines, leaders and arguments; a person who lifts weights is strong, not usually powerful in everyday speech. Strong coffee/tea is concentrated, the opposite of weak; strong language means swearing, and a strong accent is very noticeable. Strong evidence/argument is convincing, a strong possibility is likely, and strong feelings are intense. In grammar, a strong verb changes its vowel (sing-sang-sung), as opposed to a weak verb with -ed; this sense translates German stark. Fifty strong means fifty in number. Do not confuse with strength (noun) or strongly (adverb: I strongly agree).",
-   "ja": "strong は筋力からコーヒーの濃さ、証拠の確かさまで、力・強さ・固さ全般に使う基本語。powerful はより大きく印象的な力で、エンジン・指導者・議論向きで格調が高い。重い物を持ち上げる人は日常では strong。strong coffee/tea は濃い（反対は weak）、strong language は罵り言葉、strong accent は訛りが強い。strong evidence/argument は説得力がある、a strong possibility は可能性が高い、strong feelings は感情が強い。文法では strong verb は母音変化する動詞（sing-sang-sung）で、-ed の weak verb と対になる。ドイツ語 stark の訳語として定着した用法。fifty strong は「50人の」。名詞 strength、副詞 strongly（I strongly agree）と混同しない。"
+   "en": "Strong is the broad adjective of strength and intensity; powerful stresses the ability to exert force or influence, not necessarily a greater degree or a more formal register. A strong bridge is structurally sound; a powerful engine produces substantial power. Strong tea is brewed to an intense flavour; a strong alcoholic drink has a substantial alcohol content. A strong personality is assertive or determined, while a strong-willed person is unlikely to give in. Strong evidence is persuasive; a strong case is well supported; a strong possibility is fairly or very likely, not certain. Strong support/opposition means substantial or emphatic backing/resistance. Strong demand and a strong currency refer to high or rising demand and relative exchange value, respectively. Strong in/at describes skill; strong on can mean that one aspect is well covered (the report is strong on analysis). A 50-strong team has fifty members; the team is fifty strong. Going strong means remaining active or successful; come on strong can mean act too forcefully. Strong language often means offensive or forceful wording depending on context. The strong is a plural collective expression. In Germanic historical grammar, a strong verb marks the past through ablaut (sing–sang–sung); irregular verbs are not all historically strong (buy–bought is weak). In phonetics, the stressed form of and is /ænd/. In chemistry, a strong acid ionizes essentially completely in water; strength is distinct from concentration. British strong flour is high-protein bread flour. Word family: strength, strengthen, strongly.",
+   "ja": "strong は強さ・程度全般を表す基本形容詞。powerful は力や影響を発揮する能力に重点があり、常に strong より強い・格式が高いわけではない。strong bridge は構造が丈夫な橋、powerful engine は高出力のエンジン。strong tea は風味の濃い茶、strong alcoholic drink は度数の高い酒。strong personality は押しの強さや決断力、strong-willed は意志が固く簡単に譲らないこと。strong evidence は説得力のある証拠、strong case は根拠の確かな主張、strong possibility は可能性が高いが確実ではない。strong support/opposition は強い支持・反対。strong demand は旺盛な需要、strong currency は他通貨に対する価値が高い・強まっている通貨。strong in/at は得意分野、strong on はある要素にしっかり力が入っていること（分析が充実した報告書など）。a 50-strong team / the team is fifty strong は50人のチーム。going strong は今も元気・順調、come on strong は押しが強すぎることがある。strong language は文脈により罵り言葉・強い表現。the strong は強い立場の人々を指す複数扱いの総称。ゲルマン語の歴史文法で強変化動詞は母音交替で過去を形成する（sing–sang–sung）が、不規則動詞がすべて強変化というわけではない（buy–bought は弱変化）。音声学の強形は強勢時の発音（and の /ænd/ など）。化学の強酸は水中でほぼ完全に電離する酸で、濃度とは別の概念。英国の strong flour はタンパク質の多いパン用強力粉。語族：strength、strengthen、strongly。"
   },
   "minimal": {
    "en": [
-    "He is strong. / He is powerful. — everyday physical strength vs impressive power or influence",
-    "strong coffee / weak coffee — concentrated vs diluted",
-    "strong evidence / weak evidence — convincing vs unconvincing",
-    "a strong verb (sing-sang) / a weak verb (walk-walked) — vowel change vs -ed"
+    "a strong bridge / a powerful engine",
+    "strong coffee / weak coffee",
+    "strong evidence / strong possibility",
+    "strong-willed / stubborn",
+    "a strong verb (sing–sang–sung) / an irregular weak verb (buy–bought–bought)"
    ],
    "ja": [
-    "He is strong. / He is powerful. — 日常の体力と、印象的な力・影響力の違い",
-    "strong coffee / weak coffee — 濃いと薄いの対比",
-    "strong evidence / weak evidence — 説得力があると乏しいの対比",
-    "a strong verb (sing-sang) / a weak verb (walk-walked) — 母音変化と -ed の対比"
+    "a strong bridge / a powerful engine — 構造の強度と、力を発揮する能力の違い。",
+    "strong coffee / weak coffee — 風味が濃いコーヒーと薄いコーヒー。",
+    "strong evidence / strong possibility — 証拠の説得力と、事象が起こる可能性の高さ。",
+    "strong-willed / stubborn — 意志が固いという評価と、頑固で譲らないという評価の違い。",
+    "a strong verb (sing–sang–sung) / an irregular weak verb (buy–bought–bought) — 母音交替で過去を作る強変化と、不規則でも歯音接尾辞を歴史的に持つ弱変化。"
    ]
   },
   "synonyms": [
    {
     "word": "powerful",
     "note": {
-     "en": "greater, more impressive power; engines, leaders, arguments",
-     "ja": "より大きく印象的な力。エンジン・指導者・議論に"
+     "en": "able to exert substantial force or influence",
+     "ja": "力や影響を発揮する能力が大きい"
     }
    },
    {
     "word": "sturdy",
     "note": {
-     "en": "strongly built, not easily damaged; objects and bodies",
-     "ja": "頑丈にできている。物や体格に"
+     "en": "solidly built and resistant to damage",
+     "ja": "物・構造が頑丈"
     }
    },
    {
     "word": "intense",
     "note": {
-     "en": "strong in degree or feeling; heat, pain, emotion",
-     "ja": "程度や感情が強い。熱・痛み・感情に"
+     "en": "very high in degree, especially sensations and emotions",
+     "ja": "感覚・感情などの程度が強い"
     }
    },
    {
     "word": "convincing",
     "note": {
-     "en": "strong as evidence or argument; makes people believe",
-     "ja": "証拠・主張として説得力がある"
+     "en": "persuasive, especially reasoning or evidence",
+     "ja": "議論・証拠に説得力がある"
     }
    },
    {
     "word": "tough",
     "note": {
-     "en": "strong and able to endure difficulty; also hard to cut or chew",
-     "ja": "困難に耐える強さ。切りにくい・噛みにくい意も"
+     "en": "able to withstand difficulties or wear",
+     "ja": "困難や摩耗などに耐えられる"
+    }
+   },
+   {
+    "word": "robust",
+    "note": {
+     "en": "resilient, healthy or reliable under demanding conditions",
+     "ja": "頑健な・悪条件でも堅調な"
+    }
+   },
+   {
+    "word": "firm",
+    "note": {
+     "en": "fixed, resolute or unlikely to change; opinions and decisions",
+     "ja": "意見や決定が固い、揺るがない"
     }
    }
   ],
   "etymology": {
-   "en": "From Old English strang, 'physically powerful; firm, bold, resolute', from Proto-Germanic *strangaz. Cognates include Old Norse strangr and Old High German strang; modern German streng and Dutch streng shifted toward 'strict, rigorous', while German stark took over 'strong' (and gave English grammar its strong/weak verb terms). English string and strength belong to the same family: strength is strang plus the old noun ending -th, like long/length. A deeper link to a PIE root meaning 'tight' (Latin stringere, 'to bind tight', whence strict and strain) is possible but not certain. The comparative was once strenger/strengest, with vowel change like old/elder. Strong point is recorded by 1840, strong suit (from card games) by the 1860s.",
-   "ja": "古英語 strang「体力がある、固い、大胆な」から、ゲルマン祖語 *strangaz に遡る。同根に古ノルド語 strangr、古高ドイツ語 strang。現代ドイツ語 streng とオランダ語 streng は「厳しい」へ寄り、ドイツ語では stark が「強い」を担うようになった（文法用語 strong/weak verb はこの stark の訳）。英語の string（紐）と strength（強さ）も同族で、strength は strang に古い名詞語尾 -th が付いた形（long/length と同じ型）。「締める」を意味する印欧語根やラテン語 stringere（strict、strain の源）との関係は可能性の域を出ない。比較級は昔 strenger/strengest と母音変化した（old/elder と同型）。strong point は1840年頃、strong suit はカードゲーム由来で1860年代から。"
+   "en": "Old English strang, from reconstructed Proto-Germanic *strangaz, also represented by Old Norse strangr and German streng (now strict). The word is related to string; a deeper connection to an Indo-European root associated with tightness is proposed rather than certain. Strength contains an old abstract-noun suffix -th, with a historical vowel change; compare long/length. Older comparative forms included strenger and strengest. The nineteenth-century grammatical terminology was adopted from German stark/schwach; strong suit comes from the advantage of holding valuable cards of a suit. The historical senses already covered physical force, character and intensity.",
+   "ja": "古英語 strang に由来し、再建されたゲルマン祖語 *strangaz に遡る。古ノルド語 strangr、独語 streng（現代語では厳格な）と同系で、string とも関連する。さらに古い「きつい・狭い」を表す印欧語根との関係は仮説である。strength には古い抽象名詞接尾辞 -th と歴史的母音変化が見られる（long/length と比較）。かつて比較級・最上級には strenger、strengest もあった。19世紀の文法用語は独語 stark/schwach に由来し、strong suit はトランプの同じ組札で有利な札を持つことから生じた表現。古い段階でも身体的な力だけでなく、性格や程度の強さを表した。"
   },
   "equivalents": {
-   "de": "stark（厳しい意では streng）",
-   "it": "forte",
-   "fr": "fort / forte",
-   "es": "fuerte"
+   "de": "stark / kräftig / fest / überzeugend (evidence)",
+   "it": "forte / robusto / convincente",
+   "fr": "fort / forte; solide / convaincant(e)",
+   "es": "fuerte / sólido / convincente"
   },
   "collocations": {
    "en": [
     "strong coffee",
     "a strong accent",
     "strong evidence",
-    "a strong argument",
+    "a strong case",
     "strong winds",
     "a strong smell",
     "strong feelings",
-    "a strong point",
+    "a strong point / strong suit",
     "strong in mathematics",
     "as strong as an ox",
     "a strong possibility",
-    "strong language"
+    "strong language",
+    "strong demand",
+    "strong against the dollar",
+    "still going strong"
    ],
    "ja": [
     "strong coffee — 濃いコーヒー",
     "a strong accent — 強い訛り",
     "strong evidence — 確かな証拠",
-    "a strong argument — 説得力のある主張",
+    "a strong case — 根拠の確かな主張・事件",
     "strong winds — 強風",
     "a strong smell — 強い匂い",
     "strong feelings — 強い感情",
-    "a strong point — 長所、得意分野",
+    "a strong point / strong suit — 長所・得意分野",
     "strong in mathematics — 数学が得意",
-    "as strong as an ox — 牛のように力持ち",
+    "as strong as an ox — ものすごく力持ち",
     "a strong possibility — 高い可能性",
-    "strong language — 罵り言葉"
+    "strong language — 強い言葉・罵り言葉",
+    "strong demand — 旺盛な需要",
+    "strong against the dollar — ドルに対して通貨価値が高い",
+    "still going strong — 今も元気・順調"
    ]
   },
   "example": {
    "en": [
     "He is strong enough to lift the heavy box alone.",
     "How do you like your coffee, strong or weak?",
-    "There is strong evidence that the treatment works.",
+    "The inventor has a strong case for challenging the decision.",
     "She speaks English with a strong French accent.",
-    "Mathematics was always my strong point at school.",
-    "The team finished the season stronger than it began."
+    "The yen grew stronger against the dollar after the announcement.",
+    "The book club started twenty years ago and is still going strong."
    ],
    "ja": [
     "He is strong enough to lift the heavy box alone. — 彼は重い箱を一人で持ち上げられるほど力がある。",
     "How do you like your coffee, strong or weak? — コーヒーは濃いのがいいですか、薄いのがいいですか。",
-    "There is strong evidence that the treatment works. — その治療が効くという確かな証拠がある。",
-    "She speaks English with a strong French accent. — 彼女は強いフランス訛りで英語を話す。",
-    "Mathematics was always my strong point at school. — 学校では数学がいつも私の得意分野だった。",
-    "The team finished the season stronger than it began. — チームはシーズン開始時より強くなって終えた。"
+    "The inventor has a strong case for challenging the decision. — その発明者には、その決定に異議を唱える十分な根拠がある。",
+    "She speaks English with a strong French accent. — 彼女はフランス語訛りの強い英語を話す。",
+    "The yen grew stronger against the dollar after the announcement. — 発表後、円はドルに対して上昇した。",
+    "The book club started twenty years ago and is still going strong. — その読書会は20年前に始まり、今も活発に続いている。"
    ]
   }
  },
@@ -8017,7 +8053,9 @@
    "adjective",
    "body",
    "quality",
-   "daily life"
+   "daily life",
+   "business",
+   "grammar"
   ],
   "grammar": {
    "pos": "adjective",
@@ -8028,11 +8066,14 @@
    ],
    "patterns": [
     "be too weak to do",
-    "weak in + subject/area (not good at)",
-    "weak at + activity",
-    "weak against + opponent/currency",
-    "weak with/from + hunger, illness",
-    "have a weakness for + noun"
+    "be weak with / from + hunger or illness",
+    "be weak in / at + subject or activity",
+    "be weak on + aspect (lacking it)",
+    "weak against + opponent / currency",
+    "a weak + noun",
+    "go weak at / in the knees",
+    "have a weakness for + noun (derived noun)",
+    "the weak + plural verb"
    ]
   },
   "pronunciation": {
@@ -8043,91 +8084,115 @@
   },
   "meaning": {
    "en": [
-    "not physically strong; lacking energy, often through illness",
-    "likely to break or fail under pressure",
-    "easily influenced; lacking power or authority",
-    "not good at something; poor in quality or performance",
-    "not convincing; unlikely to be believed (argument, excuse, evidence)",
-    "diluted or faint (tea, light, signal); the weak: people without power"
+    "lacking physical strength or energy",
+    "unable to withstand much pressure or weight",
+    "lacking authority, resolve or resistance to influence",
+    "not skilled or performing below standard",
+    "unlikely to persuade or withstand criticism",
+    "low in concentration or strength of flavour",
+    "low in perceptible intensity or force (signal, light, sound)",
+    "low or declining in value, activity or economic performance",
+    "lacking enthusiasm or effort",
+    "specialized senses in grammar, phonetics and chemistry"
    ],
    "ja": [
-    "体力がない、弱っている（病気などのため）",
-    "壊れやすい、圧力に弱い",
-    "流されやすい、力・権威がない",
-    "苦手な、質・出来が悪い",
-    "説得力がない、信じがたい（主張・言い訳・証拠）",
-    "薄い、弱々しい（茶・光・信号）。the weak は力のない人々"
+    "体力がない、弱っている",
+    "壊れやすい、圧力に耐えにくい",
+    "権力・意志が弱い、流されやすい",
+    "苦手な、質や出来が悪い",
+    "説得力に乏しい、根拠が弱い",
+    "飲み物などが薄い",
+    "信号・光・音などが弱い",
+    "通貨・経済・需要などが低調な",
+    "元気・熱意が乏しい",
+    "文法の弱変化、音声学の弱形、化学の弱酸・弱塩基など"
    ]
   },
   "nuance": {
-   "en": "Weak is the general opposite of strong, covering body, structure, argument and drink. Feeble is more literary and suggests pitiful inability, especially in old age or illness (a feeble attempt, a feeble excuse); frail stresses delicate thinness and vulnerability, often of elderly people or health. A weak point/spot is where something can be attacked; the weakest link is the part most likely to fail. Have a weakness for chocolate means you cannot resist it, a fondness, not a defect. In a weak moment means when you were easily persuaded. Weak tea is diluted, a weak signal is faint, a weak currency buys less. In grammar a weak verb adds -ed, and a weak form (and as /ən/) is the unstressed pronunciation. Homophone: week.",
-   "ja": "weak は strong の一般的な反対語で、体・構造・主張・飲み物まで広く使う。feeble は文語的で、老いや病気による痛々しい無力を含む（a feeble attempt、a feeble excuse）。frail は細く壊れやすそうな脆弱さで、高齢者や健康に多い。a weak point/spot は攻撃されやすい弱点、the weakest link は最も失敗しやすい部分。have a weakness for chocolate は「目がない」という好みで、欠点ではない。in a weak moment は流されてしまった瞬間。weak tea は薄いお茶、a weak signal は弱い信号、a weak currency は購買力の落ちた通貨。文法では weak verb は -ed を付ける動詞、weak form は and の /ən/ のような弱形発音。同音異義語 week に注意。"
+   "en": "Weak is the broad opposite of strong. Feeble stresses a pronounced lack of force or effectiveness and may sound dismissive (a feeble excuse); it is not inherently literary. Frail suggests vulnerability to injury or illness, often in older people, without necessarily implying thinness. Fragile emphasizes susceptibility to damage; faint emphasizes difficulty of perception; bland means insufficient flavour or interest and is not synonymous with weak in every context. Weak tea may be brewed lightly or have too much water; weak coffee is not necessarily decaffeinated. Weak evidence or a weak case lacks convincing support. Weak in/at concerns skill; weak on an aspect means that it is inadequately covered. Weak demand means low demand; a weak currency has a low or falling exchange value relative to others, not necessarily low domestic purchasing power. The weakest link is the most vulnerable part of a system. In a weak moment describes a temporary lapse in resolve; go weak at/in the knees often describes a physical reaction to emotion, attraction or fear. Have a weakness for something means find it hard to resist (fondness). The weak is a plural collective expression for vulnerable or less powerful people. Weak verbs in Germanic historical grammar form their past with a dental suffix (-d/-t): walk–walked is regular, but keep–kept and buy–bought are historically weak too. Weak form means an unstressed pronunciation, e.g. and /ən/ or /n/. A weak acid ionizes only partially in water; a weak acid can be concentrated. Homophone: week; word family: weakness, weaken, weakly.",
+   "ja": "weak は strong の広い意味での反対語。feeble は力・効果の著しい不足に重点があり、a feeble excuse のように軽蔑的に響くこともあるが、必ずしも文語ではない。frail は傷つきやすさ・病弱さを示し、高齢者によく用いるが、痩せていることは必須ではない。fragile は壊れやすさ、faint は知覚しにくいほど弱いこと、bland は味や面白みが乏しいこと。weak tea は薄く抽出した茶や水の多い茶で、weak coffee が必ずしもカフェインレスとは限らない。weak evidence/case は根拠・説得力が乏しい。weak in/at は苦手、weak on は特定の要素が不足していること。weak demand は需要低迷、weak currency は他通貨に対して価値が低い・下がっている通貨で、国内購買力の低さと同義ではない。the weakest link はシステムの最も脆弱な部分。in a weak moment は一時的に意志が緩んだ時、go weak at/in the knees は感動・魅力・恐怖などで膝の力が抜けること。have a weakness for は「〜に目がない」。the weak は弱い立場の人々を表し複数扱い。歴史文法上の弱変化動詞は歯音接尾辞（-d/-t）で過去を作る。規則動詞 walk–walked だけでなく、不規則の keep–kept・buy–bought も歴史的には弱変化。弱形は and /ən/・/n/ のような非強勢時の発音。弱酸は水中で部分的に電離する酸で、濃度が高い場合もある。同音異義語 week、語族 weakness・weaken・weakly に注意。"
   },
   "minimal": {
    "en": [
-    "weak tea / strong tea — diluted vs concentrated",
-    "a weak excuse / a feeble excuse — unconvincing vs pitifully unconvincing, literary",
-    "weak in mathematics / strong in mathematics — not good at vs good at",
-    "the weak / the strong — people without power vs with power"
+    "weak tea / strong tea",
+    "a weak excuse / a feeble excuse",
+    "a weak person / a frail person",
+    "weak demand / a weak currency",
+    "a weak acid / a dilute acid"
    ],
    "ja": [
-    "weak tea / strong tea — 薄いと濃いの対比",
-    "a weak excuse / a feeble excuse — 説得力がないと、痛々しいほどで文語的な違い",
-    "weak in mathematics / strong in mathematics — 苦手と得意の対比",
-    "the weak / the strong — 力のない人々と力のある人々の対比"
+    "weak tea / strong tea — 薄い茶と濃い茶。",
+    "a weak excuse / a feeble excuse — 説得力がない言い訳と、ひどく頼りない言い訳。",
+    "a weak person / a frail person — 力や意志の弱い人と、身体が弱く傷つきやすい人。",
+    "weak demand / a weak currency — 需要の低迷と対外的な通貨価値の低さ・下落。",
+    "a weak acid / a dilute acid — 電離の程度が小さい酸と、濃度が低い酸は別概念。"
    ]
   },
   "synonyms": [
    {
     "word": "feeble",
     "note": {
-     "en": "literary; pitifully weak through age or illness; feeble attempt/excuse",
-     "ja": "文語的。老い・病気で痛々しく弱い。feeble attempt/excuse"
+     "en": "notably lacking strength or effectiveness; can be dismissive",
+     "ja": "著しく弱々しい・効果が乏しい。批判的にも使う"
     }
    },
    {
     "word": "frail",
     "note": {
-     "en": "delicate and vulnerable, often elderly or in poor health",
-     "ja": "細く脆弱。高齢者や健康状態に多い"
+     "en": "physically vulnerable to illness or injury",
+     "ja": "病弱な・身体が傷つきやすい"
     }
    },
    {
     "word": "faint",
     "note": {
-     "en": "weak in light, sound or smell; hard to perceive",
-     "ja": "光・音・匂いが弱く、感じ取りにくい"
+     "en": "difficult to perceive, as light, sound or scent",
+     "ja": "かすかな光・音・匂い"
     }
    },
    {
     "word": "unconvincing",
     "note": {
-     "en": "weak as an argument or excuse; not to be believed",
-     "ja": "主張・言い訳として説得力がない"
+     "en": "lacking persuasive force",
+     "ja": "説得力に欠ける"
     }
    },
    {
     "word": "fragile",
     "note": {
-     "en": "easily broken or damaged; objects, health, peace",
-     "ja": "壊れやすい。物・健康・平和などに"
+     "en": "susceptible to breakage or disruption",
+     "ja": "壊れやすい・脆弱な"
+    }
+   },
+   {
+    "word": "ineffective",
+    "note": {
+     "en": "failing to achieve the intended result",
+     "ja": "目的の効果が得られない"
+    }
+   },
+   {
+    "word": "bland",
+    "note": {
+     "en": "lacking distinctive flavour or interest",
+     "ja": "味気ない・刺激に乏しい"
     }
    }
   ],
   "etymology": {
-   "en": "From Old English wāc, 'pliant, of little worth, not steadfast', reinforced in Middle English by Old Norse veikr, 'weak, soft'. Both go back to a Germanic base meaning 'yield, give way' — weakness as bending rather than breaking. The same yielding root is often connected with wake and waken (being stirred, set moving), but the exact path is debated, so treat it as a possible relative, not a proven one. The noun weakness and the fondness sense of have a weakness for developed later; the weakest link image was popularised by the proverb that a chain is only as strong as its weakest link.",
-   "ja": "古英語 wāc「しなやかな、価値の乏しい、定まらない」からで、中英語期に古ノルド語 veikr「弱い、柔らかい」に補強された。どちらも「譲る、たわむ」を意味するゲルマン語の語根に遡る。弱さとは折れることではなく、たわむこと、という発想。同じ語根は wake/waken（目覚める、動かされる）と結び付けられることが多いが、経路には議論があり、確実な同根とは言い切れない。名詞 weakness や have a weakness for の「目がない」の意は後世の発達。the weakest link は「鎖の強さは最も弱い輪で決まる」という諺で広まった比喩。"
+   "en": "Middle English weik reflects Old Norse veikr, which is cognate with Old English wāc (pliant, weak); Oxford describes the native word as reinforced by the Norse form. The reconstructed Proto-Germanic *waika- referred to yielding or giving way, and has been linked to an Indo-European root for bending. German weich (soft) and Dutch week (soft or tender) are useful cognate comparisons. Wake and waken have a different proposed root and should not be treated as established members of this family. Weakness adds the abstract-noun suffix -ness; the fondness sense emerged later. The weakest link metaphor developed from comparisons with chains.",
+   "ja": "中英語 weik は古ノルド語 veikr の影響を受けた語で、古英語 wāc（柔軟な・弱い）と同根。Oxford は在来語が北欧語形によって補強されたと説明する。再建形のゲルマン祖語 *waika- は譲る・たわむ意味で、曲げることを表す印欧語根との関係が提案されている。独語 weich（柔らかい）、蘭語 week（柔らかい・もろい）が有用な同根語。wake・waken には別の語根が提案されており、同族とみなす根拠はない。weakness は抽象名詞接尾辞 -ness を加えた形で、好みの意味は後に発達した。the weakest link は鎖の比喩に由来する。"
   },
   "equivalents": {
-   "de": "schwach",
-   "it": "debole",
-   "fr": "faible",
-   "es": "débil"
+   "de": "schwach / kraftlos / dünn (tea)",
+   "it": "debole / fiacco / poco convincente",
+   "fr": "faible / fragile / peu convaincant(e)",
+   "es": "débil / flojo / poco convincente"
   },
   "collocations": {
    "en": [
     "weak tea",
-    "a weak point",
+    "a weak point / weak spot",
     "the weakest link",
     "a weak excuse",
     "weak evidence",
@@ -8136,13 +8201,16 @@
     "a weak heart",
     "have a weakness for chocolate",
     "in a weak moment",
-    "weak at the knees",
-    "a weak currency"
+    "go weak at the knees",
+    "a weak currency",
+    "weak demand",
+    "a weak case",
+    "a weak acid"
    ],
    "ja": [
     "weak tea — 薄いお茶",
-    "a weak point — 弱点",
-    "the weakest link — 最も弱い部分",
+    "a weak point / weak spot — 弱点",
+    "the weakest link — 最も脆弱な部分",
     "a weak excuse — 苦しい言い訳",
     "weak evidence — 乏しい証拠",
     "a weak signal — 弱い信号",
@@ -8150,8 +8218,11 @@
     "a weak heart — 心臓が弱い",
     "have a weakness for chocolate — チョコレートに目がない",
     "in a weak moment — 流されて、つい",
-    "weak at the knees — 膝ががくがくする",
-    "a weak currency — 弱い通貨"
+    "go weak at the knees — 感情などで膝の力が抜ける",
+    "a weak currency — 価値の低い・下落している通貨",
+    "weak demand — 低迷する需要",
+    "a weak case — 根拠の乏しい主張・事件",
+    "a weak acid — 弱酸"
    ]
   },
   "example": {
@@ -8159,17 +8230,17 @@
     "After the illness, she felt too weak to stand.",
     "This tea is too weak; could you make it stronger?",
     "That is a weak excuse, and nobody believed him.",
-    "I was always weak in mathematics at school.",
+    "The report is strong on theory but weak on practical detail.",
     "He has a weakness for chocolate and cannot resist it.",
-    "The bridge was weaker than the engineers had expected."
+    "Weak demand forced the company to revise its sales forecast."
    ],
    "ja": [
     "After the illness, she felt too weak to stand. — 病気のあと、彼女は立っていられないほど弱っていた。",
     "This tea is too weak; could you make it stronger? — このお茶は薄すぎます。もっと濃くできますか。",
     "That is a weak excuse, and nobody believed him. — それは苦しい言い訳で、誰も信じなかった。",
-    "I was always weak in mathematics at school. — 学校ではいつも数学が苦手だった。",
+    "The report is strong on theory but weak on practical detail. — その報告書は理論が充実しているが、実務面の詳細が乏しい。",
     "He has a weakness for chocolate and cannot resist it. — 彼はチョコレートに目がなく、我慢できない。",
-    "The bridge was weaker than the engineers had expected. — 橋は技術者たちの予想より弱かった。"
+    "Weak demand forced the company to revise its sales forecast. — 需要低迷のため、会社は売上予測の見直しを余儀なくされた。"
    ]
   }
  }
