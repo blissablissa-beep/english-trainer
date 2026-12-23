@@ -3632,6 +3632,7 @@
       "verb"
     ],
     "grammar": {
+      "forms": {"base":"branch","third_person":"branches","past":"branched","past_participle":"branched","gerund":"branching"},
       "pos": "countable noun / verb",
       "patterns": [
         "a branch of + tree / organization / field",
@@ -4105,6 +4106,7 @@
       "noun"
     ],
     "grammar": {
+      "forms": {"base":"stall","third_person":"stalls","past":"stalled","past_participle":"stalled","gerund":"stalling"},
       "pos": "intransitive / transitive verb; countable noun",
       "patterns": [
         "talks / progress stall",
@@ -4341,6 +4343,7 @@
       "informal"
     ],
     "grammar": {
+      "forms": {"base":"smell a rat","third_person":"smells a rat","past":"smelled / smelt a rat","past_participle":"smelled / smelt a rat","gerund":"smelling a rat"},
       "pos": "verb idiom",
       "patterns": [
         "I smell a rat.",
@@ -4446,6 +4449,7 @@
       "informal"
     ],
     "grammar": {
+      "forms": {"base":"lose one's touch","third_person":"loses one's touch","past":"lost one's touch","past_participle":"lost one's touch","gerund":"losing one's touch"},
       "pos": "verb idiom",
       "patterns": [
         "lose + possessive + touch",
@@ -4778,6 +4782,7 @@
       "informal"
     ],
     "grammar": {
+      "forms": {"base":"catnap","third_person":"catnaps","past":"catnapped","past_participle":"catnapped","gerund":"catnapping"},
       "pos": "countable noun / intransitive verb",
       "patterns": [
         "take / have a catnap",
@@ -5008,12 +5013,7 @@
     ],
     "grammar": {
       "pos": "verb (usually intransitive) / noun (usually uncountable)",
-      "forms": [
-        "sleep",
-        "sleeps",
-        "slept",
-        "sleeping"
-      ],
+      "forms": ["sleep","sleeps","slept (past and past participle)","sleeping"],
       "patterns": [
         "sleep for + duration",
         "sleep well / badly",
@@ -5375,6 +5375,7 @@
       "informal"
     ],
     "grammar": {
+      "forms": {"base":"save one's bacon","third_person":"saves one's bacon","past":"saved one's bacon","past_participle":"saved one's bacon","gerund":"saving one's bacon"},
       "pos": "verb idiom",
       "patterns": [
         "save + possessive + bacon",
@@ -5695,6 +5696,7 @@
       "informal"
     ],
     "grammar": {
+      "forms": {"base":"butter up","third_person":"butters up","past":"buttered up","past_participle":"buttered up","gerund":"buttering up"},
       "pos": "separable transitive phrasal verb",
       "patterns": [
         "butter someone up",
@@ -5803,6 +5805,7 @@
       "informal"
     ],
     "grammar": {
+      "forms": {"base":"spill the tea","third_person":"spills the tea","past":"spilled / spilt the tea","past_participle":"spilled / spilt the tea","gerund":"spilling the tea"},
       "pos": "verb idiom",
       "patterns": [
         "Spill the tea!",
@@ -6580,6 +6583,7 @@
       "informal"
     ],
     "grammar": {
+      "forms": {"base":"talk turkey","third_person":"talks turkey","past":"talked turkey","past_participle":"talked turkey","gerund":"talking turkey"},
       "pos": "verb idiom",
       "patterns": [
         "Let’s talk turkey.",
@@ -7553,6 +7557,7 @@
       "informal"
     ],
     "grammar": {
+      "forms": {"base":"buckle down","third_person":"buckles down","past":"buckled down","past_participle":"buckled down","gerund":"buckling down"},
       "pos": "intransitive phrasal verb",
       "patterns": [
         "buckle down",
