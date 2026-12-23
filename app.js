@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-12-23-10";
+const CARDS_VERSION = "2026-12-23-11";
 
 const STORAGE = {
   language: "et_language",
@@ -1215,28 +1215,66 @@ function tagLabel(tag) {
 }
 
 function formatVerbForms(forms) {
-  if (!forms) {
-    return "";
-  }
-
   if (typeof forms === "string") {
-    return forms;
+    return forms.trim();
   }
 
-  if (
-    typeof forms !== "object" ||
-    Array.isArray(forms)
-  ) {
+  // Array-form cards are not uniform: some contain three principal
+  // parts, others five inflections, and others annotated variants.
+  // Display their authored order without guessing missing tenses.
+  if (Array.isArray(forms)) {
+    return normalizeText(forms).join(" – ");
+  }
+
+  if (!forms || typeof forms !== "object") {
     return "";
   }
 
+  const first = (...values) =>
+    values.map(value => normalizeText(value).join(" / ")).find(Boolean) || "";
+
+  // Preserve explicit regional variants and support both historical
+  // snake_case and newer camelCase field names.
+  const regional = (common, us, uk) => {
+    if (!us && !uk) return common;
+    if (us && uk && us === uk) return us;
+    return [common, us && `${us} (AmE)`, uk && `${uk} (BrE)`]
+      .filter(Boolean).join(" / ");
+  };
+
+  const base = regional(first(forms.base, forms.verb_base), first(forms.base_us), first(forms.base_uk));
+  const past = regional(first(forms.past, forms.verb_past), first(forms.past_us), first(forms.past_uk, forms.uk_past, forms.british_past));
+  const participle = regional(
+    first(forms.past_participle, forms.pastParticiple, forms.verb_past_participle),
+    first(forms.past_participle_us),
+    first(forms.past_participle_uk, forms.uk_past_participle)
+  );
+  const third = regional(
+    first(forms.third_person, forms.thirdPerson, forms.thirdPersonSingular, forms.third_person_singular, forms.verb_third_person),
+    first(forms.third_person_us),
+    first(forms.third_person_uk, forms.uk_third_person, forms.british_third_person)
+  );
+  const ing = regional(
+    first(forms.gerund, forms.presentParticiple, forms.ing, forms.verb_gerund),
+    "",
+    first(forms.uk_gerund, forms.british_gerund)
+  );
+
+  const principal = [base, past, participle].filter(Boolean).join(" – ");
+  const extra = [
+    third && `3sg: ${third}`,
+    ing && `-ing: ${ing}`
+  ].filter(Boolean).join(" / ");
+
+  if (principal || extra) return [principal, extra].filter(Boolean).join(" / ");
+
+  // A few constructions have explicitly named forms instead.
   return [
-    forms.base,
-    forms.past,
-    forms.past_participle
-  ]
-    .filter(Boolean)
-    .join(" – ");
+    forms.base_pattern, forms.base_action, forms.state, forms.causative,
+    forms.present_singular, forms.present_plural, forms.past_singular,
+    forms.past_plural, forms.past_action, forms.past_state,
+    forms.past_causative, forms.perfect, forms.modal
+  ].map(value => first(value)).filter(Boolean).join(" – ");
 }
 
 function grammarLine(grammar) {
@@ -1248,7 +1286,7 @@ function grammarLine(grammar) {
     grammar.pos || ""
   ).toLowerCase();
 
-  if (position.includes("verb")) {
+  if (/\bverb\b/.test(position)) {
     return [
       formatVerbForms(grammar.forms),
       grammar.transitivity,
