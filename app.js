@@ -1296,6 +1296,18 @@ function grammarLine(grammar) {
       .join(" / ");
   }
 
+  // Keep the former display for non-verb labels containing "verb"
+  // (such as "adverb"), without treating their arrays as conjugations.
+  if (position.includes("verb")) {
+    const forms = grammar.forms;
+    const legacyForms = typeof forms === "string" ? forms :
+      forms && typeof forms === "object" && !Array.isArray(forms)
+        ? [forms.base, forms.past, forms.past_participle].filter(Boolean).join(" – ")
+        : "";
+    return [legacyForms, grammar.transitivity, grammar.separability]
+      .filter(Boolean).join(" / ");
+  }
+
   if (position.includes("noun")) {
     return [
       grammar.countability,
