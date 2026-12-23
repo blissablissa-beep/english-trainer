@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-12-22-49";
+const CARDS_VERSION = "2026-12-23-1";
 
 const STORAGE = {
   language: "et_language",
@@ -2048,13 +2048,46 @@ function quizSynonymWords(card) {
   );
 }
 
+function quizMeaningTokens(card) {
+  const texts = [
+    ...normalizeText(card.meaning?.ja),
+    ...normalizeText(card.meaning?.en)
+  ];
+  const tokens = new Set();
+  const stop = new Set(["する","している","される","こと","もの","ように","ため","から","まで","ある","いる","なる","れる","られる","させる","the","and","for","with","that","this","from","into","someone","something","person","thing"]);
+  for (const text of texts) {
+    for (const token of text.toLowerCase().split(/[^a-z\u3040-\u30ff\u4e00-\u9fff]+/)) {
+      if (token.length < 2 || stop.has(token)) continue;
+      tokens.add(token);
+      // Japanese glosses are phrases; also index kanji/kana bigrams so
+      // near-synonyms sharing a content word (e.g. 恨み/反感) are caught.
+      if (/[\u3040-\u30ff\u4e00-\u9fff]/.test(token)) {
+        for (let i = 0; i + 2 <= token.length; i++) {
+          const bigram = token.slice(i, i + 2);
+          if (!stop.has(bigram)) tokens.add(bigram);
+        }
+      }
+    }
+  }
+  return tokens;
+}
+
+function quizMeaningOverlap(a, b) {
+  let shared = 0;
+  for (const token of a) if (b.has(token)) shared++;
+  return shared;
+}
+
 function quizDistractors(card, keyOf) {
   const synonyms = quizSynonymWords(card);
   const ownKey = keyOf(card);
+  const ownTokens = quizMeaningTokens(card);
   const usable = CARDS.filter(other =>
     other !== card &&
     normalizeSearch(other.word) !== normalizeSearch(card.word) &&
     !synonyms.has(normalizeSearch(other.word)) &&
+    !quizSynonymWords(other).has(normalizeSearch(card.word)) &&
+    quizMeaningOverlap(ownTokens, quizMeaningTokens(other)) < 2 &&
     keyOf(other) &&
     keyOf(other) !== ownKey
   );
