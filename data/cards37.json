@@ -8914,5 +8914,804 @@
         "The rubber is visibly perishing around the edges of the old window frame. — 古い窓枠の縁ではゴムが目に見えて劣化している。"
       ]
     }
+  },
+  {
+    "id": "digit",
+    "sid": "2026-03163",
+    "word": "digit",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "mathematics",
+      "anatomy",
+      "technology"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "digit",
+        "digits",
+        "-digit (compound adjective element)",
+        "digital (adjective)"
+      ],
+      "patterns": [
+        "a digit from 0 to 9",
+        "a two-digit / six-digit + noun",
+        "the first / last digit of + number",
+        "digits of the hand / foot",
+        "single / double digits"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdɪdʒɪt/",
+        "uk": "/ˈdɪdʒɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a single symbol used to write numbers in a numeral system, such as 0–9 in the decimal system",
+        "a finger or toe, especially in anatomical or scientific language"
+      ],
+      "ja": [
+        "数を表す一つの数字、特に十進法の0～9。",
+        "（解剖学・科学用語）手足の指一本。手指・足趾。"
+      ]
+    },
+    "nuance": {
+      "en": "A digit is one symbol in a positional numeral system: 752 is a number composed of three decimal digits. A number is the mathematical value; a numeral is a written representation of a number, possibly made up of several digits. Binary digits are 0 and 1 (bits); hexadecimal digits include 0–9 and A–F. In compound adjectives before nouns, digit is singular and hyphenated: a six-digit code, not a six-digits code. In the body sense, digit includes fingers and toes, including the thumb and big toe; everyday English normally uses finger or toe. Single digits and double digits often refer to amounts or percentages in the corresponding ranges, with the units supplied by the context.",
+      "ja": "digit は位取り記数法で数字を表す一つの記号。752 は3つの十進数字から成る数。number は数学的な値、numeral はその表記で、複数の digit から成り得る。二進数字は0と1（bit）、十六進数字は0～9とA～F。名詞前の複合形容詞では単数形の digit とハイフンを用いる（a six-digit code、six-digits は不可）。身体の意味では親指・足の親指も含めた手足の指を指すが、日常語では finger または toe が普通。single digits、double digits は文脈上の数量・百分率などが一桁・二桁の範囲であることを表すことが多い。"
+    },
+    "minimal": {
+      "en": [
+        "752 is a number with three digits. / 7 is a single digit in that numeral.",
+        "a six-digit code / six digits",
+        "the digits of the foot / the fingers of the hand",
+        "binary digit / decimal digit"
+      ],
+      "ja": [
+        "752は数で、表記は3桁。7はその表記中の数字一つ。",
+        "名詞前の複合形容詞は単数・ハイフン付き。単独では複数形。",
+        "前者は足指（専門語）、後者は手指（日常語）。",
+        "二進法の数字は0か1、十進法は0～9。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "numeral",
+        "note": {
+          "en": "A symbol or set of symbols representing a number, not necessarily a single digit.",
+          "ja": "数を表す記号・表記。必ずしも一桁でない。"
+        }
+      },
+      {
+        "word": "number",
+        "note": {
+          "en": "A mathematical value, or informally a sequence such as a phone number.",
+          "ja": "数・番号。digit より広い。"
+        }
+      },
+      {
+        "word": "figure",
+        "note": {
+          "en": "A written number or numerical amount, especially in statistics and finance.",
+          "ja": "数字、数値。統計・財務にも多い。"
+        }
+      },
+      {
+        "word": "character",
+        "note": {
+          "en": "An individual written or encoded symbol, including letters and digits.",
+          "ja": "文字・記号一つ。数字も含む。"
+        }
+      },
+      {
+        "word": "finger",
+        "note": {
+          "en": "An everyday term for a digit of the hand.",
+          "ja": "手指を指す日常語。"
+        }
+      },
+      {
+        "word": "toe",
+        "note": {
+          "en": "An everyday term for a digit of the foot.",
+          "ja": "足指を指す日常語。"
+        }
+      },
+      {
+        "word": "bit",
+        "note": {
+          "en": "A binary digit in computing, either 0 or 1.",
+          "ja": "情報科学の二進数字。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin digitus, 'finger or toe'. Counting on the fingers gave rise to the numerical sense. Related forms include digital, ultimately from Latin digitalis 'relating to a finger'; modern computing terminology developed from representing information as discrete numerical digits. Compare Italian dito and French doigt, which also descend from Latin digitus.",
+      "ja": "ラテン語 digitus（手足の指）に由来する。指を使って数を数えることから数字の意味が発達した。digital は最終的にラテン語 digitalis（指に関する）にさかのぼる関連語で、情報を離散的な数字で表現することから現代の情報科学の意味へ発展した。イタリア語 dito、フランス語 doigt もラテン語 digitus に由来する。"
+    },
+    "equivalents": {
+      "de": "die Ziffer / der Finger / die Zehe",
+      "it": "la cifra / il dito (della mano o del piede)",
+      "fr": "le chiffre / le doigt / l’orteil",
+      "es": "el dígito / el dedo (de la mano o del pie)"
+    },
+    "collocations": {
+      "en": [
+        "a decimal digit",
+        "a binary digit",
+        "a six-digit verification code",
+        "the last four digits",
+        "a leading digit",
+        "a check digit",
+        "single digits",
+        "double-digit growth",
+        "a three-digit number",
+        "the digits of the hand",
+        "the first digit of the foot"
+      ],
+      "ja": [
+        "a decimal digit — 十進数字",
+        "a binary digit — 二進数字",
+        "a six-digit verification code — 6桁の認証コード",
+        "the last four digits — 末尾4桁",
+        "a leading digit — 先頭の数字",
+        "a check digit — 検査数字、チェックデジット",
+        "single digits — 一桁",
+        "double-digit growth — 二桁成長",
+        "a three-digit number — 3桁の数",
+        "the digits of the hand — 手指",
+        "the first digit of the foot — 足の第1趾（母趾）"
+      ]
+    },
+    "example": {
+      "en": [
+        "Enter the six-digit verification code sent to your phone.",
+        "The number 100 contains three decimal digits.",
+        "Sales growth remained in single digits.",
+        "In anatomy, both fingers and toes are referred to as digits."
+      ],
+      "ja": [
+        "Enter the six-digit verification code sent to your phone. — スマートフォンに送られた6桁の認証コードを入力してください。",
+        "The number 100 contains three decimal digits. — 数100は3つの十進数字で表記される。",
+        "Sales growth remained in single digits. — 売上成長率は一桁台にとどまった。",
+        "In anatomy, both fingers and toes are referred to as digits. — 解剖学では手指も足趾も digit と呼ぶ。"
+      ]
+    }
+  },
+  {
+    "id": "digital",
+    "sid": "2026-03164",
+    "word": "digital",
+    "level": "B1",
+    "freq": "very often",
+    "tags": [
+      "adjective",
+      "technology",
+      "anatomy",
+      "business"
+    ],
+    "grammar": {
+      "pos": "adjective; occasional noun use (digital as a field or medium)",
+      "forms": [
+        "digital",
+        "digitally (adverb)",
+        "digitize (verb)",
+        "digitization (noun)",
+        "non-digital (adjective)"
+      ],
+      "patterns": [
+        "digital + noun",
+        "go digital",
+        "become / remain digital",
+        "digital versus analog / analogue",
+        "in digital form",
+        "digital-first + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdɪdʒɪtəl/",
+        "uk": "/ˈdɪdʒɪtəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "representing information using discrete values, typically binary digits, rather than continuously varying signals",
+        "relating to computers, electronic information, online services or digitally mediated activities",
+        "displaying numerical digits directly, especially of a clock or meter",
+        "(anatomy) relating to a finger or toe"
+      ],
+      "ja": [
+        "情報を連続的な信号ではなく離散的な値（通常は二進数字）で表す、デジタル方式の。",
+        "コンピュータ・電子情報・オンラインサービス・デジタル技術を用いた活動に関する。",
+        "（時計・計器など）数値を直接数字で表示する。",
+        "（解剖学）手指・足趾に関する。"
+      ]
+    },
+    "nuance": {
+      "en": "In technical usage, digital contrasts with analog/analogue: digital information is represented discretely, while analog signals vary continuously. Digital does not simply mean electronic; electronic equipment may be analog, and a digital display need not be connected to the internet. Online refers specifically to network connectivity or internet activity. Numerical describes quantities or numbers, but not necessarily a mode of encoding information. In business, digital has broadened to technologies, services and organizational practices. In anatomy, digital nerve or digital artery refers to a finger or toe, unrelated to computing in that context. The common spelling analog is American, analogue typically British (both forms occur).",
+      "ja": "専門的には digital は analog/analogue と対立する。digital は離散的な表現、analog は連続的に変化する信号を指す。digital は単に electronic と同義ではなく、電子機器にもアナログ式は存在し、デジタル表示はネット接続を必須としない。online はネットワーク接続やインターネット上の活動を指す。numerical は数量・数値に関するが、情報の符号化方式とは限らない。ビジネスでは技術・サービス・組織的実践まで意味が広がっている。解剖学の digital nerve、digital artery は手足の指に関する神経・動脈で、コンピュータとは無関係。analog は米語、analogue は英国で典型的なつづり（両方が使われる）。"
+    },
+    "minimal": {
+      "en": [
+        "digital audio / analog audio",
+        "a digital device / an electronic device",
+        "a digital document / an online document",
+        "a digital clock / an analog clock",
+        "digital imaging / a digital nerve"
+      ],
+      "ja": [
+        "前者は離散的に符号化された音声、後者は連続的な信号による音声。",
+        "電子機器にはアナログ式もあるため同義ではない。",
+        "前者はデジタル形式、後者はオンラインで利用できる文書。",
+        "典型的には数字表示の時計／針による表示の時計。",
+        "前者はデジタル画像処理、後者は手足の指の神経。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "electronic",
+        "note": {
+          "en": "Relating to electronic circuits or devices; may be analog or digital.",
+          "ja": "電子回路・電子機器の。アナログ式も含む。"
+        }
+      },
+      {
+        "word": "computerized",
+        "note": {
+          "en": "Controlled or managed by computers.",
+          "ja": "コンピュータ化された。"
+        }
+      },
+      {
+        "word": "online",
+        "note": {
+          "en": "Connected to or available via a network, especially the internet.",
+          "ja": "ネットワーク接続された、オンラインの。"
+        }
+      },
+      {
+        "word": "numerical",
+        "note": {
+          "en": "Relating to numbers or numerical quantities.",
+          "ja": "数値・数量に関する。"
+        }
+      },
+      {
+        "word": "virtual",
+        "note": {
+          "en": "Existing or implemented through software or simulation rather than physical presence.",
+          "ja": "ソフトウェア上・仮想の。デジタル全般とは異なる。"
+        }
+      },
+      {
+        "word": "analog / analogue",
+        "note": {
+          "en": "Antonym in signal representation: continuously varying rather than discrete.",
+          "ja": "信号表現上の対義語。連続的なアナログ方式。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin digitalis, 'of or relating to a finger', from digitus 'finger, toe'. The numerical sense arose through digit (initially connected with finger-counting), and the adjective later came to describe numerical representations and computing. See digit for the root and the relationship with Italian dito and French doigt.",
+      "ja": "ラテン語 digitalis（指に関する）、digitus（手足の指）から。指で数を数えることと結びついて digit の数値の意味が生じ、後に数値表現やコンピュータ技術を記述する形容詞へ発達した。基底語の語源やイタリア語 dito、フランス語 doigt との関係は digit を参照。"
+    },
+    "equivalents": {
+      "de": "digital / elektronisch (je nach Kontext) / die Finger betreffend",
+      "it": "digitale",
+      "fr": "numérique / digital (anatomie)",
+      "es": "digital / relativo a los dedos"
+    },
+    "collocations": {
+      "en": [
+        "digital technology",
+        "digital signal",
+        "digital data",
+        "digital clock",
+        "digital signature",
+        "digital divide",
+        "digital literacy",
+        "digital transformation",
+        "digital footprint",
+        "digital twin",
+        "digital content",
+        "digital rights management",
+        "digital nerve",
+        "go digital"
+      ],
+      "ja": [
+        "digital technology — デジタル技術",
+        "digital signal — デジタル信号",
+        "digital data — デジタルデータ",
+        "digital clock — デジタル時計",
+        "digital signature — デジタル署名",
+        "digital divide — デジタル格差",
+        "digital literacy — デジタルリテラシー",
+        "digital transformation — デジタル変革（DX）",
+        "digital footprint — デジタル上の活動の痕跡",
+        "digital twin — デジタルツイン",
+        "digital content — デジタルコンテンツ",
+        "digital rights management — デジタル著作権管理",
+        "digital nerve — 指神経",
+        "go digital — デジタル方式に移行する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The company is moving from paper records to a digital filing system.",
+        "A digital signal represents information using discrete values.",
+        "The course aims to improve digital literacy among employees.",
+        "A digital nerve carries sensory information from a finger or toe."
+      ],
+      "ja": [
+        "The company is moving from paper records to a digital filing system. — その会社は紙の記録からデジタル文書管理システムへ移行している。",
+        "A digital signal represents information using discrete values. — デジタル信号は離散的な値を用いて情報を表す。",
+        "The course aims to improve digital literacy among employees. — その講座は従業員のデジタルリテラシーを向上させることを目的としている。",
+        "A digital nerve carries sensory information from a finger or toe. — 指神経は手足の指からの感覚情報を伝える。"
+      ]
+    }
+  },
+  {
+    "id": "digitally",
+    "sid": "2026-03165",
+    "word": "digitally",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "adverb",
+      "technology",
+      "media"
+    ],
+    "grammar": {
+      "pos": "adverb",
+      "forms": [
+        "digitally",
+        "digital (adjective)"
+      ],
+      "patterns": [
+        "digitally + past participle",
+        "digitally sign / edit / record + object",
+        "store / access / distribute + object + digitally",
+        "available digitally",
+        "digitally enabled + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdɪdʒɪtəli/",
+        "uk": "/ˈdɪdʒɪtəli/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "by means of digital technology, digital encoding or electronic computer-based processes",
+        "in digital form, rather than in physical or analog form"
+      ],
+      "ja": [
+        "デジタル技術・デジタル符号化・コンピュータによる処理を用いて。",
+        "物理的・アナログな形ではなく、デジタル形式で。"
+      ]
+    },
+    "nuance": {
+      "en": "Digitally generally describes the means or format in which an action takes place. Electronically is broader and can refer to analog electronic processes; online specifically implies network access. Digitally signed may be a technical expression for the use of a digital signature rather than merely typing or drawing a signature on a screen. Digitally remastered does not necessarily mean a recording was originally made digitally. The adverb often appears before a past participle (digitally recorded, digitally edited, digitally signed), but is also natural after a verb or its object (store documents digitally). The anatomical sense of digital is possible in specialized adverbial usage but is uncommon.",
+      "ja": "通常は動作の手段・形式を表す。electronically はより広くアナログ電子処理を含み得る。online はネット接続を含意する。digitally signed は単に画面上に署名を書くことではなく、技術的なデジタル署名を付与するという意味にもなる。digitally remastered は元の録音がデジタル方式だったことまでは意味しない。digitally recorded、digitally edited、digitally signed のように過去分詞の前によく置くが、store documents digitally のように動詞・目的語の後でも自然。解剖学的 digital の副詞形も専門用法ではあり得るが一般的ではない。"
+    },
+    "minimal": {
+      "en": [
+        "The files are stored digitally. / The files are accessible online.",
+        "a digitally signed document / an electronically signed document",
+        "a digitally remastered recording / a digitally recorded album"
+      ],
+      "ja": [
+        "前者はデジタル形式で保存、後者はネット上でアクセス可能。",
+        "前者は技術的なデジタル署名を含意し得る。後者は電子的な署名全般。",
+        "前者はデジタル技術で再編集・原盤再作成、後者はデジタル方式で録音。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "electronically",
+        "note": {
+          "en": "Using electronic means, not necessarily discrete digital encoding.",
+          "ja": "電子的に。必ずしもデジタル符号化を伴わない。"
+        }
+      },
+      {
+        "word": "online",
+        "note": {
+          "en": "Through or on a network, usually the internet.",
+          "ja": "オンラインで。"
+        }
+      },
+      {
+        "word": "in digital form",
+        "note": {
+          "en": "Explicitly emphasizes the format rather than the method.",
+          "ja": "デジタル形式で。"
+        }
+      },
+      {
+        "word": "by computer",
+        "note": {
+          "en": "Plain expression emphasizing computer-based means.",
+          "ja": "コンピュータを使って。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Digital + the adverb-forming suffix -ly. See digital and digit for the historical development from Latin digitus 'finger' to numerical encoding and computing.",
+      "ja": "digital（デジタルの）＋副詞を作る接尾辞 -ly。ラテン語 digitus（指）から数値表現・コンピュータ技術に至る語義の発展は digital、digit を参照。"
+    },
+    "equivalents": {
+      "de": "digital / auf digitalem Wege",
+      "it": "digitalmente / in formato digitale",
+      "fr": "numériquement / au format numérique",
+      "es": "digitalmente / en formato digital"
+    },
+    "collocations": {
+      "en": [
+        "digitally signed",
+        "digitally recorded",
+        "digitally remastered",
+        "digitally edited",
+        "digitally rendered",
+        "digitally stored",
+        "digitally generated",
+        "digitally enhanced",
+        "digitally accessible",
+        "distribute content digitally"
+      ],
+      "ja": [
+        "digitally signed — デジタル署名が付された",
+        "digitally recorded — デジタル録音された",
+        "digitally remastered — デジタルリマスターされた",
+        "digitally edited — デジタル編集された",
+        "digitally rendered — デジタル技術で描画された",
+        "digitally stored — デジタル形式で保存された",
+        "digitally generated — デジタル技術で生成された",
+        "digitally enhanced — デジタル技術で補正・強化された",
+        "digitally accessible — デジタル形式でアクセスできる",
+        "distribute content digitally — コンテンツをデジタル配信する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The original recording has been digitally remastered.",
+        "The documents are stored digitally and backed up regularly.",
+        "Please digitally sign the agreement before submitting it.",
+        "The artist digitally edited the photograph without altering its composition."
+      ],
+      "ja": [
+        "The original recording has been digitally remastered. — オリジナル録音はデジタルリマスターされている。",
+        "The documents are stored digitally and backed up regularly. — 書類はデジタル形式で保存され、定期的にバックアップされている。",
+        "Please digitally sign the agreement before submitting it. — 契約書を提出する前にデジタル署名を付けてください。",
+        "The artist digitally edited the photograph without altering its composition. — その芸術家は写真の構図を変えずにデジタル編集した。"
+      ]
+    }
+  },
+  {
+    "id": "digitize",
+    "sid": "2026-03166",
+    "word": "digitize",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "technology",
+      "archives",
+      "business"
+    ],
+    "grammar": {
+      "pos": "transitive verb; occasionally intransitive",
+      "forms": [
+        "digitize",
+        "digitizes",
+        "digitized",
+        "digitizing",
+        "digitise (British alternative)",
+        "digitization / digitisation (noun)"
+      ],
+      "patterns": [
+        "digitize + physical records / analog material",
+        "digitize something into a digital format",
+        "digitize an image / audio signal",
+        "be digitized",
+        "digitize a workflow (broader usage)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdɪdʒɪtaɪz/",
+        "uk": "/ˈdɪdʒɪtaɪz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to convert analog signals, physical records or other information into digital form",
+        "more broadly, to convert a process or activity to use digital technology"
+      ],
+      "ja": [
+        "アナログ信号・物理的な記録・その他の情報をデジタル形式に変換する。",
+        "より広義に、業務や活動をデジタル技術を用いる形へ移行する。"
+      ]
+    },
+    "nuance": {
+      "en": "The core meaning is conversion of information: scanning paper pages, converting film into digital images, or sampling and encoding analog audio. Scan identifies one method, but digitization can also involve OCR, electronic transcription or analog-to-digital conversion. A scanned page may be digitized as an image without being converted to searchable text. In business terminology digitize and digitalize overlap; a common distinction is digitize for converting information and digitalize for using digital technology to improve or redesign processes. Ordinary usage does not always follow that distinction. Digital transformation often suggests wider organizational or strategic change. Digitise is a British spelling alternative; digitize is standard in American English and also accepted in British -ize spelling conventions.",
+      "ja": "核心は情報の形式変換であり、紙のページのスキャン、フィルムの画像化、アナログ音声のサンプリング・符号化など。scan はその一手段で、OCR・電子的な文字起こし・A/D変換なども digitize に含み得る。スキャン画像としてデジタル化されても検索可能なテキストになっているとは限らない。ビジネス用語では digitize と digitalize は重なるが、前者は情報の形式変換、後者はデジタル技術による業務プロセスの改善・再設計と区別することが多い。ただし一般用法で毎回この区別が守られるわけではない。digital transformation はより広い組織・戦略の変革を意味しやすい。digitise は英国式の別つづり、digitize は米語および英国の -ize 綴字慣行でも認められる。"
+    },
+    "minimal": {
+      "en": [
+        "digitize a paper archive / digitalize the archive management process",
+        "scan a page / digitize a collection",
+        "digitize an analog recording / compress a digital recording",
+        "digitize a manuscript / transcribe a manuscript"
+      ],
+      "ja": [
+        "前者は紙資料の形式変換、後者は管理業務のデジタル技術による改善という典型的区別。",
+        "前者はスキャンという作業、後者はコレクション全体のデジタル化。",
+        "前者はアナログからデジタルへの変換、後者はすでにデジタル化された記録の圧縮。",
+        "前者は画像化なども含む。後者は文字を書き起こす。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "convert to digital form",
+        "note": {
+          "en": "Direct, precise paraphrase of the primary meaning.",
+          "ja": "デジタル形式に変換する。"
+        }
+      },
+      {
+        "word": "digitalize / digitalise",
+        "note": {
+          "en": "Apply digital technology; overlaps but often used for processes.",
+          "ja": "デジタル技術を導入する。業務プロセスに重点を置くことが多い。"
+        }
+      },
+      {
+        "word": "scan",
+        "note": {
+          "en": "Capture a physical document or image digitally; one method of digitizing.",
+          "ja": "スキャンする。デジタル化の手段の一つ。"
+        }
+      },
+      {
+        "word": "computerize",
+        "note": {
+          "en": "Put a system under computer-based management or control.",
+          "ja": "コンピュータ化する。"
+        }
+      },
+      {
+        "word": "encode",
+        "note": {
+          "en": "Represent information using a defined code; not necessarily converting an analog source.",
+          "ja": "符号化する。アナログからの変換とは限らない。"
+        }
+      },
+      {
+        "word": "transcribe",
+        "note": {
+          "en": "Convert speech or handwritten content into another written representation.",
+          "ja": "文字起こしする。必ずしもデジタル化とは限らない。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Digit + the verb-forming suffix -ize (compare computerize). The verb means to represent material by digital means. See digit and digital for the origin in Latin digitus and the semantic development from counting to computing.",
+      "ja": "digit（数字）＋動詞を作る接尾辞 -ize（computerize など参照）。情報をデジタル的に表現すること。ラテン語 digitus から数や情報科学への意味変化は digit、digital を参照。"
+    },
+    "equivalents": {
+      "de": "digitalisieren",
+      "it": "digitalizzare",
+      "fr": "numériser",
+      "es": "digitalizar"
+    },
+    "collocations": {
+      "en": [
+        "digitize paper records",
+        "digitize historical documents",
+        "digitize a manuscript",
+        "digitize film negatives",
+        "digitize analog audio",
+        "digitize a signal",
+        "digitize an archive",
+        "digitize handwritten notes",
+        "a digitized image",
+        "fully digitize a collection",
+        "digitize a workflow"
+      ],
+      "ja": [
+        "digitize paper records — 紙の記録をデジタル化する",
+        "digitize historical documents — 歴史資料をデジタル化する",
+        "digitize a manuscript — 写本・原稿をデジタル化する",
+        "digitize film negatives — ネガフィルムをデジタル化する",
+        "digitize analog audio — アナログ音声をデジタル化する",
+        "digitize a signal — 信号をデジタル化する",
+        "digitize an archive — 資料館・アーカイブの資料をデジタル化する",
+        "digitize handwritten notes — 手書きのメモをデジタル化する",
+        "a digitized image — デジタル化された画像",
+        "fully digitize a collection — コレクションを完全にデジタル化する",
+        "digitize a workflow — 業務フローをデジタル化する"
+      ]
+    },
+    "example": {
+      "en": [
+        "The library is digitizing rare manuscripts to make them easier to access.",
+        "We digitized the old patent drawings, but the annotations still need to be transcribed.",
+        "The machine digitizes an analog signal by sampling and encoding it.",
+        "A digitized document may be an image rather than searchable text."
+      ],
+      "ja": [
+        "The library is digitizing rare manuscripts to make them easier to access. — 図書館は希少な写本を利用しやすくするためにデジタル化している。",
+        "We digitized the old patent drawings, but the annotations still need to be transcribed. — 古い特許図面をデジタル化したが、注記はまだ文字起こしする必要がある。",
+        "The machine digitizes an analog signal by sampling and encoding it. — その機械はアナログ信号をサンプリング・符号化してデジタル化する。",
+        "A digitized document may be an image rather than searchable text. — デジタル化された文書が、検索可能なテキストではなく画像である場合もある。"
+      ]
+    }
+  },
+  {
+    "id": "digitization",
+    "sid": "2026-03167",
+    "word": "digitization",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "technology",
+      "archives",
+      "business"
+    ],
+    "grammar": {
+      "pos": "uncountable noun; countable in some specialized references to particular digitizing operations",
+      "forms": [
+        "digitization",
+        "digitisation (British alternative)",
+        "digitize / digitise (verb)",
+        "digitalization / digitalisation (related noun)"
+      ],
+      "patterns": [
+        "the digitization of + noun",
+        "a digitization project / process / initiative",
+        "digitization efforts",
+        "invest in digitization",
+        "automated / large-scale digitization"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌdɪdʒɪtəˈzeɪʃən/",
+        "uk": "/ˌdɪdʒɪtaɪˈzeɪʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the process of converting analog information or physical materials into digital data",
+        "more broadly, the introduction or use of digital technology in activities or processes"
+      ],
+      "ja": [
+        "アナログ情報・物理的資料をデジタルデータへ変換すること、デジタル化。",
+        "広義には、活動・業務へのデジタル技術の導入・利用。"
+      ]
+    },
+    "nuance": {
+      "en": "In a common technical and business distinction, digitization converts information (paper to digital files, analog audio to digital audio); digitalization uses digital technologies to improve or redesign how work is carried out; digital transformation describes broader organizational or business-model change. These terms genuinely overlap in ordinary usage, so the distinction is a useful convention rather than a universal rule. Digitization is not identical to automation: a scanned document can still require manual handling. It also does not guarantee that text is searchable, that the output is lossless or that the source can safely be discarded. The noun is generally uncountable; use a digitization project for a specific undertaking. Digitisation is the British -ise spelling alternative.",
+      "ja": "よく用いられる技術・ビジネス上の区別では digitization は情報の変換（紙→デジタルファイル、アナログ音声→デジタル音声）、digitalization はデジタル技術による業務の改善・再設計、digital transformation はより広範な組織・ビジネスモデルの変革を指す。ただし実際の一般用法では重なりがあり、この区別は有用な慣行であって普遍的なルールではない。digitization は automation（自動化）と同義ではなく、スキャンした文書を手作業で扱う場合もある。また検索可能性、無損失の変換、原本の廃棄可能性を保証する語ではない。通常不可算で、特定の事業は a digitization project。digitisation は英国式 -ise の別つづり。"
+    },
+    "minimal": {
+      "en": [
+        "digitization of patent files / digitalization of patent procedures",
+        "digitization / automation",
+        "digitization / digital transformation",
+        "document scanning / document digitization"
+      ],
+      "ja": [
+        "前者は特許文書のデジタル化、後者は手続・業務プロセスへのデジタル技術導入という典型的な区別。",
+        "前者はデジタル化、後者は人手を介さず処理する仕組みへの自動化。",
+        "前者は形式変換や技術導入、後者は組織・業務・事業モデルの大きな変革。",
+        "前者はスキャン作業、後者は関連する変換工程全体を含み得る。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "digital conversion",
+        "note": {
+          "en": "Conversion of material or signals into digital format.",
+          "ja": "デジタル形式への変換。"
+        }
+      },
+      {
+        "word": "digitalization / digitalisation",
+        "note": {
+          "en": "Application of digital technologies, often to processes; usage overlaps.",
+          "ja": "デジタル技術の導入・活用。業務プロセスを指しやすい。"
+        }
+      },
+      {
+        "word": "computerization",
+        "note": {
+          "en": "Introduction of computer-based systems.",
+          "ja": "コンピュータ化。"
+        }
+      },
+      {
+        "word": "digital archiving",
+        "note": {
+          "en": "Creation or maintenance of digital archives; may include born-digital documents.",
+          "ja": "デジタルアーカイブ化。最初からデジタルの資料も含む。"
+        }
+      },
+      {
+        "word": "automation",
+        "note": {
+          "en": "Use of systems to perform tasks automatically, not necessarily digitization.",
+          "ja": "自動化。デジタル化とは限らない。"
+        }
+      },
+      {
+        "word": "digital transformation",
+        "note": {
+          "en": "Broad organizational or business change enabled by digital technology.",
+          "ja": "デジタル技術を通じた組織・事業の変革（DX）。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from digitize with the action/result noun suffix -ation (compare organize → organization). See digitize and digit for the earlier etymology and the relationship with digital.",
+      "ja": "digitize（デジタル化する）から動作・結果を表す名詞接尾辞 -ation により形成（organize → organization と同様）。以前の語源は digitize、digit を参照。"
+    },
+    "equivalents": {
+      "de": "die Digitalisierung",
+      "it": "la digitalizzazione",
+      "fr": "la numérisation",
+      "es": "la digitalización"
+    },
+    "collocations": {
+      "en": [
+        "the digitization of records",
+        "the digitization of cultural heritage",
+        "a digitization project",
+        "a digitization initiative",
+        "large-scale digitization",
+        "mass digitization",
+        "the digitization process",
+        "digitization efforts",
+        "the cost of digitization",
+        "invest in digitization",
+        "accelerate digitization",
+        "digitization and preservation"
+      ],
+      "ja": [
+        "the digitization of records — 記録のデジタル化",
+        "the digitization of cultural heritage — 文化遺産のデジタル化",
+        "a digitization project — デジタル化事業",
+        "a digitization initiative — デジタル化への取り組み",
+        "large-scale digitization — 大規模なデジタル化",
+        "mass digitization — 大量資料のデジタル化",
+        "the digitization process — デジタル化工程",
+        "digitization efforts — デジタル化への努力",
+        "the cost of digitization — デジタル化の費用",
+        "invest in digitization — デジタル化に投資する",
+        "accelerate digitization — デジタル化を加速させる",
+        "digitization and preservation — デジタル化と保存"
+      ]
+    },
+    "example": {
+      "en": [
+        "The museum launched a large-scale digitization project for its photographic collection.",
+        "The digitization of paper records is only the first step toward a more efficient document workflow.",
+        "Digitization and automation are related but distinct concepts.",
+        "The archive carefully documents each stage of the digitization process."
+      ],
+      "ja": [
+        "The museum launched a large-scale digitization project for its photographic collection. — 博物館は写真コレクションの大規模なデジタル化事業を開始した。",
+        "The digitization of paper records is only the first step toward a more efficient document workflow. — 紙資料のデジタル化は、より効率的な文書業務フローに向けた最初の一歩にすぎない。",
+        "Digitization and automation are related but distinct concepts. — デジタル化と自動化は関係しているが、異なる概念だ。",
+        "The archive carefully documents each stage of the digitization process. — そのアーカイブではデジタル化工程の各段階を丁寧に記録している。"
+      ]
+    }
   }
 ]
