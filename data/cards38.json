@@ -1610,16 +1610,20 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
+   "people",
    "daily life"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "family"
+    "family",
+    "families"
    ],
    "patterns": [
-    "family"
+    "a family of + number",
+    "start a family",
+    "family + noun"
    ]
   },
   "pronunciation": {
@@ -1630,24 +1634,56 @@
   },
   "meaning": {
    "en": [
-    "parents and children, or close relatives"
+    "parents and children living together",
+    "relatives in general",
+    "a group of related things (a family of languages)"
    ],
    "ja": [
-    "家族。"
+    "一緒に暮らす親子、家族。",
+    "親族全般。",
+    "同類の集まり（語族など）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Family is warmer and more personal than household (the people living in one home) or relatives (blood relations, however distant). A family of four counts members. Family can also be an adjective: family business.",
+   "ja": "household（同居者）や relatives（血縁者全般）より温かく個人的な語。a family of four は4人家族。形容詞としても使い family business（家族経営）。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "My family lives in Osaka. / My relatives live in Osaka.",
+    "a family of four / a household of four"
+   ],
+   "ja": [
+    "前者は家族、後者は親族が大阪に住む。",
+    "前者は4人家族、後者は4人世帯で同居に焦点。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "household",
+    "note": {
+     "en": "people living in one home",
+     "ja": "同居者・世帯"
+    }
+   },
+   {
+    "word": "relatives",
+    "note": {
+     "en": "blood relations",
+     "ja": "血縁者"
+    }
+   },
+   {
+    "word": "kin",
+    "note": {
+     "en": "formal word for relatives",
+     "ja": "親族（文語）"
+    }
+   }
+  ],
   "etymology": {
-   "en": "from Latin familia, household",
-   "ja": "ラテン語 familia（世帯）から。"
+   "en": "From Latin familia, 'household', from famulus, 'servant'. The word first meant everyone under one roof, servants included, then narrowed to kin.",
+   "ja": "ラテン語 familia（世帯）から。famulus（召使い）が語源で、もとは使用人を含む一家全員を指し、後に親族の意味に絞られた。"
   },
   "equivalents": {
    "de": [
@@ -1664,15 +1700,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "a family of four",
+    "start a family",
+    "family business",
+    "close family",
+    "family name"
+   ],
+   "ja": [
+    "4人家族",
+    "家庭を持つ",
+    "家族経営の事業",
+    "近い親族",
+    "姓"
+   ]
   },
   "example": {
    "en": [
-    "I live with my family."
+    "I live with my family, my parents and my sister.",
+    "Family comes first for her.",
+    "Japanese and Korean are sometimes said to belong to the same language family."
    ],
    "ja": [
-    "私は家族と暮らしています。"
+    "私は家族、両親と妹と暮らしています。",
+    "彼女にとって家族が最優先です。",
+    "日本語と韓国語は同じ語族に属すると言われることがあります。"
    ]
   }
  },
@@ -1683,16 +1735,20 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
+   "people",
    "daily life"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "friend"
+    "friend",
+    "friends"
    ],
    "patterns": [
-    "friend"
+    "make friends (with)",
+    "be friends with + person",
+    "a friend of + noun"
    ]
   },
   "pronunciation": {
@@ -1703,49 +1759,95 @@
   },
   "meaning": {
    "en": [
-    "a person you like and trust"
+    "a person you like, trust and enjoy being with",
+    "a supporter of a cause (a friend of the museum)"
    ],
    "ja": [
-    "友達。"
+    "好きで信頼し、一緒にいて楽しい人、友達。",
+    "支持者（美術館の友の会など）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Friend implies mutual affection, unlike acquaintance (someone you know slightly) or colleague (work contact). Make friends is the verb phrase; be friends with shows the state.",
+   "ja": "acquaintance（顔見知り）や colleague（同僚）と違い、互いの好意を含む。make friends（友達になる）、be friends with（友達である）。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "She is my friend. / She is my acquaintance.",
+    "We made friends at school. / We are friends since school (wrong)."
+   ],
+   "ja": [
+    "前者は友達、後者は顔見知り程度。",
+    "後者は since の使い方として誤りで、正しくは have been friends since school。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "mate",
+    "note": {
+     "en": "informal, esp. British/Australian",
+     "ja": "友達（くだけた、英・豪）"
+    }
+   },
+   {
+    "word": "buddy",
+    "note": {
+     "en": "informal American",
+     "ja": "相棒・友達（米、くだけた）"
+    }
+   },
+   {
+    "word": "acquaintance",
+    "note": {
+     "en": "someone known slightly",
+     "ja": "顔見知り"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English freond, loving",
-   "ja": "古英語 freond（愛する人）から。"
+   "en": "Old English freond, present participle of freogan, 'to love'. A friend is literally 'one who loves'.",
+   "ja": "古英語 freond、freogan（愛する）の現在分詞。文字どおり「愛する人」。"
   },
   "equivalents": {
    "de": [
-    "Freund"
+    "Freund / Freundin"
    ],
    "it": [
-    "amico"
+    "amico / amica"
    ],
    "fr": [
-    "ami"
+    "ami / amie"
    ],
    "es": [
-    "amigo"
+    "amigo / amiga"
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "best friend",
+    "make friends",
+    "close friend",
+    "old friend",
+    "be friends with"
+   ],
+   "ja": [
+    "親友",
+    "友達になる",
+    "親しい友達",
+    "旧友",
+    "〜と友達である"
+   ]
   },
   "example": {
    "en": [
-    "She is my best friend."
+    "She is my best friend; we tell each other everything.",
+    "He made many friends at his new school.",
+    "Friends of the museum get free entry."
    ],
    "ja": [
-    "彼女は私の親友です。"
+    "彼女は親友で、何でも話し合います。",
+    "彼は新しい学校でたくさんの友達ができました。",
+    "美術館の友の会会員は入場無料です。"
    ]
   }
  },
@@ -1756,16 +1858,20 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "noun",
+   "daily life",
+   "place"
   ],
   "grammar": {
    "pos": "noun",
    "forms": [
-    "home"
+    "home",
+    "homes"
    ],
    "patterns": [
-    "home"
+    "go/come home",
+    "at home",
+    "home + noun"
    ]
   },
   "pronunciation": {
@@ -1776,49 +1882,97 @@
   },
   "meaning": {
    "en": [
-    "the place where you live"
+    "the place where you live, with a sense of belonging",
+    "one's country or town of origin",
+    "the goal or base in games; a web page's main page"
    ],
    "ja": [
-    "家、自宅。"
+    "帰属感のある住まい、家・故郷。",
+    "出身地・母国。",
+    "ゲームの本拠、ホームページ。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Home is emotional, house is the physical building. Go home (no preposition), at home, home town. Home can be adverb: come home.",
+   "ja": "home は感情的な「帰る場所」、house は建物そのもの。go home（前置詞なし）、at home、home town。副詞としても使う。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "This house is big. / This home is warm.",
+    "I went to my house. / I went home."
+   ],
+   "ja": [
+    "前者は建物が大きい、後者は居心地が温かい。",
+    "後者は前置詞なしで自然。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "house",
+    "note": {
+     "en": "the physical building",
+     "ja": "建物としての家"
+    }
+   },
+   {
+    "word": "residence",
+    "note": {
+     "en": "formal word for home",
+     "ja": "住居（文語）"
+    }
+   },
+   {
+    "word": "homeland",
+    "note": {
+     "en": "one's native country",
+     "ja": "祖国"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English ham",
-   "ja": "古英語 ham から。"
+   "en": "Old English ham, 'village, estate'. Related to German Heim and the -ham in place names like Birmingham.",
+   "ja": "古英語 ham（村・屋敷）。ドイツ語 Heim や Birmingham の -ham と同源。"
   },
   "equivalents": {
    "de": [
-    "Zuhause"
+    "Zuhause / Heim"
    ],
    "it": [
     "casa"
    ],
    "fr": [
-    "maison"
+    "maison / chez soi"
    ],
    "es": [
-    "casa"
+    "casa / hogar"
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "go home",
+    "at home",
+    "home town",
+    "feel at home",
+    "home page"
+   ],
+   "ja": [
+    "帰宅する",
+    "家で",
+    "故郷の町",
+    "くつろぐ",
+    "ホームページ"
+   ]
   },
   "example": {
    "en": [
-    "I am at home today."
+    "After a long trip, there is nothing like coming home.",
+    "She left home at eighteen to study abroad.",
+    "Make yourself at home."
    ],
    "ja": [
-    "今日は家にいます。"
+    "長い旅行の後は、家に帰るのが一番です。",
+    "彼女は18歳で家を出て留学しました。",
+    "どうぞくつろいでください。"
    ]
   }
  },
@@ -1829,16 +1983,20 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
+   "education",
    "daily life"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "school"
+    "school",
+    "schools"
    ],
    "patterns": [
-    "school"
+    "go to school",
+    "at school",
+    "a school of + noun"
    ]
   },
   "pronunciation": {
@@ -1849,24 +2007,56 @@
   },
   "meaning": {
    "en": [
-    "a place where children learn"
+    "a place where children are taught",
+    "the students and teachers of such a place",
+    "a group sharing a style or ideas (a school of thought)"
    ],
    "ja": [
-    "学校。"
+    "子どもが教わる場所、学校。",
+    "その生徒・教員全体。",
+    "学派・流派。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Go to school means attend as a pupil (no article); go to the school means visit the building. School of fish is a different word origin (shoal).",
+   "ja": "go to school は生徒として通う（無冠詞）、go to the school は建物へ行く。a school of fish（魚群）は別語源。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "My son goes to school by bus. / I went to the school for a meeting.",
+    "primary school / elementary school"
+   ],
+   "ja": [
+    "前者は通学、後者は用事で学校へ。",
+    "前者は英式、後者は米式で小学校。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "academy",
+    "note": {
+     "en": "a school, often private or specialized",
+     "ja": "学校・専門学校"
+    }
+   },
+   {
+    "word": "college",
+    "note": {
+     "en": "higher education; in UK also secondary",
+     "ja": "大学・単科大学"
+    }
+   },
+   {
+    "word": "university",
+    "note": {
+     "en": "institution for degrees",
+     "ja": "大学"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Greek schole, leisure for learning",
-   "ja": "ギリシャ語 schole（学びの余暇）から。"
+   "en": "Greek schole meant 'leisure', then 'discussion in leisure time', then the place for it. Learning was what free citizens did with spare time.",
+   "ja": "ギリシャ語 schole は「余暇」→「余暇の議論」→その場所。学びは自由市民が余暇にすることだった。"
   },
   "equivalents": {
    "de": [
@@ -1883,15 +2073,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "go to school",
+    "primary school",
+    "high school",
+    "school bus",
+    "after school"
+   ],
+   "ja": [
+    "通学する",
+    "小学校",
+    "高校",
+    "スクールバス",
+    "放課後"
+   ]
   },
   "example": {
    "en": [
-    "The school is near the station."
+    "The school near the station has a big playground.",
+    "School starts at eight thirty.",
+    "There are two schools of thought on this question."
    ],
    "ja": [
-    "学校は駅の近くです。"
+    "駅の近くの学校には大きな校庭があります。",
+    "授業は8時半に始まります。",
+    "この問題には二つの学派があります。"
    ]
   }
  },
@@ -1902,16 +2108,23 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "noun",
+   "verb",
+   "daily life",
+   "business"
   ],
   "grammar": {
    "pos": "noun / verb",
    "forms": [
-    "work"
+    "work",
+    "works",
+    "worked",
+    "working"
    ],
    "patterns": [
-    "work"
+    "work as + job",
+    "work on + thing",
+    "work for + company"
    ]
   },
   "pronunciation": {
@@ -1922,24 +2135,56 @@
   },
   "meaning": {
    "en": [
-    "a job or activity; to do a job"
+    "activity done to earn money; a job in general",
+    "effort or labour",
+    "to do a job; to function (the machine works)"
    ],
    "ja": [
-    "仕事、働く。"
+    "お金を稼ぐための活動、仕事全般。",
+    "労力・作業。",
+    "働く、機能する（機械が動く）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Work is uncountable for employment in general; a job is one specific post. Work also means function: the key doesn't work. Works of art are creations.",
+   "ja": "仕事全般は不可算の work、特定の職は a job。機能する意味もあり the key doesn't work。works of art は作品。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "I have a lot of work. / I have a new job.",
+    "The machine works. / The machine labours (wrong)."
+   ],
+   "ja": [
+    "前者は仕事量、後者は新しい職。",
+    "機械には work（機能する）を使う。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "job",
+    "note": {
+     "en": "a specific paid post",
+     "ja": "特定の職"
+    }
+   },
+   {
+    "word": "labour",
+    "note": {
+     "en": "hard physical work",
+     "ja": "労働"
+    }
+   },
+   {
+    "word": "employment",
+    "note": {
+     "en": "formal: having a job",
+     "ja": "雇用"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English weorc",
-   "ja": "古英語 weorc から。"
+   "en": "Old English weorc, 'deed, action'. Cognate with German Werk and Greek ergon, seen in energy.",
+   "ja": "古英語 weorc（行為）。ドイツ語 Werk、ギリシャ語 ergon（energy の語源）と同源。"
   },
   "equivalents": {
    "de": [
@@ -1956,15 +2201,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "go to work",
+    "hard work",
+    "work hard",
+    "out of work",
+    "work of art"
+   ],
+   "ja": [
+    "仕事に行く",
+    "大変な仕事",
+    "一生懸命働く",
+    "失業中",
+    "芸術作品"
+   ]
   },
   "example": {
    "en": [
-    "I work on weekdays."
+    "I work from nine to five on weekdays.",
+    "This old clock still works.",
+    "Her work as a translator is highly valued."
    ],
    "ja": [
-    "私は平日に働きます。"
+    "私は平日9時から5時まで働きます。",
+    "この古い時計はまだ動きます。",
+    "翻訳者としての彼女の仕事は高く評価されています。"
    ]
   }
  },
@@ -1975,8 +2236,9 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "noun",
+   "daily life",
+   "business"
   ],
   "grammar": {
    "pos": "uncountable noun",
@@ -1984,7 +2246,9 @@
     "money"
    ],
    "patterns": [
-    "money"
+    "some/much money",
+    "money for + noun",
+    "make/save/spend money"
    ]
   },
   "pronunciation": {
@@ -1995,31 +2259,61 @@
   },
   "meaning": {
    "en": [
-    "coins and notes used to buy things"
+    "coins and notes used for payment",
+    "wealth or funds in general"
    ],
    "ja": [
-    "お金。"
+    "支払いに使う硬貨と紙幣、お金。",
+    "財産・資金全般。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Money is uncountable: much money, some money, not 'a money'. Cash is physical notes/coins; change is coins or money returned.",
+   "ja": "不可算名詞で much money、some money。a money とは言わない。cash は現金、change は小銭・お釣り。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "I have some money. / I have a money (wrong).",
+    "Pay in cash. / Pay by card."
+   ],
+   "ja": [
+    "money は不可算。",
+    "現金で払う／カードで払う。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "cash",
+    "note": {
+     "en": "physical notes and coins",
+     "ja": "現金"
+    }
+   },
+   {
+    "word": "funds",
+    "note": {
+     "en": "money set aside for a purpose",
+     "ja": "資金"
+    }
+   },
+   {
+    "word": "currency",
+    "note": {
+     "en": "a country's money system",
+     "ja": "通貨"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Latin moneta, coin",
-   "ja": "ラテン語 moneta（硬貨）から。"
+   "en": "Latin moneta, the mint at Juno Moneta's temple in Rome where coins were made; hence also 'mint'.",
+   "ja": "ラテン語 moneta。ローマのユーノー・モネータ神殿の造幣所に由来し、mint（造幣所）も同源。"
   },
   "equivalents": {
    "de": [
     "Geld"
    ],
    "it": [
-    "denaro"
+    "denaro / soldi"
    ],
    "fr": [
     "argent"
@@ -2029,15 +2323,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "make money",
+    "save money",
+    "spend money",
+    "pocket money",
+    "money back"
+   ],
+   "ja": [
+    "お金を稼ぐ",
+    "貯金する",
+    "お金を使う",
+    "小遣い",
+    "返金"
+   ]
   },
   "example": {
    "en": [
-    "I need some money."
+    "I need some money to buy a ticket.",
+    "Saving money is easier with a clear goal.",
+    "Time is money, as the saying goes."
    ],
    "ja": [
-    "お金が少し必要です。"
+    "切符を買うのにお金が少し必要です。",
+    "目標がはっきりすると貯金しやすくなります。",
+    "時は金なり、と言いますね。"
    ]
   }
  },
@@ -2048,16 +2358,20 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
+   "time",
    "daily life"
   ],
   "grammar": {
    "pos": "uncountable noun",
    "forms": [
-    "time"
+    "time",
+    "times"
    ],
    "patterns": [
-    "time"
+    "what time",
+    "have time to + verb",
+    "for the first time"
    ]
   },
   "pronunciation": {
@@ -2068,24 +2382,58 @@
   },
   "meaning": {
    "en": [
-    "minutes, hours and days; a moment"
+    "the passing of minutes, hours and days",
+    "a point or period (what time, free time)",
+    "an occasion (three times)",
+    "multiplied by (two times three)"
    ],
    "ja": [
-    "時間、時刻。"
+    "分・時・日の流れ、時間。",
+    "時点・期間（時刻、自由時間）。",
+    "回数（三回）。",
+    "〜倍（2かける3）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Time is uncountable as a flow, countable as occasions. On time means punctual; in time means early enough. Have a good time is enjoyment.",
+   "ja": "流れとしての時間は不可算、回数は可算。on time は定刻に、in time は間に合って。have a good time は楽しむ。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "We arrived on time. / We arrived in time for dinner.",
+    "three times / much time"
+   ],
+   "ja": [
+    "前者は定刻どおり、後者は夕食に間に合った。",
+    "三回／たくさんの時間。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "moment",
+    "note": {
+     "en": "a very short time",
+     "ja": "瞬間"
+    }
+   },
+   {
+    "word": "period",
+    "note": {
+     "en": "a length of time",
+     "ja": "期間"
+    }
+   },
+   {
+    "word": "occasion",
+    "note": {
+     "en": "a particular time/event",
+     "ja": "機会・回"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English tima",
-   "ja": "古英語 tima から。"
+   "en": "Old English tima, related to tide: both once meant a fixed season or hour, as in Yuletide.",
+   "ja": "古英語 tima。tide と同源で、もとは決まった季節・時刻を指した（Yuletide など）。"
   },
   "equivalents": {
    "de": [
@@ -2102,15 +2450,33 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "what time",
+    "free time",
+    "on time",
+    "in time",
+    "have a good time",
+    "three times"
+   ],
+   "ja": [
+    "何時",
+    "自由時間",
+    "定刻に",
+    "間に合って",
+    "楽しむ",
+    "三回"
+   ]
   },
   "example": {
    "en": [
-    "What time is it?"
+    "What time does the train leave?",
+    "I have no time to waste today.",
+    "We met three times last week."
    ],
    "ja": [
-    "何時ですか。"
+    "電車は何時に出発しますか。",
+    "今日は無駄にする時間がありません。",
+    "先週三回会いました。"
    ]
   }
  },
@@ -2121,16 +2487,20 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
+   "time",
    "daily life"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "day"
+    "day",
+    "days"
    ],
    "patterns": [
-    "day"
+    "every day",
+    "one day",
+    "for + number + days"
    ]
   },
   "pronunciation": {
@@ -2141,24 +2511,56 @@
   },
   "meaning": {
    "en": [
-    "24 hours, or the light part of it"
+    "a period of 24 hours",
+    "the light part of the day, opposite of night",
+    "a particular date or era (in those days)"
    ],
    "ja": [
-    "日、一日。"
+    "24時間、一日。",
+    "夜に対する昼間。",
+    "特定の日・時代（当時は）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Day contrasts with night for daylight, and counts calendar units. Every day (two words) is adverbial; everyday (one word) is an adjective meaning ordinary.",
+   "ja": "昼間として night と対比し、カレンダーの単位も数える。every day（毎日、副詞）と everyday（日常の、形容詞）を区別。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "It is day, not night. / It is a long day.",
+    "every day / everyday clothes"
+   ],
+   "ja": [
+    "前者は昼夜の対比、後者は長い一日。",
+    "毎日／普段着。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "daytime",
+    "note": {
+     "en": "the light hours",
+     "ja": "昼間"
+    }
+   },
+   {
+    "word": "date",
+    "note": {
+     "en": "a specific calendar day",
+     "ja": "日付"
+    }
+   },
+   {
+    "word": "era",
+    "note": {
+     "en": "a long period in history",
+     "ja": "時代"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English daeg",
-   "ja": "古英語 daeg から。"
+   "en": "Old English daeg. Despite appearances, not related to Latin dies, though both descend from an ancient root for 'bright sky'.",
+   "ja": "古英語 daeg。見た目に反しラテン語 dies と直接の同源ではないが、どちらも「明るい空」の古い語根に遡る。"
   },
   "equivalents": {
    "de": [
@@ -2175,15 +2577,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "every day",
+    "one day",
+    "day off",
+    "all day",
+    "these days"
+   ],
+   "ja": [
+    "毎日",
+    "ある日・いつか",
+    "休日",
+    "一日中",
+    "最近"
+   ]
   },
   "example": {
    "en": [
-    "Have a nice day!"
+    "Have a nice day, and see you tomorrow!",
+    "We stayed there for three days.",
+    "In those days, letters took weeks to arrive."
    ],
    "ja": [
-    "よい一日を！"
+    "よい一日を、また明日！",
+    "私たちはそこに三日滞在しました。",
+    "当時は手紙が届くのに何週間もかかりました。"
    ]
   }
  },
@@ -2194,16 +2612,22 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "noun",
+   "verb",
+   "daily life",
+   "nature"
   ],
   "grammar": {
    "pos": "uncountable noun",
    "forms": [
-    "water"
+    "water",
+    "waters",
+    "watered",
+    "watering"
    ],
    "patterns": [
-    "water"
+    "a glass of water",
+    "water + plant"
    ]
   },
   "pronunciation": {
@@ -2214,24 +2638,49 @@
   },
   "meaning": {
    "en": [
-    "the clear liquid we drink"
+    "the clear liquid in rivers, rain and drinks",
+    "a body of water (the waters of the lake)",
+    "to give water to plants"
    ],
    "ja": [
-    "水。"
+    "川・雨・飲み物の透明な液体、水。",
+    "水域（湖の水）。",
+    "植物に水をやる。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Water is uncountable for the substance; waters can mean a sea area. Still water has no gas; sparkling water does. Water the plants is the verb.",
+   "ja": "物質としては不可算、waters は海域を指すことも。still water は炭酸なし、sparkling water は炭酸入り。動詞は water the plants。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "some water / a water (a bottle of, in a café)",
+    "still water / sparkling water"
+   ],
+   "ja": [
+    "水を少し／カフェでは水を1本の意味にも。",
+    "炭酸なし／炭酸入り。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "liquid",
+    "note": {
+     "en": "any flowing substance",
+     "ja": "液体"
+    }
+   },
+   {
+    "word": "moisture",
+    "note": {
+     "en": "small amount of water in air/soil",
+     "ja": "湿気・水分"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English waeter",
-   "ja": "古英語 waeter から。"
+   "en": "Old English waeter, cognate with German Wasser and Greek hydor (hydro-). One of the oldest Indo-European words.",
+   "ja": "古英語 waeter。ドイツ語 Wasser、ギリシャ語 hydor（hydro-）と同源で、最古級のインド・ヨーロッパ語。"
   },
   "equivalents": {
    "de": [
@@ -2248,15 +2697,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "drink water",
+    "hot water",
+    "water bottle",
+    "running water",
+    "water the plants"
+   ],
+   "ja": [
+    "水を飲む",
+    "お湯",
+    "水筒",
+    "水道水",
+    "植物に水をやる"
+   ]
   },
   "example": {
    "en": [
-    "Can I have some water?"
+    "Can I have a glass of water, please?",
+    "Plants need water and sunlight to grow.",
+    "Please water the flowers while I am away."
    ],
    "ja": [
-    "水をいただけますか。"
+    "水を一杯いただけますか。",
+    "植物が育つには水と日光が必要です。",
+    "留守の間、花に水をやってください。"
    ]
   }
  },
@@ -2267,16 +2732,19 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "noun",
+   "daily life",
+   "food"
   ],
   "grammar": {
    "pos": "uncountable noun",
    "forms": [
-    "food"
+    "food",
+    "foods"
    ],
    "patterns": [
-    "food"
+    "food for + person/animal",
+    "a type of food"
    ]
   },
   "pronunciation": {
@@ -2287,28 +2755,58 @@
   },
   "meaning": {
    "en": [
-    "things people eat"
+    "things people and animals eat",
+    "a particular kind of dish or cuisine"
    ],
    "ja": [
-    "食べ物。"
+    "人や動物が食べるもの、食べ物。",
+    "特定の料理・食文化。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Food is usually uncountable; foods means types. Meal is the occasion (breakfast, lunch); dish is one prepared item.",
+   "ja": "通常不可算で、foods は種類を指す。meal は食事の機会、dish は一品。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "We need food. / We need a meal.",
+    "Japanese food / a Japanese dish"
+   ],
+   "ja": [
+    "食べ物が必要／食事が必要。",
+    "日本食全般／日本料理の一品。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "meal",
+    "note": {
+     "en": "an occasion of eating",
+     "ja": "食事"
+    }
+   },
+   {
+    "word": "dish",
+    "note": {
+     "en": "one prepared item",
+     "ja": "料理の一品"
+    }
+   },
+   {
+    "word": "cuisine",
+    "note": {
+     "en": "a style of cooking",
+     "ja": "料理・食文化"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English foda",
-   "ja": "古英語 foda から。"
+   "en": "Old English foda, related to feed and fodder. The -d is an old suffix; food is 'what feeds'.",
+   "ja": "古英語 foda。feed、fodder と同源で、「養うもの」が原義。"
   },
   "equivalents": {
    "de": [
-    "Essen"
+    "Essen / Nahrung"
    ],
    "it": [
     "cibo"
@@ -2321,15 +2819,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "fast food",
+    "food court",
+    "healthy food",
+    "dog food",
+    "food chain"
+   ],
+   "ja": [
+    "ファストフード",
+    "フードコート",
+    "健康的な食べ物",
+    "ドッグフード",
+    "食物連鎖"
+   ]
   },
   "example": {
    "en": [
-    "Japanese food is delicious."
+    "Japanese food is known for fresh fish and rice.",
+    "We bought food for the picnic.",
+    "This food is too spicy for children."
    ],
    "ja": [
-    "日本食はおいしいです。"
+    "日本食は新鮮な魚とご飯で知られています。",
+    "ピクニック用の食べ物を買いました。",
+    "この食べ物は子どもには辛すぎます。"
    ]
   }
  },
@@ -2340,16 +2854,23 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "verb",
+   "daily life",
+   "food"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "eat"
+    "eat",
+    "eats",
+    "ate",
+    "eaten",
+    "eating"
    ],
    "patterns": [
-    "eat"
+    "eat + food",
+    "eat out",
+    "eat up"
    ]
   },
   "pronunciation": {
@@ -2360,24 +2881,54 @@
   },
   "meaning": {
    "en": [
-    "to put food in your mouth and swallow"
+    "to put food in the mouth, chew and swallow",
+    "to have a meal"
    ],
    "ja": [
-    "食べる。"
+    "食べ物を口に入れ、噛んで飲み込む、食べる。",
+    "食事をする。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Eat is irregular: eat–ate–eaten. Eat out means at a restaurant; eat up means finish everything. Have breakfast is more common than eat breakfast in British English.",
+   "ja": "不規則変化 eat–ate–eaten。eat out は外食、eat up は全部食べる。英式では eat breakfast より have breakfast が普通。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "We ate at home. / We ate out.",
+    "Eat up your vegetables. / Eat your vegetables."
+   ],
+   "ja": [
+    "家で食べた／外食した。",
+    "野菜を全部食べなさい／野菜を食べなさい。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "have",
+    "note": {
+     "en": "have breakfast/lunch",
+     "ja": "食事を取る"
+    }
+   },
+   {
+    "word": "consume",
+    "note": {
+     "en": "formal: eat or drink",
+     "ja": "消費する・摂取する"
+    }
+   },
+   {
+    "word": "dine",
+    "note": {
+     "en": "formal: eat dinner",
+     "ja": "夕食を取る（文語）"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English etan",
-   "ja": "古英語 etan から。"
+   "en": "Old English etan, cognate with German essen and Latin edere, source of edible.",
+   "ja": "古英語 etan。ドイツ語 essen、ラテン語 edere（edible の語源）と同源。"
   },
   "equivalents": {
    "de": [
@@ -2394,15 +2945,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "eat out",
+    "eat up",
+    "eat breakfast",
+    "eat healthy",
+    "something to eat"
+   ],
+   "ja": [
+    "外食する",
+    "全部食べる",
+    "朝食を食べる",
+    "健康的に食べる",
+    "何か食べ物"
+   ]
   },
   "example": {
    "en": [
-    "We eat breakfast at seven."
+    "We eat rice with chopsticks, not with a spoon.",
+    "She ate the whole cake by herself.",
+    "Let's eat out tonight."
    ],
    "ja": [
-    "私たちは7時に朝食を食べます。"
+    "私たちはスプーンではなく箸でご飯を食べます。",
+    "彼女はケーキを全部一人で食べました。",
+    "今夜は外食しよう。"
    ]
   }
  },
@@ -2413,16 +2980,23 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "verb",
+   "noun",
+   "daily life",
+   "food"
   ],
   "grammar": {
    "pos": "verb / noun",
    "forms": [
-    "drink"
+    "drink",
+    "drinks",
+    "drank",
+    "drunk",
+    "drinking"
    ],
    "patterns": [
-    "drink"
+    "drink + liquid",
+    "have a drink"
    ]
   },
   "pronunciation": {
@@ -2433,24 +3007,54 @@
   },
   "meaning": {
    "en": [
-    "to swallow liquid; a liquid to drink"
+    "to swallow liquid",
+    "a liquid for drinking; an alcoholic drink"
    ],
    "ja": [
-    "飲む、飲み物。"
+    "液体を飲み込む、飲む。",
+    "飲み物、酒。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Drink–drank–drunk; drunk as adjective means intoxicated. A drink can be any beverage, but 'have a drink' often implies alcohol.",
+   "ja": "drink–drank–drunk。形容詞 drunk は酔った。a drink は飲み物全般だが have a drink は酒を暗示することも。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "I drank water. / I was drunk.",
+    "a soft drink / a drink (often alcohol)"
+   ],
+   "ja": [
+    "水を飲んだ／酔っていた。",
+    "清涼飲料／酒のことも。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "beverage",
+    "note": {
+     "en": "formal: a drink",
+     "ja": "飲料（文語）"
+    }
+   },
+   {
+    "word": "sip",
+    "note": {
+     "en": "drink a little at a time",
+     "ja": "少しずつ飲む"
+    }
+   },
+   {
+    "word": "swallow",
+    "note": {
+     "en": "pass down the throat",
+     "ja": "飲み込む"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English drincan",
-   "ja": "古英語 drincan から。"
+   "en": "Old English drincan; the noun came later from the verb. German trinken is the cognate.",
+   "ja": "古英語 drincan。名詞は動詞から後に生まれた。ドイツ語 trinken が同源語。"
   },
   "equivalents": {
    "de": [
@@ -2467,15 +3071,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "have a drink",
+    "soft drink",
+    "drink water",
+    "drinking water",
+    "drink up"
+   ],
+   "ja": [
+    "一杯やる・飲む",
+    "清涼飲料",
+    "水を飲む",
+    "飲料水",
+    "飲み干す"
+   ]
   },
   "example": {
    "en": [
-    "Would you like a drink?"
+    "Would you like a drink of water or tea?",
+    "He drank the juice in one go.",
+    "Don't drink and drive."
    ],
    "ja": [
-    "飲み物はいかがですか。"
+    "水かお茶、飲み物はいかがですか。",
+    "彼はジュースを一気に飲みました。",
+    "飲酒運転はしないでください。"
    ]
   }
  },
@@ -2486,16 +3106,22 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "verb",
+   "daily life",
+   "education"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "read"
+    "read",
+    "reads",
+    "read",
+    "reading"
    ],
    "patterns": [
-    "read"
+    "read + book/text",
+    "read aloud",
+    "read about + topic"
    ]
   },
   "pronunciation": {
@@ -2506,24 +3132,56 @@
   },
   "meaning": {
    "en": [
-    "to look at words and understand them"
+    "to look at written words and understand them",
+    "to read aloud",
+    "to interpret signs or data (read a map)"
    ],
    "ja": [
-    "読む。"
+    "書かれた言葉を見て理解する、読む。",
+    "音読する。",
+    "地図やデータなどを読み取る。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Read–read–read, pronounced /riːd/ now, /red/ in past. Read a book, read the news; reading is the activity and also a measured value.",
+   "ja": "read–read–read で現在 /riːd/、過去 /red/。read a book、read the news。reading は読書や測定値も指す。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "I read /riːd/ every day. / I read /red/ it yesterday.",
+    "read a book / watch a film"
+   ],
+   "ja": [
+    "現在形と過去形で発音が違う。",
+    "本を読む／映画を観る。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "look through",
+    "note": {
+     "en": "read quickly",
+     "ja": "ざっと目を通す"
+    }
+   },
+   {
+    "word": "study",
+    "note": {
+     "en": "read carefully to learn",
+     "ja": "勉強する"
+    }
+   },
+   {
+    "word": "interpret",
+    "note": {
+     "en": "explain meaning",
+     "ja": "解釈する"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English raedan",
-   "ja": "古英語 raedan から。"
+   "en": "Old English raedan, 'to advise, interpret runes'. Reading began as interpreting signs; German raten (advise/guess) is cognate.",
+   "ja": "古英語 raedan（助言する、ルーン文字を解釈する）。読むことは記号の解釈から始まった。ドイツ語 raten と同源。"
   },
   "equivalents": {
    "de": [
@@ -2540,15 +3198,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "read a book",
+    "read the news",
+    "read aloud",
+    "read carefully",
+    "easy to read"
+   ],
+   "ja": [
+    "本を読む",
+    "ニュースを読む",
+    "音読する",
+    "注意深く読む",
+    "読みやすい"
+   ]
   },
   "example": {
    "en": [
-    "I read books every night."
+    "I read books in bed, not newspapers.",
+    "She read the letter twice.",
+    "Can you read this map?"
    ],
    "ja": [
-    "私は毎晩本を読みます。"
+    "私はベッドで新聞ではなく本を読みます。",
+    "彼女は手紙を二度読みました。",
+    "この地図を読めますか。"
    ]
   }
  },
@@ -2559,16 +3233,23 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "verb",
+   "daily life",
+   "education"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "write"
+    "write",
+    "writes",
+    "wrote",
+    "written",
+    "writing"
    ],
    "patterns": [
-    "write"
+    "write + text",
+    "write to + person",
+    "write down + noun"
    ]
   },
   "pronunciation": {
@@ -2579,24 +3260,56 @@
   },
   "meaning": {
    "en": [
-    "to make words with a pen or keyboard"
+    "to form letters or words on paper or screen",
+    "to compose a text, letter or book",
+    "to send a message (write to someone)"
    ],
    "ja": [
-    "書く。"
+    "紙や画面に文字を書く。",
+    "文章・手紙・本を著す。",
+    "手紙・メッセージを送る。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Write–wrote–written. Write down means note it; write to a person, write a letter. Handwriting is the style of one's letters.",
+   "ja": "write–wrote–written。write down はメモする、write to a person、write a letter。handwriting は筆跡。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "Write your name. / Write to me.",
+    "write down the number / write a novel"
+   ],
+   "ja": [
+    "名前を書いて／手紙をください。",
+    "番号をメモする／小説を書く。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "note down",
+    "note": {
+     "en": "write briefly for record",
+     "ja": "メモする"
+    }
+   },
+   {
+    "word": "compose",
+    "note": {
+     "en": "create a text or music",
+     "ja": "作成・作曲する"
+    }
+   },
+   {
+    "word": "author",
+    "note": {
+     "en": "write a book (formal)",
+     "ja": "著す"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English writan",
-   "ja": "古英語 writan から。"
+   "en": "Old English writan, 'to scratch, carve'. Writing began as scratching runes into wood or stone.",
+   "ja": "古英語 writan（引っかく、刻む）。書くことは木や石にルーン文字を刻むことから始まった。"
   },
   "equivalents": {
    "de": [
@@ -2613,15 +3326,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "write a letter",
+    "write down",
+    "write an email",
+    "handwriting",
+    "write back"
+   ],
+   "ja": [
+    "手紙を書く",
+    "メモする",
+    "メールを書く",
+    "筆跡",
+    "返事を書く"
+   ]
   },
   "example": {
    "en": [
-    "Please write your name here."
+    "Please write your name here in capital letters.",
+    "She writes short stories in her free time.",
+    "Write to me when you arrive."
    ],
    "ja": [
-    "ここに名前を書いてください。"
+    "ここに大文字で名前を書いてください。",
+    "彼女は自由時間に短編小説を書きます。",
+    "着いたら手紙をください。"
    ]
   }
  },
@@ -2632,16 +3361,23 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "verb",
+   "daily life",
+   "language"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "speak"
+    "speak",
+    "speaks",
+    "spoke",
+    "spoken",
+    "speaking"
    ],
    "patterns": [
-    "speak"
+    "speak + language",
+    "speak to + person",
+    "speak about + topic"
    ]
   },
   "pronunciation": {
@@ -2652,24 +3388,56 @@
   },
   "meaning": {
    "en": [
-    "to say words; to use a language"
+    "to say words; to talk",
+    "to use a language",
+    "to give a speech"
    ],
    "ja": [
-    "話す。"
+    "言葉を発する、話す。",
+    "言語を使う。",
+    "演説する。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Speak–spoke–spoken. Speak a language, speak to a person, speak about a topic. Talk is more conversational; say focuses on the words said.",
+   "ja": "speak–spoke–spoken。speak a language、speak to a person、speak about a topic。talk は会話的、say は発言内容に焦点。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "Do you speak English? / Do you talk English? (wrong)",
+    "She spoke to me. / She said to me, 'Hello.'"
+   ],
+   "ja": [
+    "言語には speak を使う。",
+    "彼女は私に話した／彼女は私に「こんにちは」と言った。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "talk",
+    "note": {
+     "en": "converse informally",
+     "ja": "おしゃべりする"
+    }
+   },
+   {
+    "word": "say",
+    "note": {
+     "en": "utter words",
+     "ja": "言う"
+    }
+   },
+   {
+    "word": "tell",
+    "note": {
+     "en": "give information/story",
+     "ja": "伝える・話す"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English sprecan",
-   "ja": "古英語 sprecan から。"
+   "en": "Old English sprecan, later specan. The r dropped in English but remains in German sprechen.",
+   "ja": "古英語 sprecan、後に specan。r は英語で落ちたがドイツ語 sprechen に残る。"
   },
   "equivalents": {
    "de": [
@@ -2686,15 +3454,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "speak English",
+    "speak to",
+    "speak about",
+    "speak up",
+    "public speaking"
+   ],
+   "ja": [
+    "英語を話す",
+    "〜に話す",
+    "〜について話す",
+    "声を上げる・はっきり言う",
+    "人前で話すこと"
+   ]
   },
   "example": {
    "en": [
-    "Do you speak English?"
+    "Do you speak Japanese or only English?",
+    "May I speak to Mr Tanaka?",
+    "She spoke about her travels for an hour."
    ],
    "ja": [
-    "英語を話しますか。"
+    "日本語を話しますか、それとも英語だけですか。",
+    "田中さんとお話しできますか。",
+    "彼女は旅行について一時間話しました。"
    ]
   }
  },
@@ -2705,16 +3489,21 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "verb",
+   "daily life",
+   "language"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "listen"
+    "listen",
+    "listens",
+    "listened",
+    "listening"
    ],
    "patterns": [
-    "listen"
+    "listen to + noun",
+    "listen carefully"
    ]
   },
   "pronunciation": {
@@ -2725,28 +3514,58 @@
   },
   "meaning": {
    "en": [
-    "to pay attention to sound"
+    "to pay attention to sound",
+    "to follow advice (listen to your teacher)"
    ],
    "ja": [
-    "聞く、耳を傾ける。"
+    "音に注意を向ける、聞く。",
+    "助言に従う（先生の言うことを聞く）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Listen is active attention; hear is passive perception. Listen to music (to is required before the object).",
+   "ja": "listen は能動的に耳を傾ける、hear は自然に聞こえる。listen to music と to が必要。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "I hear a noise. / I listen to music.",
+    "Listen to me. / Hear me out."
+   ],
+   "ja": [
+    "物音が聞こえる／音楽を聞く。",
+    "私の話を聞いて／最後まで聞いて。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "hear",
+    "note": {
+     "en": "perceive sound",
+     "ja": "聞こえる"
+    }
+   },
+   {
+    "word": "pay attention",
+    "note": {
+     "en": "focus on",
+     "ja": "注意を払う"
+    }
+   },
+   {
+    "word": "obey",
+    "note": {
+     "en": "follow orders/advice",
+     "ja": "従う"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English hlysnan",
-   "ja": "古英語 hlysnan から。"
+   "en": "Old English hlysnan, from hlyst, 'hearing'. The silent t was added later by analogy with words like fasten.",
+   "ja": "古英語 hlysnan、hlyst（聴覚）から。発音しない t は fasten などに引かれて後から付いた。"
   },
   "equivalents": {
    "de": [
-    "zuhören"
+    "zuhören / hören"
    ],
    "it": [
     "ascoltare"
@@ -2759,15 +3578,29 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "listen to music",
+    "listen carefully",
+    "listen to advice",
+    "good listener"
+   ],
+   "ja": [
+    "音楽を聞く",
+    "注意深く聞く",
+    "助言を聞く",
+    "聞き上手"
+   ]
   },
   "example": {
    "en": [
-    "Listen to the music."
+    "Listen to the music and relax.",
+    "Please listen carefully to the announcement.",
+    "Children should listen to their parents."
    ],
    "ja": [
-    "音楽を聞いてください。"
+    "音楽を聞いてリラックスしてください。",
+    "アナウンスを注意深く聞いてください。",
+    "子どもは親の言うことを聞くべきです。"
    ]
   }
  },
@@ -2778,16 +3611,22 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "verb",
+   "daily life",
+   "business"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "buy"
+    "buy",
+    "buys",
+    "bought",
+    "buying"
    ],
    "patterns": [
-    "buy"
+    "buy + thing",
+    "buy + thing + for + person",
+    "buy from + shop"
    ]
   },
   "pronunciation": {
@@ -2798,24 +3637,54 @@
   },
   "meaning": {
    "en": [
-    "to get something by paying money"
+    "to get something by paying money",
+    "to believe a story (informal: I don't buy it)"
    ],
    "ja": [
-    "買う。"
+    "お金を払って手に入れる、買う。",
+    "話を信じる（くだけて I don't buy it）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Buy–bought–bought. Buy something for a person, buy something from a shop. Sell is the opposite; purchase is formal.",
+   "ja": "buy–bought–bought。buy something for a person、buy something from a shop。反対は sell、purchase は文語。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "I bought a ticket. / I sold a ticket.",
+    "buy a house / rent a house"
+   ],
+   "ja": [
+    "切符を買った／切符を売った。",
+    "家を買う／家を借りる。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "purchase",
+    "note": {
+     "en": "formal: buy",
+     "ja": "購入する（文語）"
+    }
+   },
+   {
+    "word": "get",
+    "note": {
+     "en": "obtain, incl. buying",
+     "ja": "手に入れる"
+    }
+   },
+   {
+    "word": "shop for",
+    "note": {
+     "en": "look for to buy",
+     "ja": "買い物をする"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English bycgan",
-   "ja": "古英語 bycgan から。"
+   "en": "Old English bycgan. The past bought keeps the old -ght spelling; German has no direct cognate in common use.",
+   "ja": "古英語 bycgan。過去形 bought に古い -ght の綴りが残る。"
   },
   "equivalents": {
    "de": [
@@ -2832,15 +3701,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "buy a ticket",
+    "buy online",
+    "buy for",
+    "buy and sell",
+    "good buy"
+   ],
+   "ja": [
+    "切符を買う",
+    "ネットで買う",
+    "〜のために買う",
+    "売買する",
+    "お買い得"
+   ]
   },
   "example": {
    "en": [
-    "I want to buy a ticket."
+    "I want to buy a ticket to Kyoto, not to Osaka.",
+    "She bought flowers for her mother.",
+    "I don't buy his excuse."
    ],
    "ja": [
-    "切符を買いたいです。"
+    "大阪ではなく京都までの切符を買いたいです。",
+    "彼女は母に花を買いました。",
+    "彼の言い訳は信じられません。"
    ]
   }
  },
@@ -2851,16 +3736,20 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "adjective",
+   "emotion",
    "daily life"
   ],
   "grammar": {
    "pos": "adjective",
    "forms": [
-    "happy"
+    "happy",
+    "happier",
+    "happiest"
    ],
    "patterns": [
-    "happy"
+    "be happy to + verb",
+    "happy about/with + noun"
    ]
   },
   "pronunciation": {
@@ -2871,28 +3760,60 @@
   },
   "meaning": {
    "en": [
-    "feeling pleased and glad"
+    "feeling pleased and glad",
+    "willing (happy to help)",
+    "fortunate (a happy coincidence)"
    ],
    "ja": [
-    "うれしい、幸せな。"
+    "うれしく満足している、幸せな。",
+    "喜んで〜する（happy to help）。",
+    "幸運な（偶然の一致）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Happy about a situation, happy with a result, happy to do something. Glad is similar but more about a specific event; merry is festive.",
+   "ja": "happy about（状況）、happy with（結果）、happy to do（喜んでする）。glad は特定の出来事、merry は祝祭的。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "I am happy. / I am glad you came.",
+    "happy birthday / merry Christmas"
+   ],
+   "ja": [
+    "幸せだ／来てくれてうれしい。",
+    "誕生日おめでとう／メリークリスマス。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "glad",
+    "note": {
+     "en": "pleased about something specific",
+     "ja": "うれしい"
+    }
+   },
+   {
+    "word": "pleased",
+    "note": {
+     "en": "satisfied",
+     "ja": "満足した"
+    }
+   },
+   {
+    "word": "joyful",
+    "note": {
+     "en": "full of joy",
+     "ja": "喜びに満ちた"
+    }
+   }
+  ],
   "etymology": {
-   "en": "hap, luck + -y",
-   "ja": "hap（幸運）+ -y から。"
+   "en": "From hap, 'luck, chance' (as in perhaps, happen) + -y. Happy first meant lucky, then feeling lucky.",
+   "ja": "hap（運、perhaps・happen の hap）+ -y。もとは「運がよい」、後に「幸せに感じる」へ。"
   },
   "equivalents": {
    "de": [
-    "glücklich"
+    "glücklich / froh"
    ],
    "it": [
     "felice"
@@ -2905,15 +3826,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "happy birthday",
+    "be happy to",
+    "happy ending",
+    "feel happy",
+    "happy with"
+   ],
+   "ja": [
+    "誕生日おめでとう",
+    "喜んで〜する",
+    "ハッピーエンド",
+    "幸せに感じる",
+    "〜に満足して"
+   ]
   },
   "example": {
    "en": [
-    "I am happy to see you."
+    "I am happy to see you after so long.",
+    "She was happy with her exam results.",
+    "Happy birthday!"
    ],
    "ja": [
-    "会えてうれしいです。"
+    "久しぶりに会えてうれしいです。",
+    "彼女は試験結果に満足していました。",
+    "誕生日おめでとう！"
    ]
   }
  },
@@ -2924,16 +3861,19 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "adjective",
    "daily life"
   ],
   "grammar": {
    "pos": "adjective",
    "forms": [
-    "easy"
+    "easy",
+    "easier",
+    "easiest"
    ],
    "patterns": [
-    "easy"
+    "easy to + verb",
+    "it is easy to + verb"
    ]
   },
   "pronunciation": {
@@ -2944,28 +3884,60 @@
   },
   "meaning": {
    "en": [
-    "not difficult"
+    "not difficult",
+    "relaxed and comfortable (an easy manner)",
+    "easily harmed or offended in compounds (easy to break)"
    ],
    "ja": [
-    "簡単な、やさしい。"
+    "難しくない、簡単な。",
+    "くつろいだ（態度）。",
+    "〜しやすい（壊れやすい）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "Easy is adjective; easily is the adverb. Take it easy means relax. Easy-going describes a relaxed person. Simple can also mean plain, not just easy.",
+   "ja": "easy は形容詞、easily は副詞。take it easy はくつろぐ。easy-going はのんびりした人。simple は「質素」の意味もある。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "This is easy. / This is easily done.",
+    "an easy question / a simple meal"
+   ],
+   "ja": [
+    "これは簡単だ／これは簡単にできる。",
+    "簡単な問題／質素な食事。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "simple",
+    "note": {
+     "en": "not complicated; plain",
+     "ja": "単純な・質素な"
+    }
+   },
+   {
+    "word": "effortless",
+    "note": {
+     "en": "done without effort",
+     "ja": "楽々できる"
+    }
+   },
+   {
+    "word": "relaxed",
+    "note": {
+     "en": "calm and comfortable",
+     "ja": "くつろいだ"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old French aisie",
-   "ja": "古フランス語 aisie から。"
+   "en": "Old French aisie, 'comfortable, at ease', from aise, 'ease'. The sense moved from comfort to lack of difficulty.",
+   "ja": "古フランス語 aisie（快適な）、aise（安楽）から。快適さから困難のなさへ意味が移った。"
   },
   "equivalents": {
    "de": [
-    "einfach"
+    "einfach / leicht"
    ],
    "it": [
     "facile"
@@ -2978,15 +3950,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "easy to use",
+    "take it easy",
+    "easy-going",
+    "make it easy",
+    "easy question"
+   ],
+   "ja": [
+    "使いやすい",
+    "くつろぐ",
+    "のんびりした",
+    "簡単にしてあげる",
+    "簡単な問題"
+   ]
   },
   "example": {
    "en": [
-    "This question is easy."
+    "This question is easy, but the next one is hard.",
+    "It is easy to learn with good examples.",
+    "Take it easy this weekend."
    ],
    "ja": [
-    "この問題は簡単です。"
+    "この問題は簡単ですが、次は難しいです。",
+    "よい例があれば学びやすいです。",
+    "今週末はくつろいでください。"
    ]
   }
  },
@@ -2997,17 +3985,21 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "noun",
+   "daily life",
+   "place"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
     "house",
-    "houses"
+    "houses",
+    "housed",
+    "housing"
    ],
    "patterns": [
-    "house"
+    "a house with + noun",
+    "move house"
    ]
   },
   "pronunciation": {
@@ -3018,24 +4010,56 @@
   },
   "meaning": {
    "en": [
-    "a building where people live"
+    "a building where people live, usually for one family",
+    "a household or family line (House of Windsor)",
+    "a theatre audience; a legislative body"
    ],
    "ja": [
-    "家、住宅。"
+    "人が住む建物、家・住宅。",
+    "家系・王家。",
+    "劇場の観客、議院。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word.",
-   "ja": "日常の基本語。"
+   "en": "House is the building; home is where you belong. A flat/apartment is one unit in a larger building. House as verb /haʊz/ means provide shelter.",
+   "ja": "house は建物、home は帰属の場所。flat/apartment は集合住宅の一戸。動詞 house /haʊz/ は収容する。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "a big house / a warm home",
+    "house /haʊs/ (noun) / house /haʊz/ (verb)"
+   ],
+   "ja": [
+    "大きな家／温かい家庭。",
+    "名詞と動詞で語尾の音が違う。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "home",
+    "note": {
+     "en": "place of belonging",
+     "ja": "家庭・故郷"
+    }
+   },
+   {
+    "word": "building",
+    "note": {
+     "en": "any structure",
+     "ja": "建物"
+    }
+   },
+   {
+    "word": "apartment",
+    "note": {
+     "en": "a flat in a building",
+     "ja": "アパート・マンションの一戸"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English hus",
-   "ja": "古英語 hus から。"
+   "en": "Old English hus, cognate with German Haus. The verb keeps the voiced sound of the old inflected forms.",
+   "ja": "古英語 hus、ドイツ語 Haus と同源。動詞には古い活用形の有声音が残る。"
   },
   "equivalents": {
    "de": [
@@ -3052,15 +4076,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "house party",
+    "move house",
+    "house key",
+    "town house",
+    "house of cards"
+   ],
+   "ja": [
+    "ホームパーティー",
+    "引っ越す",
+    "家の鍵",
+    "タウンハウス",
+    "トランプの家・もろいもの"
+   ]
   },
   "example": {
    "en": [
-    "Their house is near the park."
+    "Their house has a red door and a small garden.",
+    "We moved house last spring.",
+    "The house was full for the final performance."
    ],
    "ja": [
-    "彼らの家は公園の近くです。"
+    "彼らの家には赤いドアと小さな庭があります。",
+    "私たちは昨春引っ越しました。",
+    "最終公演は満席でした。"
    ]
   }
  },
@@ -3071,16 +4111,20 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
+   "business",
    "daily life"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "job"
+    "job",
+    "jobs"
    ],
    "patterns": [
-    "job"
+    "get/find/lose a job",
+    "a job as + role",
+    "it is my job to + verb"
    ]
   },
   "pronunciation": {
@@ -3091,49 +4135,97 @@
   },
   "meaning": {
    "en": [
-    "work you do to earn money"
+    "a paid position of work",
+    "a task to be done",
+    "a responsibility (it's my job to...)"
    ],
    "ja": [
-    "仕事、職。"
+    "給料をもらう職、仕事。",
+    "やるべき作業。",
+    "責任・役目。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "A job is one specific post; work is activity in general. Job can also be any task: a good job, job done. Lose one's job is the set phrase.",
+   "ja": "job は特定の職、work は活動全般。作業の意味もあり a good job。lose one's job が定型表現。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "I got a job. / I have work to do.",
+    "a full-time job / part-time work"
+   ],
+   "ja": [
+    "職に就いた／やる仕事がある。",
+    "フルタイムの職／パートタイムの仕事。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "work",
+    "note": {
+     "en": "activity in general",
+     "ja": "仕事全般"
+    }
+   },
+   {
+    "word": "position",
+    "note": {
+     "en": "formal: a post",
+     "ja": "職位（文語）"
+    }
+   },
+   {
+    "word": "task",
+    "note": {
+     "en": "a piece of work",
+     "ja": "作業・課題"
+    }
+   }
+  ],
   "etymology": {
-   "en": "origin uncertain",
-   "ja": "由来は不確か。"
+   "en": "Origin uncertain; appears in the 16th century meaning a piece of work, perhaps from Old French jobe. The employment sense is later.",
+   "ja": "由来不確か。16世紀に「一仕事」の意味で現れ、古フランス語 jobe 由来か。雇用先の意味は後。"
   },
   "equivalents": {
    "de": [
-    "Job"
+    "Job / Arbeit"
    ],
    "it": [
     "lavoro"
    ],
    "fr": [
-    "emploi"
+    "emploi / travail"
    ],
    "es": [
-    "trabajo"
+    "trabajo / empleo"
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "get a job",
+    "lose a job",
+    "full-time job",
+    "job interview",
+    "good job"
+   ],
+   "ja": [
+    "仕事を得る",
+    "仕事を失う",
+    "フルタイムの仕事",
+    "就職面接",
+    "よくやった"
+   ]
   },
   "example": {
    "en": [
-    "She got a new job at a hospital."
+    "She got a new job at a hospital, not at a school.",
+    "Finding a job takes time and patience.",
+    "Good job! You finished early."
    ],
    "ja": [
-    "彼女は病院で新しい仕事に就きました。"
+    "彼女は学校ではなく病院で新しい仕事に就きました。",
+    "仕事探しには時間と忍耐が要ります。",
+    "よくやった！早く終わったね。"
    ]
   }
  },
@@ -3144,16 +4236,19 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
+   "time",
    "daily life"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "morning"
+    "morning",
+    "mornings"
    ],
    "patterns": [
-    "morning"
+    "in the morning",
+    "on + day + morning"
    ]
   },
   "pronunciation": {
@@ -3164,24 +4259,47 @@
   },
   "meaning": {
    "en": [
-    "the early part of the day"
+    "the early part of the day, from sunrise to noon",
+    "the start of something (the morning of life)"
    ],
    "ja": [
-    "朝、午前。"
+    "日の出から正午まで、朝・午前。",
+    "始まり（人生の朝）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "In the morning, but on Monday morning. Good morning is the greeting until noon. Morning contrasts with afternoon and evening, not just night.",
+   "ja": "in the morning だが on Monday morning。挨拶は正午まで good morning。afternoon、evening とも対比する。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "in the morning / on Monday morning",
+    "good morning / good afternoon"
+   ],
+   "ja": [
+    "朝に／月曜の朝に。",
+    "おはようございます／こんにちは。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "dawn",
+    "note": {
+     "en": "first light of day",
+     "ja": "夜明け"
+    }
+   },
+   {
+    "word": "forenoon",
+    "note": {
+     "en": "old-fashioned: morning",
+     "ja": "午前（古風）"
+    }
+   }
+  ],
   "etymology": {
-   "en": "morn + -ing",
-   "ja": "morn + -ing から。"
+   "en": "From morn + -ing, on the pattern of evening. Morn itself is Old English morgen, cognate with German Morgen and tomorrow's morrow.",
+   "ja": "morn + -ing で evening にならった形。morn は古英語 morgen、ドイツ語 Morgen や morrow と同源。"
   },
   "equivalents": {
    "de": [
@@ -3198,15 +4316,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "good morning",
+    "in the morning",
+    "Monday morning",
+    "morning coffee",
+    "early morning"
+   ],
+   "ja": [
+    "おはようございます",
+    "朝に",
+    "月曜の朝",
+    "朝のコーヒー",
+    "早朝"
+   ]
   },
   "example": {
    "en": [
-    "The sun rises in the morning."
+    "The sun rises in the morning and sets in the evening.",
+    "I drink coffee every morning.",
+    "Good morning, everyone."
    ],
    "ja": [
-    "太陽は朝に昇ります。"
+    "太陽は朝に昇り、夕方に沈みます。",
+    "私は毎朝コーヒーを飲みます。",
+    "皆さん、おはようございます。"
    ]
   }
  },
@@ -3217,16 +4351,20 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
+   "time",
    "daily life"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "night"
+    "night",
+    "nights"
    ],
    "patterns": [
-    "night"
+    "at night",
+    "on + day + night",
+    "last night"
    ]
   },
   "pronunciation": {
@@ -3237,24 +4375,54 @@
   },
   "meaning": {
    "en": [
-    "the dark part of the day"
+    "the dark part of the day, from sunset to sunrise",
+    "an evening event (a night at the theatre)"
    ],
    "ja": [
-    "夜。"
+    "日没から日の出まで、夜。",
+    "夜の催し（観劇の夜）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "At night, but on Monday night. Good night is said when leaving or going to bed, not as a greeting on arrival (that is good evening).",
+   "ja": "at night だが on Monday night。good night は別れ・就寝時の挨拶で、出会いの挨拶は good evening。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "at night / on Friday night",
+    "good evening (arriving) / good night (leaving)"
+   ],
+   "ja": [
+    "夜に／金曜の夜に。",
+    "こんばんは（到着時）／おやすみなさい（別れ時）。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "evening",
+    "note": {
+     "en": "early night hours",
+     "ja": "夕方・晩"
+    }
+   },
+   {
+    "word": "midnight",
+    "note": {
+     "en": "12 o'clock at night",
+     "ja": "真夜中"
+    }
+   },
+   {
+    "word": "darkness",
+    "note": {
+     "en": "absence of light",
+     "ja": "暗闇"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English niht",
-   "ja": "古英語 niht から。"
+   "en": "Old English niht, cognate with German Nacht, Latin nox and Greek nyx. The gh was once pronounced.",
+   "ja": "古英語 niht。ドイツ語 Nacht、ラテン語 nox、ギリシャ語 nyx と同源。gh は昔発音された。"
   },
   "equivalents": {
    "de": [
@@ -3271,15 +4439,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "at night",
+    "good night",
+    "last night",
+    "night sky",
+    "all night"
+   ],
+   "ja": [
+    "夜に",
+    "おやすみなさい",
+    "昨夜",
+    "夜空",
+    "一晩中"
+   ]
   },
   "example": {
    "en": [
-    "Stars shine at night."
+    "Stars shine at night when the sky is clear.",
+    "We stayed up all night talking.",
+    "Good night, sleep well."
    ],
    "ja": [
-    "星は夜に輝きます。"
+    "空が晴れると星は夜に輝きます。",
+    "私たちは一晩中話していました。",
+    "おやすみなさい、よく眠ってね。"
    ]
   }
  },
@@ -3290,7 +4474,9 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "adverb",
+   "noun",
+   "time",
    "daily life"
   ],
   "grammar": {
@@ -3299,7 +4485,8 @@
     "today"
    ],
    "patterns": [
-    "today"
+    "today is + day",
+    "today's + noun"
    ]
   },
   "pronunciation": {
@@ -3310,24 +4497,47 @@
   },
   "meaning": {
    "en": [
-    "this present day"
+    "this present day",
+    "the present time or era"
    ],
    "ja": [
-    "今日。"
+    "この日、今日。",
+    "現在・現代。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Today as adverb needs no preposition. Today's + noun shows possession. In the quiz sense, today is fixed by the date of speaking, unlike tomorrow/yesterday.",
+   "ja": "副詞では前置詞不要。today's + 名詞で所有。話す日で決まる点が tomorrow/yesterday との違い。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "Today is Wednesday. / Tomorrow is Thursday.",
+    "today's news / the news today"
+   ],
+   "ja": [
+    "今日は水曜日／明日は木曜日。",
+    "今日のニュース（どちらも可）。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "nowadays",
+    "note": {
+     "en": "in the present era",
+     "ja": "最近では"
+    }
+   },
+   {
+    "word": "presently",
+    "note": {
+     "en": "soon (US) / now (UK formal)",
+     "ja": "まもなく／現在"
+    }
+   }
+  ],
   "etymology": {
-   "en": "to + day",
-   "ja": "to + day から。"
+   "en": "Old English to daeg, literally 'on this day'. The to- is the same as in tomorrow and tonight.",
+   "ja": "古英語 to daeg、文字どおり「この日に」。to- は tomorrow、tonight と同じ。"
   },
   "equivalents": {
    "de": [
@@ -3344,15 +4554,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "today's news",
+    "later today",
+    "from today",
+    "today is",
+    "as of today"
+   ],
+   "ja": [
+    "今日のニュース",
+    "今日の後で",
+    "今日から",
+    "今日は",
+    "今日現在で"
+   ]
   },
   "example": {
    "en": [
-    "Today is Wednesday, not Tuesday."
+    "Today is Wednesday, not Tuesday or Thursday.",
+    "I am busy today, but free tomorrow.",
+    "Today's children grow up with smartphones."
    ],
    "ja": [
-    "今日は火曜日ではなく水曜日です。"
+    "今日は火曜日でも木曜日でもなく水曜日です。",
+    "今日は忙しいですが、明日は空いています。",
+    "現代の子どもはスマートフォンと育ちます。"
    ]
   }
  },
@@ -3363,7 +4589,9 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "adverb",
+   "noun",
+   "time",
    "daily life"
   ],
   "grammar": {
@@ -3372,7 +4600,8 @@
     "tomorrow"
    ],
    "patterns": [
-    "tomorrow"
+    "tomorrow is + day",
+    "tomorrow's + noun"
    ]
   },
   "pronunciation": {
@@ -3383,24 +4612,47 @@
   },
   "meaning": {
    "en": [
-    "the day after today"
+    "the day after today",
+    "the near future"
    ],
    "ja": [
-    "明日。"
+    "今日の次の日、明日。",
+    "近い将来。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Tomorrow needs no preposition as adverb. The day after tomorrow is a set phrase. See you tomorrow is the standard farewell.",
+   "ja": "副詞では前置詞不要。the day after tomorrow は明後日。see you tomorrow が定番の別れの挨拶。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "Tomorrow is Thursday. / Today is Wednesday.",
+    "tomorrow morning / yesterday morning"
+   ],
+   "ja": [
+    "明日は木曜日／今日は水曜日。",
+    "明日の朝／昨日の朝。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "next day",
+    "note": {
+     "en": "the following day (narrative)",
+     "ja": "翌日"
+    }
+   },
+   {
+    "word": "future",
+    "note": {
+     "en": "time to come",
+     "ja": "未来"
+    }
+   }
+  ],
   "etymology": {
-   "en": "to + morrow",
-   "ja": "to + morrow から。"
+   "en": "Old English to morgen, 'on the morrow'. Morrow meant morning, so tomorrow was first 'in the morning', then the next day.",
+   "ja": "古英語 to morgen（明朝に）。morrow は朝を意味し、tomorrow はまず「明朝」、後に「翌日」になった。"
   },
   "equivalents": {
    "de": [
@@ -3417,15 +4669,29 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "see you tomorrow",
+    "tomorrow morning",
+    "day after tomorrow",
+    "from tomorrow"
+   ],
+   "ja": [
+    "また明日",
+    "明日の朝",
+    "明後日",
+    "明日から"
+   ]
   },
   "example": {
    "en": [
-    "Tomorrow comes after today."
+    "Tomorrow comes after today, so let's prepare tonight.",
+    "See you tomorrow at nine.",
+    "Tomorrow's weather will be sunny."
    ],
    "ja": [
-    "明日は今日の次の日です。"
+    "明日は今日の次に来るので、今夜準備しましょう。",
+    "明日9時に会いましょう。",
+    "明日の天気は晴れるでしょう。"
    ]
   }
  },
@@ -3436,7 +4702,9 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "adverb",
+   "noun",
+   "time",
    "daily life"
   ],
   "grammar": {
@@ -3445,7 +4713,8 @@
     "yesterday"
    ],
    "patterns": [
-    "yesterday"
+    "yesterday was + day",
+    "yesterday's + noun"
    ]
   },
   "pronunciation": {
@@ -3456,24 +4725,47 @@
   },
   "meaning": {
    "en": [
-    "the day before today"
+    "the day before today",
+    "the recent past"
    ],
    "ja": [
-    "昨日。"
+    "今日の前の日、昨日。",
+    "近い過去。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Yesterday pairs with past tense verbs. The day before yesterday is a set phrase. Yesterday's + noun for possession.",
+   "ja": "過去形の動詞と組む。the day before yesterday は一昨日。所有は yesterday's + 名詞。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "Yesterday was Tuesday. / Tomorrow will be Thursday.",
+    "yesterday morning / tomorrow morning"
+   ],
+   "ja": [
+    "昨日は火曜日だった／明日は木曜日だろう。",
+    "昨日の朝／明日の朝。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "last day",
+    "note": {
+     "en": "final day (different meaning)",
+     "ja": "最終日"
+    }
+   },
+   {
+    "word": "past",
+    "note": {
+     "en": "time gone by",
+     "ja": "過去"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English geostran daeg",
-   "ja": "古英語 geostran daeg から。"
+   "en": "Old English geostran daeg, 'the day just gone'. Geostra is cognate with German gestern and Latin heri.",
+   "ja": "古英語 geostran daeg（過ぎ去った日）。geostra はドイツ語 gestern、ラテン語 heri と同源。"
   },
   "equivalents": {
    "de": [
@@ -3490,15 +4782,29 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "yesterday morning",
+    "day before yesterday",
+    "yesterday's news",
+    "born yesterday (naive)"
+   ],
+   "ja": [
+    "昨日の朝",
+    "一昨日",
+    "昨日のニュース",
+    "世間知らず（慣用）"
+   ]
   },
   "example": {
    "en": [
-    "Yesterday was the day before today."
+    "Yesterday was the day before today, and it rained.",
+    "I met her yesterday at the station.",
+    "Yesterday's meeting was cancelled."
    ],
    "ja": [
-    "昨日は今日の前の日でした。"
+    "昨日は今日の前の日で、雨が降りました。",
+    "昨日駅で彼女に会いました。",
+    "昨日の会議は中止になりました。"
    ]
   }
  },
@@ -3509,16 +4815,23 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "verb",
+   "noun",
+   "daily life",
+   "movement"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "walk"
+    "walk",
+    "walks",
+    "walked",
+    "walking"
    ],
    "patterns": [
-    "walk"
+    "walk to + place",
+    "go for a walk",
+    "walk + dog"
    ]
   },
   "pronunciation": {
@@ -3529,28 +4842,60 @@
   },
   "meaning": {
    "en": [
-    "to move on foot slowly"
+    "to move on foot at a steady pace",
+    "a journey on foot; a stroll",
+    "to take a dog out for exercise"
    ],
    "ja": [
-    "歩く。"
+    "一定の速さで歩く。",
+    "徒歩の行程、散歩。",
+    "犬を散歩させる。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Walk is slower than run and implies steps on the ground. Walk to a place, go for a walk. A walk can also be a path or route.",
+   "ja": "run より遅く、足で進むことを含む。walk to a place、go for a walk。散歩道の意味もある。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "We walked to school. / We ran to school.",
+    "go for a walk / go for a drive"
+   ],
+   "ja": [
+    "歩いて学校へ行った／走って行った。",
+    "散歩に行く／ドライブに行く。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "stroll",
+    "note": {
+     "en": "walk slowly for pleasure",
+     "ja": "ぶらぶら歩く"
+    }
+   },
+   {
+    "word": "hike",
+    "note": {
+     "en": "walk far in nature",
+     "ja": "ハイキングする"
+    }
+   },
+   {
+    "word": "march",
+    "note": {
+     "en": "walk in step, like soldiers",
+     "ja": "行進する"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English wealcan",
-   "ja": "古英語 wealcan から。"
+   "en": "Old English wealcan, 'to roll, toss', later 'to move about, journey'. The modern sense settled in Middle English.",
+   "ja": "古英語 wealcan（転がる、揺れる）から「動き回る、旅する」へ。現代の意味は中英語で定まった。"
   },
   "equivalents": {
    "de": [
-    "gehen"
+    "gehen / laufen"
    ],
    "it": [
     "camminare"
@@ -3563,15 +4908,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "go for a walk",
+    "walk to school",
+    "walk the dog",
+    "walking shoes",
+    "a short walk"
+   ],
+   "ja": [
+    "散歩に行く",
+    "歩いて通学する",
+    "犬を散歩させる",
+    "ウォーキングシューズ",
+    "短い散歩"
+   ]
   },
   "example": {
    "en": [
-    "We walk to the station every day."
+    "We walk to the station every morning instead of taking a bus.",
+    "Let's go for a walk after dinner.",
+    "He walks his dog twice a day."
    ],
    "ja": [
-    "私たちは毎日駅まで歩きます。"
+    "私たちはバスではなく毎朝駅まで歩きます。",
+    "夕食後に散歩に行きましょう。",
+    "彼は一日二回犬を散歩させます。"
    ]
   }
  },
@@ -3582,16 +4943,23 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "verb",
+   "daily life",
+   "movement",
+   "business"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "run"
+    "run",
+    "runs",
+    "ran",
+    "running"
    ],
    "patterns": [
-    "run"
+    "run to + place",
+    "run + business",
+    "run out of + noun"
    ]
   },
   "pronunciation": {
@@ -3602,28 +4970,60 @@
   },
   "meaning": {
    "en": [
-    "to move fast on foot"
+    "to move fast on foot, both feet off the ground at times",
+    "to operate or manage (run a shop)",
+    "to flow (water runs); to continue (the play runs)"
    ],
    "ja": [
-    "走る。"
+    "速く走る。",
+    "経営・運営する（店を経営する）。",
+    "流れる、続く（公演が続く）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Run–ran–run. Run a business means manage it. Run out of means have none left. A run is also a point in baseball/cricket.",
+   "ja": "run–ran–run。run a business は経営する。run out of は切らす。野球の得点も run。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "He ran home. / He walked home.",
+    "run a shop / run to the shop"
+   ],
+   "ja": [
+    "走って帰った／歩いて帰った。",
+    "店を経営する／店へ走る。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "jog",
+    "note": {
+     "en": "run slowly for exercise",
+     "ja": "ジョギングする"
+    }
+   },
+   {
+    "word": "sprint",
+    "note": {
+     "en": "run at full speed briefly",
+     "ja": "全力疾走する"
+    }
+   },
+   {
+    "word": "manage",
+    "note": {
+     "en": "run an organization",
+     "ja": "経営・管理する"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English rinnan",
-   "ja": "古英語 rinnan から。"
+   "en": "Old English rinnan, with metathesis giving run beside the older rin- forms. German rinnen (flow) is cognate.",
+   "ja": "古英語 rinnan。音位転換で run となった。ドイツ語 rinnen（流れる）と同源。"
   },
   "equivalents": {
    "de": [
-    "laufen"
+    "laufen / rennen"
    ],
    "it": [
     "correre"
@@ -3636,15 +5036,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "run fast",
+    "go for a run",
+    "run a business",
+    "run out of",
+    "in the long run"
+   ],
+   "ja": [
+    "速く走る",
+    "ランニングに行く",
+    "事業を経営する",
+    "切らす",
+    "長い目で見れば"
+   ]
   },
   "example": {
    "en": [
-    "He can run faster than a bicycle."
+    "He can run faster than a bicycle, but not faster than a train.",
+    "She runs a small café near the station.",
+    "We have run out of milk."
    ],
    "ja": [
-    "彼は自転車より速く走れます。"
+    "彼は自転車より速く走れますが、電車よりは速くありません。",
+    "彼女は駅の近くで小さなカフェを経営しています。",
+    "牛乳を切らしてしまいました。"
    ]
   }
  },
@@ -3655,16 +5071,22 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "verb",
+   "noun",
    "daily life"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "watch"
+    "watch",
+    "watches",
+    "watched",
+    "watching"
    ],
    "patterns": [
-    "watch"
+    "watch + film/TV",
+    "watch out",
+    "watch over + person"
    ]
   },
   "pronunciation": {
@@ -3675,49 +5097,97 @@
   },
   "meaning": {
    "en": [
-    "to look at something for a time"
+    "to look at something for a period, esp. moving things",
+    "to guard or keep an eye on",
+    "a small clock worn on the wrist"
    ],
    "ja": [
-    "見る、観る。"
+    "しばらく見る、特に動くものを観る。",
+    "見守る・監視する。",
+    "腕時計。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Watch implies duration and attention: watch TV, watch a film. Look at is directing eyes; see is perception. Watch out means be careful.",
+   "ja": "watch は時間と注意を含む：watch TV、watch a film。look at は視線を向ける、see は知覚。watch out は気をつけて。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "Watch the film. / Look at the poster.",
+    "I see a bird. / I watch birds every morning."
+   ],
+   "ja": [
+    "映画を観る／ポスターを見る。",
+    "鳥が見える／毎朝鳥を観察する。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "look at",
+    "note": {
+     "en": "direct eyes toward",
+     "ja": "見る"
+    }
+   },
+   {
+    "word": "see",
+    "note": {
+     "en": "perceive with eyes",
+     "ja": "見える"
+    }
+   },
+   {
+    "word": "observe",
+    "note": {
+     "en": "watch carefully, scientifically",
+     "ja": "観察する"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English waeccan",
-   "ja": "古英語 waeccan から。"
+   "en": "Old English waeccan, 'to be awake, keep guard'. The wristwatch is named from the night watchman's rounds.",
+   "ja": "古英語 waeccan（起きている、見張る）。腕時計は夜警の巡回にちなむ。"
   },
   "equivalents": {
    "de": [
-    "anschauen"
+    "anschauen / Uhr"
    ],
    "it": [
-    "guardare"
+    "guardare / orologio"
    ],
    "fr": [
-    "regarder"
+    "regarder / montre"
    ],
    "es": [
-    "mirar"
+    "mirar / reloj"
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "watch TV",
+    "watch a movie",
+    "watch out",
+    "wrist watch",
+    "watch over"
+   ],
+   "ja": [
+    "テレビを観る",
+    "映画を観る",
+    "気をつけて",
+    "腕時計",
+    "見守る"
+   ]
   },
   "example": {
    "en": [
-    "We watch movies on weekends."
+    "We watch movies on weekends, not on weekday nights.",
+    "Watch out! The floor is wet.",
+    "My watch says three o'clock."
    ],
    "ja": [
-    "私たちは週末に映画を観ます。"
+    "私たちは平日の夜ではなく週末に映画を観ます。",
+    "気をつけて！床が濡れています。",
+    "私の腕時計は3時を指しています。"
    ]
   }
  },
@@ -3728,16 +5198,22 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "verb",
+   "adjective",
    "daily life"
   ],
   "grammar": {
    "pos": "verb / adjective",
    "forms": [
-    "open"
+    "open",
+    "opens",
+    "opened",
+    "opening"
    ],
    "patterns": [
-    "open"
+    "open + door/book",
+    "open at + time",
+    "be open to + noun"
    ]
   },
   "pronunciation": {
@@ -3748,49 +5224,97 @@
   },
   "meaning": {
    "en": [
-    "to move a door or lid so it is not closed"
+    "to move a door, lid or cover so it is not closed",
+    "to start operating (a shop opens)",
+    "not closed; available; frank (an open person)"
    ],
    "ja": [
-    "開ける、開いている。"
+    "ドアや蓋を開ける。",
+    "営業・開始する（店が開く）。",
+    "開いている、利用できる、率直な。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Open is verb and adjective; opposite is close (verb) / closed (adjective). Open a book, open an account, open to the public.",
+   "ja": "動詞と形容詞。反対は close（動詞）/ closed（形容詞）。open a book、open an account、open to the public。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "Open the door. / The door is open.",
+    "The shop opens at nine. / The shop is closed on Sundays."
+   ],
+   "ja": [
+    "ドアを開けて／ドアが開いている。",
+    "店は9時に開く／日曜は閉まっている。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "unlock",
+    "note": {
+     "en": "open with a key",
+     "ja": "鍵を開ける"
+    }
+   },
+   {
+    "word": "launch",
+    "note": {
+     "en": "start a business/product",
+     "ja": "立ち上げる"
+    }
+   },
+   {
+    "word": "frank",
+    "note": {
+     "en": "honest and direct",
+     "ja": "率直な"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English openian",
-   "ja": "古英語 openian から。"
+   "en": "Old English openian, from open, 'not closed', related to up: what is opened is lifted up.",
+   "ja": "古英語 openian、open（閉じていない）から。up と関係し、開けることは持ち上げることだった。"
   },
   "equivalents": {
    "de": [
-    "öffnen"
+    "öffnen / offen"
    ],
    "it": [
-    "aprire"
+    "aprire / aperto"
    ],
    "fr": [
-    "ouvrir"
+    "ouvrir / ouvert"
    ],
    "es": [
-    "abrir"
+    "abrir / abierto"
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "open the door",
+    "open a shop",
+    "open to the public",
+    "open mind",
+    "in the open air"
+   ],
+   "ja": [
+    "ドアを開ける",
+    "店を開く",
+    "一般公開",
+    "開かれた心",
+    "屋外で"
+   ]
   },
   "example": {
    "en": [
-    "Please open the window for fresh air."
+    "Please open the window to let fresh air in.",
+    "The museum opens at ten every day.",
+    "She is open about her feelings."
    ],
    "ja": [
-    "新鮮な空気のために窓を開けてください。"
+    "新鮮な空気を入れるため窓を開けてください。",
+    "博物館は毎日10時に開きます。",
+    "彼女は自分の気持ちに率直です。"
    ]
   }
  },
@@ -3801,16 +5325,22 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "verb",
+   "noun",
    "daily life"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "start"
+    "start",
+    "starts",
+    "started",
+    "starting"
    ],
    "patterns": [
-    "start"
+    "start to + verb",
+    "start + verb-ing",
+    "start at + time"
    ]
   },
   "pronunciation": {
@@ -3821,49 +5351,97 @@
   },
   "meaning": {
    "en": [
-    "to begin"
+    "to begin doing or happening",
+    "to leave on a journey; to set in motion",
+    "the beginning point"
    ],
    "ja": [
-    "始める、始まる。"
+    "始める、始まる。",
+    "出発する、動かし始める。",
+    "開始点。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Start and begin are near-synonyms; start is more common in speech and for machines/journeys. Start to do / start doing both work.",
+   "ja": "begin とほぼ同義だが start は口語や機械・出発に多い。start to do / start doing どちらも可。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "The film starts at seven. / The film begins at seven.",
+    "start the car / begin the car (wrong)"
+   ],
+   "ja": [
+    "どちらも映画が7時に始まる。",
+    "車を始動するは start のみ。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "begin",
+    "note": {
+     "en": "more formal: start",
+     "ja": "始める（やや文語）"
+    }
+   },
+   {
+    "word": "launch",
+    "note": {
+     "en": "start a product/project",
+     "ja": "立ち上げる"
+    }
+   },
+   {
+    "word": "commence",
+    "note": {
+     "en": "formal: begin",
+     "ja": "開始する（文語）"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English styrtan",
-   "ja": "古英語 styrtan から。"
+   "en": "Old English styrtan, 'to leap up'. Starting was first a sudden movement, like a horse startled.",
+   "ja": "古英語 styrtan（跳び上がる）。start はもと、驚いた馬のような急な動きだった。"
   },
   "equivalents": {
    "de": [
-    "anfangen"
+    "anfangen / starten"
    ],
    "it": [
-    "iniziare"
+    "iniziare / partire"
    ],
    "fr": [
     "commencer"
    ],
    "es": [
-    "empezar"
+    "empezar / comenzar"
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "start work",
+    "start to rain",
+    "from the start",
+    "start over",
+    "head start"
+   ],
+   "ja": [
+    "仕事を始める",
+    "雨が降り始める",
+    "最初から",
+    "やり直す",
+    "先行・有利な出発"
+   ]
   },
   "example": {
    "en": [
-    "The movie will start at seven."
+    "The movie will start at seven, so let's leave now.",
+    "It started to rain on our way home.",
+    "She started learning German last year."
    ],
    "ja": [
-    "映画は7時に始まります。"
+    "映画は7時に始まるので、今出ましょう。",
+    "帰り道に雨が降り始めました。",
+    "彼女は昨年ドイツ語を学び始めました。"
    ]
   }
  },
@@ -3874,16 +5452,22 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "verb",
+   "noun",
    "daily life"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "finish"
+    "finish",
+    "finishes",
+    "finished",
+    "finishing"
    ],
    "patterns": [
-    "finish"
+    "finish + verb-ing",
+    "finish + noun",
+    "be finished with + noun"
    ]
   },
   "pronunciation": {
@@ -3894,49 +5478,97 @@
   },
   "meaning": {
    "en": [
-    "to complete; to end"
+    "to complete something",
+    "to come to an end",
+    "the end or final part; a surface coating"
    ],
    "ja": [
-    "終える、終わる。"
+    "何かを完了する、終える。",
+    "終わる。",
+    "終わり・最終部、仕上げ・塗装。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Finish + verb-ing (finish reading), not finish to read. Finish with means stop using. Opposite is start/begin.",
+   "ja": "finish + 動名詞（finish reading）で、finish to read とは言わない。finish with は使い終える。反対は start/begin。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "Finish your homework. / Start your homework.",
+    "I finished reading. / I finished to read (wrong)"
+   ],
+   "ja": [
+    "宿題を終えなさい／宿題を始めなさい。",
+    "読み終えたは動名詞で。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "complete",
+    "note": {
+     "en": "finish fully",
+     "ja": "完了する"
+    }
+   },
+   {
+    "word": "end",
+    "note": {
+     "en": "come to a close",
+     "ja": "終わる"
+    }
+   },
+   {
+    "word": "conclude",
+    "note": {
+     "en": "formal: finish",
+     "ja": "結論づける・終える"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Latin finis, end",
-   "ja": "ラテン語 finis（終わり）から。"
+   "en": "Latin finis, 'end, boundary', through Old French fenir. Finish and final/finance share the root.",
+   "ja": "ラテン語 finis（終わり、境界）から古フランス語 fenir 経由。final、finance と同根。"
   },
   "equivalents": {
    "de": [
-    "beenden"
+    "beenden / fertig werden"
    ],
    "it": [
     "finire"
    ],
    "fr": [
-    "finir"
+    "finir / terminer"
    ],
    "es": [
-    "terminar"
+    "terminar / acabar"
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "finish work",
+    "finish reading",
+    "finished product",
+    "finish line",
+    "finish with"
+   ],
+   "ja": [
+    "仕事を終える",
+    "読み終える",
+    "完成品",
+    "ゴールライン",
+    "使い終える"
+   ]
   },
   "example": {
    "en": [
-    "I will finish my homework before dinner."
+    "I will finish my homework before dinner, not after.",
+    "The concert finished at ten.",
+    "Are you finished with this pen?"
    ],
    "ja": [
-    "夕食前に宿題を終えます。"
+    "夕食の後ではなく前に宿題を終えます。",
+    "コンサートは10時に終わりました。",
+    "このペンは使い終わりましたか。"
    ]
   }
  },
@@ -3947,16 +5579,22 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "verb",
+   "daily life",
+   "language"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "ask"
+    "ask",
+    "asks",
+    "asked",
+    "asking"
    ],
    "patterns": [
-    "ask"
+    "ask + person + question",
+    "ask for + noun",
+    "ask + person + to + verb"
    ]
   },
   "pronunciation": {
@@ -3967,49 +5605,97 @@
   },
   "meaning": {
    "en": [
-    "to say a question; to request"
+    "to put a question",
+    "to request something",
+    "to invite (ask someone to dinner)"
    ],
    "ja": [
-    "尋ねる、頼む。"
+    "質問する、尋ねる。",
+    "頼む、求める。",
+    "招待する（夕食に誘う）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Ask a question, ask a person, ask for a thing, ask someone to do something. Ask about a topic. Answer is the opposite direction.",
+   "ja": "ask a question、ask a person、ask for a thing、ask someone to do。ask about a topic。反対方向は answer。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "Ask me a question. / Ask for help.",
+    "She asked me to wait. / She told me to wait."
+   ],
+   "ja": [
+    "私に質問して／助けを求めて。",
+    "彼女は待つよう頼んだ／待つよう言った。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "inquire",
+    "note": {
+     "en": "formal: ask",
+     "ja": "尋ねる（文語）"
+    }
+   },
+   {
+    "word": "request",
+    "note": {
+     "en": "formal: ask for",
+     "ja": "要請する"
+    }
+   },
+   {
+    "word": "invite",
+    "note": {
+     "en": "ask someone to come",
+     "ja": "招待する"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English ascian",
-   "ja": "古英語 ascian から。"
+   "en": "Old English ascian. The ask/aks variation is ancient: both forms existed in Old English, and aks survives in some dialects.",
+   "ja": "古英語 ascian。ask/aks の揺れは古く、古英語にも両形があり、aks は一部方言に残る。"
   },
   "equivalents": {
    "de": [
-    "fragen"
+    "fragen / bitten"
    ],
    "it": [
-    "chiedere"
+    "chiedere / domandare"
    ],
    "fr": [
     "demander"
    ],
    "es": [
-    "preguntar"
+    "preguntar / pedir"
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "ask a question",
+    "ask for help",
+    "ask about",
+    "ask someone out",
+    "ask permission"
+   ],
+   "ja": [
+    "質問する",
+    "助けを求める",
+    "〜について尋ねる",
+    "デートに誘う",
+    "許可を求める"
+   ]
   },
   "example": {
    "en": [
-    "Can I ask you a question?"
+    "Can I ask you a question about this word?",
+    "She asked for a glass of water.",
+    "He asked me to dinner on Friday."
    ],
    "ja": [
-    "質問してもいいですか。"
+    "この単語について質問してもいいですか。",
+    "彼女は水を一杯頼みました。",
+    "彼は金曜の夕食に私を誘いました。"
    ]
   }
  },
@@ -4020,16 +5706,22 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "noun",
+   "verb",
+   "daily life",
+   "language"
   ],
   "grammar": {
    "pos": "noun / verb",
    "forms": [
-    "answer"
+    "answer",
+    "answers",
+    "answered",
+    "answering"
    ],
    "patterns": [
-    "answer"
+    "answer + question",
+    "the answer to + noun"
    ]
   },
   "pronunciation": {
@@ -4040,24 +5732,56 @@
   },
   "meaning": {
    "en": [
-    "a reply to a question; to reply"
+    "a reply to a question",
+    "to reply; to respond to a phone or door",
+    "a solution to a problem"
    ],
    "ja": [
-    "答え、答える。"
+    "質問への返答、答え。",
+    "答える、電話・ドアに出る。",
+    "問題の解決策。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Answer a question (no preposition), answer to a name. Reply is more for letters/messages; response is formal. The answer to a problem.",
+   "ja": "answer a question（前置詞なし）、answer to a name。reply は手紙・メッセージ、response は文語。the answer to a problem。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "Answer the question. / Reply to the email.",
+    "the answer to the problem / the solution"
+   ],
+   "ja": [
+    "質問に答える／メールに返信する。",
+    "問題の答え／解決策。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "reply",
+    "note": {
+     "en": "respond in writing/speech",
+     "ja": "返信・返答"
+    }
+   },
+   {
+    "word": "response",
+    "note": {
+     "en": "formal: an answer",
+     "ja": "応答（文語）"
+    }
+   },
+   {
+    "word": "solution",
+    "note": {
+     "en": "answer to a problem",
+     "ja": "解決策"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old English andswaru",
-   "ja": "古英語 andswaru から。"
+   "en": "Old English andswaru, 'a swearing against': and- (against) + swaru (oath). An answer was first a formal defence.",
+   "ja": "古英語 andswaru（対して誓うこと）：and-（対して）+ swaru（誓い）。答えはもと正式な弁明だった。"
   },
   "equivalents": {
    "de": [
@@ -4074,15 +5798,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "answer a question",
+    "answer the phone",
+    "answer the door",
+    "right answer",
+    "answer back"
+   ],
+   "ja": [
+    "質問に答える",
+    "電話に出る",
+    "ドアに出る（来客に応じる）",
+    "正解",
+    "言い返す"
+   ]
   },
   "example": {
    "en": [
-    "Please answer the question."
+    "Please answer the question in English, not in Japanese.",
+    "Nobody answered the phone.",
+    "Exercise is one answer to stress."
    ],
    "ja": [
-    "質問に答えてください。"
+    "日本語ではなく英語で質問に答えてください。",
+    "誰も電話に出ませんでした。",
+    "運動はストレスへの一つの答えです。"
    ]
   }
  },
@@ -4093,16 +5833,18 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
    "daily life"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "problem"
+    "problem",
+    "problems"
    ],
    "patterns": [
-    "problem"
+    "a problem with + noun",
+    "solve a problem"
    ]
   },
   "pronunciation": {
@@ -4113,24 +5855,56 @@
   },
   "meaning": {
    "en": [
-    "something difficult to deal with"
+    "a difficulty that needs solving",
+    "a question in mathematics or logic",
+    "trouble or annoyance (no problem)"
    ],
    "ja": [
-    "問題。"
+    "解決すべき困難、問題。",
+    "数学・論理の問題。",
+    "面倒・迷惑（no problem は大丈夫）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "A problem with something, a problem for a person. Issue is softer and more formal; trouble is uncountable difficulty. No problem means 'you're welcome / it's fine'.",
+   "ja": "a problem with something、a problem for a person。issue は柔らかく文語的、trouble は不可算の困難。no problem は「どういたしまして・大丈夫」。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "a math problem / a personal problem",
+    "No problem. / No trouble at all."
+   ],
+   "ja": [
+    "数学の問題／個人的な問題。",
+    "どちらも「大丈夫です」。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "issue",
+    "note": {
+     "en": "a topic or difficulty, softer",
+     "ja": "問題・論点"
+    }
+   },
+   {
+    "word": "trouble",
+    "note": {
+     "en": "difficulty, uncountable",
+     "ja": "困難・面倒"
+    }
+   },
+   {
+    "word": "difficulty",
+    "note": {
+     "en": "hardness or a hard thing",
+     "ja": "難しさ・困難"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Greek problema",
-   "ja": "ギリシャ語 problema から。"
+   "en": "Greek problema, 'something thrown forward', from pro- (forward) + ballein (throw). A problem is thrown in front of you.",
+   "ja": "ギリシャ語 problema（前に投げられたもの）：pro-（前へ）+ ballein（投げる）。問題は目の前に投げ出されたもの。"
   },
   "equivalents": {
    "de": [
@@ -4147,15 +5921,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "solve a problem",
+    "have a problem",
+    "no problem",
+    "problem solving",
+    "big problem"
+   ],
+   "ja": [
+    "問題を解決する",
+    "問題を抱える",
+    "大丈夫です",
+    "問題解決",
+    "大きな問題"
+   ]
   },
   "example": {
    "en": [
-    "We need to solve this problem."
+    "We need to solve this problem before Friday.",
+    "The math problem was harder than it looked.",
+    "'Thank you.' 'No problem.'"
    ],
    "ja": [
-    "この問題を解決する必要があります。"
+    "金曜までにこの問題を解決する必要があります。",
+    "その数学の問題は見た目より難しかったです。",
+    "「ありがとう」「どういたしまして」"
    ]
   }
  },
@@ -4166,16 +5956,19 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
    "daily life"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "idea"
+    "idea",
+    "ideas"
    ],
    "patterns": [
-    "idea"
+    "have an idea",
+    "the idea of + verb-ing",
+    "have no idea"
    ]
   },
   "pronunciation": {
@@ -4186,24 +5979,56 @@
   },
   "meaning": {
    "en": [
-    "a thought or plan"
+    "a thought, plan or suggestion",
+    "a belief or impression (have no idea)",
+    "the purpose or point (the idea is to...)"
    ],
    "ja": [
-    "考え、アイデア。"
+    "考え、計画、提案、アイデア。",
+    "印象・見当（have no idea は分からない）。",
+    "目的・要点。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Have an idea, good idea, idea of doing something. I have no idea is a common way to say you don't know. Thought is the act or a single thinking.",
+   "ja": "have an idea、good idea、idea of doing。I have no idea は「分からない」の定番。thought は思考行為・一つの考え。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "a good idea / a good thought",
+    "I have no idea. / I don't know."
+   ],
+   "ja": [
+    "よい考え（どちらも可、idea が普通）。",
+    "どちらも分からない、idea の方が口語的。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "thought",
+    "note": {
+     "en": "a single act of thinking",
+     "ja": "考え"
+    }
+   },
+   {
+    "word": "plan",
+    "note": {
+     "en": "an idea for action",
+     "ja": "計画"
+    }
+   },
+   {
+    "word": "concept",
+    "note": {
+     "en": "an abstract idea",
+     "ja": "概念"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Greek idea, form",
-   "ja": "ギリシャ語 idea（形）から。"
+   "en": "Greek idea, 'form, appearance', from idein, 'to see'. Plato's Ideas were the true forms behind visible things.",
+   "ja": "ギリシャ語 idea（形、姿）、idein（見る）から。プラトンのイデアは目に見えるものの背後の真の形だった。"
   },
   "equivalents": {
    "de": [
@@ -4220,15 +6045,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "good idea",
+    "have an idea",
+    "have no idea",
+    "idea of",
+    "main idea"
+   ],
+   "ja": [
+    "よい考え",
+    "考えが浮かぶ",
+    "分からない",
+    "〜という考え",
+    "主旨"
+   ]
   },
   "example": {
    "en": [
-    "That is a good idea!"
+    "That is a good idea; let's try it tomorrow.",
+    "I have no idea where my keys are.",
+    "The idea is to save time, not money."
    ],
    "ja": [
-    "それはいい考えですね！"
+    "それはいい考えですね。明日試しましょう。",
+    "鍵がどこにあるか全く分かりません。",
+    "要点はお金ではなく時間を節約することです。"
    ]
   }
  },
@@ -4239,16 +6080,23 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "noun",
+   "verb",
+   "daily life",
+   "place"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "place"
+    "place",
+    "places",
+    "placed",
+    "placing"
    ],
    "patterns": [
-    "place"
+    "a place to + verb",
+    "take place",
+    "in place of + noun"
    ]
   },
   "pronunciation": {
@@ -4259,49 +6107,97 @@
   },
   "meaning": {
    "en": [
-    "a particular area or position"
+    "a particular area, building or position",
+    "a seat or space for one person",
+    "to put something somewhere (formal)"
    ],
    "ja": [
-    "場所。"
+    "特定の場所・建物・位置。",
+    "一人分の席・スペース。",
+    "置く（文語）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Place is general; room is space available; seat is for sitting. In place means in the correct position. Take place means happen.",
+   "ja": "place は一般的、room は空きスペース、seat は座席。in place は正しい位置に。take place は行われる。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "a quiet place / a quiet room",
+    "take place / take a seat"
+   ],
+   "ja": [
+    "静かな場所／静かな部屋。",
+    "行われる／席に着く。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "spot",
+    "note": {
+     "en": "a small particular place",
+     "ja": "地点・場所"
+    }
+   },
+   {
+    "word": "location",
+    "note": {
+     "en": "exact position, formal",
+     "ja": "位置・所在地"
+    }
+   },
+   {
+    "word": "seat",
+    "note": {
+     "en": "place to sit",
+     "ja": "座席"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Latin platea",
-   "ja": "ラテン語 platea から。"
+   "en": "Latin platea, 'broad street', from Greek plateia. Place and plaza/piazza are cousins.",
+   "ja": "ラテン語 platea（広い通り）、ギリシャ語 plateia から。plaza、piazza と同族。"
   },
   "equivalents": {
    "de": [
-    "Ort"
+    "Ort / Platz"
    ],
    "it": [
-    "luogo"
+    "luogo / posto"
    ],
    "fr": [
-    "lieu"
+    "lieu / place"
    ],
    "es": [
     "lugar"
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "take place",
+    "in place",
+    "place to live",
+    "meeting place",
+    "first place"
+   ],
+   "ja": [
+    "行われる",
+    "定位置に",
+    "住む場所",
+    "待ち合わせ場所",
+    "一位"
+   ]
   },
   "example": {
    "en": [
-    "This is a quiet place to study."
+    "This is a quiet place to study, away from the noise.",
+    "The meeting will take place on Monday.",
+    "Is this seat taken, or is the place free?"
    ],
    "ja": [
-    "ここは勉強するのに静かな場所です。"
+    "ここは騒音から離れた、勉強するのに静かな場所です。",
+    "会議は月曜に行われます。",
+    "この席は空いていますか。"
    ]
   }
  },
@@ -4312,16 +6208,19 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
+   "place",
    "daily life"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "city"
+    "city",
+    "cities"
    ],
    "patterns": [
-    "city"
+    "the city of + name",
+    "in the city"
    ]
   },
   "pronunciation": {
@@ -4332,24 +6231,56 @@
   },
   "meaning": {
    "en": [
-    "a large town"
+    "a large town, often with a cathedral or special status in Britain",
+    "the people of a city",
+    "the financial district of London (the City)"
    ],
    "ja": [
-    "都市、市。"
+    "大きな町、都市。英国では大聖堂などで格付け。",
+    "都市の住民。",
+    "ロンドンの金融街（the City）。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "City is larger than town; village is smaller. City centre (UK) / downtown (US). Capital city is where government sits.",
+   "ja": "city は town より大きく、village は小さい。city centre（英）/ downtown（米）。capital city は首都。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "a big city / a small town",
+    "city centre / downtown"
+   ],
+   "ja": [
+    "大きな都市／小さな町。",
+    "中心部（英式／米式）。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "town",
+    "note": {
+     "en": "smaller urban area",
+     "ja": "町"
+    }
+   },
+   {
+    "word": "capital",
+    "note": {
+     "en": "seat of government",
+     "ja": "首都"
+    }
+   },
+   {
+    "word": "metropolis",
+    "note": {
+     "en": "a very large city",
+     "ja": "大都市"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Latin civitas",
-   "ja": "ラテン語 civitas から。"
+   "en": "Latin civitas, 'citizenship, community of citizens', through Old French cité. A city was first its people, not its buildings.",
+   "ja": "ラテン語 civitas（市民権、市民共同体）から古フランス語 cité 経由。都市はまず人々だった。"
   },
   "equivalents": {
    "de": [
@@ -4366,15 +6297,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "big city",
+    "capital city",
+    "city centre",
+    "city life",
+    "city hall"
+   ],
+   "ja": [
+    "大都市",
+    "首都",
+    "中心部",
+    "都市生活",
+    "市役所"
+   ]
   },
   "example": {
    "en": [
-    "Tokyo is a big city."
+    "Tokyo is a big city with millions of people.",
+    "We live in the city centre, near the station.",
+    "The whole city celebrated the victory."
    ],
    "ja": [
-    "東京は大きな都市です。"
+    "東京は数百万人が住む大都市です。",
+    "私たちは駅の近くの中心部に住んでいます。",
+    "都市全体が勝利を祝いました。"
    ]
   }
  },
@@ -4385,16 +6332,20 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
+   "noun",
+   "place",
    "daily life"
   ],
   "grammar": {
    "pos": "countable noun",
    "forms": [
-    "country"
+    "country",
+    "countries"
    ],
    "patterns": [
-    "country"
+    "a country in + region",
+    "in the country",
+    "from + country"
    ]
   },
   "pronunciation": {
@@ -4405,24 +6356,56 @@
   },
   "meaning": {
    "en": [
-    "a nation; land outside cities"
+    "a nation with its own government",
+    "land outside cities, with fields and villages",
+    "the people of a nation"
    ],
    "ja": [
-    "国、田舎。"
+    "政府を持つ国、国家。",
+    "田畑や村のある田舎。",
+    "国民。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Country as nation is countable; the country (singular, with the) often means rural areas. Countryside is unambiguously rural. Homeland is emotional.",
+   "ja": "国家としては可算、the country は田舎を指すことが多い。countryside は明確に田園地帯。homeland は感情的。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "Japan is a country. / We live in the country.",
+    "country music / folk music"
+   ],
+   "ja": [
+    "日本は国です／私たちは田舎に住んでいます。",
+    "カントリー音楽／フォーク音楽。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "nation",
+    "note": {
+     "en": "a people/state, formal",
+     "ja": "国家・国民"
+    }
+   },
+   {
+    "word": "countryside",
+    "note": {
+     "en": "rural land",
+     "ja": "田園地帯"
+    }
+   },
+   {
+    "word": "homeland",
+    "note": {
+     "en": "native country",
+     "ja": "祖国"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Latin contra",
-   "ja": "ラテン語 contra から。"
+   "en": "Latin contra, 'opposite', via Old French contree: land lying opposite the viewer, then a region, then a nation.",
+   "ja": "ラテン語 contra（向かい合う）から古フランス語 contree 経由。向かいに広がる土地→地域→国家へ。"
   },
   "equivalents": {
    "de": [
@@ -4439,15 +6422,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "foreign country",
+    "home country",
+    "in the country",
+    "country road",
+    "country music"
+   ],
+   "ja": [
+    "外国",
+    "母国",
+    "田舎で",
+    "田舎道",
+    "カントリー音楽"
+   ]
   },
   "example": {
    "en": [
-    "Japan is an island country."
+    "Japan is an island country in East Asia.",
+    "They moved to the country to grow vegetables.",
+    "Which country are you from?"
    ],
    "ja": [
-    "日本は島国です。"
+    "日本は東アジアの島国です。",
+    "彼らは野菜を育てるため田舎へ引っ越しました。",
+    "どちらの国から来ましたか。"
    ]
   }
  },
@@ -4458,16 +6457,23 @@
   "level": "A1",
   "freq": "very common",
   "tags": [
-   "basic",
-   "daily life"
+   "verb",
+   "noun",
+   "daily life",
+   "travel"
   ],
   "grammar": {
    "pos": "verb",
    "forms": [
-    "travel"
+    "travel",
+    "travels",
+    "travelled",
+    "travelling"
    ],
    "patterns": [
-    "travel"
+    "travel to + place",
+    "travel by + transport",
+    "travel around + place"
    ]
   },
   "pronunciation": {
@@ -4478,24 +6484,56 @@
   },
   "meaning": {
    "en": [
-    "to go to places far away"
+    "to go on a journey, esp. far or for a long time",
+    "to move along (light travels fast)",
+    "journeys in general (travel is broadening)"
    ],
    "ja": [
-    "旅行する。"
+    "旅する、特に遠く・長く。",
+    "進む・伝わる（光は速く進む）。",
+    "旅行全般。"
    ]
   },
   "nuance": {
-   "en": "A basic everyday word. The example is written so the context points to this word.",
-   "ja": "日常の基本語。例文は文脈からこの語だと分かるように工夫してある。"
+   "en": "Travel is the verb and uncountable noun; a trip is one journey; a journey is the travelling itself. Travel by train/plane/car.",
+   "ja": "travel は動詞と不可算名詞、a trip は一回の旅行、a journey は行程そのもの。travel by train/plane/car。"
   },
   "minimal": {
-   "en": [],
-   "ja": []
+   "en": [
+    "I love travel. / I took a trip to Kyoto.",
+    "travel by train / go on a journey"
+   ],
+   "ja": [
+    "旅行が好きだ／京都へ旅行した。",
+    "電車で旅する／旅に出る。"
+   ]
   },
-  "synonyms": [],
+  "synonyms": [
+   {
+    "word": "trip",
+    "note": {
+     "en": "one journey",
+     "ja": "一回の旅行"
+    }
+   },
+   {
+    "word": "journey",
+    "note": {
+     "en": "the travelling process",
+     "ja": "行程・旅"
+    }
+   },
+   {
+    "word": "tour",
+    "note": {
+     "en": "a visiting circuit",
+     "ja": "周遊・見学旅行"
+    }
+   }
+  ],
   "etymology": {
-   "en": "Old French travailler",
-   "ja": "古フランス語 travailler から。"
+   "en": "Old French travailler, 'to work, toil', from Latin trepalium, a torture instrument. Travel was once hard labour; travail keeps that sense.",
+   "ja": "古フランス語 travailler（働く、苦労する）、ラテン語 trepalium（拷問具）から。旅はもと苦労だった。travail にその意味が残る。"
   },
   "equivalents": {
    "de": [
@@ -4512,15 +6550,31 @@
    ]
   },
   "collocations": {
-   "en": [],
-   "ja": []
+   "en": [
+    "travel abroad",
+    "travel by train",
+    "travel agency",
+    "business travel",
+    "travel light"
+   ],
+   "ja": [
+    "海外旅行する",
+    "電車で旅する",
+    "旅行代理店",
+    "出張",
+    "身軽に旅する"
+   ]
   },
   "example": {
    "en": [
-    "I want to travel around the world."
+    "I want to travel around the world by train and ship.",
+    "Light travels faster than sound.",
+    "Travel broadens the mind."
    ],
    "ja": [
-    "世界中を旅行したいです。"
+    "電車と船で世界中を旅行したいです。",
+    "光は音より速く進みます。",
+    "旅行は視野を広げます。"
    ]
   }
  }
