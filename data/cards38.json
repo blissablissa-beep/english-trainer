@@ -1,1606 +1,3066 @@
 [
-  {
-    "id": "loyal",
-    "sid": "2026-03170",
-    "word": "loyal",
-    "level": "B2",
-    "freq": "often",
-    "tags": [
-      "adjective",
-      "relationship",
-      "business",
-      "politics"
-    ],
-    "grammar": {
-      "pos": "adjective",
-      "forms": [
-        "loyal",
-        "more loyal",
-        "most loyal",
-        "loyally (adverb)",
-        "loyalty (noun)",
-        "disloyal (antonym)"
-      ],
-      "patterns": [
-        "be loyal to + person / organization / cause",
-        "remain / stay loyal to + noun",
-        "a loyal + person / supporter / customer",
-        "fiercely / deeply / unwaveringly loyal"
-      ]
-    },
-    "pronunciation": {
-      "ipa": {
-        "us": "/ˈlɔɪəl/",
-        "uk": "/ˈlɔɪəl/"
-      }
-    },
-    "meaning": {
-      "en": [
-        "firmly supporting or remaining faithful to a person, group, organization, country or cause, even in difficult circumstances",
-        "consistently choosing or supporting a business, product or brand, rather than switching to competitors"
-      ],
-      "ja": [
-        "人・集団・組織・国・理念などに忠実な、困難なときにも裏切らず支持し続ける。",
-        "企業・商品・ブランドなどを継続的に支持・利用する、愛顧する。"
-      ]
-    },
-    "nuance": {
-      "en": "Loyal emphasizes enduring attachment and allegiance, particularly when someone has an opportunity or incentive to leave, betray or abandon the object of loyalty. Faithful overlaps but can emphasize fidelity to promises, beliefs or a partner, or accurate reproduction (a faithful translation). Devoted often suggests deep emotional affection or dedication; reliable emphasizes dependability rather than allegiance. Obedient means following orders, which is not necessarily a consequence of loyalty: a loyal colleague can offer honest criticism. In business, loyal customers repeatedly choose a brand, although their motivations may vary. The usual preposition is to, not with.",
-      "ja": "loyal は離反・裏切り・見捨てる機会や誘因があっても続く愛着・忠誠に重点を置く。faithful は重なるが、約束・信念・伴侶への貞節や原典への忠実さ（a faithful translation）にも使う。devoted は深い愛情や献身、reliable は忠誠より信頼できることが中心。obedient は命令に従うことだが、忠誠は必ずしも服従を意味せず、忠実な同僚でも率直に批判することはある。ビジネスでは loyal customers は継続的にブランドを選ぶ顧客だが、その動機はさまざま。通常の前置詞は to であり with ではない。"
-    },
-    "minimal": {
-      "en": [
-        "a loyal friend / a reliable friend",
-        "a loyal employee / an obedient employee",
-        "a faithful translation / a loyal supporter",
-        "a loyal customer / a satisfied customer"
-      ],
-      "ja": [
-        "前者はいざというときにも離反しない友人、後者は頼りになる友人。",
-        "前者は組織に忠実、後者は指示に従順。",
-        "翻訳の原文への忠実さには faithful、人・理念への継続的支持には loyal が自然。",
-        "前者は継続的な支持・利用、後者は満足している状態。必ずしも同じではない。"
-      ]
-    },
-    "synonyms": [
-      {
-        "word": "faithful",
-        "note": {
-          "en": "Steadfast in allegiance, belief, promises or fidelity; also accurate to an original.",
-          "ja": "忠実な、貞節な、原典に忠実な。"
-        }
-      },
-      {
-        "word": "devoted",
-        "note": {
-          "en": "Deeply attached or dedicated, often with emotional warmth.",
-          "ja": "献身的な、深く愛情を抱く。"
-        }
-      },
-      {
-        "word": "steadfast",
-        "note": {
-          "en": "Firm and unchanging in support or commitment.",
-          "ja": "揺るぎない、断固とした。"
-        }
-      },
-      {
-        "word": "true",
-        "note": {
-          "en": "Faithful or genuine, especially in a phrase such as a true friend.",
-          "ja": "真の、忠実な。"
-        }
-      },
-      {
-        "word": "committed",
-        "note": {
-          "en": "Dedicated to a cause, task or relationship.",
-          "ja": "専念する、真剣に関与する。"
-        }
-      },
-      {
-        "word": "reliable",
-        "note": {
-          "en": "Consistently dependable; does not imply allegiance.",
-          "ja": "信頼できる。忠誠とは別。"
-        }
-      }
-    ],
-    "etymology": {
-      "en": "From Old French loyal/leal, 'lawful, faithful', ultimately from Latin legalis 'relating to law', from lex (genitive legis) 'law'. The sense developed from lawful conduct and fidelity to obligations toward allegiance and personal faithfulness. Legal and loyal are historical doublets through different routes of borrowing. Compare French loyal, Spanish leal, Portuguese leal and Italian leale. See loyalty, disloyal and disloyalty.",
-      "ja": "古フランス語 loyal/leal（法にかなった、誠実な）を経て、ラテン語 legalis（法律に関する）、lex（属格 legis、法）に由来する。法にかなう行動・義務への誠実さから忠誠・人への忠実さの意味が発達。legal と loyal は異なる借用経路を経た同源異形語。フランス語 loyal、スペイン語 leal、ポルトガル語 leal、イタリア語 leale と比較。loyalty、disloyal、disloyalty も参照。"
-    },
-    "equivalents": {
-      "de": "loyal / treu",
-      "it": "leale / fedele",
-      "fr": "loyal / fidèle",
-      "es": "leal / fiel"
-    },
-    "collocations": {
-      "en": [
-        "a loyal friend",
-        "a loyal supporter",
-        "a loyal customer",
-        "a loyal fan base",
-        "loyal to one's principles",
-        "remain loyal to the company",
-        "stay loyal to a brand",
-        "fiercely loyal",
-        "a loyal companion",
-        "loyal to the very end",
-        "a loyal following"
-      ],
-      "ja": [
-        "a loyal friend — 忠実な友人",
-        "a loyal supporter — 忠実な支持者",
-        "a loyal customer — 常連客・愛顧する顧客",
-        "a loyal fan base — 忠実なファン層",
-        "loyal to one's principles — 自分の信条に忠実な",
-        "remain loyal to the company — 会社への忠誠を保つ",
-        "stay loyal to a brand — ブランドを使い続ける",
-        "fiercely loyal — 非常に強い忠誠心を持つ",
-        "a loyal companion — 忠実な伴侶・仲間",
-        "loyal to the very end — 最後まで忠実な",
-        "a loyal following — 根強い支持者層"
-      ]
-    },
-    "example": {
-      "en": [
-        "She remained loyal to her friends even when their views differed.",
-        "The company has built a loyal customer base by providing consistent service.",
-        "Being loyal to an organization does not mean agreeing with every decision it makes.",
-        "The old dog was a loyal companion throughout his childhood."
-      ],
-      "ja": [
-        "She remained loyal to her friends even when their views differed. — 彼女は意見が異なるときでさえ友人たちへの忠実さを失わなかった。",
-        "The company has built a loyal customer base by providing consistent service. — その会社は一貫したサービスを提供することで、根強い顧客層を築いた。",
-        "Being loyal to an organization does not mean agreeing with every decision it makes. — 組織に忠実であることは、そのすべての決定に賛成することを意味しない。",
-        "The old dog was a loyal companion throughout his childhood. — その老犬は彼の子ども時代を通じて忠実な仲間だった。"
-      ]
-    }
+ {
+  "id": "loyal",
+  "sid": "2026-03170",
+  "word": "loyal",
+  "level": "B2",
+  "freq": "often",
+  "tags": [
+   "adjective",
+   "relationship",
+   "business",
+   "politics"
+  ],
+  "grammar": {
+   "pos": "adjective",
+   "forms": [
+    "loyal",
+    "more loyal",
+    "most loyal",
+    "loyally (adverb)",
+    "loyalty (noun)",
+    "disloyal (antonym)"
+   ],
+   "patterns": [
+    "be loyal to + person / organization / cause",
+    "remain / stay loyal to + noun",
+    "a loyal + person / supporter / customer",
+    "fiercely / deeply / unwaveringly loyal"
+   ]
   },
-  {
-    "id": "loyalty",
-    "sid": "2026-03171",
-    "word": "loyalty",
-    "level": "B2",
-    "freq": "often",
-    "tags": [
-      "noun",
-      "relationship",
-      "business",
-      "ethics"
-    ],
-    "grammar": {
-      "pos": "uncountable noun; countable plural loyalties for distinct allegiances",
-      "forms": [
-        "loyalty",
-        "loyalties",
-        "loyal (adjective)",
-        "disloyalty (antonym)"
-      ],
-      "patterns": [
-        "loyalty to + person / organization / cause",
-        "show / demonstrate / earn / inspire loyalty",
-        "a sense of loyalty",
-        "out of loyalty to + noun",
-        "divided / competing loyalties"
-      ]
-    },
-    "pronunciation": {
-      "ipa": {
-        "us": "/ˈlɔɪəlti/",
-        "uk": "/ˈlɔɪəlti/"
-      }
-    },
-    "meaning": {
-      "en": [
-        "the quality of being faithful and committed to a person, group, institution or cause",
-        "continued preference for a particular company, service or brand",
-        "(plural loyalties) distinct commitments or allegiances that may coexist or conflict"
-      ],
-      "ja": [
-        "人・集団・組織・理念への忠誠心、忠実さ。",
-        "企業・サービス・ブランドへの継続的な支持・愛顧。",
-        "（複数形 loyalties）個々の忠誠・帰属意識。複数の対象間で競合することもある。"
-      ]
-    },
-    "nuance": {
-      "en": "Loyalty suggests durable attachment or commitment rather than momentary approval. Allegiance often refers to formal or political loyalty, fidelity to faithfulness or accuracy, and commitment to serious dedication or an undertaking. In commercial contexts, customer loyalty and brand loyalty refer to continued preference and repeat business; repeat purchases can also result from convenience or switching costs, not necessarily genuine attachment. A loyalty program rewards continued patronage. Loyalty is normally uncountable, but plural loyalties is idiomatic for conflicting or multiple allegiances. The preposition is loyalty to someone or something.",
-      "ja": "一時的な賛意ではなく、持続的な愛着・関与を示す。allegiance は公式・政治的な忠誠、fidelity は貞節や正確な忠実さ、commitment は真剣な献身や約束を意味しやすい。商業では customer loyalty、brand loyalty は継続的選好・反復購入を表すが、反復購入は利便性や乗換えコストによる場合もあり、必ずしも真の愛着ではない。loyalty program は継続利用に報いる制度。通常不可算だが、複数対象への忠誠の競合などでは loyalties が自然。対象には前置詞 to を使う。"
-    },
-    "minimal": {
-      "en": [
-        "loyalty to a friend / obedience to an authority",
-        "brand loyalty / customer satisfaction",
-        "loyalty to one's country / allegiance to the crown",
-        "divided loyalties / lack of loyalty"
-      ],
-      "ja": [
-        "友情への忠誠と権威への服従。両者は同義ではない。",
-        "ブランドへの継続的支持と顧客満足。別概念。",
-        "前者は国への愛着・忠誠、後者は君主への忠誠という公式的な響き。",
-        "前者は複数の忠誠対象が競合する状況、後者は忠誠心の欠如。"
-      ]
-    },
-    "synonyms": [
-      {
-        "word": "allegiance",
-        "note": {
-          "en": "Loyalty to a government, ruler, group or cause; often formal or political.",
-          "ja": "国家・君主・集団・理念への忠誠。公式・政治的。"
-        }
-      },
-      {
-        "word": "fidelity",
-        "note": {
-          "en": "Faithfulness to a partner, principle or original; also technical accuracy.",
-          "ja": "貞節、忠実さ、再現の正確性。"
-        }
-      },
-      {
-        "word": "devotion",
-        "note": {
-          "en": "Strong affection or dedication.",
-          "ja": "愛情・献身。"
-        }
-      },
-      {
-        "word": "commitment",
-        "note": {
-          "en": "A serious dedication, promise or obligation.",
-          "ja": "献身、約束、関与。"
-        }
-      },
-      {
-        "word": "faithfulness",
-        "note": {
-          "en": "The quality of remaining faithful; overlaps broadly with loyalty.",
-          "ja": "忠実さ、貞節。"
-        }
-      },
-      {
-        "word": "solidarity",
-        "note": {
-          "en": "Unity and mutual support among people with common interests.",
-          "ja": "連帯、団結。"
-        }
-      }
-    ],
-    "etymology": {
-      "en": "From Old French loyauté/leauté, derived from loyal/leal; compare modern French loyauté. Ultimately related to Latin legalis and lex 'law'. The English noun is associated with loyal + -ty; see loyal for the shared history with legal.",
-      "ja": "古フランス語 loyauté/leauté（loyal/leal から派生）に由来。現代フランス語 loyauté と比較。最終的にはラテン語 legalis、lex（法）に関連する。英語では loyal＋名詞接尾辞 -ty と対応する。legal との語源関係は loyal を参照。"
-    },
-    "equivalents": {
-      "de": "die Loyalität / die Treue / die Kundentreue",
-      "it": "la lealtà / la fedeltà",
-      "fr": "la loyauté / la fidélité",
-      "es": "la lealtad / la fidelidad"
-    },
-    "collocations": {
-      "en": [
-        "customer loyalty",
-        "brand loyalty",
-        "a loyalty program",
-        "a loyalty card",
-        "earn someone's loyalty",
-        "inspire loyalty",
-        "show loyalty to one's employer",
-        "unwavering loyalty",
-        "blind loyalty",
-        "a sense of loyalty",
-        "out of loyalty",
-        "divided loyalties",
-        "test someone's loyalty"
-      ],
-      "ja": [
-        "customer loyalty — 顧客ロイヤルティ・顧客の継続支持",
-        "brand loyalty — ブランドへの愛着・継続的支持",
-        "a loyalty program — ポイント・会員特典などの顧客優遇制度",
-        "a loyalty card — ポイントカード・会員カード",
-        "earn someone's loyalty — 人の忠誠・信頼を得る",
-        "inspire loyalty — 忠誠心を呼び起こす",
-        "show loyalty to one's employer — 雇用主への忠誠を示す",
-        "unwavering loyalty — 揺るぎない忠誠心",
-        "blind loyalty — 盲目的な忠誠",
-        "a sense of loyalty — 忠誠心・義理の意識",
-        "out of loyalty — 義理・忠誠心から",
-        "divided loyalties — 相反する忠誠・帰属意識",
-        "test someone's loyalty — 人の忠誠心を試す"
-      ]
-    },
-    "example": {
-      "en": [
-        "Customer loyalty cannot always be bought with discounts.",
-        "He felt a strong sense of loyalty to the colleagues who had supported him.",
-        "The employee struggled with divided loyalties when two teams disagreed.",
-        "The dog's loyalty to its owner was evident."
-      ],
-      "ja": [
-        "Customer loyalty cannot always be bought with discounts. — 顧客の継続的支持は必ずしも値引きで得られるものではない。",
-        "He felt a strong sense of loyalty to the colleagues who had supported him. — 彼は支えてくれた同僚たちに強い義理を感じていた。",
-        "The employee struggled with divided loyalties when two teams disagreed. — 二つのチームが対立した際、その従業員は双方への忠誠の板挟みになった。",
-        "The dog's loyalty to its owner was evident. — その犬の飼い主への忠実さは明らかだった。"
-      ]
-    }
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈlɔɪəl/",
+    "uk": "/ˈlɔɪəl/"
+   }
   },
-  {
-    "id": "disloyal",
-    "sid": "2026-03172",
-    "word": "disloyal",
-    "level": "C1",
-    "freq": "sometimes",
-    "tags": [
-      "adjective",
-      "relationship",
-      "ethics"
-    ],
-    "grammar": {
-      "pos": "adjective",
-      "forms": [
-        "disloyal",
-        "more disloyal",
-        "most disloyal",
-        "disloyally (adverb)",
-        "disloyalty (noun)",
-        "loyal (antonym)"
-      ],
-      "patterns": [
-        "be disloyal to + person / group / cause",
-        "feel disloyal to + noun",
-        "consider someone disloyal",
-        "disloyal behavior / conduct",
-        "accuse someone of being disloyal"
-      ]
-    },
-    "pronunciation": {
-      "ipa": {
-        "us": "/dɪsˈlɔɪəl/",
-        "uk": "/dɪsˈlɔɪəl/"
-      }
-    },
-    "meaning": {
-      "en": [
-        "not faithful or loyal to someone or something to whom loyalty is expected",
-        "acting in a way perceived as betraying or undermining such a commitment"
-      ],
-      "ja": [
-        "本来忠誠・誠実さが期待される相手や対象に不忠実な、忠義に欠ける。",
-        "信頼・約束・帰属意識を裏切るような行動を取る、不義理な。"
-      ]
-    },
-    "nuance": {
-      "en": "Disloyal is generally a negative judgment against a background expectation of allegiance. It can describe actions as well as people. Disagreement, departure from a job or independent judgment is not inherently disloyal; the term often reveals the speaker's expectations. Unfaithful often refers to romantic infidelity or failure to honor a belief or promise; treacherous suggests deliberate, dangerous betrayal and is stronger. Unreliable refers to inability to depend on someone, which may occur without any breach of loyalty. Use disloyal to a person or cause.",
-      "ja": "忠誠が期待されるという前提のもとで使われる、通常否定的な評価語。人だけでなく行動にも使える。意見の相違・退職・独立した判断は本質的に不忠実というわけではなく、話者の期待を反映する場合が多い。unfaithful は恋愛関係の不貞や信念・約束への不誠実さにも使い、treacherous は意図的で危険な裏切りを示す、より強い語。unreliable は頼りにならないことで、忠誠の違反を伴わなくても成立する。対象には to を使う。"
-    },
-    "minimal": {
-      "en": [
-        "a disloyal friend / an unreliable friend",
-        "a disloyal employee / a critical employee",
-        "disloyal to the organization / unfaithful to one's spouse",
-        "a disloyal act / a treacherous act"
-      ],
-      "ja": [
-        "前者は友情を裏切るような友人、後者は頼りにならない友人。",
-        "不忠実な従業員と批判的意見を述べる従業員。批判自体は裏切りではない。",
-        "組織への不忠と伴侶への不貞。",
-        "後者は意図的で深刻な裏切りをより強く示す。"
-      ]
-    },
-    "synonyms": [
-      {
-        "word": "unfaithful",
-        "note": {
-          "en": "Failing in fidelity, often to a romantic partner, belief or promise.",
-          "ja": "不忠実な、不貞の。"
-        }
-      },
-      {
-        "word": "faithless",
-        "note": {
-          "en": "Lacking faithfulness or allegiance; somewhat literary.",
-          "ja": "不実な、信義を欠く。やや文語的。"
-        }
-      },
-      {
-        "word": "treacherous",
-        "note": {
-          "en": "Given to deception or serious betrayal; stronger than disloyal.",
-          "ja": "裏切りを働く、背信的な。"
-        }
-      },
-      {
-        "word": "untrustworthy",
-        "note": {
-          "en": "Not deserving trust, whether or not loyalty is involved.",
-          "ja": "信用できない。"
-        }
-      },
-      {
-        "word": "perfidious",
-        "note": {
-          "en": "Deliberately deceitful or treacherous; formal and literary.",
-          "ja": "背信的な、裏切りを働く。文語的。"
-        }
-      }
-    ],
-    "etymology": {
-      "en": "Dis- (negative or contrary prefix) + loyal. Compare dishonest and disobedient. See loyal for its history from Old French and Latin legalis; the corresponding noun is disloyalty.",
-      "ja": "否定・反対を表す接頭辞 dis-＋loyal（忠実な）。dishonest、disobedient と比較。古フランス語・ラテン語 legalis に至る語源は loyal を参照。名詞形は disloyalty。"
-    },
-    "equivalents": {
-      "de": "illoyal / untreu",
-      "it": "sleale / infedele",
-      "fr": "déloyal / infidèle",
-      "es": "desleal / infiel"
-    },
-    "collocations": {
-      "en": [
-        "be disloyal to a friend",
-        "disloyal behavior",
-        "a disloyal employee",
-        "a disloyal act",
-        "feel disloyal to one's family",
-        "accuse someone of being disloyal",
-        "regard criticism as disloyal",
-        "appear disloyal"
-      ],
-      "ja": [
-        "be disloyal to a friend — 友人に不義理である",
-        "disloyal behavior — 不忠実な行動",
-        "a disloyal employee — 忠誠を欠く従業員",
-        "a disloyal act — 信頼を裏切る行為",
-        "feel disloyal to one's family — 家族に不義理をしていると感じる",
-        "accuse someone of being disloyal — 人を不忠実だと非難する",
-        "regard criticism as disloyal — 批判を不忠と見なす",
-        "appear disloyal — 不忠実に見える"
-      ]
-    },
-    "example": {
-      "en": [
-        "She feared that leaving the team would make her appear disloyal.",
-        "It is unfair to label every employee who disagrees with management as disloyal.",
-        "He felt disloyal to his friend when he kept the news from her."
-      ],
-      "ja": [
-        "She feared that leaving the team would make her appear disloyal. — 彼女はチームを離れることで不義理と思われるのではないかと恐れた。",
-        "It is unfair to label every employee who disagrees with management as disloyal. — 経営陣と意見が異なる従業員全員に不忠実というレッテルを貼るのは不公平だ。",
-        "He felt disloyal to his friend when he kept the news from her. — その知らせを友人に隠したとき、彼女に不義理をしているように感じた。"
-      ]
-    }
+  "meaning": {
+   "en": [
+    "firmly supporting or remaining faithful to a person, group, organization, country or cause, even in difficult circumstances",
+    "consistently choosing or supporting a business, product or brand, rather than switching to competitors"
+   ],
+   "ja": [
+    "人・集団・組織・国・理念などに忠実な、困難なときにも裏切らず支持し続ける。",
+    "企業・商品・ブランドなどを継続的に支持・利用する、愛顧する。"
+   ]
   },
-  {
-    "id": "disloyalty",
-    "sid": "2026-03173",
-    "word": "disloyalty",
-    "level": "C1",
-    "freq": "sometimes",
-    "tags": [
-      "noun",
-      "relationship",
-      "ethics"
-    ],
-    "grammar": {
-      "pos": "uncountable noun; countable in references to particular acts (less common)",
-      "forms": [
-        "disloyalty",
-        "disloyalties (rare plural)",
-        "disloyal (adjective)",
-        "loyalty (antonym)"
-      ],
-      "patterns": [
-        "disloyalty to + person / organization / cause",
-        "an act of disloyalty",
-        "accusations / allegations of disloyalty",
-        "suspect someone of disloyalty",
-        "interpret something as disloyalty"
-      ]
-    },
-    "pronunciation": {
-      "ipa": {
-        "us": "/dɪsˈlɔɪəlti/",
-        "uk": "/dɪsˈlɔɪəlti/"
-      }
-    },
-    "meaning": {
-      "en": [
-        "lack of loyalty or failure to remain faithful to someone or something",
-        "conduct regarded as a breach of allegiance, trust or commitment"
-      ],
-      "ja": [
-        "不忠、忠誠心の欠如、不義理。",
-        "忠誠や信頼・約束を裏切る行為、背信。"
-      ]
-    },
-    "nuance": {
-      "en": "A negative abstract noun describing either a quality or conduct perceived as a departure from expected loyalty. Betrayal often points to a concrete act violating trust and may be more emotionally intense; treachery suggests deliberate and serious deception; infidelity commonly refers to a romantic or marital relationship. Disloyalty can be alleged even without an identifiable act of betrayal. An accusation of disloyalty is a judgment and does not itself prove wrongdoing. Normally uncountable; use an act of disloyalty for an individual instance. Loyalty and disloyalty are direct antonyms.",
-      "ja": "期待される忠誠心を欠く性質、またはそう見なされる行動を表す否定的な抽象名詞。betrayal は具体的に信頼を裏切る行為に重点があり、より感情的に強いことがある。treachery は意図的・重大な背信、infidelity は恋愛・婚姻関係の不貞によく使う。disloyalty は特定の裏切り行為が明確でなくても非難されることがある。ただし不忠という非難は評価であり、それ自体が不正行為を証明するわけではない。通常不可算で、個別行為は an act of disloyalty。loyalty と直接的な対義関係にある。"
-    },
-    "minimal": {
-      "en": [
-        "disloyalty to a friend / betrayal of a friend",
-        "disloyalty / infidelity",
-        "an accusation of disloyalty / evidence of wrongdoing",
-        "lack of loyalty / an act of disloyalty"
-      ],
-      "ja": [
-        "前者は友情への忠誠を欠くこと、後者は友人を裏切る具体的な行為に重点。",
-        "前者は広い不忠、後者は恋愛・婚姻関係の不貞に多い。",
-        "前者は非難、後者は不正の証拠。区別が必要。",
-        "前者は忠誠心の欠如、後者はそれを示す個別の行為。"
-      ]
-    },
-    "synonyms": [
-      {
-        "word": "betrayal",
-        "note": {
-          "en": "Violation of trust or allegiance, often a particular act.",
-          "ja": "裏切り、背信。具体的行為に重点。"
-        }
-      },
-      {
-        "word": "treachery",
-        "note": {
-          "en": "Deliberate and serious betrayal or deception.",
-          "ja": "重大で意図的な背信・裏切り。"
-        }
-      },
-      {
-        "word": "infidelity",
-        "note": {
-          "en": "Unfaithfulness, especially in a romantic or marital relationship.",
-          "ja": "不貞、不忠実。"
-        }
-      },
-      {
-        "word": "faithlessness",
-        "note": {
-          "en": "Failure to remain faithful or true; somewhat literary.",
-          "ja": "不実、不忠。やや文語的。"
-        }
-      },
-      {
-        "word": "perfidy",
-        "note": {
-          "en": "Deliberate breach of trust; formal or literary.",
-          "ja": "背信、不実。文語的。"
-        }
-      },
-      {
-        "word": "breach of trust",
-        "note": {
-          "en": "Failure to honor trust placed in someone; broad expression.",
-          "ja": "信頼を裏切ること。幅広い表現。"
-        }
-      }
-    ],
-    "etymology": {
-      "en": "Dis- + loyalty, corresponding to disloyal. Compare French déloyauté, Italian slealtà and Spanish deslealtad. For the underlying history linking loyalty with law, see loyal and loyalty.",
-      "ja": "否定接頭辞 dis-＋loyalty（忠誠心）。形容詞 disloyal に対応する。フランス語 déloyauté、イタリア語 slealtà、スペイン語 deslealtad と比較。法と忠誠心の語源的関係は loyal、loyalty を参照。"
-    },
-    "equivalents": {
-      "de": "die Illoyalität / die Untreue",
-      "it": "la slealtà / l’infedeltà",
-      "fr": "la déloyauté / l’infidélité",
-      "es": "la deslealtad / la infidelidad"
-    },
-    "collocations": {
-      "en": [
-        "an act of disloyalty",
-        "disloyalty to the organization",
-        "accusations of disloyalty",
-        "allegations of disloyalty",
-        "suspect someone of disloyalty",
-        "perceived disloyalty",
-        "interpret criticism as disloyalty",
-        "feelings of disloyalty"
-      ],
-      "ja": [
-        "an act of disloyalty — 不忠・背信行為",
-        "disloyalty to the organization — 組織への不忠",
-        "accusations of disloyalty — 不忠であるとの非難",
-        "allegations of disloyalty — 不忠の申し立て・疑惑",
-        "suspect someone of disloyalty — 人の不忠を疑う",
-        "perceived disloyalty — 不忠と見なされること",
-        "interpret criticism as disloyalty — 批判を不忠と解する",
-        "feelings of disloyalty — 不義理をしているという感情"
-      ]
-    },
-    "example": {
-      "en": [
-        "The manager interpreted the employee's criticism as an act of disloyalty.",
-        "She rejected the accusation of disloyalty, explaining that she had acted out of concern for the team.",
-        "The novel explores loyalty, disloyalty and the difficult choices between competing obligations."
-      ],
-      "ja": [
-        "The manager interpreted the employee's criticism as an act of disloyalty. — 上司は従業員の批判を不忠な行為と受け取った。",
-        "She rejected the accusation of disloyalty, explaining that she had acted out of concern for the team. — 彼女はチームを心配して行動したのだと説明し、不忠という非難を退けた。",
-        "The novel explores loyalty, disloyalty and the difficult choices between competing obligations. — その小説は忠誠と背信、そして相反する義務の間での難しい選択を描く。"
-      ]
-    }
+  "nuance": {
+   "en": "Loyal emphasizes enduring attachment and allegiance, particularly when someone has an opportunity or incentive to leave, betray or abandon the object of loyalty. Faithful overlaps but can emphasize fidelity to promises, beliefs or a partner, or accurate reproduction (a faithful translation). Devoted often suggests deep emotional affection or dedication; reliable emphasizes dependability rather than allegiance. Obedient means following orders, which is not necessarily a consequence of loyalty: a loyal colleague can offer honest criticism. In business, loyal customers repeatedly choose a brand, although their motivations may vary. The usual preposition is to, not with.",
+   "ja": "loyal は離反・裏切り・見捨てる機会や誘因があっても続く愛着・忠誠に重点を置く。faithful は重なるが、約束・信念・伴侶への貞節や原典への忠実さ（a faithful translation）にも使う。devoted は深い愛情や献身、reliable は忠誠より信頼できることが中心。obedient は命令に従うことだが、忠誠は必ずしも服従を意味せず、忠実な同僚でも率直に批判することはある。ビジネスでは loyal customers は継続的にブランドを選ぶ顧客だが、その動機はさまざま。通常の前置詞は to であり with ではない。"
   },
-  {
-    "id": "royal",
-    "sid": "2026-03174",
-    "word": "royal",
-    "level": "B1",
-    "freq": "often",
-    "tags": [
-      "adjective",
-      "monarchy",
-      "history",
-      "informal"
-    ],
-    "grammar": {
-      "pos": "adjective; occasionally noun (informal, usually a royal / the royals)",
-      "forms": [
-        "royal",
-        "royals (noun)",
-        "royally (adverb)",
-        "royalty (noun)",
-        "royalist (noun/adjective)"
-      ],
-      "patterns": [
-        "royal + noun",
-        "a member of the royal family",
-        "a royal (person)",
-        "the royals",
-        "a royal pain (informal intensifier)"
-      ]
-    },
-    "pronunciation": {
-      "ipa": {
-        "us": "/ˈrɔɪəl/",
-        "uk": "/ˈrɔɪəl/"
-      }
-    },
-    "meaning": {
-      "en": [
-        "of, belonging to or associated with a king, queen, monarch or their family",
-        "suitable for or suggestive of a monarch; splendid, magnificent or luxurious",
-        "(informal) great or extreme, particularly in expressions such as a royal pain",
-        "(noun, informal) a member of a royal family"
-      ],
-      "ja": [
-        "国王・女王・君主・王室の、王立の。",
-        "王にふさわしい、豪華な、壮麗な。",
-        "（口語で強調）ひどい、とんでもない、極端な。a royal pain など。",
-        "（名詞、口語）王族の一員。"
-      ]
-    },
-    "nuance": {
-      "en": "Royal primarily identifies a connection with monarchy, as in royal family, royal palace and royal charter. Regal emphasizes majestic appearance or bearing and can describe a person with no royal status; majestic emphasizes grandeur, also of landscapes or buildings. Imperial is associated with an emperor or empire, rather than royalty generally. The meaning can extend to lavish hospitality (the royal treatment) or humorous emphasis (a royal pain). A royal is an informal individual member of a royal family; royalty is usually a collective noun in the monarchy sense. Do not confuse royal with loyal: they differ in initial R/L and are unrelated in meaning and etymology.",
-      "ja": "royal は主として君主制との関係を表す（royal family、royal palace、royal charter など）。regal は威厳ある見た目・振舞いを強調し、王族でない人にも使える。majestic は壮麗さを表し景観や建築にも使う。imperial は一般的な王室より皇帝・帝国との関係が中心。豪華なもてなし（the royal treatment）や冗談めいた強調（a royal pain）にも拡張する。a royal は口語で王族一人、royalty の王族の意味は通常集合名詞。loyal（忠実な）とは語頭の R/L が違い、意味・語源も別。"
-    },
-    "minimal": {
-      "en": [
-        "the royal family / a regal appearance",
-        "a royal palace / an imperial palace",
-        "royal treatment / preferential treatment",
-        "a royal supporter / a loyal supporter",
-        "royal / loyal"
-      ],
-      "ja": [
-        "前者は実際の王室、後者は王のような威厳ある外見。",
-        "王宮／皇帝・天皇などの宮殿。",
-        "王侯のような特別なもてなし／優遇。",
-        "前者は文脈によって王族である支持者など、後者は忠実な支持者。",
-        "王室の／忠実な。RとLを区別する。"
-      ]
-    },
-    "synonyms": [
-      {
-        "word": "regal",
-        "note": {
-          "en": "Having the dignity or grandeur associated with a monarch.",
-          "ja": "王者のような威厳のある。"
-        }
-      },
-      {
-        "word": "kingly",
-        "note": {
-          "en": "Resembling or appropriate to a king, often literary.",
-          "ja": "王にふさわしい。やや文語的。"
-        }
-      },
-      {
-        "word": "majestic",
-        "note": {
-          "en": "Impressively beautiful, grand or dignified.",
-          "ja": "壮麗な、威厳ある。"
-        }
-      },
-      {
-        "word": "imperial",
-        "note": {
-          "en": "Relating to an emperor or empire.",
-          "ja": "皇帝・帝国の。"
-        }
-      },
-      {
-        "word": "princely",
-        "note": {
-          "en": "Relating to a prince, or exceptionally generous or luxurious.",
-          "ja": "王子の、非常に豪華な・気前のよい。"
-        }
-      },
-      {
-        "word": "monarchical",
-        "note": {
-          "en": "Relating to monarchy as a system of government.",
-          "ja": "君主制の。"
-        }
-      }
-    ],
-    "etymology": {
-      "en": "From Old French royal/real, ultimately from Latin rēgālis 'of a king', from rēx (genitive rēgis) 'king'. English regal is a related, more direct Latinate form. Compare French royal, Spanish real, Italian reale and German königlich (a semantic equivalent, not a borrowing of the Latin word). Royal is etymologically distinct from loyal, from Latin legalis 'lawful'.",
-      "ja": "古フランス語 royal/real を経て、ラテン語 rēgālis（王の）、rēx（属格 rēgis、王）に由来。英語 regal は関連する、より直接的なラテン語系の形。フランス語 royal、スペイン語 real、イタリア語 reale と比較。ドイツ語 königlich は意味上の相当語でラテン語からの借用ではない。loyal（ラテン語 legalis、法にかなった）とは別語源。"
-    },
-    "equivalents": {
-      "de": "königlich / majestätisch",
-      "it": "reale / regale",
-      "fr": "royal / majestueux",
-      "es": "real / regio"
-    },
-    "collocations": {
-      "en": [
-        "the royal family",
-        "a royal palace",
-        "a royal wedding",
-        "a royal charter",
-        "the royal court",
-        "a royal decree",
-        "royal assent",
-        "royal blue",
-        "the royal treatment",
-        "a royal pain",
-        "a royal flush"
-      ],
-      "ja": [
-        "the royal family — 王室・王家",
-        "a royal palace — 王宮",
-        "a royal wedding — 王室の結婚式",
-        "a royal charter — 王室勅許状",
-        "the royal court — 宮廷",
-        "a royal decree — 王の勅令",
-        "royal assent — 君主による裁可",
-        "royal blue — ロイヤルブルー",
-        "the royal treatment — 王侯のようなもてなし",
-        "a royal pain — とんでもなく面倒なもの・人（口語）",
-        "a royal flush — ロイヤルフラッシュ（ポーカー）"
-      ]
-    },
-    "example": {
-      "en": [
-        "The exhibition features portraits of members of the royal family.",
-        "We were given the royal treatment at the hotel.",
-        "Sorting out all those duplicate files was a royal pain.",
-        "She has a regal manner, although she is not a member of a royal family."
-      ],
-      "ja": [
-        "The exhibition features portraits of members of the royal family. — その展覧会では王室の構成員の肖像画が展示されている。",
-        "We were given the royal treatment at the hotel. — そのホテルで王侯のようなもてなしを受けた。",
-        "Sorting out all those duplicate files was a royal pain. — 重複したファイルを全部整理するのは本当に面倒だった。",
-        "She has a regal manner, although she is not a member of a royal family. — 彼女は王族ではないが、威厳ある振る舞いをする。"
-      ]
-    }
+  "minimal": {
+   "en": [
+    "a loyal friend / a reliable friend",
+    "a loyal employee / an obedient employee",
+    "a faithful translation / a loyal supporter",
+    "a loyal customer / a satisfied customer"
+   ],
+   "ja": [
+    "前者はいざというときにも離反しない友人、後者は頼りになる友人。",
+    "前者は組織に忠実、後者は指示に従順。",
+    "翻訳の原文への忠実さには faithful、人・理念への継続的支持には loyal が自然。",
+    "前者は継続的な支持・利用、後者は満足している状態。必ずしも同じではない。"
+   ]
   },
-  {
-    "id": "royalty",
-    "sid": "2026-03175",
-    "word": "royalty",
-    "level": "B2",
-    "freq": "often",
-    "tags": [
-      "noun",
-      "monarchy",
-      "business",
-      "intellectual property",
-      "licensing"
-    ],
-    "grammar": {
-      "pos": "uncountable collective noun (monarchy); countable/uncountable noun (payments), often plural royalties",
-      "forms": [
-        "royalty",
-        "royalties (payments)",
-        "royalty-free (adjective/adverb)",
-        "royal (adjective)"
-      ],
-      "patterns": [
-        "members of royalty / foreign royalty",
-        "pay / receive / earn royalties",
-        "a royalty of + amount or percentage",
-        "royalties on + sales / products",
-        "royalties for + use",
-        "a royalty rate / royalty payment",
-        "license something on a royalty-free basis"
-      ]
-    },
-    "pronunciation": {
-      "ipa": {
-        "us": "/ˈrɔɪəlti/",
-        "uk": "/ˈrɔɪəlti/"
-      }
-    },
-    "meaning": {
-      "en": [
-        "members of a royal family collectively; royal status or rank",
-        "a payment made to a rights holder for the authorized use or exploitation of intellectual property, such as a patent, copyright, trademark or technology",
-        "a payment for the right to extract natural resources or otherwise exploit certain property rights"
-      ],
-      "ja": [
-        "王族、王室の人々（集合的に）、王の身分・権位。",
-        "特許・著作権・商標・技術などの利用・実施に対して権利者に支払われる使用料、実施料、ロイヤルティ。",
-        "資源採掘など一定の財産権の利用に対する権利使用料。"
-      ]
-    },
-    "nuance": {
-      "en": "In the monarchy sense, royalty is normally uncountable: meet royalty or members of royalty; a royal or a member of the royal family identifies one person. In the commercial sense, royalties often refers to payments linked to sales, usage or another agreed base, and arrangements may also include fixed or minimum amounts. A license fee is a broader term for a payment connected to a license; it may be upfront, recurring or royalty-based. Royalty-free does not necessarily mean free of charge or unrestricted: the term usually means no ongoing royalty under the specified licensing arrangement. For the IP sense, Japanese ロイヤルティ and 実施料/使用料 are appropriate depending on the subject matter, while loyalty means 忠誠心 or 顧客ロイヤルティ. The matching Japanese loanwords can obscure the R/L distinction. Specific contractual definitions control the meaning in a given agreement.",
-      "ja": "王族の意味では通常不可算（meet royalty、members of royalty）。一人の王族は a royal / a member of the royal family。商業的用法では royalties は売上・利用量等の合意した基準に連動する支払を指すことが多いが、定額・最低額を含む取決めもある。license fee はライセンスに関する料金のより広い表現で、一時金・継続料・ロイヤルティ方式などがあり得る。royalty-free は必ずしも無料・無制限ではなく、通常は定められたライセンス条件において継続的なロイヤルティが不要であることを示す。知財では対象に応じロイヤルティ・実施料・使用料と訳し、loyalty は忠誠心・顧客ロイヤルティ。日本語のカタカナ表記で R/L の差が見えにくい点に注意。個別契約では定義条項が優先する。"
-    },
-    "minimal": {
-      "en": [
-        "royalty attended the ceremony / authors receive royalties",
-        "a royalty payment / an upfront license fee",
-        "royalty-free images / free images",
-        "patent royalties / customer loyalty",
-        "royalty rate / royalty base"
-      ],
-      "ja": [
-        "前者は王族（集合名詞）、後者は著作者が受け取る使用料（複数名詞）。",
-        "ロイヤルティの支払／契約当初のライセンス料。区別は契約次第。",
-        "前者は通常継続的なロイヤルティを必要としない条件で提供される画像、後者は価格が無料の画像を指し得る。",
-        "特許実施料／顧客の継続的な支持。RとLが異なる別語。",
-        "ロイヤルティ率／その算出基準となる金額・数量等。"
-      ]
-    },
-    "synonyms": [
-      {
-        "word": "royal family",
-        "note": {
-          "en": "The family of a monarch; more explicit than collective royalty.",
-          "ja": "王室・王家。王族の意味を明示する。"
-        }
-      },
-      {
-        "word": "royals",
-        "note": {
-          "en": "Informal plural noun for members of royal families.",
-          "ja": "王族の人々。口語的。"
-        }
-      },
-      {
-        "word": "license fee",
-        "note": {
-          "en": "A payment associated with a license; may overlap with royalties but is broader.",
-          "ja": "ライセンス料。ロイヤルティと重なるが広い。"
-        }
-      },
-      {
-        "word": "licensing revenue",
-        "note": {
-          "en": "Income derived from granting licenses, which may include royalty payments.",
-          "ja": "ライセンス収入。ロイヤルティ等を含む。"
-        }
-      },
-      {
-        "word": "residuals",
-        "note": {
-          "en": "Payments for certain subsequent uses of creative work, especially in entertainment; not universally interchangeable with royalties.",
-          "ja": "映像等の二次利用に関する報酬。ロイヤルティ全般とは異なる。"
-        }
-      },
-      {
-        "word": "commission",
-        "note": {
-          "en": "Payment for arranging or completing a sale or service; not necessarily a rights-use payment.",
-          "ja": "販売・仲介などの手数料。権利使用料とは限らない。"
-        }
-      }
-    ],
-    "etymology": {
-      "en": "From Old French royauté, related to royal, ultimately Latin rēgālis and rēx 'king'. The monetary sense developed from payments or rights associated with the sovereign, including privileges of exploiting resources, and later expanded to payments for using other property rights and intellectual property. Contrast loyalty (faithfulness), from the legalis word family. See royal.",
-      "ja": "古フランス語 royauté（royal と関連）を経て、ラテン語 rēgālis、rēx（王）に由来。金銭的な意味は君主に属する権利・特権や資源利用などに関する支払から発達し、他の財産権や知的財産権の使用料へ拡張した。loyalty（忠誠心）は legalis 系の別語。royal 参照。"
-    },
-    "equivalents": {
-      "de": "das Königshaus / die Lizenzgebühr / die Tantieme",
-      "it": "i reali / la regalità / il diritto di licenza / le royalties",
-      "fr": "la royauté / les membres de la famille royale / la redevance",
-      "es": "la realeza / la regalía"
-    },
-    "collocations": {
-      "en": [
-        "members of royalty",
-        "treat someone like royalty",
-        "patent royalties",
-        "copyright royalties",
-        "trademark royalties",
-        "a royalty rate",
-        "a running royalty",
-        "a lump-sum royalty",
-        "a minimum royalty",
-        "a royalty payment",
-        "royalties on net sales",
-        "a royalty-bearing license",
-        "a royalty-free license",
-        "royalty income",
-        "a royalty statement"
-      ],
-      "ja": [
-        "members of royalty — 王族の人々",
-        "treat someone like royalty — 人を王侯のようにもてなす",
-        "patent royalties — 特許実施料",
-        "copyright royalties — 著作権使用料",
-        "trademark royalties — 商標使用料",
-        "a royalty rate — ロイヤルティ率",
-        "a running royalty — 継続的な利用・売上等に応じたロイヤルティ",
-        "a lump-sum royalty — 一括払いのロイヤルティ",
-        "a minimum royalty — 最低ロイヤルティ",
-        "a royalty payment — ロイヤルティの支払",
-        "royalties on net sales — 純売上高に対するロイヤルティ",
-        "a royalty-bearing license — ロイヤルティ支払を伴うライセンス",
-        "a royalty-free license — ロイヤルティ不要のライセンス",
-        "royalty income — ロイヤルティ収入",
-        "a royalty statement — ロイヤルティ計算・支払明細"
-      ]
-    },
-    "example": {
-      "en": [
-        "Foreign royalty attended the opening ceremony.",
-        "Under the hypothetical agreement, the licensee pays a royalty of three percent of net sales.",
-        "The parties negotiated the royalty rate and the definition of net sales.",
-        "The photographer receives royalties whenever certain licensed uses occur.",
-        "The image is royalty-free, but the license still imposes restrictions on its use."
-      ],
-      "ja": [
-        "Foreign royalty attended the opening ceremony. — 外国の王族が開会式に出席した。",
-        "Under the hypothetical agreement, the licensee pays a royalty of three percent of net sales. — その架空の契約では、ライセンシーは純売上高の3％をロイヤルティとして支払う。",
-        "The parties negotiated the royalty rate and the definition of net sales. — 当事者はロイヤルティ率と純売上高の定義を交渉した。",
-        "The photographer receives royalties whenever certain licensed uses occur. — その写真家は一定の許諾された利用が行われるたびにロイヤルティを受け取る。",
-        "The image is royalty-free, but the license still imposes restrictions on its use. — その画像はロイヤルティフリーだが、ライセンスには使用制限が残っている。"
-      ]
+  "synonyms": [
+   {
+    "word": "faithful",
+    "note": {
+     "en": "Steadfast in allegiance, belief, promises or fidelity; also accurate to an original.",
+     "ja": "忠実な、貞節な、原典に忠実な。"
     }
+   },
+   {
+    "word": "devoted",
+    "note": {
+     "en": "Deeply attached or dedicated, often with emotional warmth.",
+     "ja": "献身的な、深く愛情を抱く。"
+    }
+   },
+   {
+    "word": "steadfast",
+    "note": {
+     "en": "Firm and unchanging in support or commitment.",
+     "ja": "揺るぎない、断固とした。"
+    }
+   },
+   {
+    "word": "true",
+    "note": {
+     "en": "Faithful or genuine, especially in a phrase such as a true friend.",
+     "ja": "真の、忠実な。"
+    }
+   },
+   {
+    "word": "committed",
+    "note": {
+     "en": "Dedicated to a cause, task or relationship.",
+     "ja": "専念する、真剣に関与する。"
+    }
+   },
+   {
+    "word": "reliable",
+    "note": {
+     "en": "Consistently dependable; does not imply allegiance.",
+     "ja": "信頼できる。忠誠とは別。"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "From Old French loyal/leal, 'lawful, faithful', ultimately from Latin legalis 'relating to law', from lex (genitive legis) 'law'. The sense developed from lawful conduct and fidelity to obligations toward allegiance and personal faithfulness. Legal and loyal are historical doublets through different routes of borrowing. Compare French loyal, Spanish leal, Portuguese leal and Italian leale. See loyalty, disloyal and disloyalty.",
+   "ja": "古フランス語 loyal/leal（法にかなった、誠実な）を経て、ラテン語 legalis（法律に関する）、lex（属格 legis、法）に由来する。法にかなう行動・義務への誠実さから忠誠・人への忠実さの意味が発達。legal と loyal は異なる借用経路を経た同源異形語。フランス語 loyal、スペイン語 leal、ポルトガル語 leal、イタリア語 leale と比較。loyalty、disloyal、disloyalty も参照。"
   },
-  {
-    "id": "royalist",
-    "sid": "2026-03176",
-    "word": "royalist",
-    "level": "C1",
-    "freq": "sometimes",
-    "tags": [
-      "noun",
-      "adjective",
-      "politics",
-      "history"
-    ],
-    "grammar": {
-      "pos": "countable noun; attributive adjective",
-      "forms": [
-        "royalist",
-        "royalists",
-        "Royalist (historical proper faction name in some contexts)",
-        "royalism (noun)"
-      ],
-      "patterns": [
-        "a royalist",
-        "a staunch royalist",
-        "royalist + faction / forces / movement",
-        "a supporter of the monarchy",
-        "royalists and republicans"
-      ]
-    },
-    "pronunciation": {
-      "ipa": {
-        "us": "/ˈrɔɪəlɪst/",
-        "uk": "/ˈrɔɪəlɪst/"
-      }
-    },
-    "meaning": {
-      "en": [
-        "a person who supports a monarch, royal family or the cause of monarchy, especially in a political or historical conflict",
-        "(adjective) supporting a monarch or the royalist cause"
-      ],
-      "ja": [
-        "王党派、君主・王室・王政を支持する人。特に政治・歴史的対立の文脈。",
-        "（形容詞）王党派の、君主・王政支持の。"
-      ]
-    },
-    "nuance": {
-      "en": "Royalist often denotes active support for a particular monarch, royal dynasty or royal cause, especially in historical conflicts. Monarchist emphasizes support for monarchy as a political system, even if no particular claimant is specified; the two frequently overlap. A loyalist supports an established government, ruler or cause, and its specific political meaning depends on historical context; not all loyalists are royalists. A republican, in the monarchy-versus-republic sense, supports a republic, not necessarily the political party named Republican. Capitalize Royalist when convention treats it as the name of a specific historical faction, for example in accounts of the English Civil Wars.",
-      "ja": "royalist は特定の君主・王朝・王政側への積極的な支持を指すことが多く、歴史的対立で特によく使う。monarchist は特定の王位請求者を明示しなくても政治制度としての君主制支持を表すが、両者は重なる。loyalist は既存の政府・統治者・理念などを支持する人で、政治的意味は歴史的文脈による。loyalist がすべて royalist というわけではない。君主制との対比での republican は共和政支持者で、必ずしも共和党員ではない。English Civil Wars など特定の歴史的党派名として扱う際は Royalist と大文字にする慣行がある。"
-    },
-    "minimal": {
-      "en": [
-        "a royalist / a monarchist",
-        "a royalist / a loyalist",
-        "royalist forces / republican forces",
-        "a royal / a royalist"
-      ],
-      "ja": [
-        "前者は王・王朝・王政側への支持、後者は君主制という制度への支持に重点。",
-        "王党派／既存の政府・統治者などへの忠誠派。RとLを区別する。",
-        "君主側の勢力／共和政側の勢力。",
-        "王族本人／王族・王政を支持する人。"
-      ]
-    },
-    "synonyms": [
-      {
-        "word": "monarchist",
-        "note": {
-          "en": "A supporter of monarchy as a political system.",
-          "ja": "君主制支持者。"
-        }
-      },
-      {
-        "word": "supporter of the monarchy",
-        "note": {
-          "en": "A neutral, transparent alternative.",
-          "ja": "君主制・王室を支持する人。"
-        }
-      },
-      {
-        "word": "loyalist",
-        "note": {
-          "en": "Supports an established ruler, government or cause; wider and context-specific.",
-          "ja": "忠誠派。対象は文脈に依存する。"
-        }
-      },
-      {
-        "word": "republican",
-        "note": {
-          "en": "Antonym in this context: an advocate of republican government.",
-          "ja": "この文脈での対義語。共和政支持者。"
-        }
-      }
-    ],
-    "etymology": {
-      "en": "Royal + -ist, an agent or adherent suffix indicating a supporter of a doctrine or cause. Compare monarchist and republican. See royal for its Latin root rēx 'king'. Royalism is the related noun for the position or movement.",
-      "ja": "royal（王室の）＋支持者・主義者を示す接尾辞 -ist。monarchist、republican と比較。ラテン語 rēx（王）に至る語源は royal 参照。思想・運動を表す関連名詞は royalism。"
-    },
-    "equivalents": {
-      "de": "der Royalist / der Monarchist; royalistisch",
-      "it": "il realista / il monarchico; monarchico",
-      "fr": "le royaliste / le monarchiste; royaliste",
-      "es": "el realista / el monárquico; realista"
-    },
-    "collocations": {
-      "en": [
-        "a staunch royalist",
-        "a committed royalist",
-        "a royalist faction",
-        "royalist forces",
-        "a royalist movement",
-        "royalist sympathies",
-        "a royalist newspaper",
-        "royalists and republicans",
-        "the Royalist cause"
-      ],
-      "ja": [
-        "a staunch royalist — 熱烈な王党派",
-        "a committed royalist — 信念を持つ王政支持者",
-        "a royalist faction — 王党派の一派",
-        "royalist forces — 王党派勢力",
-        "a royalist movement — 王政支持運動",
-        "royalist sympathies — 王党派への共感",
-        "a royalist newspaper — 王党派の新聞",
-        "royalists and republicans — 王党派と共和派",
-        "the Royalist cause — 王党派の大義"
-      ]
-    },
-    "example": {
-      "en": [
-        "The historian examines the arguments of both royalists and republicans.",
-        "Her grandfather was a staunch royalist, while she favored a republic.",
-        "The novel is set in a period of rivalry between royalist and republican factions.",
-        "Not every supporter of a constitutional monarchy would describe themselves as a royalist."
-      ],
-      "ja": [
-        "The historian examines the arguments of both royalists and republicans. — その歴史家は王党派と共和派の双方の主張を検討している。",
-        "Her grandfather was a staunch royalist, while she favored a republic. — 祖父は熱烈な王政支持者だったが、彼女は共和政を支持した。",
-        "The novel is set in a period of rivalry between royalist and republican factions. — その小説は王党派と共和派が対立した時代を舞台としている。",
-        "Not every supporter of a constitutional monarchy would describe themselves as a royalist. — 立憲君主制の支持者全員が自らを王党派と称するわけではない。"
-      ]
-    }
+  "equivalents": {
+   "de": "loyal / treu",
+   "it": "leale / fedele",
+   "fr": "loyal / fidèle",
+   "es": "leal / fiel"
   },
-  {
-    "id": "clinch",
-    "sid": "2026-03177",
-    "word": "clinch",
-    "level": "C1",
-    "freq": "sometimes",
-    "tags": [
-      "verb",
-      "noun",
-      "business",
-      "sport",
-      "argument"
-    ],
-    "grammar": {
-      "pos": "transitive verb; intransitive verb and countable noun in combat sports",
-      "forms": [
-        "clinch",
-        "clinches",
-        "clinched",
-        "clinching",
-        "clincher (noun)"
-      ],
-      "patterns": [
-        "clinch a deal / agreement / contract",
-        "clinch a title / victory / place",
-        "clinch an argument",
-        "clinch something with + noun",
-        "be / get caught in a clinch",
-        "clinch with + opponent"
-      ]
-    },
-    "pronunciation": {
-      "ipa": {
-        "us": "/klɪntʃ/",
-        "uk": "/klɪntʃ/"
-      }
-    },
-    "meaning": {
-      "en": [
-        "to secure or finally achieve something, especially after negotiation, competition or uncertainty",
-        "to settle a matter or make an outcome, decision or argument conclusive",
-        "to fasten something firmly, especially by bending over the protruding end of a nail or other fastener",
-        "(verb/noun, especially combat sports) to grapple or hold one another closely; a close grappling hold"
-      ],
-      "ja": [
-        "（交渉・競争・不確実な状況を経て）契約・勝利・地位などをつかむ、確保する。",
-        "問題・結論・議論などに決着をつける、決定的なものにする。",
-        "釘などの突き出た先を折り曲げるなどしてしっかり固定する。",
-        "（動詞・名詞、格闘技など）互いに組みつく、密着して組み合うこと、クリンチ。"
-      ]
-    },
-    "nuance": {
-      "en": "Clinch usually highlights the decisive final step that turns a possible or promising outcome into a secured one: clinch a deal suggests the negotiation has reached agreement, while clinch a title means the result has made the title certain, even if other matches remain. Secure is broader and more neutral; finalize emphasizes completion of arrangements or details, and seal a deal similarly emphasizes concluding it. Clinch an argument or clinch the case highlights decisive evidence or reasoning. The concrete sense of fastening something tightly provides the metaphor. In boxing or other combat sports, a clinch is close grappling or holding. Distinguish cinch (without l), whose noun sense a cinch means something very easy or virtually certain, and clench, which typically means squeezing the teeth, jaw or fist tightly. Clench and clinch are historically related but not interchangeable in ordinary modern collocations.",
-      "ja": "clinch は、可能性のあった結果を確定させる最後の決定的な段階を強調することが多い。clinch a deal は交渉が合意に達すること、clinch a title は残り試合があっても優勝が確定することを表せる。secure はより広く中立的で、finalize は手続・詳細を完成させること、seal a deal は商談を締結することを強調する。clinch an argument、clinch the case は決定的証拠や論拠に重点。何かをきつく固定する物理的な語義が比喩の背景にある。格闘技では密着して組み合うクリンチ。l のない cinch は名詞 a cinch で「楽勝・ほぼ確実なこと」、clench は歯・顎・拳を強く食いしばる・握ること。clench と clinch は歴史的に関連するが、現代の典型的コロケーションでは置換できない。"
-    },
-    "minimal": {
-      "en": [
-        "clinch a deal / negotiate a deal",
-        "clinch the title / win a match",
-        "The deal was a cinch. / We clinched the deal.",
-        "clench one's fists / clinch a victory",
-        "clinch a case / strengthen a case"
-      ],
-      "ja": [
-        "前者は交渉を成功させ商談に決着をつけること、後者は交渉する過程。",
-        "前者は優勝を確定させること、後者は一試合に勝つこと。",
-        "前者は商談が楽だった・成功が確実視された。後者は商談を成立させた。",
-        "拳を握りしめる／勝利を決める。",
-        "前者は決定的なものにする、後者は主張の説得力を高める（決着は必須でない）。"
-      ]
-    },
-    "synonyms": [
-      {
-        "word": "secure",
-        "note": {
-          "en": "Obtain or make certain; broader and more neutral.",
-          "ja": "獲得する、確保する。広く中立的。"
-        }
-      },
-      {
-        "word": "seal",
-        "note": {
-          "en": "Conclude or confirm decisively, especially a deal or victory.",
-          "ja": "合意・勝利などを確定させる。"
-        }
-      },
-      {
-        "word": "finalize",
-        "note": {
-          "en": "Complete the details or arrangements of something.",
-          "ja": "詳細・手続を最終確定する。"
-        }
-      },
-      {
-        "word": "settle",
-        "note": {
-          "en": "Resolve a matter, dispute or question.",
-          "ja": "問題・紛争・疑問に決着をつける。"
-        }
-      },
-      {
-        "word": "nail down",
-        "note": {
-          "en": "Informal: settle or firmly establish details, dates or arrangements.",
-          "ja": "詳細・日程などを確定する口語。"
-        }
-      },
-      {
-        "word": "fasten",
-        "note": {
-          "en": "Attach or hold something securely; literal sense.",
-          "ja": "固定する、留める。"
-        }
-      },
-      {
-        "word": "grapple",
-        "note": {
-          "en": "Wrestle or struggle at close quarters.",
-          "ja": "組みつく、取っ組み合う。"
-        }
-      }
-    ],
-    "etymology": {
-      "en": "Historically related to clench, a Germanic word associated with gripping, pressing or fastening tightly. The sense of securing a nail or fastening firmly developed figuratively into securing a result or settling an argument. Cinch is a separate word borrowed from Spanish cincha (saddle girth). Clincher is derived from clinch + -er.",
-      "ja": "強く握る・押さえる・固定することに関係するゲルマン系の clench と歴史的に関連する。釘などを折り曲げて固定することから、結果を確保する・議論に決着をつける比喩義へ発展。cinch はスペイン語 cincha（鞍の腹帯）から借用された別語。clincher は clinch＋-er。"
-    },
-    "equivalents": {
-      "de": "unter Dach und Fach bringen / sich sichern / festmachen / klammern (Boxen)",
-      "it": "concludere / assicurarsi / ribattere (un chiodo) / andare in clinch",
-      "fr": "conclure / décrocher / sceller / corps à corps (boxe)",
-      "es": "cerrar / asegurar / remachar / trabarse (boxeo)"
-    },
-    "collocations": {
-      "en": [
-        "clinch a deal",
-        "clinch an agreement",
-        "clinch a contract",
-        "clinch a victory",
-        "clinch the title",
-        "clinch a playoff spot",
-        "clinch a nomination",
-        "clinch the argument",
-        "clinch the case",
-        "clinch it",
-        "clinch a nail",
-        "break up a clinch"
-      ],
-      "ja": [
-        "clinch a deal — 商談を成立させる",
-        "clinch an agreement — 合意を取り付ける",
-        "clinch a contract — 契約を獲得・成立させる",
-        "clinch a victory — 勝利を決める",
-        "clinch the title — 優勝を確定させる",
-        "clinch a playoff spot — プレーオフ進出を確定させる",
-        "clinch a nomination — 指名を確定させる",
-        "clinch the argument — 議論に決着をつける",
-        "clinch the case — 主張・立証を決定的なものにする",
-        "clinch it — 決め手となる、決着をつける",
-        "clinch a nail — 釘の先を曲げて固定する",
-        "break up a clinch — クリンチを解かせる"
-      ]
-    },
-    "example": {
-      "en": [
-        "After months of negotiations, the two companies finally clinched a licensing deal.",
-        "The team clinched the league title with two matches still to play.",
-        "The dated laboratory records clinched the argument in the researchers' favor.",
-        "The referee separated the boxers when they got caught in a clinch."
-      ],
-      "ja": [
-        "After months of negotiations, the two companies finally clinched a licensing deal. — 数か月の交渉を経て、両社はついにライセンス契約を成立させた。",
-        "The team clinched the league title with two matches still to play. — そのチームは残り2試合の時点でリーグ優勝を決めた。",
-        "The dated laboratory records clinched the argument in the researchers' favor. — 日付のある実験記録が研究者側の主張の決め手となった。",
-        "The referee separated the boxers when they got caught in a clinch. — ボクサー同士が組み合ったとき、審判は二人を引き離した。"
-      ]
-    }
+  "collocations": {
+   "en": [
+    "a loyal friend",
+    "a loyal supporter",
+    "a loyal customer",
+    "a loyal fan base",
+    "loyal to one's principles",
+    "remain loyal to the company",
+    "stay loyal to a brand",
+    "fiercely loyal",
+    "a loyal companion",
+    "loyal to the very end",
+    "a loyal following"
+   ],
+   "ja": [
+    "a loyal friend — 忠実な友人",
+    "a loyal supporter — 忠実な支持者",
+    "a loyal customer — 常連客・愛顧する顧客",
+    "a loyal fan base — 忠実なファン層",
+    "loyal to one's principles — 自分の信条に忠実な",
+    "remain loyal to the company — 会社への忠誠を保つ",
+    "stay loyal to a brand — ブランドを使い続ける",
+    "fiercely loyal — 非常に強い忠誠心を持つ",
+    "a loyal companion — 忠実な伴侶・仲間",
+    "loyal to the very end — 最後まで忠実な",
+    "a loyal following — 根強い支持者層"
+   ]
   },
-  {
-    "id": "clincher",
-    "sid": "2026-03178",
-    "word": "clincher",
-    "level": "C1",
-    "freq": "sometimes",
-    "tags": [
-      "noun",
-      "argument",
-      "decision",
-      "business",
-      "sport"
-    ],
-    "grammar": {
-      "pos": "countable noun",
-      "forms": [
-        "clincher",
-        "clinchers",
-        "clinch (verb)"
-      ],
-      "patterns": [
-        "the clincher",
-        "a real clincher",
-        "be / prove to be the clincher",
-        "the clincher is / was + noun or clause",
-        "a clincher for + person",
-        "a clincher tire/tyre (cycling)"
-      ]
-    },
-    "pronunciation": {
-      "ipa": {
-        "us": "/ˈklɪntʃər/",
-        "uk": "/ˈklɪntʃə/"
-      }
-    },
-    "meaning": {
-      "en": [
-        "a decisive fact, argument, reason or feature that settles a question or persuades someone to make a particular choice",
-        "a final success, event or action that secures a result, especially in sport",
-        "(technical) a type of bicycle tire secured to the rim by its beads; also a device or person that clinches fasteners in specialized contexts"
-      ],
-      "ja": [
-        "判断や議論を決着させる決定的な事実・論拠・理由・特徴、決め手。",
-        "（特にスポーツなどで）結果を確定させる最後の勝利・出来事・行動。",
-        "（技術用語）自転車のリムにビードで固定される形式のタイヤ（クリンチャー）。固定具をかしめる器具・人などを指す専門用法もある。"
-      ]
-    },
-    "nuance": {
-      "en": "Clincher identifies the element that finally settles the issue; it may be an objective piece of evidence, a compelling argument, or simply the feature that makes a personal choice obvious. It is more vivid and often less formal than decisive factor. A smoking gun is strong evidence of a particular act or wrongdoing, not necessarily any deciding preference. A deal-breaker is an unacceptable condition that prevents an agreement; a clincher usually tips a decision toward a particular outcome, though that outcome can be positive or negative. The definite article is particularly common in the clincher or what clinched it for me. Unlike a cinch, a clincher is not necessarily an easy task. In sport, a series clincher can be the game or result that secures the series. The technical cycling sense refers to the tire's attachment method, not whether it is necessarily used with an inner tube.",
-      "ja": "問題を最終的に決着させる要素を指し、客観的証拠・説得的な論拠のほか、個人的な選択を決める魅力的な特徴にも使える。decisive factor より生き生きとした、しばしばくだけた表現。smoking gun は特定の行為や不正を示す強い証拠で、あらゆる選好の決め手を指すわけではない。deal-breaker は合意を不可能にする受け入れ難い条件、clincher は通常ある結論を決める要因で、結論は肯定・否定いずれもあり得る。the clincher や what clinched it for me が典型的。a cinch（楽勝）とは異なる。スポーツでは series clincher はシリーズ勝利を確定させる試合・結果。自転車の専門用法はタイヤの固定方式を表し、必ずしもインナーチューブの有無を決めるものではない。"
-    },
-    "minimal": {
-      "en": [
-        "The price was the clincher. / The price was a deal-breaker.",
-        "The receipt was the clincher. / The receipt strengthened the argument.",
-        "The installation was a cinch. / The easy installation was the clincher.",
-        "a series clincher / an opening game"
-      ],
-      "ja": [
-        "前者は価格が選択の決め手となったこと、後者は価格が受け入れられず取引が成立しなかったこと。",
-        "前者は領収書が決定的、後者は論拠を補強しただけかもしれない。",
-        "前者は取り付けが楽勝だった。後者は取り付けの簡単さが選択の決め手だった。",
-        "シリーズ勝利を決める試合／初戦。"
-      ]
-    },
-    "synonyms": [
-      {
-        "word": "decisive factor",
-        "note": {
-          "en": "The factor that determines an outcome; neutral and formal-friendly.",
-          "ja": "決定要因。中立的で文書にも適する。"
-        }
-      },
-      {
-        "word": "deciding factor",
-        "note": {
-          "en": "The consideration that tips a particular choice.",
-          "ja": "選択の決め手。"
-        }
-      },
-      {
-        "word": "decisive evidence",
-        "note": {
-          "en": "Evidence that settles a specific issue or strongly determines a conclusion.",
-          "ja": "決定的な証拠。"
-        }
-      },
-      {
-        "word": "selling point",
-        "note": {
-          "en": "An attractive feature that helps persuade a buyer; may not be decisive.",
-          "ja": "商品の魅力・訴求点。必ずしも決定的でない。"
-        }
-      },
-      {
-        "word": "smoking gun",
-        "note": {
-          "en": "Especially compelling evidence of an act or wrongdoing.",
-          "ja": "動かぬ証拠。行為・不正の立証などに使う。"
-        }
-      },
-      {
-        "word": "deal-breaker",
-        "note": {
-          "en": "A condition unacceptable enough to prevent an agreement or choice.",
-          "ja": "取引・選択を断念する決定的な障害。"
-        }
-      }
-    ],
-    "etymology": {
-      "en": "Clinch + the noun-forming suffix -er, indicating something or someone that clinches. The figurative noun reflects the verb's sense of making an outcome certain or concluding an argument, rather than simply fastening an object. See clinch for the underlying etymology.",
-      "ja": "clinch（固定する・決着をつける）＋行為者・作用物を表す接尾辞 -er。比喩的な名詞は物を固定するというより、結果を確定させたり議論に決着をつけたりする動詞の語義に対応する。根本語の語源は clinch 参照。"
-    },
-    "equivalents": {
-      "de": "der entscheidende Punkt / der ausschlaggebende Faktor / der Drahtreifen (Radsport; je nach Bauart)",
-      "it": "il fattore decisivo / l’argomento decisivo / il copertoncino (ciclismo)",
-      "fr": "l’argument décisif / l’élément déterminant / le pneu à tringles (cyclisme)",
-      "es": "el factor decisivo / el argumento definitivo / la cubierta de tipo clincher (ciclismo)"
-    },
-    "collocations": {
-      "en": [
-        "the clincher",
-        "a real clincher",
-        "the ultimate clincher",
-        "prove to be the clincher",
-        "the clincher for me",
-        "a series clincher",
-        "a title clincher",
-        "a clincher tire"
-      ],
-      "ja": [
-        "the clincher — 決め手",
-        "a real clincher — まさに決定打",
-        "the ultimate clincher — 最終的な決め手",
-        "prove to be the clincher — 決め手となることが分かる",
-        "the clincher for me — 私にとっての決め手",
-        "a series clincher — シリーズ勝利を決める試合",
-        "a title clincher — 優勝を確定させる結果",
-        "a clincher tire — クリンチャータイヤ"
-      ]
-    },
-    "example": {
-      "en": [
-        "Both apartments were appealing, but the shorter commute was the clincher for me.",
-        "The contemporaneous records turned out to be the clincher in the discussion.",
-        "The price was attractive, but the five-year warranty was the real clincher.",
-        "Fans celebrated after the team's dramatic series clincher."
-      ],
-      "ja": [
-        "Both apartments were appealing, but the shorter commute was the clincher for me. — どちらの物件も魅力的だったが、通勤時間の短さがぼくの決め手になった。",
-        "The contemporaneous records turned out to be the clincher in the discussion. — 当時作成された記録が結局、議論の決め手となった。",
-        "The price was attractive, but the five-year warranty was the real clincher. — 価格も魅力的だったが、5年間の保証が本当の決め手だった。",
-        "Fans celebrated after the team's dramatic series clincher. — チームが劇的にシリーズ勝利を確定させた試合の後、ファンは歓喜した。"
-      ]
-    }
-  },
-  {
-    "id": "deal-breaker",
-    "sid": "2026-03179",
-    "word": "deal-breaker",
-    "level": "C1",
-    "freq": "sometimes",
-    "tags": [
-      "noun",
-      "business",
-      "negotiation",
-      "relationship",
-      "informal"
-    ],
-    "grammar": {
-      "pos": "countable noun",
-      "forms": [
-        "deal-breaker",
-        "deal-breakers",
-        "dealbreaker / deal breaker (alternative spellings)"
-      ],
-      "patterns": [
-        "be a deal-breaker for + person",
-        "an absolute / potential deal-breaker",
-        "consider / regard + noun + a deal-breaker",
-        "a deal-breaker in + negotiations / a relationship",
-        "not necessarily a deal-breaker"
-      ]
-    },
-    "pronunciation": {
-      "ipa": {
-        "us": "/ˈdiːl ˌbreɪkər/",
-        "uk": "/ˈdiːl ˌbreɪkə/"
-      }
-    },
-    "meaning": {
-      "en": [
-        "a condition, problem or feature that is unacceptable enough to prevent an agreement, purchase or other arrangement from going ahead",
-        "a personal non-negotiable issue that rules out a relationship, job, product or other option"
-      ],
-      "ja": [
-        "契約・交渉・購入などの成立を妨げる、受け入れられない決定的な条件・問題・欠点。",
-        "恋愛関係・就職先・商品などの選択肢を除外するほど重大な、妥協できない事項。"
-      ]
-    },
-    "nuance": {
-      "en": "A deal-breaker is more than a disadvantage or an inconvenience: it crosses a threshold that makes a person unwilling to proceed. The relevant threshold is subjective and context-dependent. It is common in business negotiations, product reviews, job discussions and dating. A potential deal-breaker could prevent agreement unless resolved; an absolute deal-breaker leaves no room for compromise. A clincher settles a decision and often tips it toward acceptance, whereas a deal-breaker tips it toward rejection. A sticking point is a disputed issue that may still be resolved, and a red flag is a warning sign, not necessarily grounds for rejection. A deal-breaker is normally an ordinary evaluative expression rather than a technical legal classification, even when discussing contracts. Dealbreaker and deal breaker are also used.",
-      "ja": "単なる欠点・不便さを超え、これがあるなら先に進まないという基準を越える問題を指す。その基準は人・状況によって異なる。商談・製品レビュー・就職・恋愛などでよく使う。potential deal-breaker は解決しなければ合意を妨げる可能性のある問題、absolute deal-breaker は絶対に妥協できない問題。clincher は選択を決定づけ、しばしば受け入れの方向へ傾けるのに対し、deal-breaker は拒絶へと傾ける。sticking point は交渉で未解決だが解決可能な争点、red flag は警戒すべき兆候で、必ずしも即座に拒絶する理由ではない。契約について用いても通常は評価的な日常・ビジネス表現であり、専門的な法的分類を意味するわけではない。dealbreaker、deal breaker の綴りもある。"
-    },
-    "minimal": {
-      "en": [
-        "The long commute was a drawback. / The long commute was a deal-breaker.",
-        "The warranty was the clincher. / The lack of a warranty was a deal-breaker.",
-        "The liability clause is a sticking point. / The liability clause is a deal-breaker.",
-        "His evasive answer was a red flag. / His dishonesty was a deal-breaker.",
-        "It's a must-have. / Its absence is a deal-breaker."
-      ],
-      "ja": [
-        "前者は通勤時間が欠点だった、後者はそれが決定的な理由で選択しなかった。",
-        "保証が購入の決め手となった／保証がないため購入を断念した。",
-        "前者は責任条項が交渉上の争点、後者はその条項が受け入れ不可能で合意できない。",
-        "前者は警戒すべき兆候、後者は不誠実さが関係を断念する理由。",
-        "必須条件である／それがないことは選択を断念する理由になる。"
-      ]
-    },
-    "synonyms": [
-      {
-        "word": "non-negotiable",
-        "note": {
-          "en": "A requirement or principle not open to compromise.",
-          "ja": "妥協できない条件・原則。"
-        }
-      },
-      {
-        "word": "sticking point",
-        "note": {
-          "en": "An obstacle to agreement that may still be resolved.",
-          "ja": "解決の余地がある交渉上の争点。"
-        }
-      },
-      {
-        "word": "showstopper",
-        "note": {
-          "en": "A problem that prevents progress; also has a distinct positive performance-related sense.",
-          "ja": "進行を止める重大な問題。別義では大喝采を浴びる出し物。"
-        }
-      },
-      {
-        "word": "red flag",
-        "note": {
-          "en": "A warning sign of a potential problem, not necessarily decisive.",
-          "ja": "危険信号、警戒すべき兆候。"
-        }
-      },
-      {
-        "word": "fatal flaw",
-        "note": {
-          "en": "A fundamental defect that makes something fail or unacceptable.",
-          "ja": "致命的な欠陥。"
-        }
-      },
-      {
-        "word": "drawback",
-        "note": {
-          "en": "A disadvantage, not necessarily serious enough to rule out an option.",
-          "ja": "欠点、不利益。必ずしも決定的ではない。"
-        }
-      },
-      {
-        "word": "clincher",
-        "note": {
-          "en": "A decisive factor that settles a question, often in favor of proceeding.",
-          "ja": "決め手、決定打。しばしば肯定的な決断につながる。"
-        }
-      }
-    ],
-    "etymology": {
-      "en": "A transparent compound of deal (an agreement or arrangement) and breaker (something that breaks or disrupts it), from break + -er. The figurative sense extends beyond commercial deals to relationships and personal choices.",
-      "ja": "deal（取引・合意）＋breaker（break＋-er、その合意を破綻させるもの）の複合語。取引の成立を妨げるという意味から、恋愛関係や個人的な選択にも比喩的に広がっている。"
-    },
-    "equivalents": {
-      "de": "das Ausschlusskriterium / das K.-o.-Kriterium",
-      "it": "il motivo di rinuncia / la condizione inaccettabile",
-      "fr": "le point rédhibitoire / le motif de refus",
-      "es": "el motivo decisivo para rechazar algo / la condición inaceptable"
-    },
-    "collocations": {
-      "en": [
-        "an absolute deal-breaker",
-        "a potential deal-breaker",
-        "a major deal-breaker",
-        "a deal-breaker for me",
-        "a deal-breaker in negotiations",
-        "a deal-breaker in a relationship",
-        "identify potential deal-breakers",
-        "consider something a deal-breaker",
-        "not necessarily a deal-breaker",
-        "turn out to be a deal-breaker"
-      ],
-      "ja": [
-        "an absolute deal-breaker — 絶対に妥協できない条件",
-        "a potential deal-breaker — 合意を妨げかねない問題",
-        "a major deal-breaker — 決定的な重大な障害",
-        "a deal-breaker for me — 私にとっては受け入れられない決め手",
-        "a deal-breaker in negotiations — 交渉を破綻させる事項",
-        "a deal-breaker in a relationship — 恋愛関係において妥協できない問題",
-        "identify potential deal-breakers — 合意を妨げ得る問題を特定する",
-        "consider something a deal-breaker — 何かを決定的な障害と考える",
-        "not necessarily a deal-breaker — 必ずしも断念する理由にはならない",
-        "turn out to be a deal-breaker — 結局、合意を妨げる決定的な問題となる"
-      ]
-    },
-    "example": {
-      "en": [
-        "For the prospective licensee, the proposed minimum royalty was a deal-breaker.",
-        "The apartment is lovely, but the lack of natural light is a deal-breaker for me.",
-        "The remote-work policy was a sticking point, but not necessarily a deal-breaker.",
-        "I think dishonesty is an absolute deal-breaker in a relationship.",
-        "The long battery life was the clincher, whereas the missing keyboard shortcuts nearly proved to be a deal-breaker."
-      ],
-      "ja": [
-        "For the prospective licensee, the proposed minimum royalty was a deal-breaker. — ライセンスを受けようとしていた側にとって、提案された最低ロイヤルティは契約成立を妨げる決定的な障害だった。",
-        "The apartment is lovely, but the lack of natural light is a deal-breaker for me. — その物件は素敵だけれど、自然光が入らないことはぼくには妥協できない。",
-        "The remote-work policy was a sticking point, but not necessarily a deal-breaker. — 在宅勤務の方針は交渉上の争点だったが、必ずしも転職を断念する理由ではなかった。",
-        "I think dishonesty is an absolute deal-breaker in a relationship. — 人間関係において不誠実さは絶対に妥協できない問題だと思う。",
-        "The long battery life was the clincher, whereas the missing keyboard shortcuts nearly proved to be a deal-breaker. — 長いバッテリー駆動時間が購入の決め手になった一方、キーボードショートカットがないことは購入を断念する理由になりかけた。"
-      ]
-    }
+  "example": {
+   "en": [
+    "She remained loyal to her friends even when their views differed.",
+    "The company has built a loyal customer base by providing consistent service.",
+    "Being loyal to an organization does not mean agreeing with every decision it makes.",
+    "The old dog was a loyal companion throughout his childhood."
+   ],
+   "ja": [
+    "She remained loyal to her friends even when their views differed. — 彼女は意見が異なるときでさえ友人たちへの忠実さを失わなかった。",
+    "The company has built a loyal customer base by providing consistent service. — その会社は一貫したサービスを提供することで、根強い顧客層を築いた。",
+    "Being loyal to an organization does not mean agreeing with every decision it makes. — 組織に忠実であることは、そのすべての決定に賛成することを意味しない。",
+    "The old dog was a loyal companion throughout his childhood. — その老犬は彼の子ども時代を通じて忠実な仲間だった。"
+   ]
   }
+ },
+ {
+  "id": "loyalty",
+  "sid": "2026-03171",
+  "word": "loyalty",
+  "level": "B2",
+  "freq": "often",
+  "tags": [
+   "noun",
+   "relationship",
+   "business",
+   "ethics"
+  ],
+  "grammar": {
+   "pos": "uncountable noun; countable plural loyalties for distinct allegiances",
+   "forms": [
+    "loyalty",
+    "loyalties",
+    "loyal (adjective)",
+    "disloyalty (antonym)"
+   ],
+   "patterns": [
+    "loyalty to + person / organization / cause",
+    "show / demonstrate / earn / inspire loyalty",
+    "a sense of loyalty",
+    "out of loyalty to + noun",
+    "divided / competing loyalties"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈlɔɪəlti/",
+    "uk": "/ˈlɔɪəlti/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "the quality of being faithful and committed to a person, group, institution or cause",
+    "continued preference for a particular company, service or brand",
+    "(plural loyalties) distinct commitments or allegiances that may coexist or conflict"
+   ],
+   "ja": [
+    "人・集団・組織・理念への忠誠心、忠実さ。",
+    "企業・サービス・ブランドへの継続的な支持・愛顧。",
+    "（複数形 loyalties）個々の忠誠・帰属意識。複数の対象間で競合することもある。"
+   ]
+  },
+  "nuance": {
+   "en": "Loyalty suggests durable attachment or commitment rather than momentary approval. Allegiance often refers to formal or political loyalty, fidelity to faithfulness or accuracy, and commitment to serious dedication or an undertaking. In commercial contexts, customer loyalty and brand loyalty refer to continued preference and repeat business; repeat purchases can also result from convenience or switching costs, not necessarily genuine attachment. A loyalty program rewards continued patronage. Loyalty is normally uncountable, but plural loyalties is idiomatic for conflicting or multiple allegiances. The preposition is loyalty to someone or something.",
+   "ja": "一時的な賛意ではなく、持続的な愛着・関与を示す。allegiance は公式・政治的な忠誠、fidelity は貞節や正確な忠実さ、commitment は真剣な献身や約束を意味しやすい。商業では customer loyalty、brand loyalty は継続的選好・反復購入を表すが、反復購入は利便性や乗換えコストによる場合もあり、必ずしも真の愛着ではない。loyalty program は継続利用に報いる制度。通常不可算だが、複数対象への忠誠の競合などでは loyalties が自然。対象には前置詞 to を使う。"
+  },
+  "minimal": {
+   "en": [
+    "loyalty to a friend / obedience to an authority",
+    "brand loyalty / customer satisfaction",
+    "loyalty to one's country / allegiance to the crown",
+    "divided loyalties / lack of loyalty"
+   ],
+   "ja": [
+    "友情への忠誠と権威への服従。両者は同義ではない。",
+    "ブランドへの継続的支持と顧客満足。別概念。",
+    "前者は国への愛着・忠誠、後者は君主への忠誠という公式的な響き。",
+    "前者は複数の忠誠対象が競合する状況、後者は忠誠心の欠如。"
+   ]
+  },
+  "synonyms": [
+   {
+    "word": "allegiance",
+    "note": {
+     "en": "Loyalty to a government, ruler, group or cause; often formal or political.",
+     "ja": "国家・君主・集団・理念への忠誠。公式・政治的。"
+    }
+   },
+   {
+    "word": "fidelity",
+    "note": {
+     "en": "Faithfulness to a partner, principle or original; also technical accuracy.",
+     "ja": "貞節、忠実さ、再現の正確性。"
+    }
+   },
+   {
+    "word": "devotion",
+    "note": {
+     "en": "Strong affection or dedication.",
+     "ja": "愛情・献身。"
+    }
+   },
+   {
+    "word": "commitment",
+    "note": {
+     "en": "A serious dedication, promise or obligation.",
+     "ja": "献身、約束、関与。"
+    }
+   },
+   {
+    "word": "faithfulness",
+    "note": {
+     "en": "The quality of remaining faithful; overlaps broadly with loyalty.",
+     "ja": "忠実さ、貞節。"
+    }
+   },
+   {
+    "word": "solidarity",
+    "note": {
+     "en": "Unity and mutual support among people with common interests.",
+     "ja": "連帯、団結。"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "From Old French loyauté/leauté, derived from loyal/leal; compare modern French loyauté. Ultimately related to Latin legalis and lex 'law'. The English noun is associated with loyal + -ty; see loyal for the shared history with legal.",
+   "ja": "古フランス語 loyauté/leauté（loyal/leal から派生）に由来。現代フランス語 loyauté と比較。最終的にはラテン語 legalis、lex（法）に関連する。英語では loyal＋名詞接尾辞 -ty と対応する。legal との語源関係は loyal を参照。"
+  },
+  "equivalents": {
+   "de": "die Loyalität / die Treue / die Kundentreue",
+   "it": "la lealtà / la fedeltà",
+   "fr": "la loyauté / la fidélité",
+   "es": "la lealtad / la fidelidad"
+  },
+  "collocations": {
+   "en": [
+    "customer loyalty",
+    "brand loyalty",
+    "a loyalty program",
+    "a loyalty card",
+    "earn someone's loyalty",
+    "inspire loyalty",
+    "show loyalty to one's employer",
+    "unwavering loyalty",
+    "blind loyalty",
+    "a sense of loyalty",
+    "out of loyalty",
+    "divided loyalties",
+    "test someone's loyalty"
+   ],
+   "ja": [
+    "customer loyalty — 顧客ロイヤルティ・顧客の継続支持",
+    "brand loyalty — ブランドへの愛着・継続的支持",
+    "a loyalty program — ポイント・会員特典などの顧客優遇制度",
+    "a loyalty card — ポイントカード・会員カード",
+    "earn someone's loyalty — 人の忠誠・信頼を得る",
+    "inspire loyalty — 忠誠心を呼び起こす",
+    "show loyalty to one's employer — 雇用主への忠誠を示す",
+    "unwavering loyalty — 揺るぎない忠誠心",
+    "blind loyalty — 盲目的な忠誠",
+    "a sense of loyalty — 忠誠心・義理の意識",
+    "out of loyalty — 義理・忠誠心から",
+    "divided loyalties — 相反する忠誠・帰属意識",
+    "test someone's loyalty — 人の忠誠心を試す"
+   ]
+  },
+  "example": {
+   "en": [
+    "Customer loyalty cannot always be bought with discounts.",
+    "He felt a strong sense of loyalty to the colleagues who had supported him.",
+    "The employee struggled with divided loyalties when two teams disagreed.",
+    "The dog's loyalty to its owner was evident."
+   ],
+   "ja": [
+    "Customer loyalty cannot always be bought with discounts. — 顧客の継続的支持は必ずしも値引きで得られるものではない。",
+    "He felt a strong sense of loyalty to the colleagues who had supported him. — 彼は支えてくれた同僚たちに強い義理を感じていた。",
+    "The employee struggled with divided loyalties when two teams disagreed. — 二つのチームが対立した際、その従業員は双方への忠誠の板挟みになった。",
+    "The dog's loyalty to its owner was evident. — その犬の飼い主への忠実さは明らかだった。"
+   ]
+  }
+ },
+ {
+  "id": "disloyal",
+  "sid": "2026-03172",
+  "word": "disloyal",
+  "level": "C1",
+  "freq": "sometimes",
+  "tags": [
+   "adjective",
+   "relationship",
+   "ethics"
+  ],
+  "grammar": {
+   "pos": "adjective",
+   "forms": [
+    "disloyal",
+    "more disloyal",
+    "most disloyal",
+    "disloyally (adverb)",
+    "disloyalty (noun)",
+    "loyal (antonym)"
+   ],
+   "patterns": [
+    "be disloyal to + person / group / cause",
+    "feel disloyal to + noun",
+    "consider someone disloyal",
+    "disloyal behavior / conduct",
+    "accuse someone of being disloyal"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/dɪsˈlɔɪəl/",
+    "uk": "/dɪsˈlɔɪəl/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "not faithful or loyal to someone or something to whom loyalty is expected",
+    "acting in a way perceived as betraying or undermining such a commitment"
+   ],
+   "ja": [
+    "本来忠誠・誠実さが期待される相手や対象に不忠実な、忠義に欠ける。",
+    "信頼・約束・帰属意識を裏切るような行動を取る、不義理な。"
+   ]
+  },
+  "nuance": {
+   "en": "Disloyal is generally a negative judgment against a background expectation of allegiance. It can describe actions as well as people. Disagreement, departure from a job or independent judgment is not inherently disloyal; the term often reveals the speaker's expectations. Unfaithful often refers to romantic infidelity or failure to honor a belief or promise; treacherous suggests deliberate, dangerous betrayal and is stronger. Unreliable refers to inability to depend on someone, which may occur without any breach of loyalty. Use disloyal to a person or cause.",
+   "ja": "忠誠が期待されるという前提のもとで使われる、通常否定的な評価語。人だけでなく行動にも使える。意見の相違・退職・独立した判断は本質的に不忠実というわけではなく、話者の期待を反映する場合が多い。unfaithful は恋愛関係の不貞や信念・約束への不誠実さにも使い、treacherous は意図的で危険な裏切りを示す、より強い語。unreliable は頼りにならないことで、忠誠の違反を伴わなくても成立する。対象には to を使う。"
+  },
+  "minimal": {
+   "en": [
+    "a disloyal friend / an unreliable friend",
+    "a disloyal employee / a critical employee",
+    "disloyal to the organization / unfaithful to one's spouse",
+    "a disloyal act / a treacherous act"
+   ],
+   "ja": [
+    "前者は友情を裏切るような友人、後者は頼りにならない友人。",
+    "不忠実な従業員と批判的意見を述べる従業員。批判自体は裏切りではない。",
+    "組織への不忠と伴侶への不貞。",
+    "後者は意図的で深刻な裏切りをより強く示す。"
+   ]
+  },
+  "synonyms": [
+   {
+    "word": "unfaithful",
+    "note": {
+     "en": "Failing in fidelity, often to a romantic partner, belief or promise.",
+     "ja": "不忠実な、不貞の。"
+    }
+   },
+   {
+    "word": "faithless",
+    "note": {
+     "en": "Lacking faithfulness or allegiance; somewhat literary.",
+     "ja": "不実な、信義を欠く。やや文語的。"
+    }
+   },
+   {
+    "word": "treacherous",
+    "note": {
+     "en": "Given to deception or serious betrayal; stronger than disloyal.",
+     "ja": "裏切りを働く、背信的な。"
+    }
+   },
+   {
+    "word": "untrustworthy",
+    "note": {
+     "en": "Not deserving trust, whether or not loyalty is involved.",
+     "ja": "信用できない。"
+    }
+   },
+   {
+    "word": "perfidious",
+    "note": {
+     "en": "Deliberately deceitful or treacherous; formal and literary.",
+     "ja": "背信的な、裏切りを働く。文語的。"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "Dis- (negative or contrary prefix) + loyal. Compare dishonest and disobedient. See loyal for its history from Old French and Latin legalis; the corresponding noun is disloyalty.",
+   "ja": "否定・反対を表す接頭辞 dis-＋loyal（忠実な）。dishonest、disobedient と比較。古フランス語・ラテン語 legalis に至る語源は loyal を参照。名詞形は disloyalty。"
+  },
+  "equivalents": {
+   "de": "illoyal / untreu",
+   "it": "sleale / infedele",
+   "fr": "déloyal / infidèle",
+   "es": "desleal / infiel"
+  },
+  "collocations": {
+   "en": [
+    "be disloyal to a friend",
+    "disloyal behavior",
+    "a disloyal employee",
+    "a disloyal act",
+    "feel disloyal to one's family",
+    "accuse someone of being disloyal",
+    "regard criticism as disloyal",
+    "appear disloyal"
+   ],
+   "ja": [
+    "be disloyal to a friend — 友人に不義理である",
+    "disloyal behavior — 不忠実な行動",
+    "a disloyal employee — 忠誠を欠く従業員",
+    "a disloyal act — 信頼を裏切る行為",
+    "feel disloyal to one's family — 家族に不義理をしていると感じる",
+    "accuse someone of being disloyal — 人を不忠実だと非難する",
+    "regard criticism as disloyal — 批判を不忠と見なす",
+    "appear disloyal — 不忠実に見える"
+   ]
+  },
+  "example": {
+   "en": [
+    "She feared that leaving the team would make her appear disloyal.",
+    "It is unfair to label every employee who disagrees with management as disloyal.",
+    "He felt disloyal to his friend when he kept the news from her."
+   ],
+   "ja": [
+    "She feared that leaving the team would make her appear disloyal. — 彼女はチームを離れることで不義理と思われるのではないかと恐れた。",
+    "It is unfair to label every employee who disagrees with management as disloyal. — 経営陣と意見が異なる従業員全員に不忠実というレッテルを貼るのは不公平だ。",
+    "He felt disloyal to his friend when he kept the news from her. — その知らせを友人に隠したとき、彼女に不義理をしているように感じた。"
+   ]
+  }
+ },
+ {
+  "id": "disloyalty",
+  "sid": "2026-03173",
+  "word": "disloyalty",
+  "level": "C1",
+  "freq": "sometimes",
+  "tags": [
+   "noun",
+   "relationship",
+   "ethics"
+  ],
+  "grammar": {
+   "pos": "uncountable noun; countable in references to particular acts (less common)",
+   "forms": [
+    "disloyalty",
+    "disloyalties (rare plural)",
+    "disloyal (adjective)",
+    "loyalty (antonym)"
+   ],
+   "patterns": [
+    "disloyalty to + person / organization / cause",
+    "an act of disloyalty",
+    "accusations / allegations of disloyalty",
+    "suspect someone of disloyalty",
+    "interpret something as disloyalty"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/dɪsˈlɔɪəlti/",
+    "uk": "/dɪsˈlɔɪəlti/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "lack of loyalty or failure to remain faithful to someone or something",
+    "conduct regarded as a breach of allegiance, trust or commitment"
+   ],
+   "ja": [
+    "不忠、忠誠心の欠如、不義理。",
+    "忠誠や信頼・約束を裏切る行為、背信。"
+   ]
+  },
+  "nuance": {
+   "en": "A negative abstract noun describing either a quality or conduct perceived as a departure from expected loyalty. Betrayal often points to a concrete act violating trust and may be more emotionally intense; treachery suggests deliberate and serious deception; infidelity commonly refers to a romantic or marital relationship. Disloyalty can be alleged even without an identifiable act of betrayal. An accusation of disloyalty is a judgment and does not itself prove wrongdoing. Normally uncountable; use an act of disloyalty for an individual instance. Loyalty and disloyalty are direct antonyms.",
+   "ja": "期待される忠誠心を欠く性質、またはそう見なされる行動を表す否定的な抽象名詞。betrayal は具体的に信頼を裏切る行為に重点があり、より感情的に強いことがある。treachery は意図的・重大な背信、infidelity は恋愛・婚姻関係の不貞によく使う。disloyalty は特定の裏切り行為が明確でなくても非難されることがある。ただし不忠という非難は評価であり、それ自体が不正行為を証明するわけではない。通常不可算で、個別行為は an act of disloyalty。loyalty と直接的な対義関係にある。"
+  },
+  "minimal": {
+   "en": [
+    "disloyalty to a friend / betrayal of a friend",
+    "disloyalty / infidelity",
+    "an accusation of disloyalty / evidence of wrongdoing",
+    "lack of loyalty / an act of disloyalty"
+   ],
+   "ja": [
+    "前者は友情への忠誠を欠くこと、後者は友人を裏切る具体的な行為に重点。",
+    "前者は広い不忠、後者は恋愛・婚姻関係の不貞に多い。",
+    "前者は非難、後者は不正の証拠。区別が必要。",
+    "前者は忠誠心の欠如、後者はそれを示す個別の行為。"
+   ]
+  },
+  "synonyms": [
+   {
+    "word": "betrayal",
+    "note": {
+     "en": "Violation of trust or allegiance, often a particular act.",
+     "ja": "裏切り、背信。具体的行為に重点。"
+    }
+   },
+   {
+    "word": "treachery",
+    "note": {
+     "en": "Deliberate and serious betrayal or deception.",
+     "ja": "重大で意図的な背信・裏切り。"
+    }
+   },
+   {
+    "word": "infidelity",
+    "note": {
+     "en": "Unfaithfulness, especially in a romantic or marital relationship.",
+     "ja": "不貞、不忠実。"
+    }
+   },
+   {
+    "word": "faithlessness",
+    "note": {
+     "en": "Failure to remain faithful or true; somewhat literary.",
+     "ja": "不実、不忠。やや文語的。"
+    }
+   },
+   {
+    "word": "perfidy",
+    "note": {
+     "en": "Deliberate breach of trust; formal or literary.",
+     "ja": "背信、不実。文語的。"
+    }
+   },
+   {
+    "word": "breach of trust",
+    "note": {
+     "en": "Failure to honor trust placed in someone; broad expression.",
+     "ja": "信頼を裏切ること。幅広い表現。"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "Dis- + loyalty, corresponding to disloyal. Compare French déloyauté, Italian slealtà and Spanish deslealtad. For the underlying history linking loyalty with law, see loyal and loyalty.",
+   "ja": "否定接頭辞 dis-＋loyalty（忠誠心）。形容詞 disloyal に対応する。フランス語 déloyauté、イタリア語 slealtà、スペイン語 deslealtad と比較。法と忠誠心の語源的関係は loyal、loyalty を参照。"
+  },
+  "equivalents": {
+   "de": "die Illoyalität / die Untreue",
+   "it": "la slealtà / l’infedeltà",
+   "fr": "la déloyauté / l’infidélité",
+   "es": "la deslealtad / la infidelidad"
+  },
+  "collocations": {
+   "en": [
+    "an act of disloyalty",
+    "disloyalty to the organization",
+    "accusations of disloyalty",
+    "allegations of disloyalty",
+    "suspect someone of disloyalty",
+    "perceived disloyalty",
+    "interpret criticism as disloyalty",
+    "feelings of disloyalty"
+   ],
+   "ja": [
+    "an act of disloyalty — 不忠・背信行為",
+    "disloyalty to the organization — 組織への不忠",
+    "accusations of disloyalty — 不忠であるとの非難",
+    "allegations of disloyalty — 不忠の申し立て・疑惑",
+    "suspect someone of disloyalty — 人の不忠を疑う",
+    "perceived disloyalty — 不忠と見なされること",
+    "interpret criticism as disloyalty — 批判を不忠と解する",
+    "feelings of disloyalty — 不義理をしているという感情"
+   ]
+  },
+  "example": {
+   "en": [
+    "The manager interpreted the employee's criticism as an act of disloyalty.",
+    "She rejected the accusation of disloyalty, explaining that she had acted out of concern for the team.",
+    "The novel explores loyalty, disloyalty and the difficult choices between competing obligations."
+   ],
+   "ja": [
+    "The manager interpreted the employee's criticism as an act of disloyalty. — 上司は従業員の批判を不忠な行為と受け取った。",
+    "She rejected the accusation of disloyalty, explaining that she had acted out of concern for the team. — 彼女はチームを心配して行動したのだと説明し、不忠という非難を退けた。",
+    "The novel explores loyalty, disloyalty and the difficult choices between competing obligations. — その小説は忠誠と背信、そして相反する義務の間での難しい選択を描く。"
+   ]
+  }
+ },
+ {
+  "id": "royal",
+  "sid": "2026-03174",
+  "word": "royal",
+  "level": "B1",
+  "freq": "often",
+  "tags": [
+   "adjective",
+   "monarchy",
+   "history",
+   "informal"
+  ],
+  "grammar": {
+   "pos": "adjective; occasionally noun (informal, usually a royal / the royals)",
+   "forms": [
+    "royal",
+    "royals (noun)",
+    "royally (adverb)",
+    "royalty (noun)",
+    "royalist (noun/adjective)"
+   ],
+   "patterns": [
+    "royal + noun",
+    "a member of the royal family",
+    "a royal (person)",
+    "the royals",
+    "a royal pain (informal intensifier)"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈrɔɪəl/",
+    "uk": "/ˈrɔɪəl/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "of, belonging to or associated with a king, queen, monarch or their family",
+    "suitable for or suggestive of a monarch; splendid, magnificent or luxurious",
+    "(informal) great or extreme, particularly in expressions such as a royal pain",
+    "(noun, informal) a member of a royal family"
+   ],
+   "ja": [
+    "国王・女王・君主・王室の、王立の。",
+    "王にふさわしい、豪華な、壮麗な。",
+    "（口語で強調）ひどい、とんでもない、極端な。a royal pain など。",
+    "（名詞、口語）王族の一員。"
+   ]
+  },
+  "nuance": {
+   "en": "Royal primarily identifies a connection with monarchy, as in royal family, royal palace and royal charter. Regal emphasizes majestic appearance or bearing and can describe a person with no royal status; majestic emphasizes grandeur, also of landscapes or buildings. Imperial is associated with an emperor or empire, rather than royalty generally. The meaning can extend to lavish hospitality (the royal treatment) or humorous emphasis (a royal pain). A royal is an informal individual member of a royal family; royalty is usually a collective noun in the monarchy sense. Do not confuse royal with loyal: they differ in initial R/L and are unrelated in meaning and etymology.",
+   "ja": "royal は主として君主制との関係を表す（royal family、royal palace、royal charter など）。regal は威厳ある見た目・振舞いを強調し、王族でない人にも使える。majestic は壮麗さを表し景観や建築にも使う。imperial は一般的な王室より皇帝・帝国との関係が中心。豪華なもてなし（the royal treatment）や冗談めいた強調（a royal pain）にも拡張する。a royal は口語で王族一人、royalty の王族の意味は通常集合名詞。loyal（忠実な）とは語頭の R/L が違い、意味・語源も別。"
+  },
+  "minimal": {
+   "en": [
+    "the royal family / a regal appearance",
+    "a royal palace / an imperial palace",
+    "royal treatment / preferential treatment",
+    "a royal supporter / a loyal supporter",
+    "royal / loyal"
+   ],
+   "ja": [
+    "前者は実際の王室、後者は王のような威厳ある外見。",
+    "王宮／皇帝・天皇などの宮殿。",
+    "王侯のような特別なもてなし／優遇。",
+    "前者は文脈によって王族である支持者など、後者は忠実な支持者。",
+    "王室の／忠実な。RとLを区別する。"
+   ]
+  },
+  "synonyms": [
+   {
+    "word": "regal",
+    "note": {
+     "en": "Having the dignity or grandeur associated with a monarch.",
+     "ja": "王者のような威厳のある。"
+    }
+   },
+   {
+    "word": "kingly",
+    "note": {
+     "en": "Resembling or appropriate to a king, often literary.",
+     "ja": "王にふさわしい。やや文語的。"
+    }
+   },
+   {
+    "word": "majestic",
+    "note": {
+     "en": "Impressively beautiful, grand or dignified.",
+     "ja": "壮麗な、威厳ある。"
+    }
+   },
+   {
+    "word": "imperial",
+    "note": {
+     "en": "Relating to an emperor or empire.",
+     "ja": "皇帝・帝国の。"
+    }
+   },
+   {
+    "word": "princely",
+    "note": {
+     "en": "Relating to a prince, or exceptionally generous or luxurious.",
+     "ja": "王子の、非常に豪華な・気前のよい。"
+    }
+   },
+   {
+    "word": "monarchical",
+    "note": {
+     "en": "Relating to monarchy as a system of government.",
+     "ja": "君主制の。"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "From Old French royal/real, ultimately from Latin rēgālis 'of a king', from rēx (genitive rēgis) 'king'. English regal is a related, more direct Latinate form. Compare French royal, Spanish real, Italian reale and German königlich (a semantic equivalent, not a borrowing of the Latin word). Royal is etymologically distinct from loyal, from Latin legalis 'lawful'.",
+   "ja": "古フランス語 royal/real を経て、ラテン語 rēgālis（王の）、rēx（属格 rēgis、王）に由来。英語 regal は関連する、より直接的なラテン語系の形。フランス語 royal、スペイン語 real、イタリア語 reale と比較。ドイツ語 königlich は意味上の相当語でラテン語からの借用ではない。loyal（ラテン語 legalis、法にかなった）とは別語源。"
+  },
+  "equivalents": {
+   "de": "königlich / majestätisch",
+   "it": "reale / regale",
+   "fr": "royal / majestueux",
+   "es": "real / regio"
+  },
+  "collocations": {
+   "en": [
+    "the royal family",
+    "a royal palace",
+    "a royal wedding",
+    "a royal charter",
+    "the royal court",
+    "a royal decree",
+    "royal assent",
+    "royal blue",
+    "the royal treatment",
+    "a royal pain",
+    "a royal flush"
+   ],
+   "ja": [
+    "the royal family — 王室・王家",
+    "a royal palace — 王宮",
+    "a royal wedding — 王室の結婚式",
+    "a royal charter — 王室勅許状",
+    "the royal court — 宮廷",
+    "a royal decree — 王の勅令",
+    "royal assent — 君主による裁可",
+    "royal blue — ロイヤルブルー",
+    "the royal treatment — 王侯のようなもてなし",
+    "a royal pain — とんでもなく面倒なもの・人（口語）",
+    "a royal flush — ロイヤルフラッシュ（ポーカー）"
+   ]
+  },
+  "example": {
+   "en": [
+    "The exhibition features portraits of members of the royal family.",
+    "We were given the royal treatment at the hotel.",
+    "Sorting out all those duplicate files was a royal pain.",
+    "She has a regal manner, although she is not a member of a royal family."
+   ],
+   "ja": [
+    "The exhibition features portraits of members of the royal family. — その展覧会では王室の構成員の肖像画が展示されている。",
+    "We were given the royal treatment at the hotel. — そのホテルで王侯のようなもてなしを受けた。",
+    "Sorting out all those duplicate files was a royal pain. — 重複したファイルを全部整理するのは本当に面倒だった。",
+    "She has a regal manner, although she is not a member of a royal family. — 彼女は王族ではないが、威厳ある振る舞いをする。"
+   ]
+  }
+ },
+ {
+  "id": "royalty",
+  "sid": "2026-03175",
+  "word": "royalty",
+  "level": "B2",
+  "freq": "often",
+  "tags": [
+   "noun",
+   "monarchy",
+   "business",
+   "intellectual property",
+   "licensing"
+  ],
+  "grammar": {
+   "pos": "uncountable collective noun (monarchy); countable/uncountable noun (payments), often plural royalties",
+   "forms": [
+    "royalty",
+    "royalties (payments)",
+    "royalty-free (adjective/adverb)",
+    "royal (adjective)"
+   ],
+   "patterns": [
+    "members of royalty / foreign royalty",
+    "pay / receive / earn royalties",
+    "a royalty of + amount or percentage",
+    "royalties on + sales / products",
+    "royalties for + use",
+    "a royalty rate / royalty payment",
+    "license something on a royalty-free basis"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈrɔɪəlti/",
+    "uk": "/ˈrɔɪəlti/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "members of a royal family collectively; royal status or rank",
+    "a payment made to a rights holder for the authorized use or exploitation of intellectual property, such as a patent, copyright, trademark or technology",
+    "a payment for the right to extract natural resources or otherwise exploit certain property rights"
+   ],
+   "ja": [
+    "王族、王室の人々（集合的に）、王の身分・権位。",
+    "特許・著作権・商標・技術などの利用・実施に対して権利者に支払われる使用料、実施料、ロイヤルティ。",
+    "資源採掘など一定の財産権の利用に対する権利使用料。"
+   ]
+  },
+  "nuance": {
+   "en": "In the monarchy sense, royalty is normally uncountable: meet royalty or members of royalty; a royal or a member of the royal family identifies one person. In the commercial sense, royalties often refers to payments linked to sales, usage or another agreed base, and arrangements may also include fixed or minimum amounts. A license fee is a broader term for a payment connected to a license; it may be upfront, recurring or royalty-based. Royalty-free does not necessarily mean free of charge or unrestricted: the term usually means no ongoing royalty under the specified licensing arrangement. For the IP sense, Japanese ロイヤルティ and 実施料/使用料 are appropriate depending on the subject matter, while loyalty means 忠誠心 or 顧客ロイヤルティ. The matching Japanese loanwords can obscure the R/L distinction. Specific contractual definitions control the meaning in a given agreement.",
+   "ja": "王族の意味では通常不可算（meet royalty、members of royalty）。一人の王族は a royal / a member of the royal family。商業的用法では royalties は売上・利用量等の合意した基準に連動する支払を指すことが多いが、定額・最低額を含む取決めもある。license fee はライセンスに関する料金のより広い表現で、一時金・継続料・ロイヤルティ方式などがあり得る。royalty-free は必ずしも無料・無制限ではなく、通常は定められたライセンス条件において継続的なロイヤルティが不要であることを示す。知財では対象に応じロイヤルティ・実施料・使用料と訳し、loyalty は忠誠心・顧客ロイヤルティ。日本語のカタカナ表記で R/L の差が見えにくい点に注意。個別契約では定義条項が優先する。"
+  },
+  "minimal": {
+   "en": [
+    "royalty attended the ceremony / authors receive royalties",
+    "a royalty payment / an upfront license fee",
+    "royalty-free images / free images",
+    "patent royalties / customer loyalty",
+    "royalty rate / royalty base"
+   ],
+   "ja": [
+    "前者は王族（集合名詞）、後者は著作者が受け取る使用料（複数名詞）。",
+    "ロイヤルティの支払／契約当初のライセンス料。区別は契約次第。",
+    "前者は通常継続的なロイヤルティを必要としない条件で提供される画像、後者は価格が無料の画像を指し得る。",
+    "特許実施料／顧客の継続的な支持。RとLが異なる別語。",
+    "ロイヤルティ率／その算出基準となる金額・数量等。"
+   ]
+  },
+  "synonyms": [
+   {
+    "word": "royal family",
+    "note": {
+     "en": "The family of a monarch; more explicit than collective royalty.",
+     "ja": "王室・王家。王族の意味を明示する。"
+    }
+   },
+   {
+    "word": "royals",
+    "note": {
+     "en": "Informal plural noun for members of royal families.",
+     "ja": "王族の人々。口語的。"
+    }
+   },
+   {
+    "word": "license fee",
+    "note": {
+     "en": "A payment associated with a license; may overlap with royalties but is broader.",
+     "ja": "ライセンス料。ロイヤルティと重なるが広い。"
+    }
+   },
+   {
+    "word": "licensing revenue",
+    "note": {
+     "en": "Income derived from granting licenses, which may include royalty payments.",
+     "ja": "ライセンス収入。ロイヤルティ等を含む。"
+    }
+   },
+   {
+    "word": "residuals",
+    "note": {
+     "en": "Payments for certain subsequent uses of creative work, especially in entertainment; not universally interchangeable with royalties.",
+     "ja": "映像等の二次利用に関する報酬。ロイヤルティ全般とは異なる。"
+    }
+   },
+   {
+    "word": "commission",
+    "note": {
+     "en": "Payment for arranging or completing a sale or service; not necessarily a rights-use payment.",
+     "ja": "販売・仲介などの手数料。権利使用料とは限らない。"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "From Old French royauté, related to royal, ultimately Latin rēgālis and rēx 'king'. The monetary sense developed from payments or rights associated with the sovereign, including privileges of exploiting resources, and later expanded to payments for using other property rights and intellectual property. Contrast loyalty (faithfulness), from the legalis word family. See royal.",
+   "ja": "古フランス語 royauté（royal と関連）を経て、ラテン語 rēgālis、rēx（王）に由来。金銭的な意味は君主に属する権利・特権や資源利用などに関する支払から発達し、他の財産権や知的財産権の使用料へ拡張した。loyalty（忠誠心）は legalis 系の別語。royal 参照。"
+  },
+  "equivalents": {
+   "de": "das Königshaus / die Lizenzgebühr / die Tantieme",
+   "it": "i reali / la regalità / il diritto di licenza / le royalties",
+   "fr": "la royauté / les membres de la famille royale / la redevance",
+   "es": "la realeza / la regalía"
+  },
+  "collocations": {
+   "en": [
+    "members of royalty",
+    "treat someone like royalty",
+    "patent royalties",
+    "copyright royalties",
+    "trademark royalties",
+    "a royalty rate",
+    "a running royalty",
+    "a lump-sum royalty",
+    "a minimum royalty",
+    "a royalty payment",
+    "royalties on net sales",
+    "a royalty-bearing license",
+    "a royalty-free license",
+    "royalty income",
+    "a royalty statement"
+   ],
+   "ja": [
+    "members of royalty — 王族の人々",
+    "treat someone like royalty — 人を王侯のようにもてなす",
+    "patent royalties — 特許実施料",
+    "copyright royalties — 著作権使用料",
+    "trademark royalties — 商標使用料",
+    "a royalty rate — ロイヤルティ率",
+    "a running royalty — 継続的な利用・売上等に応じたロイヤルティ",
+    "a lump-sum royalty — 一括払いのロイヤルティ",
+    "a minimum royalty — 最低ロイヤルティ",
+    "a royalty payment — ロイヤルティの支払",
+    "royalties on net sales — 純売上高に対するロイヤルティ",
+    "a royalty-bearing license — ロイヤルティ支払を伴うライセンス",
+    "a royalty-free license — ロイヤルティ不要のライセンス",
+    "royalty income — ロイヤルティ収入",
+    "a royalty statement — ロイヤルティ計算・支払明細"
+   ]
+  },
+  "example": {
+   "en": [
+    "Foreign royalty attended the opening ceremony.",
+    "Under the hypothetical agreement, the licensee pays a royalty of three percent of net sales.",
+    "The parties negotiated the royalty rate and the definition of net sales.",
+    "The photographer receives royalties whenever certain licensed uses occur.",
+    "The image is royalty-free, but the license still imposes restrictions on its use."
+   ],
+   "ja": [
+    "Foreign royalty attended the opening ceremony. — 外国の王族が開会式に出席した。",
+    "Under the hypothetical agreement, the licensee pays a royalty of three percent of net sales. — その架空の契約では、ライセンシーは純売上高の3％をロイヤルティとして支払う。",
+    "The parties negotiated the royalty rate and the definition of net sales. — 当事者はロイヤルティ率と純売上高の定義を交渉した。",
+    "The photographer receives royalties whenever certain licensed uses occur. — その写真家は一定の許諾された利用が行われるたびにロイヤルティを受け取る。",
+    "The image is royalty-free, but the license still imposes restrictions on its use. — その画像はロイヤルティフリーだが、ライセンスには使用制限が残っている。"
+   ]
+  }
+ },
+ {
+  "id": "royalist",
+  "sid": "2026-03176",
+  "word": "royalist",
+  "level": "C1",
+  "freq": "sometimes",
+  "tags": [
+   "noun",
+   "adjective",
+   "politics",
+   "history"
+  ],
+  "grammar": {
+   "pos": "countable noun; attributive adjective",
+   "forms": [
+    "royalist",
+    "royalists",
+    "Royalist (historical proper faction name in some contexts)",
+    "royalism (noun)"
+   ],
+   "patterns": [
+    "a royalist",
+    "a staunch royalist",
+    "royalist + faction / forces / movement",
+    "a supporter of the monarchy",
+    "royalists and republicans"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈrɔɪəlɪst/",
+    "uk": "/ˈrɔɪəlɪst/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "a person who supports a monarch, royal family or the cause of monarchy, especially in a political or historical conflict",
+    "(adjective) supporting a monarch or the royalist cause"
+   ],
+   "ja": [
+    "王党派、君主・王室・王政を支持する人。特に政治・歴史的対立の文脈。",
+    "（形容詞）王党派の、君主・王政支持の。"
+   ]
+  },
+  "nuance": {
+   "en": "Royalist often denotes active support for a particular monarch, royal dynasty or royal cause, especially in historical conflicts. Monarchist emphasizes support for monarchy as a political system, even if no particular claimant is specified; the two frequently overlap. A loyalist supports an established government, ruler or cause, and its specific political meaning depends on historical context; not all loyalists are royalists. A republican, in the monarchy-versus-republic sense, supports a republic, not necessarily the political party named Republican. Capitalize Royalist when convention treats it as the name of a specific historical faction, for example in accounts of the English Civil Wars.",
+   "ja": "royalist は特定の君主・王朝・王政側への積極的な支持を指すことが多く、歴史的対立で特によく使う。monarchist は特定の王位請求者を明示しなくても政治制度としての君主制支持を表すが、両者は重なる。loyalist は既存の政府・統治者・理念などを支持する人で、政治的意味は歴史的文脈による。loyalist がすべて royalist というわけではない。君主制との対比での republican は共和政支持者で、必ずしも共和党員ではない。English Civil Wars など特定の歴史的党派名として扱う際は Royalist と大文字にする慣行がある。"
+  },
+  "minimal": {
+   "en": [
+    "a royalist / a monarchist",
+    "a royalist / a loyalist",
+    "royalist forces / republican forces",
+    "a royal / a royalist"
+   ],
+   "ja": [
+    "前者は王・王朝・王政側への支持、後者は君主制という制度への支持に重点。",
+    "王党派／既存の政府・統治者などへの忠誠派。RとLを区別する。",
+    "君主側の勢力／共和政側の勢力。",
+    "王族本人／王族・王政を支持する人。"
+   ]
+  },
+  "synonyms": [
+   {
+    "word": "monarchist",
+    "note": {
+     "en": "A supporter of monarchy as a political system.",
+     "ja": "君主制支持者。"
+    }
+   },
+   {
+    "word": "supporter of the monarchy",
+    "note": {
+     "en": "A neutral, transparent alternative.",
+     "ja": "君主制・王室を支持する人。"
+    }
+   },
+   {
+    "word": "loyalist",
+    "note": {
+     "en": "Supports an established ruler, government or cause; wider and context-specific.",
+     "ja": "忠誠派。対象は文脈に依存する。"
+    }
+   },
+   {
+    "word": "republican",
+    "note": {
+     "en": "Antonym in this context: an advocate of republican government.",
+     "ja": "この文脈での対義語。共和政支持者。"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "Royal + -ist, an agent or adherent suffix indicating a supporter of a doctrine or cause. Compare monarchist and republican. See royal for its Latin root rēx 'king'. Royalism is the related noun for the position or movement.",
+   "ja": "royal（王室の）＋支持者・主義者を示す接尾辞 -ist。monarchist、republican と比較。ラテン語 rēx（王）に至る語源は royal 参照。思想・運動を表す関連名詞は royalism。"
+  },
+  "equivalents": {
+   "de": "der Royalist / der Monarchist; royalistisch",
+   "it": "il realista / il monarchico; monarchico",
+   "fr": "le royaliste / le monarchiste; royaliste",
+   "es": "el realista / el monárquico; realista"
+  },
+  "collocations": {
+   "en": [
+    "a staunch royalist",
+    "a committed royalist",
+    "a royalist faction",
+    "royalist forces",
+    "a royalist movement",
+    "royalist sympathies",
+    "a royalist newspaper",
+    "royalists and republicans",
+    "the Royalist cause"
+   ],
+   "ja": [
+    "a staunch royalist — 熱烈な王党派",
+    "a committed royalist — 信念を持つ王政支持者",
+    "a royalist faction — 王党派の一派",
+    "royalist forces — 王党派勢力",
+    "a royalist movement — 王政支持運動",
+    "royalist sympathies — 王党派への共感",
+    "a royalist newspaper — 王党派の新聞",
+    "royalists and republicans — 王党派と共和派",
+    "the Royalist cause — 王党派の大義"
+   ]
+  },
+  "example": {
+   "en": [
+    "The historian examines the arguments of both royalists and republicans.",
+    "Her grandfather was a staunch royalist, while she favored a republic.",
+    "The novel is set in a period of rivalry between royalist and republican factions.",
+    "Not every supporter of a constitutional monarchy would describe themselves as a royalist."
+   ],
+   "ja": [
+    "The historian examines the arguments of both royalists and republicans. — その歴史家は王党派と共和派の双方の主張を検討している。",
+    "Her grandfather was a staunch royalist, while she favored a republic. — 祖父は熱烈な王政支持者だったが、彼女は共和政を支持した。",
+    "The novel is set in a period of rivalry between royalist and republican factions. — その小説は王党派と共和派が対立した時代を舞台としている。",
+    "Not every supporter of a constitutional monarchy would describe themselves as a royalist. — 立憲君主制の支持者全員が自らを王党派と称するわけではない。"
+   ]
+  }
+ },
+ {
+  "id": "clinch",
+  "sid": "2026-03177",
+  "word": "clinch",
+  "level": "C1",
+  "freq": "sometimes",
+  "tags": [
+   "verb",
+   "noun",
+   "business",
+   "sport",
+   "argument"
+  ],
+  "grammar": {
+   "pos": "transitive verb; intransitive verb and countable noun in combat sports",
+   "forms": [
+    "clinch",
+    "clinches",
+    "clinched",
+    "clinching",
+    "clincher (noun)"
+   ],
+   "patterns": [
+    "clinch a deal / agreement / contract",
+    "clinch a title / victory / place",
+    "clinch an argument",
+    "clinch something with + noun",
+    "be / get caught in a clinch",
+    "clinch with + opponent"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/klɪntʃ/",
+    "uk": "/klɪntʃ/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "to secure or finally achieve something, especially after negotiation, competition or uncertainty",
+    "to settle a matter or make an outcome, decision or argument conclusive",
+    "to fasten something firmly, especially by bending over the protruding end of a nail or other fastener",
+    "(verb/noun, especially combat sports) to grapple or hold one another closely; a close grappling hold"
+   ],
+   "ja": [
+    "（交渉・競争・不確実な状況を経て）契約・勝利・地位などをつかむ、確保する。",
+    "問題・結論・議論などに決着をつける、決定的なものにする。",
+    "釘などの突き出た先を折り曲げるなどしてしっかり固定する。",
+    "（動詞・名詞、格闘技など）互いに組みつく、密着して組み合うこと、クリンチ。"
+   ]
+  },
+  "nuance": {
+   "en": "Clinch usually highlights the decisive final step that turns a possible or promising outcome into a secured one: clinch a deal suggests the negotiation has reached agreement, while clinch a title means the result has made the title certain, even if other matches remain. Secure is broader and more neutral; finalize emphasizes completion of arrangements or details, and seal a deal similarly emphasizes concluding it. Clinch an argument or clinch the case highlights decisive evidence or reasoning. The concrete sense of fastening something tightly provides the metaphor. In boxing or other combat sports, a clinch is close grappling or holding. Distinguish cinch (without l), whose noun sense a cinch means something very easy or virtually certain, and clench, which typically means squeezing the teeth, jaw or fist tightly. Clench and clinch are historically related but not interchangeable in ordinary modern collocations.",
+   "ja": "clinch は、可能性のあった結果を確定させる最後の決定的な段階を強調することが多い。clinch a deal は交渉が合意に達すること、clinch a title は残り試合があっても優勝が確定することを表せる。secure はより広く中立的で、finalize は手続・詳細を完成させること、seal a deal は商談を締結することを強調する。clinch an argument、clinch the case は決定的証拠や論拠に重点。何かをきつく固定する物理的な語義が比喩の背景にある。格闘技では密着して組み合うクリンチ。l のない cinch は名詞 a cinch で「楽勝・ほぼ確実なこと」、clench は歯・顎・拳を強く食いしばる・握ること。clench と clinch は歴史的に関連するが、現代の典型的コロケーションでは置換できない。"
+  },
+  "minimal": {
+   "en": [
+    "clinch a deal / negotiate a deal",
+    "clinch the title / win a match",
+    "The deal was a cinch. / We clinched the deal.",
+    "clench one's fists / clinch a victory",
+    "clinch a case / strengthen a case"
+   ],
+   "ja": [
+    "前者は交渉を成功させ商談に決着をつけること、後者は交渉する過程。",
+    "前者は優勝を確定させること、後者は一試合に勝つこと。",
+    "前者は商談が楽だった・成功が確実視された。後者は商談を成立させた。",
+    "拳を握りしめる／勝利を決める。",
+    "前者は決定的なものにする、後者は主張の説得力を高める（決着は必須でない）。"
+   ]
+  },
+  "synonyms": [
+   {
+    "word": "secure",
+    "note": {
+     "en": "Obtain or make certain; broader and more neutral.",
+     "ja": "獲得する、確保する。広く中立的。"
+    }
+   },
+   {
+    "word": "seal",
+    "note": {
+     "en": "Conclude or confirm decisively, especially a deal or victory.",
+     "ja": "合意・勝利などを確定させる。"
+    }
+   },
+   {
+    "word": "finalize",
+    "note": {
+     "en": "Complete the details or arrangements of something.",
+     "ja": "詳細・手続を最終確定する。"
+    }
+   },
+   {
+    "word": "settle",
+    "note": {
+     "en": "Resolve a matter, dispute or question.",
+     "ja": "問題・紛争・疑問に決着をつける。"
+    }
+   },
+   {
+    "word": "nail down",
+    "note": {
+     "en": "Informal: settle or firmly establish details, dates or arrangements.",
+     "ja": "詳細・日程などを確定する口語。"
+    }
+   },
+   {
+    "word": "fasten",
+    "note": {
+     "en": "Attach or hold something securely; literal sense.",
+     "ja": "固定する、留める。"
+    }
+   },
+   {
+    "word": "grapple",
+    "note": {
+     "en": "Wrestle or struggle at close quarters.",
+     "ja": "組みつく、取っ組み合う。"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "Historically related to clench, a Germanic word associated with gripping, pressing or fastening tightly. The sense of securing a nail or fastening firmly developed figuratively into securing a result or settling an argument. Cinch is a separate word borrowed from Spanish cincha (saddle girth). Clincher is derived from clinch + -er.",
+   "ja": "強く握る・押さえる・固定することに関係するゲルマン系の clench と歴史的に関連する。釘などを折り曲げて固定することから、結果を確保する・議論に決着をつける比喩義へ発展。cinch はスペイン語 cincha（鞍の腹帯）から借用された別語。clincher は clinch＋-er。"
+  },
+  "equivalents": {
+   "de": "unter Dach und Fach bringen / sich sichern / festmachen / klammern (Boxen)",
+   "it": "concludere / assicurarsi / ribattere (un chiodo) / andare in clinch",
+   "fr": "conclure / décrocher / sceller / corps à corps (boxe)",
+   "es": "cerrar / asegurar / remachar / trabarse (boxeo)"
+  },
+  "collocations": {
+   "en": [
+    "clinch a deal",
+    "clinch an agreement",
+    "clinch a contract",
+    "clinch a victory",
+    "clinch the title",
+    "clinch a playoff spot",
+    "clinch a nomination",
+    "clinch the argument",
+    "clinch the case",
+    "clinch it",
+    "clinch a nail",
+    "break up a clinch"
+   ],
+   "ja": [
+    "clinch a deal — 商談を成立させる",
+    "clinch an agreement — 合意を取り付ける",
+    "clinch a contract — 契約を獲得・成立させる",
+    "clinch a victory — 勝利を決める",
+    "clinch the title — 優勝を確定させる",
+    "clinch a playoff spot — プレーオフ進出を確定させる",
+    "clinch a nomination — 指名を確定させる",
+    "clinch the argument — 議論に決着をつける",
+    "clinch the case — 主張・立証を決定的なものにする",
+    "clinch it — 決め手となる、決着をつける",
+    "clinch a nail — 釘の先を曲げて固定する",
+    "break up a clinch — クリンチを解かせる"
+   ]
+  },
+  "example": {
+   "en": [
+    "After months of negotiations, the two companies finally clinched a licensing deal.",
+    "The team clinched the league title with two matches still to play.",
+    "The dated laboratory records clinched the argument in the researchers' favor.",
+    "The referee separated the boxers when they got caught in a clinch."
+   ],
+   "ja": [
+    "After months of negotiations, the two companies finally clinched a licensing deal. — 数か月の交渉を経て、両社はついにライセンス契約を成立させた。",
+    "The team clinched the league title with two matches still to play. — そのチームは残り2試合の時点でリーグ優勝を決めた。",
+    "The dated laboratory records clinched the argument in the researchers' favor. — 日付のある実験記録が研究者側の主張の決め手となった。",
+    "The referee separated the boxers when they got caught in a clinch. — ボクサー同士が組み合ったとき、審判は二人を引き離した。"
+   ]
+  }
+ },
+ {
+  "id": "clincher",
+  "sid": "2026-03178",
+  "word": "clincher",
+  "level": "C1",
+  "freq": "sometimes",
+  "tags": [
+   "noun",
+   "argument",
+   "decision",
+   "business",
+   "sport"
+  ],
+  "grammar": {
+   "pos": "countable noun",
+   "forms": [
+    "clincher",
+    "clinchers",
+    "clinch (verb)"
+   ],
+   "patterns": [
+    "the clincher",
+    "a real clincher",
+    "be / prove to be the clincher",
+    "the clincher is / was + noun or clause",
+    "a clincher for + person",
+    "a clincher tire/tyre (cycling)"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈklɪntʃər/",
+    "uk": "/ˈklɪntʃə/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "a decisive fact, argument, reason or feature that settles a question or persuades someone to make a particular choice",
+    "a final success, event or action that secures a result, especially in sport",
+    "(technical) a type of bicycle tire secured to the rim by its beads; also a device or person that clinches fasteners in specialized contexts"
+   ],
+   "ja": [
+    "判断や議論を決着させる決定的な事実・論拠・理由・特徴、決め手。",
+    "（特にスポーツなどで）結果を確定させる最後の勝利・出来事・行動。",
+    "（技術用語）自転車のリムにビードで固定される形式のタイヤ（クリンチャー）。固定具をかしめる器具・人などを指す専門用法もある。"
+   ]
+  },
+  "nuance": {
+   "en": "Clincher identifies the element that finally settles the issue; it may be an objective piece of evidence, a compelling argument, or simply the feature that makes a personal choice obvious. It is more vivid and often less formal than decisive factor. A smoking gun is strong evidence of a particular act or wrongdoing, not necessarily any deciding preference. A deal-breaker is an unacceptable condition that prevents an agreement; a clincher usually tips a decision toward a particular outcome, though that outcome can be positive or negative. The definite article is particularly common in the clincher or what clinched it for me. Unlike a cinch, a clincher is not necessarily an easy task. In sport, a series clincher can be the game or result that secures the series. The technical cycling sense refers to the tire's attachment method, not whether it is necessarily used with an inner tube.",
+   "ja": "問題を最終的に決着させる要素を指し、客観的証拠・説得的な論拠のほか、個人的な選択を決める魅力的な特徴にも使える。decisive factor より生き生きとした、しばしばくだけた表現。smoking gun は特定の行為や不正を示す強い証拠で、あらゆる選好の決め手を指すわけではない。deal-breaker は合意を不可能にする受け入れ難い条件、clincher は通常ある結論を決める要因で、結論は肯定・否定いずれもあり得る。the clincher や what clinched it for me が典型的。a cinch（楽勝）とは異なる。スポーツでは series clincher はシリーズ勝利を確定させる試合・結果。自転車の専門用法はタイヤの固定方式を表し、必ずしもインナーチューブの有無を決めるものではない。"
+  },
+  "minimal": {
+   "en": [
+    "The price was the clincher. / The price was a deal-breaker.",
+    "The receipt was the clincher. / The receipt strengthened the argument.",
+    "The installation was a cinch. / The easy installation was the clincher.",
+    "a series clincher / an opening game"
+   ],
+   "ja": [
+    "前者は価格が選択の決め手となったこと、後者は価格が受け入れられず取引が成立しなかったこと。",
+    "前者は領収書が決定的、後者は論拠を補強しただけかもしれない。",
+    "前者は取り付けが楽勝だった。後者は取り付けの簡単さが選択の決め手だった。",
+    "シリーズ勝利を決める試合／初戦。"
+   ]
+  },
+  "synonyms": [
+   {
+    "word": "decisive factor",
+    "note": {
+     "en": "The factor that determines an outcome; neutral and formal-friendly.",
+     "ja": "決定要因。中立的で文書にも適する。"
+    }
+   },
+   {
+    "word": "deciding factor",
+    "note": {
+     "en": "The consideration that tips a particular choice.",
+     "ja": "選択の決め手。"
+    }
+   },
+   {
+    "word": "decisive evidence",
+    "note": {
+     "en": "Evidence that settles a specific issue or strongly determines a conclusion.",
+     "ja": "決定的な証拠。"
+    }
+   },
+   {
+    "word": "selling point",
+    "note": {
+     "en": "An attractive feature that helps persuade a buyer; may not be decisive.",
+     "ja": "商品の魅力・訴求点。必ずしも決定的でない。"
+    }
+   },
+   {
+    "word": "smoking gun",
+    "note": {
+     "en": "Especially compelling evidence of an act or wrongdoing.",
+     "ja": "動かぬ証拠。行為・不正の立証などに使う。"
+    }
+   },
+   {
+    "word": "deal-breaker",
+    "note": {
+     "en": "A condition unacceptable enough to prevent an agreement or choice.",
+     "ja": "取引・選択を断念する決定的な障害。"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "Clinch + the noun-forming suffix -er, indicating something or someone that clinches. The figurative noun reflects the verb's sense of making an outcome certain or concluding an argument, rather than simply fastening an object. See clinch for the underlying etymology.",
+   "ja": "clinch（固定する・決着をつける）＋行為者・作用物を表す接尾辞 -er。比喩的な名詞は物を固定するというより、結果を確定させたり議論に決着をつけたりする動詞の語義に対応する。根本語の語源は clinch 参照。"
+  },
+  "equivalents": {
+   "de": "der entscheidende Punkt / der ausschlaggebende Faktor / der Drahtreifen (Radsport; je nach Bauart)",
+   "it": "il fattore decisivo / l’argomento decisivo / il copertoncino (ciclismo)",
+   "fr": "l’argument décisif / l’élément déterminant / le pneu à tringles (cyclisme)",
+   "es": "el factor decisivo / el argumento definitivo / la cubierta de tipo clincher (ciclismo)"
+  },
+  "collocations": {
+   "en": [
+    "the clincher",
+    "a real clincher",
+    "the ultimate clincher",
+    "prove to be the clincher",
+    "the clincher for me",
+    "a series clincher",
+    "a title clincher",
+    "a clincher tire"
+   ],
+   "ja": [
+    "the clincher — 決め手",
+    "a real clincher — まさに決定打",
+    "the ultimate clincher — 最終的な決め手",
+    "prove to be the clincher — 決め手となることが分かる",
+    "the clincher for me — 私にとっての決め手",
+    "a series clincher — シリーズ勝利を決める試合",
+    "a title clincher — 優勝を確定させる結果",
+    "a clincher tire — クリンチャータイヤ"
+   ]
+  },
+  "example": {
+   "en": [
+    "Both apartments were appealing, but the shorter commute was the clincher for me.",
+    "The contemporaneous records turned out to be the clincher in the discussion.",
+    "The price was attractive, but the five-year warranty was the real clincher.",
+    "Fans celebrated after the team's dramatic series clincher."
+   ],
+   "ja": [
+    "Both apartments were appealing, but the shorter commute was the clincher for me. — どちらの物件も魅力的だったが、通勤時間の短さがぼくの決め手になった。",
+    "The contemporaneous records turned out to be the clincher in the discussion. — 当時作成された記録が結局、議論の決め手となった。",
+    "The price was attractive, but the five-year warranty was the real clincher. — 価格も魅力的だったが、5年間の保証が本当の決め手だった。",
+    "Fans celebrated after the team's dramatic series clincher. — チームが劇的にシリーズ勝利を確定させた試合の後、ファンは歓喜した。"
+   ]
+  }
+ },
+ {
+  "id": "deal-breaker",
+  "sid": "2026-03179",
+  "word": "deal-breaker",
+  "level": "C1",
+  "freq": "sometimes",
+  "tags": [
+   "noun",
+   "business",
+   "negotiation",
+   "relationship",
+   "informal"
+  ],
+  "grammar": {
+   "pos": "countable noun",
+   "forms": [
+    "deal-breaker",
+    "deal-breakers",
+    "dealbreaker / deal breaker (alternative spellings)"
+   ],
+   "patterns": [
+    "be a deal-breaker for + person",
+    "an absolute / potential deal-breaker",
+    "consider / regard + noun + a deal-breaker",
+    "a deal-breaker in + negotiations / a relationship",
+    "not necessarily a deal-breaker"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈdiːl ˌbreɪkər/",
+    "uk": "/ˈdiːl ˌbreɪkə/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "a condition, problem or feature that is unacceptable enough to prevent an agreement, purchase or other arrangement from going ahead",
+    "a personal non-negotiable issue that rules out a relationship, job, product or other option"
+   ],
+   "ja": [
+    "契約・交渉・購入などの成立を妨げる、受け入れられない決定的な条件・問題・欠点。",
+    "恋愛関係・就職先・商品などの選択肢を除外するほど重大な、妥協できない事項。"
+   ]
+  },
+  "nuance": {
+   "en": "A deal-breaker is more than a disadvantage or an inconvenience: it crosses a threshold that makes a person unwilling to proceed. The relevant threshold is subjective and context-dependent. It is common in business negotiations, product reviews, job discussions and dating. A potential deal-breaker could prevent agreement unless resolved; an absolute deal-breaker leaves no room for compromise. A clincher settles a decision and often tips it toward acceptance, whereas a deal-breaker tips it toward rejection. A sticking point is a disputed issue that may still be resolved, and a red flag is a warning sign, not necessarily grounds for rejection. A deal-breaker is normally an ordinary evaluative expression rather than a technical legal classification, even when discussing contracts. Dealbreaker and deal breaker are also used.",
+   "ja": "単なる欠点・不便さを超え、これがあるなら先に進まないという基準を越える問題を指す。その基準は人・状況によって異なる。商談・製品レビュー・就職・恋愛などでよく使う。potential deal-breaker は解決しなければ合意を妨げる可能性のある問題、absolute deal-breaker は絶対に妥協できない問題。clincher は選択を決定づけ、しばしば受け入れの方向へ傾けるのに対し、deal-breaker は拒絶へと傾ける。sticking point は交渉で未解決だが解決可能な争点、red flag は警戒すべき兆候で、必ずしも即座に拒絶する理由ではない。契約について用いても通常は評価的な日常・ビジネス表現であり、専門的な法的分類を意味するわけではない。dealbreaker、deal breaker の綴りもある。"
+  },
+  "minimal": {
+   "en": [
+    "The long commute was a drawback. / The long commute was a deal-breaker.",
+    "The warranty was the clincher. / The lack of a warranty was a deal-breaker.",
+    "The liability clause is a sticking point. / The liability clause is a deal-breaker.",
+    "His evasive answer was a red flag. / His dishonesty was a deal-breaker.",
+    "It's a must-have. / Its absence is a deal-breaker."
+   ],
+   "ja": [
+    "前者は通勤時間が欠点だった、後者はそれが決定的な理由で選択しなかった。",
+    "保証が購入の決め手となった／保証がないため購入を断念した。",
+    "前者は責任条項が交渉上の争点、後者はその条項が受け入れ不可能で合意できない。",
+    "前者は警戒すべき兆候、後者は不誠実さが関係を断念する理由。",
+    "必須条件である／それがないことは選択を断念する理由になる。"
+   ]
+  },
+  "synonyms": [
+   {
+    "word": "non-negotiable",
+    "note": {
+     "en": "A requirement or principle not open to compromise.",
+     "ja": "妥協できない条件・原則。"
+    }
+   },
+   {
+    "word": "sticking point",
+    "note": {
+     "en": "An obstacle to agreement that may still be resolved.",
+     "ja": "解決の余地がある交渉上の争点。"
+    }
+   },
+   {
+    "word": "showstopper",
+    "note": {
+     "en": "A problem that prevents progress; also has a distinct positive performance-related sense.",
+     "ja": "進行を止める重大な問題。別義では大喝采を浴びる出し物。"
+    }
+   },
+   {
+    "word": "red flag",
+    "note": {
+     "en": "A warning sign of a potential problem, not necessarily decisive.",
+     "ja": "危険信号、警戒すべき兆候。"
+    }
+   },
+   {
+    "word": "fatal flaw",
+    "note": {
+     "en": "A fundamental defect that makes something fail or unacceptable.",
+     "ja": "致命的な欠陥。"
+    }
+   },
+   {
+    "word": "drawback",
+    "note": {
+     "en": "A disadvantage, not necessarily serious enough to rule out an option.",
+     "ja": "欠点、不利益。必ずしも決定的ではない。"
+    }
+   },
+   {
+    "word": "clincher",
+    "note": {
+     "en": "A decisive factor that settles a question, often in favor of proceeding.",
+     "ja": "決め手、決定打。しばしば肯定的な決断につながる。"
+    }
+   }
+  ],
+  "etymology": {
+   "en": "A transparent compound of deal (an agreement or arrangement) and breaker (something that breaks or disrupts it), from break + -er. The figurative sense extends beyond commercial deals to relationships and personal choices.",
+   "ja": "deal（取引・合意）＋breaker（break＋-er、その合意を破綻させるもの）の複合語。取引の成立を妨げるという意味から、恋愛関係や個人的な選択にも比喩的に広がっている。"
+  },
+  "equivalents": {
+   "de": "das Ausschlusskriterium / das K.-o.-Kriterium",
+   "it": "il motivo di rinuncia / la condizione inaccettabile",
+   "fr": "le point rédhibitoire / le motif de refus",
+   "es": "el motivo decisivo para rechazar algo / la condición inaceptable"
+  },
+  "collocations": {
+   "en": [
+    "an absolute deal-breaker",
+    "a potential deal-breaker",
+    "a major deal-breaker",
+    "a deal-breaker for me",
+    "a deal-breaker in negotiations",
+    "a deal-breaker in a relationship",
+    "identify potential deal-breakers",
+    "consider something a deal-breaker",
+    "not necessarily a deal-breaker",
+    "turn out to be a deal-breaker"
+   ],
+   "ja": [
+    "an absolute deal-breaker — 絶対に妥協できない条件",
+    "a potential deal-breaker — 合意を妨げかねない問題",
+    "a major deal-breaker — 決定的な重大な障害",
+    "a deal-breaker for me — 私にとっては受け入れられない決め手",
+    "a deal-breaker in negotiations — 交渉を破綻させる事項",
+    "a deal-breaker in a relationship — 恋愛関係において妥協できない問題",
+    "identify potential deal-breakers — 合意を妨げ得る問題を特定する",
+    "consider something a deal-breaker — 何かを決定的な障害と考える",
+    "not necessarily a deal-breaker — 必ずしも断念する理由にはならない",
+    "turn out to be a deal-breaker — 結局、合意を妨げる決定的な問題となる"
+   ]
+  },
+  "example": {
+   "en": [
+    "For the prospective licensee, the proposed minimum royalty was a deal-breaker.",
+    "The apartment is lovely, but the lack of natural light is a deal-breaker for me.",
+    "The remote-work policy was a sticking point, but not necessarily a deal-breaker.",
+    "I think dishonesty is an absolute deal-breaker in a relationship.",
+    "The long battery life was the clincher, whereas the missing keyboard shortcuts nearly proved to be a deal-breaker."
+   ],
+   "ja": [
+    "For the prospective licensee, the proposed minimum royalty was a deal-breaker. — ライセンスを受けようとしていた側にとって、提案された最低ロイヤルティは契約成立を妨げる決定的な障害だった。",
+    "The apartment is lovely, but the lack of natural light is a deal-breaker for me. — その物件は素敵だけれど、自然光が入らないことはぼくには妥協できない。",
+    "The remote-work policy was a sticking point, but not necessarily a deal-breaker. — 在宅勤務の方針は交渉上の争点だったが、必ずしも転職を断念する理由ではなかった。",
+    "I think dishonesty is an absolute deal-breaker in a relationship. — 人間関係において不誠実さは絶対に妥協できない問題だと思う。",
+    "The long battery life was the clincher, whereas the missing keyboard shortcuts nearly proved to be a deal-breaker. — 長いバッテリー駆動時間が購入の決め手になった一方、キーボードショートカットがないことは購入を断念する理由になりかけた。"
+   ]
+  }
+ },
+ {
+  "id": "family",
+  "sid": "2026-03180",
+  "word": "family",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "countable noun",
+   "forms": [
+    "family"
+   ],
+   "patterns": [
+    "family"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈfæməli/",
+    "uk": "/ˈfæməli/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "parents and children, or close relatives"
+   ],
+   "ja": [
+    "家族。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "from Latin familia, household",
+   "ja": "ラテン語 familia（世帯）から。"
+  },
+  "equivalents": {
+   "de": [
+    "Familie"
+   ],
+   "it": [
+    "famiglia"
+   ],
+   "fr": [
+    "famille"
+   ],
+   "es": [
+    "familia"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "I live with my family."
+   ],
+   "ja": [
+    "私は家族と暮らしています。"
+   ]
+  }
+ },
+ {
+  "id": "friend",
+  "sid": "2026-03181",
+  "word": "friend",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "countable noun",
+   "forms": [
+    "friend"
+   ],
+   "patterns": [
+    "friend"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/frend/",
+    "uk": "/frend/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "a person you like and trust"
+   ],
+   "ja": [
+    "友達。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English freond, loving",
+   "ja": "古英語 freond（愛する人）から。"
+  },
+  "equivalents": {
+   "de": [
+    "Freund"
+   ],
+   "it": [
+    "amico"
+   ],
+   "fr": [
+    "ami"
+   ],
+   "es": [
+    "amigo"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "She is my best friend."
+   ],
+   "ja": [
+    "彼女は私の親友です。"
+   ]
+  }
+ },
+ {
+  "id": "home",
+  "sid": "2026-03182",
+  "word": "home",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "noun",
+   "forms": [
+    "home"
+   ],
+   "patterns": [
+    "home"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/hoʊm/",
+    "uk": "/həʊm/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "the place where you live"
+   ],
+   "ja": [
+    "家、自宅。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English ham",
+   "ja": "古英語 ham から。"
+  },
+  "equivalents": {
+   "de": [
+    "Zuhause"
+   ],
+   "it": [
+    "casa"
+   ],
+   "fr": [
+    "maison"
+   ],
+   "es": [
+    "casa"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "I am at home today."
+   ],
+   "ja": [
+    "今日は家にいます。"
+   ]
+  }
+ },
+ {
+  "id": "school",
+  "sid": "2026-03183",
+  "word": "school",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "countable noun",
+   "forms": [
+    "school"
+   ],
+   "patterns": [
+    "school"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/skuːl/",
+    "uk": "/skuːl/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "a place where children learn"
+   ],
+   "ja": [
+    "学校。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Greek schole, leisure for learning",
+   "ja": "ギリシャ語 schole（学びの余暇）から。"
+  },
+  "equivalents": {
+   "de": [
+    "Schule"
+   ],
+   "it": [
+    "scuola"
+   ],
+   "fr": [
+    "école"
+   ],
+   "es": [
+    "escuela"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "The school is near the station."
+   ],
+   "ja": [
+    "学校は駅の近くです。"
+   ]
+  }
+ },
+ {
+  "id": "work",
+  "sid": "2026-03184",
+  "word": "work",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "noun / verb",
+   "forms": [
+    "work"
+   ],
+   "patterns": [
+    "work"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/wɜːrk/",
+    "uk": "/wɜːk/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "a job or activity; to do a job"
+   ],
+   "ja": [
+    "仕事、働く。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English weorc",
+   "ja": "古英語 weorc から。"
+  },
+  "equivalents": {
+   "de": [
+    "Arbeit / arbeiten"
+   ],
+   "it": [
+    "lavoro / lavorare"
+   ],
+   "fr": [
+    "travail / travailler"
+   ],
+   "es": [
+    "trabajo / trabajar"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "I work on weekdays."
+   ],
+   "ja": [
+    "私は平日に働きます。"
+   ]
+  }
+ },
+ {
+  "id": "money",
+  "sid": "2026-03185",
+  "word": "money",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "uncountable noun",
+   "forms": [
+    "money"
+   ],
+   "patterns": [
+    "money"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈmʌni/",
+    "uk": "/ˈmʌni/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "coins and notes used to buy things"
+   ],
+   "ja": [
+    "お金。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Latin moneta, coin",
+   "ja": "ラテン語 moneta（硬貨）から。"
+  },
+  "equivalents": {
+   "de": [
+    "Geld"
+   ],
+   "it": [
+    "denaro"
+   ],
+   "fr": [
+    "argent"
+   ],
+   "es": [
+    "dinero"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "I need some money."
+   ],
+   "ja": [
+    "お金が少し必要です。"
+   ]
+  }
+ },
+ {
+  "id": "time",
+  "sid": "2026-03186",
+  "word": "time",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "uncountable noun",
+   "forms": [
+    "time"
+   ],
+   "patterns": [
+    "time"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/taɪm/",
+    "uk": "/taɪm/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "minutes, hours and days; a moment"
+   ],
+   "ja": [
+    "時間、時刻。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English tima",
+   "ja": "古英語 tima から。"
+  },
+  "equivalents": {
+   "de": [
+    "Zeit"
+   ],
+   "it": [
+    "tempo"
+   ],
+   "fr": [
+    "temps"
+   ],
+   "es": [
+    "tiempo"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "What time is it?"
+   ],
+   "ja": [
+    "何時ですか。"
+   ]
+  }
+ },
+ {
+  "id": "day",
+  "sid": "2026-03187",
+  "word": "day",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "countable noun",
+   "forms": [
+    "day"
+   ],
+   "patterns": [
+    "day"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/deɪ/",
+    "uk": "/deɪ/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "24 hours, or the light part of it"
+   ],
+   "ja": [
+    "日、一日。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English daeg",
+   "ja": "古英語 daeg から。"
+  },
+  "equivalents": {
+   "de": [
+    "Tag"
+   ],
+   "it": [
+    "giorno"
+   ],
+   "fr": [
+    "jour"
+   ],
+   "es": [
+    "día"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "Have a nice day!"
+   ],
+   "ja": [
+    "よい一日を！"
+   ]
+  }
+ },
+ {
+  "id": "water",
+  "sid": "2026-03188",
+  "word": "water",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "uncountable noun",
+   "forms": [
+    "water"
+   ],
+   "patterns": [
+    "water"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈwɔːtər/",
+    "uk": "/ˈwɔːtə/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "the clear liquid we drink"
+   ],
+   "ja": [
+    "水。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English waeter",
+   "ja": "古英語 waeter から。"
+  },
+  "equivalents": {
+   "de": [
+    "Wasser"
+   ],
+   "it": [
+    "acqua"
+   ],
+   "fr": [
+    "eau"
+   ],
+   "es": [
+    "agua"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "Can I have some water?"
+   ],
+   "ja": [
+    "水をいただけますか。"
+   ]
+  }
+ },
+ {
+  "id": "food",
+  "sid": "2026-03189",
+  "word": "food",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "uncountable noun",
+   "forms": [
+    "food"
+   ],
+   "patterns": [
+    "food"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/fuːd/",
+    "uk": "/fuːd/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "things people eat"
+   ],
+   "ja": [
+    "食べ物。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English foda",
+   "ja": "古英語 foda から。"
+  },
+  "equivalents": {
+   "de": [
+    "Essen"
+   ],
+   "it": [
+    "cibo"
+   ],
+   "fr": [
+    "nourriture"
+   ],
+   "es": [
+    "comida"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "Japanese food is delicious."
+   ],
+   "ja": [
+    "日本食はおいしいです。"
+   ]
+  }
+ },
+ {
+  "id": "eat",
+  "sid": "2026-03190",
+  "word": "eat",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "verb",
+   "forms": [
+    "eat"
+   ],
+   "patterns": [
+    "eat"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/iːt/",
+    "uk": "/iːt/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "to put food in your mouth and swallow"
+   ],
+   "ja": [
+    "食べる。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English etan",
+   "ja": "古英語 etan から。"
+  },
+  "equivalents": {
+   "de": [
+    "essen"
+   ],
+   "it": [
+    "mangiare"
+   ],
+   "fr": [
+    "manger"
+   ],
+   "es": [
+    "comer"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "We eat breakfast at seven."
+   ],
+   "ja": [
+    "私たちは7時に朝食を食べます。"
+   ]
+  }
+ },
+ {
+  "id": "drink",
+  "sid": "2026-03191",
+  "word": "drink",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "verb / noun",
+   "forms": [
+    "drink"
+   ],
+   "patterns": [
+    "drink"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/drɪŋk/",
+    "uk": "/drɪŋk/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "to swallow liquid; a liquid to drink"
+   ],
+   "ja": [
+    "飲む、飲み物。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English drincan",
+   "ja": "古英語 drincan から。"
+  },
+  "equivalents": {
+   "de": [
+    "trinken / Getränk"
+   ],
+   "it": [
+    "bere / bevanda"
+   ],
+   "fr": [
+    "boire / boisson"
+   ],
+   "es": [
+    "beber / bebida"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "Would you like a drink?"
+   ],
+   "ja": [
+    "飲み物はいかがですか。"
+   ]
+  }
+ },
+ {
+  "id": "read",
+  "sid": "2026-03192",
+  "word": "read",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "verb",
+   "forms": [
+    "read"
+   ],
+   "patterns": [
+    "read"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/riːd/",
+    "uk": "/riːd/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "to look at words and understand them"
+   ],
+   "ja": [
+    "読む。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English raedan",
+   "ja": "古英語 raedan から。"
+  },
+  "equivalents": {
+   "de": [
+    "lesen"
+   ],
+   "it": [
+    "leggere"
+   ],
+   "fr": [
+    "lire"
+   ],
+   "es": [
+    "leer"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "I read books every night."
+   ],
+   "ja": [
+    "私は毎晩本を読みます。"
+   ]
+  }
+ },
+ {
+  "id": "write",
+  "sid": "2026-03193",
+  "word": "write",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "verb",
+   "forms": [
+    "write"
+   ],
+   "patterns": [
+    "write"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/raɪt/",
+    "uk": "/raɪt/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "to make words with a pen or keyboard"
+   ],
+   "ja": [
+    "書く。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English writan",
+   "ja": "古英語 writan から。"
+  },
+  "equivalents": {
+   "de": [
+    "schreiben"
+   ],
+   "it": [
+    "scrivere"
+   ],
+   "fr": [
+    "écrire"
+   ],
+   "es": [
+    "escribir"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "Please write your name here."
+   ],
+   "ja": [
+    "ここに名前を書いてください。"
+   ]
+  }
+ },
+ {
+  "id": "speak",
+  "sid": "2026-03194",
+  "word": "speak",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "verb",
+   "forms": [
+    "speak"
+   ],
+   "patterns": [
+    "speak"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/spiːk/",
+    "uk": "/spiːk/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "to say words; to use a language"
+   ],
+   "ja": [
+    "話す。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English sprecan",
+   "ja": "古英語 sprecan から。"
+  },
+  "equivalents": {
+   "de": [
+    "sprechen"
+   ],
+   "it": [
+    "parlare"
+   ],
+   "fr": [
+    "parler"
+   ],
+   "es": [
+    "hablar"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "Do you speak English?"
+   ],
+   "ja": [
+    "英語を話しますか。"
+   ]
+  }
+ },
+ {
+  "id": "listen",
+  "sid": "2026-03195",
+  "word": "listen",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "verb",
+   "forms": [
+    "listen"
+   ],
+   "patterns": [
+    "listen"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈlɪsən/",
+    "uk": "/ˈlɪsən/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "to pay attention to sound"
+   ],
+   "ja": [
+    "聞く、耳を傾ける。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English hlysnan",
+   "ja": "古英語 hlysnan から。"
+  },
+  "equivalents": {
+   "de": [
+    "zuhören"
+   ],
+   "it": [
+    "ascoltare"
+   ],
+   "fr": [
+    "écouter"
+   ],
+   "es": [
+    "escuchar"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "Listen to the music."
+   ],
+   "ja": [
+    "音楽を聞いてください。"
+   ]
+  }
+ },
+ {
+  "id": "buy",
+  "sid": "2026-03196",
+  "word": "buy",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "verb",
+   "forms": [
+    "buy"
+   ],
+   "patterns": [
+    "buy"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/baɪ/",
+    "uk": "/baɪ/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "to get something by paying money"
+   ],
+   "ja": [
+    "買う。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old English bycgan",
+   "ja": "古英語 bycgan から。"
+  },
+  "equivalents": {
+   "de": [
+    "kaufen"
+   ],
+   "it": [
+    "comprare"
+   ],
+   "fr": [
+    "acheter"
+   ],
+   "es": [
+    "comprar"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "I want to buy a ticket."
+   ],
+   "ja": [
+    "切符を買いたいです。"
+   ]
+  }
+ },
+ {
+  "id": "happy",
+  "sid": "2026-03197",
+  "word": "happy",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "adjective",
+   "forms": [
+    "happy"
+   ],
+   "patterns": [
+    "happy"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈhæpi/",
+    "uk": "/ˈhæpi/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "feeling pleased and glad"
+   ],
+   "ja": [
+    "うれしい、幸せな。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "hap, luck + -y",
+   "ja": "hap（幸運）+ -y から。"
+  },
+  "equivalents": {
+   "de": [
+    "glücklich"
+   ],
+   "it": [
+    "felice"
+   ],
+   "fr": [
+    "heureux"
+   ],
+   "es": [
+    "feliz"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "I am happy to see you."
+   ],
+   "ja": [
+    "会えてうれしいです。"
+   ]
+  }
+ },
+ {
+  "id": "easy",
+  "sid": "2026-03198",
+  "word": "easy",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "adjective",
+   "forms": [
+    "easy"
+   ],
+   "patterns": [
+    "easy"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ˈiːzi/",
+    "uk": "/ˈiːzi/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "not difficult"
+   ],
+   "ja": [
+    "簡単な、やさしい。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Old French aisie",
+   "ja": "古フランス語 aisie から。"
+  },
+  "equivalents": {
+   "de": [
+    "einfach"
+   ],
+   "it": [
+    "facile"
+   ],
+   "fr": [
+    "facile"
+   ],
+   "es": [
+    "fácil"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "This question is easy."
+   ],
+   "ja": [
+    "この問題は簡単です。"
+   ]
+  }
+ },
+ {
+  "id": "important",
+  "sid": "2026-03199",
+  "word": "important",
+  "level": "A1",
+  "freq": "very common",
+  "tags": [
+   "basic",
+   "daily life"
+  ],
+  "grammar": {
+   "pos": "adjective",
+   "forms": [
+    "important"
+   ],
+   "patterns": [
+    "important"
+   ]
+  },
+  "pronunciation": {
+   "ipa": {
+    "us": "/ɪmˈpɔːrtənt/",
+    "uk": "/ɪmˈpɔːtənt/"
+   }
+  },
+  "meaning": {
+   "en": [
+    "having great value or effect"
+   ],
+   "ja": [
+    "重要な、大切な。"
+   ]
+  },
+  "nuance": {
+   "en": "A basic everyday word.",
+   "ja": "日常の基本語。"
+  },
+  "minimal": {
+   "en": [],
+   "ja": []
+  },
+  "synonyms": [],
+  "etymology": {
+   "en": "Latin importare, bring in",
+   "ja": "ラテン語 importare（持ち込む）から。"
+  },
+  "equivalents": {
+   "de": [
+    "wichtig"
+   ],
+   "it": [
+    "importante"
+   ],
+   "fr": [
+    "important"
+   ],
+   "es": [
+    "importante"
+   ]
+  },
+  "collocations": {
+   "en": [],
+   "ja": []
+  },
+  "example": {
+   "en": [
+    "Sleep is important."
+   ],
+   "ja": [
+    "睡眠は大切です。"
+   ]
+  }
+ }
 ]
