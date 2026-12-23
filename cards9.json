@@ -1172,8 +1172,8 @@
     ]
   },
   "nuance": {
-    "ja": "showstopper の原義は、舞台上の演技があまりに見事で、観客の長い喝采によって公演が一時停止すること。そこから、服装・デザイン・料理・製品などの『圧倒的な見せ場』を称賛する語になった。一方、ビジネス・技術・交渉では、進行を完全に止める重大な障害という否定的な意味でも使われる。That feature is a showstopper. は称賛になり得るが、That bug is a showstopper. は致命的な問題を意味するため、対象と文脈の確認が必要。",
-    "en": "Showstopper originally referred to a theatrical performance so impressive that prolonged applause temporarily stopped the show. It consequently developed a positive sense for an outstanding dress, design, dish, product, or feature that becomes the main attraction. In business, technology, and negotiations, however, it also means a critical obstacle that stops progress completely. That feature is a showstopper may be praise, whereas That bug is a showstopper identifies a release-blocking problem. The noun and context determine the intended evaluation."
+    "ja": "showstopper の原義は、舞台上の演技があまりに見事で、観客の長い喝采によって公演が一時停止すること。そこから、服装・デザイン・料理・製品などの『圧倒的な見せ場』を称賛する語になった。一方、ビジネス・技術・交渉では、進行を完全に止める重大な障害という否定的な意味でも使われる。That feature is a showstopper. は称賛になり得るが、That bug is a showstopper. は致命的な問題を意味するため、対象と文脈の確認が必要。 sticking point は合意を妨げる具体的な未解決事項で、解消可能な場合もある。red flag は問題の可能性を知らせる兆候で、必ずしも進行を止めない。not a showstopper は「対処は必要でも進行を断念するほどではない」という実務上便利な表現。",
+    "en": "Showstopper originally referred to a theatrical performance so impressive that prolonged applause temporarily stopped the show. It consequently developed a positive sense for an outstanding dress, design, dish, product, or feature that becomes the main attraction. In business, technology, and negotiations, however, it also means a critical obstacle that stops progress completely. That feature is a showstopper may be praise, whereas That bug is a showstopper identifies a release-blocking problem. The noun and context determine the intended evaluation. A sticking point is a specific matter that holds up agreement and may be resolved; a red flag warns of possible trouble without necessarily halting anything. Not a showstopper is a useful reassuring phrase: the issue needs attention but does not prevent proceeding."
   },
   "minimal": {
     "ja": [
@@ -1182,7 +1182,9 @@
       "eye-catcher：見た目によって即座に人の視線を引くもの。",
       "centerpiece：展示・企画・構成の中心として置かれる最重要要素。",
       "deal-breaker：合意・購入・関係などを断念させる受け入れ不能な条件。",
-      "fatal flaw：計画・理論・製品などを根本的に成立不能にする致命的欠陥。"
+      "fatal flaw：計画・理論・製品などを根本的に成立不能にする致命的欠陥。",
+      "sticking point：合意を妨げる具体的な争点。交渉で解消できることもある。",
+      "red flag：精査すべき兆候で、必ずしも進行を止める問題ではない。"
     ],
     "en": [
       "showstopper: an outstanding attraction or a critical problem that completely stops progress.",
@@ -1190,7 +1192,9 @@
       "eye-catcher: something that immediately attracts attention through its appearance.",
       "centerpiece: the most important element deliberately placed at the center of a display or plan.",
       "deal-breaker: an unacceptable condition that causes someone to abandon an agreement, purchase, or relationship.",
-      "fatal flaw: a fundamental defect that makes a plan, theory, or product unworkable."
+      "fatal flaw: a fundamental defect that makes a plan, theory, or product unworkable.",
+      "sticking point: a specific obstacle to agreement that may still be negotiated away.",
+      "red flag: a warning sign that calls for scrutiny rather than necessarily stopping progress."
     ]
   },
   "etymology": {
@@ -1244,7 +1248,8 @@
       "a major showstopper — 重大な阻害要因",
       "a technical showstopper — 技術上の致命的問題",
       "a showstopper bug — 公開を阻む重大な不具合",
-      "prove to be a showstopper — 結果として重大な障害になる"
+      "prove to be a showstopper — 結果として重大な障害になる",
+      "not a showstopper — 進行を断念するほどの問題ではない"
     ],
     "en": [
       "a real showstopper",
@@ -1256,7 +1261,8 @@
       "a major showstopper",
       "a technical showstopper",
       "a showstopper bug",
-      "prove to be a showstopper"
+      "prove to be a showstopper",
+      "not a showstopper"
     ]
   },
   "example": {
@@ -1265,14 +1271,16 @@
       "The red evening gown is an absolute showstopper. — その赤いイブニングドレスは圧倒的に目を引く。",
       "The panoramic roof is one of the car's visual showstoppers. — パノラマルーフは、その車の視覚的な目玉の一つだ。",
       "The developers discovered a showstopper bug shortly before release. — 開発者たちは公開直前に、公開を阻む重大な不具合を発見した。",
-      "The unresolved licensing issue could prove to be a showstopper for the project. — 未解決のライセンス問題は、そのプロジェクトを停止させる重大な障害になり得る。"
+      "The unresolved licensing issue could prove to be a showstopper for the project. — 未解決のライセンス問題は、そのプロジェクトを停止させる重大な障害になり得る。",
+      "The missing attachment is inconvenient, but it is not a showstopper. — 添付資料の欠落は不便だが、進行を止めるほどの問題ではない。"
     ],
     "en": [
       "Her final song was the showstopper of the evening.",
       "The red evening gown is an absolute showstopper.",
       "The panoramic roof is one of the car's visual showstoppers.",
       "The developers discovered a showstopper bug shortly before release.",
-      "The unresolved licensing issue could prove to be a showstopper for the project."
+      "The unresolved licensing issue could prove to be a showstopper for the project.",
+      "The missing attachment is inconvenient, but it is not a showstopper."
     ]
   }
 },
