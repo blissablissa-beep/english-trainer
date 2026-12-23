@@ -417,10 +417,29 @@
   "word": "stupor",
   "level": "C2",
   "freq": "rare",
-  "tags": ["medical", "formal"],
+  "tags": [
+    "medical",
+    "formal",
+    "literary",
+    "psychology"
+  ],
   "grammar": {
     "pos": "noun",
-    "countability": "uncountable"
+    "countability": "countable (usually singular); also uncountable in clinical use",
+    "forms": [
+      "stupor",
+      "stupors (rare plural)",
+      "stuporous (adjective)"
+    ],
+    "patterns": [
+      "be / lie / sit / stare in a stupor",
+      "fall / sink / lapse into a stupor",
+      "rouse someone from a stupor",
+      "emerge from a stupor",
+      "drink oneself into a stupor",
+      "a state of stupor (uncountable)",
+      "a stupor of + shock / grief"
+    ]
   },
   "pronunciation": {
     "ipa": {
@@ -429,45 +448,149 @@
     }
   },
   "meaning": {
-    "ja": [
-      "昏迷",
-      "意識混濁",
-      "反応がほとんどない状態"
-    ],
     "en": [
-      "a state of near unconsciousness",
-      "greatly reduced awareness or responsiveness"
+      "a condition of severely reduced alertness, in which a person is scarcely aware of their surroundings",
+      "in neurology, profound impairment of responsiveness with only brief arousal under vigorous stimulation",
+      "in psychiatry, a state of markedly reduced or absent purposeful movement and interaction, as in catatonic stupor",
+      "figuratively, a state of mental numbness, dazed inactivity or inability to think clearly after shock, exhaustion or boredom"
+    ],
+    "ja": [
+      "半ば意識を失ったような状態・意識の著しい鈍麻",
+      "（神経・救急医学）昏迷・強い刺激で一時的に覚醒する程度の意識障害",
+      "（精神医学）昏迷・緊張病などで精神運動活動や周囲との関わりが著しく低下した状態",
+      "（比喩・文学）衝撃・疲労・退屈などによる呆然自失、思考停止、茫然とした状態"
     ]
   },
   "nuance": {
-    "ja": "医学・心理学でよく使われる。酒・薬物・病気・ショックなどによる意識障害を表す。",
-    "en": "Often medical. Describes a state of severely reduced consciousness."
+    "en": "Stupor suggests a striking reduction in awareness or outward responsiveness, not simply tiredness, confusion or lack of motivation. In everyday prose it often describes intense intoxication or a dazed, numb response to shock: in a stupor is the usual construction. Clinical stupor is not the same as coma: in neurological usage a stuporous patient can be briefly aroused by vigorous stimulation, whereas a comatose patient cannot be awakened. In psychiatric usage, catatonic stupor emphasizes absent or markedly reduced psychomotor activity and engagement with the environment, rather than necessarily loss of consciousness. Torpor emphasizes sluggishness or inactivity; lethargy suggests low energy; daze is more everyday and emphasizes being unable to think clearly; stupor is stronger, somewhat formal and also literary. A stupor is natural even though some dictionaries also list uncountable use; compare a drunken stupor and a state of stupor. Stuporous is the clinical adjective; stupefied describes someone stunned or bewildered. Stupor is not a judgment about intelligence, despite its etymological relationship to stupid.",
+    "ja": "stupor は単なる眠気・混乱・無気力よりも、意識や周囲への反応が著しく低下した状態に重点を置く。一般の文章では泥酔や衝撃によって呆然としている状態にも使い、in a stupor が典型構文。神経学・救急医学では stupor（昏迷）は強い刺激で一時的な覚醒が得られる状態、coma（昏睡）は覚醒させられない状態であり、区別される。一方、精神医学の catatonic stupor（緊張病性昏迷）は精神運動や周囲との関わりの著しい減少・欠如に重点があり、必ずしも意識消失を意味しない。torpor は活動性の低下、lethargy は活力の低下、daze は頭がぼうっとする状態。stupor はさらに強く、硬めで文学的にも使われる。可算名詞として a stupor が自然である一方、a state of stupor のような不可算用法もある。stuporous は医学的な形容詞、stupefied は驚きや衝撃で呆然とした状態。stupid と同根だが、stupor は知能の評価や侮辱を意味しない。"
   },
   "etymology": {
-    "ja": "ラテン語 stupor（麻痺・驚愕）← stupere（呆然とする、しびれる）。",
-    "en": "From Latin stupor, from stupere ('to be stunned, numb')."
+    "en": "Borrowed into late Middle English from Latin stupor, a noun denoting numbness or mental dullness, from stupēre (to be stunned or amazed). Early English uses included both physical insensibility and astonishment; later, metaphorical intellectual dullness developed. Compare Latin stupidus, the source of stupid, and stupefacere (stupēre + facere, to make), the source of stupefy. Stupendous is another historical relative: originally connected with being astonished. Stuporous is formed directly from stupor + -ous. The deeper Indo-European connection with a root for striking is a proposed reconstruction, not a literal modern definition.",
+    "ja": "後期中英語にラテン語 stupor（無感覚・感覚や精神の鈍麻）から借用された。動詞 stupēre（驚いて呆然とする・感覚が鈍る）に由来する。初期の英語には身体的な無感覚と驚愕の両方の意味があり、後に知的・精神的な鈍麻の比喩も発達した。ラテン語 stupidus は stupid の源、stupefacere（stupēre＋facere「〜にする」）は stupefy の源。stupendous も驚きを表す歴史的同系語。stuporous は stupor＋-ous。さらに古い「打つ」を表す印欧語根との関係は再建上の仮説であり、現代の語義そのものではない。"
   },
   "synonyms": [
     {
+      "word": "daze",
+      "note": {
+        "en": "a confused or stunned state, often less severe and more everyday",
+        "ja": "ぼうっとした状態・呆然（日常的で比較的軽い）"
+      }
+    },
+    {
       "word": "torpor",
       "note": {
-        "ja": "身体活動の低下が中心。",
-        "en": "Focuses on inactivity rather than consciousness."
+        "en": "sluggishness or inactivity; in biology may refer to reduced metabolism",
+        "ja": "活動性の低下・不活発。生物学では代謝低下も"
       }
     },
     {
       "word": "coma",
       "note": {
-        "ja": "coma の方がさらに重篤。",
-        "en": "Coma is generally more severe."
+        "en": "a clinical state of unconsciousness without arousal",
+        "ja": "医学的な昏睡・覚醒できない状態"
+      }
+    },
+    {
+      "word": "lethargy",
+      "note": {
+        "en": "lack of energy or alertness; not necessarily profound unresponsiveness",
+        "ja": "倦怠・無気力・傾眠など。昏迷とは限らない"
+      }
+    },
+    {
+      "word": "stupefaction",
+      "note": {
+        "en": "a state of being stunned, especially by astonishment",
+        "ja": "驚愕・唖然・呆然。驚きに焦点"
+      }
+    },
+    {
+      "word": "obtundation",
+      "note": {
+        "en": "clinical term for diminished alertness and responsiveness, often less profound than stupor",
+        "ja": "（医学）意識・反応性の鈍麻。昏迷より軽い状態を指すことが多い"
+      }
+    },
+    {
+      "word": "numbness",
+      "note": {
+        "en": "loss or dulling of sensation, or figuratively emotional responsiveness",
+        "ja": "感覚麻痺・比喩的な感情の鈍麻"
       }
     }
   ],
   "equivalents": {
-    "de": "Benommenheit",
-    "it": "stupore",
-    "fr": "stupeur",
-    "es": "estupor"
+    "de": "die Benommenheit / der Stupor (medizinisch) / die Erstarrung (figurativ)",
+    "it": "lo stupore / lo stordimento / lo stupor (medico)",
+    "fr": "la stupeur / la torpeur / la stupeur catatonique",
+    "es": "el estupor / el aturdimiento"
+  },
+  "minimal": {
+    "en": [
+      "in a stupor / in a daze",
+      "stupor / coma",
+      "stupor / torpor",
+      "stupor / lethargy",
+      "stupor / stupefaction"
+    ],
+    "ja": [
+      "in a stupor / in a daze — stupor は反応・意識の鈍麻が著しい。daze は頭がぼんやりしている日常的な表現。",
+      "stupor / coma — 医学上、強い刺激で一時的に覚醒しうる状態と、覚醒させられない昏睡。",
+      "stupor / torpor — 意識・反応性の低下と、活動性・代謝などの低下。",
+      "stupor / lethargy — 反応が著しく乏しい状態と、活力・気力の低下。",
+      "stupor / stupefaction — 意識や反応の鈍麻と、驚きや衝撃で唖然とすること。"
+    ]
+  },
+  "collocations": {
+    "en": [
+      "in a stupor",
+      "a drunken stupor",
+      "an alcoholic stupor",
+      "a drug-induced stupor",
+      "a state of stupor",
+      "fall into a stupor",
+      "sink into a stupor",
+      "lapse into a stupor",
+      "rouse someone from a stupor",
+      "emerge from a stupor",
+      "drink oneself into a stupor",
+      "catatonic stupor",
+      "a stupor of grief"
+    ],
+    "ja": [
+      "in a stupor — 呆然として・昏迷状態で",
+      "a drunken stupor — 泥酔による意識混濁",
+      "an alcoholic stupor — 酒による昏迷",
+      "a drug-induced stupor — 薬物による昏迷",
+      "a state of stupor — 昏迷状態",
+      "fall into a stupor — 昏迷・呆然とした状態に陥る",
+      "sink into a stupor — 次第にぼんやりした状態に沈む",
+      "lapse into a stupor — 昏迷状態に移行する",
+      "rouse someone from a stupor — 人を昏迷・呆然とした状態から覚まさせる",
+      "emerge from a stupor — 昏迷・呆然とした状態から抜け出す",
+      "drink oneself into a stupor — 泥酔して意識がもうろうとする",
+      "catatonic stupor — 緊張病性昏迷",
+      "a stupor of grief — 悲しみに打ちのめされた呆然状態"
+    ]
+  },
+  "example": {
+    "en": [
+      "The character sat in a drunken stupor, barely aware of the music around him.",
+      "The medical report described the patient's condition as stupor rather than coma.",
+      "She wandered through the station in a stupor after hearing the news.",
+      "The sudden ringing of the telephone roused him from his stupor.",
+      "After hours of monotonous paperwork, I sank into a kind of mental stupor.",
+      "The article distinguishes catatonic stupor from impaired consciousness."
+    ],
+    "ja": [
+      "The character sat in a drunken stupor, barely aware of the music around him. — その登場人物は泥酔して座り込み、周囲の音楽にもほとんど気づいていなかった。",
+      "The medical report described the patient's condition as stupor rather than coma. — 診療記録は患者の状態を昏睡ではなく昏迷と記述していた。",
+      "She wandered through the station in a stupor after hearing the news. — その知らせを聞いた彼女は呆然として駅を歩き回った。",
+      "The sudden ringing of the telephone roused him from his stupor. — 突然の電話の音で、彼はぼう然とした状態から我に返った。",
+      "After hours of monotonous paperwork, I sank into a kind of mental stupor. — 何時間も単調な書類作業をして、頭がすっかりぼんやりしてしまった。",
+      "The article distinguishes catatonic stupor from impaired consciousness. — その論文では緊張病性昏迷と意識障害を区別している。"
+    ]
   }
 },
 {
