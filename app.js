@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-12-23-1";
+const CARDS_VERSION = "2026-12-23-2";
 
 const STORAGE = {
   language: "et_language",
@@ -2183,6 +2183,10 @@ function quizPool(scope) {
     return CARDS.filter(card =>
       ["again", "hard"].includes(gradeOf(card)));
   }
+  if (scope.startsWith("level:")) {
+    const level = scope.slice(6);
+    return CARDS.filter(card => card.level === level);
+  }
   if (scope === "bookmarks") {
     const bookmarks = new Set(loadBookmarks());
     return CARDS.filter(card => bookmarks.has(card.id));
@@ -2279,6 +2283,10 @@ function renderQuiz(list) {
         <button class="btn" type="button" data-quiz-scope="bookmarks" ${bookmarkCount < 4 ? "disabled" : ""}>
           ${ja ? `ブックマークから（${bookmarkCount}）` : `Bookmarks (${bookmarkCount})`}
         </button>
+        ${["A1","A2","B1","B2","C1","C2"].map(level => {
+          const count = quizPool("level:" + level).length;
+          return `<button class="btn" type="button" data-quiz-scope="level:${level}" ${count < 4 ? "disabled" : ""}>${level}（${count}）</button>`;
+        }).join("")}
       </div>
     `;
     box.querySelectorAll("[data-quiz-scope]").forEach(button =>
