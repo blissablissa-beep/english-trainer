@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-12-23-3";
+const CARDS_VERSION = "2026-12-23-4";
 
 const STORAGE = {
   language: "et_language",
@@ -1995,14 +1995,17 @@ function quizShuffle(items) {
 }
 
 function quizGloss(card) {
-  const ja = normalizeText(card.meaning?.ja)[0] || "";
-  const first = ja.split("。")[0].trim();
-  return first || ja;
+  const lang = getLanguage() === "en" ? "en" : "ja";
+  const text = normalizeText(card.meaning?.[lang])[0] ||
+    normalizeText(card.meaning?.ja)[0] || "";
+  const first = text.split(lang === "en" ? "." : "。")[0].trim();
+  return first || text;
 }
 
 function quizGlossAll(card) {
-  const senses = normalizeText(card.meaning?.ja)
-    .map(text => text.replace(/。$/, "").trim())
+  const lang = getLanguage() === "en" ? "en" : "ja";
+  const senses = normalizeText(card.meaning?.[lang])
+    .map(text => text.replace(/[。.]$/, "").trim())
     .filter(Boolean);
   return senses.length ? senses.join(" ／ ") : quizGloss(card);
 }
