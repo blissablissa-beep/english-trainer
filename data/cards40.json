@@ -344,5 +344,727 @@
         "The measure was adopted in contravention of the agreed procedure. — その措置は合意された手続に反して採用された。"
       ]
     }
+  },
+  {
+    "id": "convene",
+    "sid": "2026-03293",
+    "word": "convene",
+    "level": "C2",
+    "freq": "uncommon",
+    "tags": [
+      "verb",
+      "formal",
+      "business",
+      "law",
+      "politics"
+    ],
+    "grammar": {
+      "pos": "verb",
+      "transitivity": "transitive / intransitive",
+      "forms": [
+        "convene",
+        "convenes",
+        "convened",
+        "convening"
+      ],
+      "patterns": [
+        "convene a meeting / committee / hearing",
+        "convene + group + to do something",
+        "a committee / court convenes",
+        "convene at + time / place",
+        "convene for + purpose",
+        "reconvene after + interval"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kənˈviːn/",
+        "uk": "/kənˈviːn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to call people together for an official or organized discussion",
+        "to assemble formally as a group to conduct business"
+      ],
+      "ja": [
+        "（他動詞）会議を招集する、委員会などを召集する",
+        "（自動詞）正式に集まる、会議を開く、開会する"
+      ]
+    },
+    "nuance": {
+      "en": "More formal than meet or get together. The transitive construction emphasizes arranging or calling the assembly, and the intransitive construction emphasizes the participants gathering. Convene a meeting differs from attend a meeting (participate) and chair a meeting (lead it); the same person may perform all three roles. Hold a meeting is a neutral alternative, while summon can suggest authority or compulsion. Reconvene means assemble again after a break; adjourn means suspend or end proceedings, depending on the context. Convention is related etymologically but also means a custom or treaty, not simply the act of convening.",
+      "ja": "meet や get together より硬く、正式な会合に適する。他動詞は招集・開催する側、自動詞は集まる側に重点。convene a meeting は会議を招集すること、attend は出席、chair は議長を務めること（同一人物が兼ねる場合もある）。hold a meeting は中立的で、summon は権限や強制性を伴う場合がある。reconvene は休会後などに再び集まる、adjourn は文脈に応じて休会・散会する。語源を共有する convention には慣習・条約の意味もあり、単なる招集行為の名詞ではない。"
+    },
+    "minimal": {
+      "en": [
+        "convene a meeting / attend a meeting",
+        "convene / chair",
+        "convene / summon",
+        "convene / gather",
+        "convene / reconvene",
+        "convene / adjourn"
+      ],
+      "ja": [
+        "convene a meeting / attend a meeting — 会議を招集する／会議に出席する",
+        "convene / chair — 会議を開く／議長を務める",
+        "convene / summon — 正式に招集する／呼び出す（権限を含むことがある）",
+        "convene / gather — 正式に集まる／一般的に集まる",
+        "convene / reconvene — 招集する／再招集する",
+        "convene / adjourn — 開会する／休会・散会する"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "assemble",
+        "note": {
+          "en": "bring together or gather",
+          "ja": "集合させる、集合する"
+        }
+      },
+      {
+        "word": "call",
+        "note": {
+          "en": "arrange a meeting",
+          "ja": "会議を招集する"
+        }
+      },
+      {
+        "word": "summon",
+        "note": {
+          "en": "order or request someone to appear",
+          "ja": "召喚する、呼び出す"
+        }
+      },
+      {
+        "word": "hold",
+        "note": {
+          "en": "conduct an organized event",
+          "ja": "開催する"
+        }
+      },
+      {
+        "word": "meet",
+        "note": {
+          "en": "come together",
+          "ja": "会う、会合する"
+        }
+      },
+      {
+        "word": "gather",
+        "note": {
+          "en": "come together as a group",
+          "ja": "集まる"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via Old French convenir from Latin convenire: con- (together, from com-) + venire (come). The early English sense was assembling; the transitive use emerged later. Convention, convenient and covenant belong to the historical family. Compare contravene (come against) and intervene (come between).",
+      "ja": "古フランス語 convenir ← ラテン語 convenire（con-「共に」← com- ＋ venire「来る」）。初期英語では集まる自動詞の意味で、後に招集する他動詞用法が発達。convention、convenient、covenant も歴史的に同じ語族。contravene（反対に来る）、intervene（間に来る）と比較。"
+    },
+    "equivalents": {
+      "de": "einberufen / zusammentreten",
+      "it": "convocare / riunirsi",
+      "fr": "convoquer / se réunir",
+      "es": "convocar / reunirse"
+    },
+    "collocations": {
+      "en": [
+        "convene a meeting",
+        "convene an emergency session",
+        "convene a conference",
+        "convene a panel",
+        "convene a hearing",
+        "convene the board",
+        "convene a working group",
+        "convene at noon",
+        "convene to discuss an issue",
+        "be convened by the chair"
+      ],
+      "ja": [
+        "convene a meeting — 会議を招集する",
+        "convene an emergency session — 緊急会合を招集する",
+        "convene a conference — 会議・協議会を開催する",
+        "convene a panel — 専門家委員会を招集する",
+        "convene a hearing — 審問・聴聞を開く",
+        "convene the board — 取締役会を招集する",
+        "convene a working group — 作業部会を招集する",
+        "convene at noon — 正午に開会する",
+        "convene to discuss an issue — 問題を議論するため集まる",
+        "be convened by the chair — 議長によって招集される"
+      ]
+    },
+    "example": {
+      "en": [
+        "The chair convened an extraordinary meeting of the board.",
+        "The committee will convene next Tuesday to review the proposal.",
+        "The association convened a panel of patent professionals.",
+        "An emergency hearing was convened at short notice.",
+        "After a brief recess, the delegates reconvened."
+      ],
+      "ja": [
+        "The chair convened an extraordinary meeting of the board. — 議長は臨時取締役会を招集した。",
+        "The committee will convene next Tuesday to review the proposal. — 委員会は提案を審査するため来週火曜日に開会する。",
+        "The association convened a panel of patent professionals. — 協会は知財専門家のパネルを招集した。",
+        "An emergency hearing was convened at short notice. — 緊急審問が急な通知で開催された。",
+        "After a brief recess, the delegates reconvened. — 短い休憩を挟み、代表者らは再び会合した。"
+      ]
+    }
+  },
+  {
+    "id": "convention",
+    "sid": "2026-03294",
+    "word": "convention",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "business",
+      "law",
+      "politics",
+      "society",
+      "academic"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable / uncountable",
+      "plural": "conventions",
+      "forms": [
+        "convention",
+        "conventions",
+        "conventional (adjective)",
+        "conventionally (adverb)"
+      ],
+      "patterns": [
+        "hold / attend a convention",
+        "a convention on + topic (treaty)",
+        "a convention of + group (gathering)",
+        "by convention",
+        "break with / defy convention",
+        "the convention that + clause",
+        "a naming / notation convention"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kənˈvenʃən/",
+        "uk": "/kənˈvenʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a substantial organized gathering for a profession, party or shared interest",
+        "an accepted social practice or customary way of doing things",
+        "an agreed or customary method of notation, presentation or artistic expression",
+        "a formal international agreement, often named in a treaty title"
+      ],
+      "ja": [
+        "大会、総会、政治集会、業界の大規模会合",
+        "慣習、社会的なしきたり、通例",
+        "表記規約、約束事、文学・芸術などの定型",
+        "条約、国際協定"
+      ]
+    },
+    "nuance": {
+      "en": "The meanings are connected by people coming together and agreeing, but context determines the translation. A convention often suggests a large organized gathering; conference emphasizes exchange of ideas and congress may denote a formal assembly or international professional meeting. Social convention is an accepted expectation, not necessarily a legal rule. Technical conventions can be explicit or implicit, such as naming and notation conventions. In diplomatic names, convention is a type of title for an international agreement (e.g. Paris Convention for the Protection of Industrial Property); do not infer legal effect from the title alone. A convention in the meeting or treaty sense is countable; convention as customary practice can be uncountable. Fans may shorten a gathering to con, as in a comic con. Do not confuse convention with convenience (ease or practical advantage).",
+      "ja": "人が集まり合意するという語源につながる多義語。大会では規模の大きい組織的会合を指しやすく、conference は意見交換、congress は正式な議会や国際的専門家会議に用いられることがある。社会的 convention は一般に受け入れられた慣習で、必ずしも法的規則ではない。技術分野では命名・表記など明示的または黙示的な約束事。外交では国際協定の名称にも使われる（例：Paris Convention for the Protection of Industrial Property＝工業所有権の保護に関するパリ条約）。名称の違いだけから法的効力を判断することはできない。大会・条約は可算、慣習一般は不可算にもなる。ファンイベントは略して con と呼ぶこともある。convenience（利便性）とは混同しない。"
+    },
+    "minimal": {
+      "en": [
+        "convention / conference",
+        "convention / congress",
+        "convention / custom",
+        "convention / law",
+        "convention / treaty",
+        "convention / convenience",
+        "convention / conventional"
+      ],
+      "ja": [
+        "convention / conference — 大会・総会／議論や発表を中心とする会議",
+        "convention / congress — 大会・慣習・条約／議会・大規模会議",
+        "convention / custom — 共有された約束事・慣習／根付いた風習",
+        "convention / law — 慣習／法律",
+        "convention / treaty — 条約の名称にも用いられる語／国際条約の一般語",
+        "convention / convenience — 慣習・大会・条約／利便性",
+        "convention / conventional — 慣習（名詞）／慣例的な・従来型の（形容詞）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "conference",
+        "note": {
+          "en": "organized meeting to discuss a topic",
+          "ja": "会議"
+        }
+      },
+      {
+        "word": "congress",
+        "note": {
+          "en": "formal assembly or professional gathering",
+          "ja": "大会、議会"
+        }
+      },
+      {
+        "word": "custom",
+        "note": {
+          "en": "established social practice",
+          "ja": "風習"
+        }
+      },
+      {
+        "word": "norm",
+        "note": {
+          "en": "accepted standard of behavior",
+          "ja": "規範"
+        }
+      },
+      {
+        "word": "practice",
+        "note": {
+          "en": "usual way of doing something",
+          "ja": "慣行"
+        }
+      },
+      {
+        "word": "protocol",
+        "note": {
+          "en": "accepted procedure or formal agreement",
+          "ja": "手順、議定書"
+        }
+      },
+      {
+        "word": "treaty",
+        "note": {
+          "en": "formal international agreement",
+          "ja": "条約"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French convencion and Latin conventio (genitive conventionis), an action noun from convenire (come together, agree). The agreement and assembly senses are both early; established ways of doing things reflect the idea of shared agreement. See convene for con- + venire and related words. Compare convention / convene and intervention / intervene.",
+      "ja": "古フランス語 convencion、ラテン語 conventio（属格 conventionis）← convenire（集まる、合意する）の動作名詞。合意・会合の意味はともに古く、慣習の意味も共有された合意という発想につながる。con- ＋ venire と語族については convene を参照。convention / convene と intervention / intervene を比較。"
+    },
+    "equivalents": {
+      "de": "Tagung / Kongress / Konvention / Übereinkommen",
+      "it": "convegno / congresso / convenzione",
+      "fr": "congrès / convention / usage",
+      "es": "convención / congreso / convenio"
+    },
+    "collocations": {
+      "en": [
+        "annual convention",
+        "party convention",
+        "convention center",
+        "attend a convention",
+        "social conventions",
+        "break with convention",
+        "by convention",
+        "literary conventions",
+        "naming convention",
+        "notation convention",
+        "international convention",
+        "the Paris Convention"
+      ],
+      "ja": [
+        "annual convention — 年次大会",
+        "party convention — 党大会",
+        "convention center — コンベンション施設",
+        "attend a convention — 大会に出席する",
+        "social conventions — 社会的慣習",
+        "break with convention — 慣例を破る",
+        "by convention — 慣例上",
+        "literary conventions — 文学上の約束事",
+        "naming convention — 命名規約",
+        "notation convention — 表記規約",
+        "international convention — 国際条約",
+        "the Paris Convention — パリ条約"
+      ]
+    },
+    "example": {
+      "en": [
+        "I met several overseas patent attorneys at the annual convention.",
+        "The designer deliberately broke with convention.",
+        "By convention, the variables are written in lowercase letters.",
+        "The software team agreed on a consistent naming convention.",
+        "The lecture covered the history of the Paris Convention for the Protection of Industrial Property.",
+        "The novel challenges familiar conventions of detective fiction."
+      ],
+      "ja": [
+        "I met several overseas patent attorneys at the annual convention. — 年次大会で何人かの海外の弁理士に会った。",
+        "The designer deliberately broke with convention. — そのデザイナーは意図的に慣例を破った。",
+        "By convention, the variables are written in lowercase letters. — 慣例上、変数は小文字で表記される。",
+        "The software team agreed on a consistent naming convention. — ソフトウェアチームは統一的な命名規約について合意した。",
+        "The lecture covered the history of the Paris Convention for the Protection of Industrial Property. — 講義では工業所有権の保護に関するパリ条約の歴史を扱った。",
+        "The novel challenges familiar conventions of detective fiction. — その小説は推理小説のおなじみの定型に挑戦している。"
+      ]
+    }
+  },
+  {
+    "id": "intervene",
+    "sid": "2026-03295",
+    "word": "intervene",
+    "level": "C2",
+    "freq": "uncommon",
+    "tags": [
+      "verb",
+      "formal",
+      "politics",
+      "law",
+      "business"
+    ],
+    "grammar": {
+      "pos": "verb",
+      "transitivity": "intransitive",
+      "forms": [
+        "intervene",
+        "intervenes",
+        "intervened",
+        "intervening"
+      ],
+      "patterns": [
+        "intervene in + dispute / process / proceedings",
+        "intervene to + verb",
+        "intervene on behalf of + person",
+        "intervene between A and B",
+        "intervening + years / events / period"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌɪntərˈviːn/",
+        "uk": "/ˌɪntəˈviːn/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to become involved in an ongoing situation in order to influence its course",
+        "to step in to interrupt, prevent or resolve a problem",
+        "to happen or exist between two points in time or events",
+        "to become a participant in legal proceedings under applicable procedures"
+      ],
+      "ja": [
+        "介入する、事態に関与して流れを変えようとする",
+        "仲裁に入る、阻止・改善するために割って入る",
+        "（出来事・期間が）間に起こる、間に入る",
+        "（法律）訴訟・手続に参加する、介入する"
+      ]
+    },
+    "nuance": {
+      "en": "The usual construction is intervene in a dispute, not intervene a dispute. Intervene frequently suggests a purposeful attempt to change an ongoing situation, but the action need not be successful or welcomed. Interfere often adds a negative suggestion of unwanted obstruction or meddling; intervene is generally more neutral and may be viewed positively or negatively. Mediate specifically involves helping parties reach agreement. Step in is a less formal equivalent. In expressions such as years intervened or unforeseen circumstances intervened, no intentional agent is implied. Intervening is also an adjective in intervening years or events. In legal English, intervene can be a procedural term meaning to join existing proceedings; the precise requirements vary with the forum and governing rules.",
+      "ja": "通常は intervene in a dispute とし、intervene a dispute とはしない。進行中の状況を変えるために関与することを表すが、介入が成功したり歓迎されたりするとは限らない。interfere は邪魔・余計な干渉という否定的含みが生じやすく、intervene は比較的中立で評価は文脈次第。mediate は当事者間の合意形成を助ける仲裁・調停に特化。step in は口語寄り。years intervened や unforeseen circumstances intervened では意図的な行為者を想定しない。intervening years / events のように形容詞的にも使う。法務英語では既存手続への参加を意味する専門用法もあり、具体的要件は機関・手続規則によって異なる。"
+    },
+    "minimal": {
+      "en": [
+        "intervene / interfere",
+        "intervene / mediate",
+        "intervene / intercede",
+        "intervene / interrupt",
+        "intervene / step in",
+        "intervene in / intervene between",
+        "intervene / contravene"
+      ],
+      "ja": [
+        "intervene / interfere — 介入する／干渉する、邪魔をする（否定的含み）",
+        "intervene / mediate — 介入する／調停する",
+        "intervene / intercede — 事態に介入する／他者のために取りなす",
+        "intervene / interrupt — 介入する／途中で遮る",
+        "intervene / step in — 介入する（硬め）／割って入る（一般的）",
+        "intervene in / intervene between — 状況に介入する／二つのものの間に入る",
+        "intervene / contravene — 介入する／法令などに違反する"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "step in",
+        "note": {
+          "en": "become involved to deal with a situation",
+          "ja": "割って入る"
+        }
+      },
+      {
+        "word": "intercede",
+        "note": {
+          "en": "act on behalf of someone",
+          "ja": "取りなす"
+        }
+      },
+      {
+        "word": "mediate",
+        "note": {
+          "en": "help resolve a disagreement",
+          "ja": "仲裁する、調停する"
+        }
+      },
+      {
+        "word": "interfere",
+        "note": {
+          "en": "involve oneself or obstruct, often unwelcome",
+          "ja": "干渉する"
+        }
+      },
+      {
+        "word": "interpose",
+        "note": {
+          "en": "place oneself or something between",
+          "ja": "間に入る"
+        }
+      },
+      {
+        "word": "interrupt",
+        "note": {
+          "en": "break the continuity of something",
+          "ja": "中断させる"
+        }
+      },
+      {
+        "word": "become involved",
+        "note": {
+          "en": "take part in a situation",
+          "ja": "関与する"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin intervenire (inter, between + venire, come), possibly formed in English from the earlier noun intervention. Its literal image is coming between two things; this leads naturally to the senses of intervening events and active involvement. Compare convene (come together) and contravene (come against).",
+      "ja": "ラテン語 intervenire（inter「間に」＋ venire「来る」）に由来。英語では先に存在した intervention から逆成された可能性もある。「二つのものの間に来る」という原義が、中間に起こる出来事や積極的な介入の意味につながる。convene（共に来る）、contravene（反対に来る）と比較。"
+    },
+    "equivalents": {
+      "de": "eingreifen / sich einschalten / dazwischenkommen",
+      "it": "intervenire / intromettersi (negative)",
+      "fr": "intervenir / s'interposer",
+      "es": "intervenir / interponerse"
+    },
+    "collocations": {
+      "en": [
+        "intervene in a dispute",
+        "intervene in the proceedings",
+        "intervene on behalf of someone",
+        "intervene to prevent harm",
+        "intervene directly",
+        "intervene diplomatically",
+        "intervene in the currency market",
+        "refuse to intervene",
+        "circumstances intervened",
+        "the intervening years"
+      ],
+      "ja": [
+        "intervene in a dispute — 紛争に介入する",
+        "intervene in the proceedings — 手続に参加・介入する",
+        "intervene on behalf of someone — 誰かのために介入する",
+        "intervene to prevent harm — 被害を防ぐために介入する",
+        "intervene directly — 直接介入する",
+        "intervene diplomatically — 外交的に介入する",
+        "intervene in the currency market — 為替市場に介入する",
+        "refuse to intervene — 介入を拒否する",
+        "circumstances intervened — 事情が間に入った",
+        "the intervening years — その間の年月"
+      ]
+    },
+    "example": {
+      "en": [
+        "The mediator intervened before the negotiations broke down.",
+        "The manager was reluctant to intervene in a minor disagreement.",
+        "The central bank announced that it might intervene in the currency market.",
+        "The organization sought permission to intervene in the proceedings.",
+        "Several years intervened between the two publications.",
+        "I had intended to finish the project earlier, but unforeseen circumstances intervened."
+      ],
+      "ja": [
+        "The mediator intervened before the negotiations broke down. — 交渉が決裂する前に調停者が介入した。",
+        "The manager was reluctant to intervene in a minor disagreement. — 管理者は些細な意見の相違に介入することをためらった。",
+        "The central bank announced that it might intervene in the currency market. — 中央銀行は為替市場に介入する可能性があると発表した。",
+        "The organization sought permission to intervene in the proceedings. — その団体は手続への参加許可を求めた。",
+        "Several years intervened between the two publications. — 二つの出版物の刊行の間には数年の期間があった。",
+        "I had intended to finish the project earlier, but unforeseen circumstances intervened. — もっと早くプロジェクトを終えるつもりだったが、予期せぬ事情が生じた。"
+      ]
+    }
+  },
+  {
+    "id": "intervention",
+    "sid": "2026-03296",
+    "word": "intervention",
+    "level": "C2",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "formal",
+      "politics",
+      "economics",
+      "medical",
+      "education",
+      "law"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable / uncountable",
+      "plural": "interventions",
+      "forms": [
+        "intervention",
+        "interventions",
+        "interventionist (noun / adjective)",
+        "interventionism (noun)"
+      ],
+      "patterns": [
+        "intervention in + situation / dispute / market",
+        "intervention by + person / institution",
+        "intervention to + verb",
+        "with / without intervention",
+        "an intervention aimed at + noun / gerund",
+        "require / justify / evaluate intervention"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌɪntərˈvenʃən/",
+        "uk": "/ˌɪntəˈvenʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the act of becoming involved to influence or alter a situation",
+        "a specific planned action intended to address a problem or produce an outcome",
+        "a coordinated attempt by relatives or others to encourage a person to seek help for a serious problem, such as addiction",
+        "participation by an additional party in existing legal proceedings under relevant rules"
+      ],
+      "ja": [
+        "介入、干渉、状況を変えるための関与",
+        "（医療・教育・心理・研究など）介入措置、治療的・教育的働きかけ",
+        "（依存など）周囲の人々による援助・受診を促す働きかけ",
+        "（法律）訴訟・手続への参加・介入"
+      ]
+    },
+    "nuance": {
+      "en": "Intervention can denote involvement in general (uncountable) or a particular action or program (countable). It is common in politics (government intervention), economics (market intervention), medicine (medical intervention), education (early intervention) and research (an intervention group). It is not necessarily coercive, beneficial, invasive or successful. In clinical and educational research, intervention means the procedure or program being evaluated, which may be behavioral, organizational or technological rather than a drug or surgery. Interference generally conveys unwelcome involvement; mediation is a narrower form of dispute resolution; treatment focuses on care rather than the act of stepping in. An intervention for addiction is a particular everyday sense. Divine intervention is literal in religious use and sometimes humorous when referring to an extraordinarily fortunate event. In law, intervention may have a specific procedural meaning. The verb is intervene; note the /iː/ to /e/ vowel change.",
+      "ja": "介入一般をいう場合は不可算、個別の措置・プログラムなら可算。政治（government intervention）、経済（market intervention）、医療（medical intervention）、教育（early intervention）、研究（intervention group）で広く使われる。強制性・有益性・侵襲性・成功を必ずしも含意しない。臨床・教育研究では評価対象となる手順やプログラムを意味し、薬物・手術に限らず行動的・組織的・技術的措置も含み得る。interference は望まれない干渉の含みが強く、mediation は調停、treatment は治療・ケアに重点。依存問題に対し周囲が援助を求めるよう促す働きかけという用法もある。divine intervention は神の介入で、非常に幸運な出来事を冗談めかして表す場合も。法務では特定の手続上の意味を持ち得る。動詞 intervene の /iː/ は名詞で /e/ になる。"
+    },
+    "minimal": {
+      "en": [
+        "intervention / interference",
+        "intervention / mediation",
+        "intervention / treatment",
+        "intervention / prevention",
+        "intervention / intercession",
+        "intervention / non-intervention",
+        "intervene / intervention"
+      ],
+      "ja": [
+        "intervention / interference — 介入（比較的中立）／迷惑な干渉",
+        "intervention / mediation — 介入措置／調停",
+        "intervention / treatment — 介入・働きかけ／治療",
+        "intervention / prevention — 介入／予防（目的の一つ）",
+        "intervention / intercession — 介入／他者のための取りなし",
+        "intervention / non-intervention — 介入／不介入",
+        "intervene / intervention — 介入する（動詞）／介入（名詞）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "involvement",
+        "note": {
+          "en": "participation in a situation",
+          "ja": "関与"
+        }
+      },
+      {
+        "word": "interference",
+        "note": {
+          "en": "unwanted or obstructive involvement",
+          "ja": "干渉"
+        }
+      },
+      {
+        "word": "mediation",
+        "note": {
+          "en": "helping opposing parties reach resolution",
+          "ja": "調停"
+        }
+      },
+      {
+        "word": "intercession",
+        "note": {
+          "en": "acting on behalf of another",
+          "ja": "取りなし"
+        }
+      },
+      {
+        "word": "action",
+        "note": {
+          "en": "a step taken to change something",
+          "ja": "措置、行動"
+        }
+      },
+      {
+        "word": "measure",
+        "note": {
+          "en": "a planned step to address a problem",
+          "ja": "対策"
+        }
+      },
+      {
+        "word": "treatment",
+        "note": {
+          "en": "care or procedure intended to address a condition",
+          "ja": "治療"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via Late Latin interventio (genitive interventionis), an action noun from intervenire, literally come between (inter, between + venire, come). English intervention is attested earlier than intervene; it originally had senses including intercession. Compare convention and contravention, which share the venire family. See intervene for verb patterns.",
+      "ja": "後期ラテン語 interventio（属格 interventionis）← intervenire（inter「間に」＋ venire「来る」）の動作名詞。英語では動詞 intervene よりも早く用例があり、初期には取りなしの意味などがあった。convention、contravention も同じ venire 語族。動詞構文は intervene カードを参照。"
+    },
+    "equivalents": {
+      "de": "Intervention / Eingriff / Maßnahme",
+      "it": "intervento",
+      "fr": "intervention",
+      "es": "intervención"
+    },
+    "collocations": {
+      "en": [
+        "government intervention",
+        "military intervention",
+        "foreign-exchange intervention",
+        "early intervention",
+        "medical intervention",
+        "surgical intervention",
+        "educational intervention",
+        "intervention group",
+        "control group and intervention group",
+        "intervention in legal proceedings",
+        "divine intervention",
+        "without outside intervention"
+      ],
+      "ja": [
+        "government intervention — 政府介入",
+        "military intervention — 軍事介入",
+        "foreign-exchange intervention — 為替介入",
+        "early intervention — 早期介入",
+        "medical intervention — 医療介入",
+        "surgical intervention — 外科的介入",
+        "educational intervention — 教育的介入",
+        "intervention group — 介入群",
+        "control group and intervention group — 対照群と介入群",
+        "intervention in legal proceedings — 法的手続への参加・介入",
+        "divine intervention — 神の介入",
+        "without outside intervention — 外部の介入なしに"
+      ]
+    },
+    "example": {
+      "en": [
+        "The economists debated the merits of government intervention in the market.",
+        "The study compared the intervention group with a control group.",
+        "The school introduced an early intervention program for struggling readers.",
+        "The report examined the effects of medical intervention on patient outcomes.",
+        "The parties resolved the disagreement without outside intervention.",
+        "The organization requested permission to participate by way of intervention."
+      ],
+      "ja": [
+        "The economists debated the merits of government intervention in the market. — 経済学者たちは市場への政府介入の利点を論じた。",
+        "The study compared the intervention group with a control group. — その研究は介入群と対照群を比較した。",
+        "The school introduced an early intervention program for struggling readers. — その学校は読解に苦労する生徒向けの早期介入プログラムを導入した。",
+        "The report examined the effects of medical intervention on patient outcomes. — 報告書は医療介入が患者の転帰に与える影響を検討した。",
+        "The parties resolved the disagreement without outside intervention. — 当事者たちは外部の介入なしに意見の相違を解決した。",
+        "The organization requested permission to participate by way of intervention. — その団体は手続への介入という形で参加する許可を求めた。"
+      ]
+    }
   }
 ]
