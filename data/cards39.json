@@ -8261,5 +8261,736 @@
         "Negotiating from a position of strength does not mean refusing to compromise. — 有利な立場から交渉することは妥協を拒むという意味ではない。"
       ]
     }
+  },
+  {
+    "id": "transient",
+    "sid": "2026-03281",
+    "word": "transient",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "noun",
+      "formal",
+      "science",
+      "engineering",
+      "medical"
+    ],
+    "grammar": {
+      "pos": "adjective / noun",
+      "countability": "countable (noun)",
+      "plural": "transients",
+      "patterns": [
+        "a transient + effect / condition / population",
+        "be transient in nature",
+        "transient response / state (technical)",
+        "a voltage / electrical transient (noun)",
+        "a transient guest / a transient (person; usage caution)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈtrænziənt/",
+        "uk": "/ˈtrænziənt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(adjective) lasting briefly or passing away rather than persisting",
+        "(adjective) staying in a place for only a short time; continually changing in membership",
+        "(engineering, adjective or noun) a brief or time-dependent departure from a steady condition, or the corresponding signal or response",
+        "(noun, especially US) a person who stays somewhere briefly or moves from place to place"
+      ],
+      "ja": [
+        "（形容詞）一過性の、はかない、短時間で消える",
+        "（形容詞）短期間しか滞在しない、一時滞在者の多い",
+        "（工学・形容詞／名詞）定常状態からの一時的な変化、過渡現象・過渡応答",
+        "（名詞、特に米）短期滞在者、各地を移動する人"
+      ]
+    },
+    "nuance": {
+      "en": "Transient often highlights the brief or passing nature of an effect or condition; temporary primarily contrasts with permanent and can describe an arrangement intended to last weeks or years. Fleeting emphasizes extreme brevity, often of a moment or impression; ephemeral has a literary or evaluative tone and may imply inherently short existence; transitory is formal and stresses impermanence. The distinctions overlap rather than impose a fixed duration. In medicine transient symptoms describes symptoms that pass, not necessarily harmless ones. In engineering a transient response describes behavior while a system changes toward a new steady state (or a brief disturbance); the term is not equivalent to a mere temporary arrangement. As a noun for a person, transient may sound impersonal or stigmatizing, particularly in discussion of housing; more precise wording such as short-term resident or person without stable housing may be preferable depending on the actual situation. Pronunciation also occurs with /ʃ/ or /dʒ/ in some American varieties.",
+      "ja": "一過性でやがて消えることに重点を置くことが多い。temporary は恒久的でないことが中心で、何週間・何年にも及ぶ暫定措置にも使う。fleeting は一瞬の印象など極めて短いこと、ephemeral は文学的・評価的に寿命の短さ、transitory は硬めに非永続性を示す。意味は重なり、厳密な期間の区分はない。医学の transient symptoms は症状が消えることを表すが無害とは限らない。工学の transient response は新たな定常状態に移る途中の時間変化や短時間の擾乱への応答で、単なる暫定措置とは別。人を指す名詞 transient は住宅事情の文脈などで非人称的・蔑視的に響くことがあり、実際の状況に即して short-term resident 等の具体的な表現が適切。米語では /ʃ/ や /dʒ/ を含む発音も見られる。"
+    },
+    "minimal": {
+      "en": [
+        "transient / temporary",
+        "transient / transitory",
+        "transient / fleeting",
+        "transient / ephemeral",
+        "transient response / steady-state response",
+        "transient resident / temporary employee"
+      ],
+      "ja": [
+        "transient / temporary — 一過性で消えていく／恒久的ではない（計画された期間にも）",
+        "transient / transitory — 短時間で過ぎ去る点に重点／本質的な非永続性に重点（近義）",
+        "transient / fleeting — 一過性の／一瞬の、極めて短い",
+        "transient / ephemeral — 短時間しか続かない／はかない存在（文学的な響き）",
+        "transient response / steady-state response — 過渡応答／定常応答",
+        "transient resident / temporary employee — 短期滞在・移動する人／期間限定の雇用者"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "temporary",
+        "note": {
+          "en": "not permanent",
+          "ja": "一時的な、暫定的な"
+        }
+      },
+      {
+        "word": "transitory",
+        "note": {
+          "en": "not enduring, formal",
+          "ja": "非永続的な"
+        }
+      },
+      {
+        "word": "fleeting",
+        "note": {
+          "en": "passing extremely quickly",
+          "ja": "つかの間の"
+        }
+      },
+      {
+        "word": "ephemeral",
+        "note": {
+          "en": "existing for a very short time",
+          "ja": "はかない"
+        }
+      },
+      {
+        "word": "momentary",
+        "note": {
+          "en": "lasting only a moment",
+          "ja": "瞬間的な"
+        }
+      },
+      {
+        "word": "short-lived",
+        "note": {
+          "en": "lasting a relatively short time",
+          "ja": "短命な、一時的な"
+        }
+      },
+      {
+        "word": "passing",
+        "note": {
+          "en": "not lasting or continuing",
+          "ja": "過ぎ去る、一時的な"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin transiens (stem transient-), present participle of transire, to pass or cross over (trans, across + ire, to go). English use is recorded around 1600 for things that pass away. Transition is from the action noun transitio of the same Latin verb; compare transit and transitory. The ing-like sense of passing explains its contrast with persistent.",
+      "ja": "ラテン語 transire（trans「横切って、越えて」＋ire「行く」）の現在分詞 transiens（語幹 transient-）に由来。1600年頃の英語に過ぎ去るものの意味で用例がある。transition は同じ動詞の動作名詞 transitio に由来し、transit、transitory とも関連する。過ぎ行くという発想が persistent との対比につながる。"
+    },
+    "equivalents": {
+      "de": "vorübergehend / vergänglich / transient (Technik); der Durchreisende",
+      "it": "transitorio / passeggero / effimero; il transitorio (tecnica)",
+      "fr": "transitoire / passager / éphémère; le phénomène transitoire",
+      "es": "transitorio / pasajero / efímero; el transitorio (técnica)"
+    },
+    "collocations": {
+      "en": [
+        "a transient effect",
+        "transient symptoms",
+        "transient pain",
+        "a transient emotion",
+        "the transient nature of something",
+        "a transient population",
+        "a transient fault",
+        "transient voltage",
+        "a transient response",
+        "a voltage transient",
+        "transient and steady-state behavior"
+      ],
+      "ja": [
+        "a transient effect — 一過性の効果",
+        "transient symptoms — 一過性の症状",
+        "transient pain — 一過性の痛み",
+        "a transient emotion — 一過性の感情",
+        "the transient nature of something — 何かのはかなさ・非永続性",
+        "a transient population — 短期滞在者の多い人口集団",
+        "a transient fault — 一過性の故障",
+        "transient voltage — 過渡電圧",
+        "a transient response — 過渡応答",
+        "a voltage transient — 電圧の過渡現象",
+        "transient and steady-state behavior — 過渡挙動と定常挙動"
+      ]
+    },
+    "example": {
+      "en": [
+        "The initial excitement proved transient.",
+        "The engineer analyzed the transient response of the circuit.",
+        "A transient fault disappeared when the equipment was restarted.",
+        "The study distinguishes transient symptoms from persistent ones.",
+        "The town has a largely transient population during the festival season.",
+        "The temporary office will be used for two years; the network interruption was transient."
+      ],
+      "ja": [
+        "The initial excitement proved transient. — 当初の興奮は一過性のものだった。",
+        "The engineer analyzed the transient response of the circuit. — 技術者は回路の過渡応答を解析した。",
+        "A transient fault disappeared when the equipment was restarted. — 機器を再起動すると一過性の故障は消えた。",
+        "The study distinguishes transient symptoms from persistent ones. — その研究は一過性の症状と持続する症状を区別している。",
+        "The town has a largely transient population during the festival season. — 祭りの時期、その町の滞在者の多くは短期滞在者だ。",
+        "The temporary office will be used for two years; the network interruption was transient. — 暫定事務所は2年間使用されるが、ネットワークの中断は一過性だった。"
+      ]
+    }
+  },
+  {
+    "id": "transition",
+    "sid": "2026-03282",
+    "word": "transition",
+    "level": "C2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "business",
+      "academic",
+      "science",
+      "technology",
+      "social issues",
+      "sports"
+    ],
+    "grammar": {
+      "pos": "noun / verb",
+      "countability": "countable or uncountable (noun)",
+      "plural": "transitions",
+      "transitivity": "intransitive and transitive (verb)",
+      "forms": {
+        "base": "transition",
+        "third_person": "transitions",
+        "past": "transitioned",
+        "past_participle": "transitioned",
+        "gerund": "transitioning"
+      },
+      "patterns": [
+        "a transition from A to B",
+        "make / undergo a transition to + noun",
+        "in transition",
+        "transition period / phase",
+        "transition from / to / into / away from + noun",
+        "transition + object + to + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/trænˈzɪʃən/",
+        "uk": "/trænˈzɪʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(noun) a change or process of moving from one state, stage, system or role to another",
+        "(noun) a connecting passage or change between parts of writing, music, film or a user interface",
+        "(noun) a change between physical states or phases; a change between attack and defense in sport",
+        "(noun) social, legal or medical changes a person may undertake to live in accordance with their gender identity",
+        "(verb) to move or cause someone or something to move from one condition or system to another"
+      ],
+      "ja": [
+        "（名詞）移行、移り変わり、ある状態・段階・制度から別のものへの変化・過程",
+        "（名詞）文章・音楽・映像・画面などのつなぎ、場面転換",
+        "（名詞）物理状態・相の転移、スポーツでの攻守の切替",
+        "（名詞）性自認に沿って生活するために行う社会的・法的・医学的な変化",
+        "（動詞）移行する、移行させる"
+      ]
+    },
+    "nuance": {
+      "en": "Transition emphasizes passage between distinguishable states and often the process of adjustment. Change is more general and can refer to a single alteration; transformation suggests a deep change of nature or form; transfer emphasizes moving something between places, people or institutions; conversion emphasizes changing form, function or system. A transition may be smooth, gradual or abrupt; gradualness is not obligatory (e.g. phase transition). The nominal construction from A to B identifies both endpoints; destination alone uses to or into. In business and technology, transition is natural as an intransitive verb (transition to a new platform) and as a transitive verb (transition a system to a new platform), though move or migrate may be simpler. In the gender-related sense, transition is personal and the types of changes vary; no particular medical or legal step is implied. In film and UI, transition describes the linking or change between scenes or states. Do not confuse transition with transaction, a business exchange.",
+      "ja": "区別できる状態間の移行、特に適応を伴う過程に重点。change は単発の変更も含む一般語、transformation は形態・本質の大きな変容、transfer は物・人などを場所や組織の間で移すこと、conversion は形態・機能・方式の変換。smooth / gradual / abrupt transition のいずれもあり、漸進的とは限らない（相転移など）。from A to B は起点と到達点、to / into は到達点。ビジネス・技術では transition to a new platform の自動詞や transition a system to a new platform の他動詞も自然だが、move / migrate の方が簡潔な場合もある。性自認に関する transition は個々人で異なり、特定の医療・法的手続を必ず意味するわけではない。映像・UIでは場面や状態間のつなぎ。transaction（取引）と混同しない。"
+    },
+    "minimal": {
+      "en": [
+        "transition / change",
+        "transition / transformation",
+        "transition / transfer",
+        "transition / conversion",
+        "transition / transaction",
+        "transition / transient"
+      ],
+      "ja": [
+        "transition / change — 状態間の移行・過程／変化一般",
+        "transition / transformation — 段階・状態間の移行／本質・形態の大きな変容",
+        "transition / transfer — 状態・方式の切替／物・人などの移送・移転",
+        "transition / conversion — 新しい状態への移行／形態・機能・方式の変換",
+        "transition / transaction — 移行／取引",
+        "transition / transient — 移行の過程／一過性・過渡的な現象や性質"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "changeover",
+        "note": {
+          "en": "a switch from one system or method to another",
+          "ja": "切替"
+        }
+      },
+      {
+        "word": "shift",
+        "note": {
+          "en": "a change of position, emphasis or condition",
+          "ja": "移行、変化"
+        }
+      },
+      {
+        "word": "passage",
+        "note": {
+          "en": "movement from one stage to another",
+          "ja": "移行、通過"
+        }
+      },
+      {
+        "word": "transformation",
+        "note": {
+          "en": "a substantial alteration in form or nature",
+          "ja": "変容"
+        }
+      },
+      {
+        "word": "migration",
+        "note": {
+          "en": "movement of people, data or systems to another environment",
+          "ja": "移動、移行"
+        }
+      },
+      {
+        "word": "conversion",
+        "note": {
+          "en": "a change of form, use or system",
+          "ja": "変換"
+        }
+      },
+      {
+        "word": "switch",
+        "note": {
+          "en": "a change to an alternative option or mode",
+          "ja": "切替"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin transitio (stem transition-), the action noun from transire, to cross over or pass through (trans + ire). Recorded in English in the fifteenth century in a grammatical sense and by the sixteenth century for passage between conditions or subjects. Transient is derived from the present participle of the same verb; transitional adds adjectival -al.",
+      "ja": "ラテン語 transire（trans「越えて」＋ire「行く」）の動作名詞 transitio（語幹 transition-）に由来。15世紀の英語では文法用法、16世紀には状態や話題間の移行を表す用例がある。transient は同じ動詞の現在分詞に由来し、transitional は形容詞接尾辞 -al を加えた語。"
+    },
+    "equivalents": {
+      "de": "der Übergang / die Umstellung / der Phasenübergang; übergehen / umstellen",
+      "it": "la transizione / il passaggio; passare / far passare",
+      "fr": "la transition / le passage; passer / effectuer une transition",
+      "es": "la transición / el paso; pasar / hacer la transición"
+    },
+    "collocations": {
+      "en": [
+        "a smooth transition",
+        "a gradual transition",
+        "an abrupt transition",
+        "a transition period",
+        "be in transition",
+        "make the transition to digital media",
+        "transition away from fossil fuels",
+        "transition a system to a new platform",
+        "a phase transition",
+        "an energy transition",
+        "a scene transition",
+        "transition between slides",
+        "begin a gender transition",
+        "transition from defense to offense"
+      ],
+      "ja": [
+        "a smooth transition — 円滑な移行",
+        "a gradual transition — 段階的な移行",
+        "an abrupt transition — 急激な移り変わり",
+        "a transition period — 移行期間",
+        "be in transition — 移行期にある",
+        "make the transition to digital media — デジタルメディアに移行する",
+        "transition away from fossil fuels — 化石燃料から脱却する方向へ移行する",
+        "transition a system to a new platform — システムを新しいプラットフォームへ移行させる",
+        "a phase transition — 相転移",
+        "an energy transition — エネルギー転換",
+        "a scene transition — 場面転換",
+        "transition between slides — スライド間の切替",
+        "begin a gender transition — 性自認に沿った移行を始める",
+        "transition from defense to offense — 守備から攻撃に切り替える"
+      ]
+    },
+    "example": {
+      "en": [
+        "The company is making a gradual transition from paper records to a digital system.",
+        "The team transitioned to a new development platform last month.",
+        "The introduction needs a smoother transition to the next section.",
+        "The researchers observed a phase transition in the material.",
+        "The designer added a subtle transition between the two screens.",
+        "The organization is currently in transition.",
+        "Each person's gender transition is different."
+      ],
+      "ja": [
+        "The company is making a gradual transition from paper records to a digital system. — 企業は紙の記録からデジタルシステムへ段階的に移行している。",
+        "The team transitioned to a new development platform last month. — チームは先月、新しい開発プラットフォームに移行した。",
+        "The introduction needs a smoother transition to the next section. — 導入部から次の節へのつながりをもっと円滑にする必要がある。",
+        "The researchers observed a phase transition in the material. — 研究者はその材料の相転移を観察した。",
+        "The designer added a subtle transition between the two screens. — デザイナーは二つの画面間に控えめな切替効果を付けた。",
+        "The organization is currently in transition. — その組織は現在移行期にある。",
+        "Each person's gender transition is different. — 性自認に沿って生活するための移行の形は人によって異なる。"
+      ]
+    }
+  },
+  {
+    "id": "temporary",
+    "sid": "2026-03283",
+    "word": "temporary",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "adjective",
+      "core",
+      "business",
+      "employment"
+    ],
+    "grammar": {
+      "pos": "adjective (also rare noun for temporary employee)",
+      "forms": [
+        "temporary",
+        "temporarily (adverb)",
+        "temporariness (noun, uncommon)",
+        "temp (informal noun or verb)"
+      ],
+      "patterns": [
+        "a temporary + solution / measure / job / condition",
+        "be only temporary",
+        "on a temporary basis",
+        "temporary rather than permanent",
+        "be temporarily + past participle (derived adverb)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈtempəreri/",
+        "uk": "/ˈtempərəri/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "not permanent; existing or intended to exist for a limited period",
+        "providing interim or provisional support until a more lasting arrangement is available",
+        "employed or appointed for a limited period rather than on a permanent basis"
+      ],
+      "ja": [
+        "一時的な、期間限定の、恒久的ではない",
+        "暫定的な、仮の、恒久措置までのつなぎの",
+        "臨時雇用の、期間を限って雇われた・任命された"
+      ]
+    },
+    "nuance": {
+      "en": "Temporary is a neutral, common adjective emphasizing that something is not permanent. Its duration may be short or relatively long: temporary accommodation can last months or years. Transient highlights a passing, often short-lived phenomenon; temporary is particularly natural for planned arrangements or conditions expected to end. Provisional emphasizes that a decision or arrangement awaits confirmation or replacement; interim emphasizes the period between two stages; makeshift emphasizes improvisation with available resources. Fixed-term refers to a specified contractual duration rather than just an expectation of limited use. A temporary measure does not necessarily involve a signed contract or fixed end date. The noun for a temporary worker is normally temp in ordinary conversation, or temporary employee/worker in formal usage. Avoid confusing temporary with contemporary (modern or of the same time) and temporal (relating to time, or secular; also a separate anatomical adjective). The adverb is temporarily.",
+      "ja": "恒久的でないことを示す中立的な頻出形容詞。短時間に限らず、暫定住居が数か月・数年続いても temporary と言える。transient は過ぎ去る一過性の現象に重点、temporary は計画された暫定措置や終了が見込まれる状態に特に自然。provisional は確認・正式決定までの仮の措置、interim は二段階の間の中間期間、makeshift は手近なもので間に合わせること。fixed-term は期限付き契約などで期間が定められたことをより明確に示す。temporary は確定した終了日や契約を必ずしも伴わない。人を指す名詞は日常では temp、正式には temporary employee / worker が自然。contemporary（現代の・同時代の）、temporal（時間的・世俗的、また別義に側頭部の）と混同しない。副詞は temporarily。"
+    },
+    "minimal": {
+      "en": [
+        "temporary / transient",
+        "temporary / provisional",
+        "temporary / interim",
+        "temporary / makeshift",
+        "temporary / fixed-term",
+        "temporary / contemporary",
+        "temporary / temporal"
+      ],
+      "ja": [
+        "temporary / transient — 恒久的ではない／短時間で過ぎ去る、一過性の",
+        "temporary / provisional — 期間限定・暫定／確認や正式決定を待つ仮の",
+        "temporary / interim — 一時的な／次の段階までの中間的な",
+        "temporary / makeshift — 一時的な／手近なもので間に合わせた",
+        "temporary / fixed-term — 永続的ではない／期間が定められた（契約など）",
+        "temporary / contemporary — 一時的な／現代の・同時代の",
+        "temporary / temporal — 一時的な／時間に関する"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "short-term",
+        "note": {
+          "en": "intended to last for a relatively short period",
+          "ja": "短期の"
+        }
+      },
+      {
+        "word": "provisional",
+        "note": {
+          "en": "subject to later confirmation or replacement",
+          "ja": "暫定的な"
+        }
+      },
+      {
+        "word": "interim",
+        "note": {
+          "en": "serving during an intermediate period",
+          "ja": "つなぎの、暫定の"
+        }
+      },
+      {
+        "word": "transient",
+        "note": {
+          "en": "passing away after a short time",
+          "ja": "一過性の"
+        }
+      },
+      {
+        "word": "transitory",
+        "note": {
+          "en": "not lasting, formal",
+          "ja": "一時的な"
+        }
+      },
+      {
+        "word": "makeshift",
+        "note": {
+          "en": "improvised until something better is available",
+          "ja": "間に合わせの"
+        }
+      },
+      {
+        "word": "non-permanent",
+        "note": {
+          "en": "not intended to be permanent",
+          "ja": "非恒久的な"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin temporarius, meaning lasting for a time or season, from tempus (genitive temporis), time or season. Recorded in English in the sixteenth century. Contemporary and temporal share this Latin root, but contemporary adds the idea of time shared together and temporal typically concerns time itself. See contemporary for the related compound.",
+      "ja": "ラテン語 temporarius（一定期間・季節に限られる）← tempus（属格 temporis、時間・季節）。16世紀の英語に用例がある。contemporary、temporal も同じラテン語の語根を持つが、contemporary は時間を共有すること、temporal は主に時間そのものとの関係を示す。contemporary カードも参照。"
+    },
+    "equivalents": {
+      "de": "vorübergehend / zeitweilig / befristet / provisorisch",
+      "it": "temporaneo / provvisorio / a tempo determinato",
+      "fr": "temporaire / provisoire / à durée déterminée",
+      "es": "temporal / provisional / de duración determinada"
+    },
+    "collocations": {
+      "en": [
+        "a temporary measure",
+        "a temporary solution",
+        "a temporary arrangement",
+        "temporary accommodation",
+        "a temporary job",
+        "temporary staff",
+        "a temporary contract",
+        "a temporary setback",
+        "a temporary restriction",
+        "on a temporary basis",
+        "a temporary replacement",
+        "temporarily unavailable"
+      ],
+      "ja": [
+        "a temporary measure — 一時的な措置",
+        "a temporary solution — 暫定的な解決策",
+        "a temporary arrangement — 一時的な取り決め",
+        "temporary accommodation — 仮住まい、臨時宿泊施設",
+        "a temporary job — 臨時の仕事",
+        "temporary staff — 臨時職員",
+        "a temporary contract — 期間限定の契約",
+        "a temporary setback — 一時的な挫折",
+        "a temporary restriction — 一時的な制限",
+        "on a temporary basis — 一時的に、暫定的な形で",
+        "a temporary replacement — 臨時の代替要員・代替品",
+        "temporarily unavailable — 一時的に利用できない（派生副詞）"
+      ]
+    },
+    "example": {
+      "en": [
+        "This workaround is only a temporary solution.",
+        "The company rented temporary office space while its building was being renovated.",
+        "She accepted a temporary position at the university.",
+        "The service is temporarily unavailable.",
+        "The arrangement may last two years, but it is still temporary.",
+        "We need a permanent solution rather than another temporary measure."
+      ],
+      "ja": [
+        "This workaround is only a temporary solution. — この回避策は暫定的な解決策にすぎない。",
+        "The company rented temporary office space while its building was being renovated. — 会社は建物の改装中、仮の事務所を借りた。",
+        "She accepted a temporary position at the university. — 彼女は大学で期間限定の職を引き受けた。",
+        "The service is temporarily unavailable. — サービスは一時的に利用できない。",
+        "The arrangement may last two years, but it is still temporary. — その取り決めは2年間続くかもしれないが、それでも暫定的だ。",
+        "We need a permanent solution rather than another temporary measure. — もう一つの暫定措置ではなく恒久的な解決策が必要だ。"
+      ]
+    }
+  },
+  {
+    "id": "contemporary",
+    "sid": "2026-03284",
+    "word": "contemporary",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "adjective",
+      "noun",
+      "history",
+      "art",
+      "academic"
+    ],
+    "grammar": {
+      "pos": "adjective / noun",
+      "countability": "countable (noun)",
+      "plural": "contemporaries",
+      "patterns": [
+        "contemporary + art / literature / society (present-day)",
+        "contemporary + records / accounts / witnesses (of the period discussed)",
+        "be contemporary with + noun",
+        "a contemporary of + person",
+        "someone's contemporaries",
+        "more contemporary (modern sense)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/kənˈtempəreri/",
+        "uk": "/kənˈtempərəri/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(adjective) belonging to the present time; modern in style or outlook",
+        "(adjective) existing, happening or created during the same historical period as someone or something under discussion",
+        "(noun) a person living during the same period as someone else, sometimes a peer or member of the same generation"
+      ],
+      "ja": [
+        "（形容詞）現代の、現在の、現代的な様式・考え方の",
+        "（形容詞）同時代の、当時の、ある人物・事象と時代を同じくする",
+        "（可算名詞）同時代の人、同年代・同世代の人物"
+      ]
+    },
+    "nuance": {
+      "en": "Contemporary has two time anchors: present-day and the period being discussed. Contemporary art usually refers to current or relatively recent art; contemporary accounts of a nineteenth-century event are accounts written at that historical time, not necessarily recent accounts. Contemporary with explicitly identifies another person or event of the same period. As a noun, a contemporary of Shakespeare is someone who lived during his era; it need not imply the same exact age, occupation or acquaintance. Modern can mean present-day in ordinary speech but has distinct technical period meanings in art and history: modern art and contemporary art overlap in ordinary usage but need not denote the same institutional period. Current stresses what is now in effect; contemporaneous is a more explicitly same-time adjective in historical and evidentiary writing; simultaneous usually emphasizes events happening at the same time, often more precisely. Do not confuse contemporary with temporary: time shared versus limited duration.",
+      "ja": "二つの時間基準がある。contemporary art は通常、現在または比較的近い時代の芸術。一方、19世紀の事件についての contemporary accounts はその事件当時の記録であり、現在書かれた記録とは限らない。contemporary with はどの人物・事象と同時代かを示す。名詞 a contemporary of Shakespeare は同時代人で、厳密な同年齢・同業・知人であることは要件ではない。modern は日常では現代的だが、芸術・歴史分野では独自の時代区分を持ち、modern art と contemporary art が制度上同じ範囲を指すとは限らない。current は現在有効・進行中である点、contemporaneous は歴史・証拠文書などで同じ時期に作成されたことをより明示する硬めの語、simultaneous は事象の同時発生に重点。temporary（期間限定）と混同しない。"
+    },
+    "minimal": {
+      "en": [
+        "contemporary / modern",
+        "contemporary / current",
+        "contemporary / contemporaneous",
+        "contemporary / simultaneous",
+        "a contemporary / a peer",
+        "contemporary / temporary"
+      ],
+      "ja": [
+        "contemporary / modern — 現代の・同時代の／近現代の・現代的な（分野により時代区分が異なる）",
+        "contemporary / current — 現在の、または当時の／現時点で有効・進行中の",
+        "contemporary / contemporaneous — 現代の・同時代の／同時期に成立した（硬め）",
+        "contemporary / simultaneous — 同じ時代・時期の／同時に発生する",
+        "a contemporary / a peer — 同時代人／同等の立場・年齢・能力などの仲間",
+        "contemporary / temporary — 現代の・同時代の／一時的な"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "modern",
+        "note": {
+          "en": "relating to modern times or styles",
+          "ja": "現代の、現代的な"
+        }
+      },
+      {
+        "word": "present-day",
+        "note": {
+          "en": "belonging to the current era",
+          "ja": "今日の、現代の"
+        }
+      },
+      {
+        "word": "current",
+        "note": {
+          "en": "existing or applicable now",
+          "ja": "現在の、現行の"
+        }
+      },
+      {
+        "word": "contemporaneous",
+        "note": {
+          "en": "existing or occurring during the same period",
+          "ja": "同時期の（硬め）"
+        }
+      },
+      {
+        "word": "coeval",
+        "note": {
+          "en": "of the same age or historical period; formal",
+          "ja": "同時代の、同年齢の（硬め）"
+        }
+      },
+      {
+        "word": "peer",
+        "note": {
+          "en": "a person of comparable age, standing or status",
+          "ja": "同年代・同等の仲間"
+        }
+      },
+      {
+        "word": "fellow contemporary",
+        "note": {
+          "en": "a person living during the same era",
+          "ja": "同時代の人物"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Medieval Latin contemporarius, from con- (assimilated form of Latin com, together) + temporarius, from tempus (genitive temporis), time or season. English use in the same-period sense is recorded in the seventeenth century; the modern or present-day sense is attested in the early nineteenth century. Temporary shares the tempus root but lacks the together component. Compare contemporaneous and temporal.",
+      "ja": "中世ラテン語 contemporarius 由来。con-（ラテン語 com「共に」の同化形）＋temporarius（tempus、属格 temporis「時間・季節」）。英語では17世紀に同時代の意味、19世紀初頭には現在・現代的な意味の用例がある。temporary は同じ tempus を語根とするが「共に」を表す部分がない。contemporaneous、temporal と比較。"
+    },
+    "equivalents": {
+      "de": "zeitgenössisch / modern / gleichzeitig; der Zeitgenosse, die Zeitgenossin",
+      "it": "contemporaneo / coevo / moderno; il contemporaneo, la contemporanea",
+      "fr": "contemporain / moderne; un contemporain, une contemporaine",
+      "es": "contemporáneo / coetáneo / moderno; un contemporáneo, una contemporánea"
+    },
+    "collocations": {
+      "en": [
+        "contemporary art",
+        "contemporary literature",
+        "contemporary architecture",
+        "contemporary society",
+        "contemporary design",
+        "a contemporary interpretation",
+        "contemporary accounts of an event",
+        "contemporary witnesses",
+        "contemporary evidence",
+        "be contemporary with another work",
+        "a contemporary of Shakespeare",
+        "his contemporaries"
+      ],
+      "ja": [
+        "contemporary art — 現代美術",
+        "contemporary literature — 現代文学",
+        "contemporary architecture — 現代建築",
+        "contemporary society — 現代社会",
+        "contemporary design — 現代的なデザイン",
+        "a contemporary interpretation — 現代的解釈",
+        "contemporary accounts of an event — 事件当時の記録・記述",
+        "contemporary witnesses — その時代・事件当時の証人",
+        "contemporary evidence — 当時の証拠",
+        "be contemporary with another work — 別作品と同時期に成立した",
+        "a contemporary of Shakespeare — シェイクスピアの同時代人",
+        "his contemporaries — 彼の同時代人たち"
+      ]
+    },
+    "example": {
+      "en": [
+        "The museum specializes in contemporary art.",
+        "The historian consulted contemporary accounts of the eighteenth-century event.",
+        "The manuscript is contemporary with the earliest printed editions.",
+        "Marlowe was a contemporary of Shakespeare.",
+        "The architect combined traditional materials with contemporary design.",
+        "Her work was admired by many of her contemporaries.",
+        "A contemporary interpretation of a historical event may differ from the accounts written at the time."
+      ],
+      "ja": [
+        "The museum specializes in contemporary art. — その美術館は現代美術を専門とする。",
+        "The historian consulted contemporary accounts of the eighteenth-century event. — 歴史家はその18世紀の事件について当時の記録を参照した。",
+        "The manuscript is contemporary with the earliest printed editions. — その写本は最初期の印刷版と同時代のものだ。",
+        "Marlowe was a contemporary of Shakespeare. — マーロウはシェイクスピアの同時代人だった。",
+        "The architect combined traditional materials with contemporary design. — 建築家は伝統的な素材と現代的なデザインを組み合わせた。",
+        "Her work was admired by many of her contemporaries. — 彼女の作品は多くの同時代人に称賛された。",
+        "A contemporary interpretation of a historical event may differ from the accounts written at the time. — 歴史的事件についての現代的解釈は当時書かれた記録と異なる場合がある。"
+      ]
+    }
   }
 ]
