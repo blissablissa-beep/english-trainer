@@ -1,21 +1,30 @@
+/* 古書風デザイン (2026-12-24): ライト=黄ばみ控えめの古書の紙 / ダーク=革装丁と金の箔押し */
 :root {
   color-scheme: light;
-  --ink: #18302b;
-  --muted: #66716d;
-  --paper: #f4f1ea;
-  --card: #fffdf8;
-  --line: #d9ded9;
-  --green: #176b5b;
-  --green-soft: #dcebe5;
-  --terracotta: #bd5d3c;
-  --terracotta-soft: #f1e5dc;
-  --gold: #bf8a2c;
-  --gold-soft: #fff7df;
-  --header: rgba(244, 241, 234, 0.92);
-  --shadow: 0 18px 50px rgba(29, 49, 43, 0.09);
-  --error-bg: #fff0ed;
-  --error-line: #d98b78;
+  --ink: #38302a;
+  --muted: #6f6152;
+  --paper: #f7f2e4;
+  --card: #fffdf6;
+  --line: #d8c9a3;
+  --green: #7a2733;
+  --green-soft: #f3e3d8;
+  --terracotta: #8a5a2b;
+  --terracotta-soft: #f6ecd7;
+  --gold: #ab8c52;
+  --gold-soft: #faf2dd;
+  --header: rgba(248, 242, 226, 0.92);
+  --shadow: 0 3px 10px rgba(110, 88, 48, 0.15);
+  --error-bg: #f9ece7;
+  --error-line: #c08552;
   --error-ink: #7c2f21;
+  --on-primary: #fdf8ea;
+  --bg-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.33 0 0 0 0 0.16 0 0 0 0.038 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse 120% 90% at 50% 40%, #fdfaf1 0%, #f8f2e2 55%, #eee3cb 88%, #e2d0aa 100%);
+  --card-image:
+    linear-gradient(160deg, #ffffff 0%, #fdf9ec 70%, #f6eed8 100%);
+  --card-border: #cbb27a;
+  --card-outline: rgba(171, 140, 82, 0.42);
   font-family:
     -apple-system,
     BlinkMacSystemFont,
@@ -30,22 +39,30 @@
 
 html.dark {
   color-scheme: dark;
-  --ink: #e8eee9;
-  --muted: #aab5b0;
-  --paper: #111916;
-  --card: #1d2925;
-  --line: #3b4a45;
-  --green: #62bba7;
-  --green-soft: #263f38;
-  --terracotta: #e58a69;
-  --terracotta-soft: #49352e;
-  --gold: #e6b94e;
-  --gold-soft: #42391e;
-  --header: rgba(17, 25, 22, 0.92);
-  --shadow: none;
-  --error-bg: #351f1c;
-  --error-line: #78483e;
-  --error-ink: #f2b9aa;
+  --ink: #eadfc4;
+  --muted: #c9b183;
+  --paper: #1d130c;
+  --card: #2b1c0e;
+  --line: rgba(217, 188, 122, 0.45);
+  --green: #c9a961;
+  --green-soft: #43300f;
+  --terracotta: #e0a08a;
+  --terracotta-soft: #3d2417;
+  --gold: #e3c98c;
+  --gold-soft: #33240a;
+  --header: rgba(29, 19, 12, 0.92);
+  --shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  --error-bg: #3a1d18;
+  --error-line: rgba(217, 188, 122, 0.5);
+  --error-ink: #f0c9b8;
+  --on-primary: #241407;
+  --bg-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0.85 0 0 0 0 0.68 0 0 0 0 0.38 0 0 0 0.06 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse 120% 90% at 50% 35%, #33200f 0%, #241407 55%, #150b04 100%);
+  --card-image:
+    linear-gradient(160deg, #38240f 0%, #2b1a09 65%, #201204 100%);
+  --card-border: rgba(217, 188, 122, 0.65);
+  --card-outline: rgba(217, 188, 122, 0.4);
 }
 
 * {
@@ -54,29 +71,13 @@ html.dark {
 
 body {
   margin: 0;
-  background: var(--paper);
+  background-color: var(--paper);
+  background-image: var(--bg-image);
+  background-attachment: fixed;
   color: var(--ink);
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(
-      circle at 8% 4%,
-      color-mix(in srgb, var(--green) 10%, transparent),
-      transparent 28rem
-    ),
-    radial-gradient(
-      circle at 92% 18%,
-      color-mix(in srgb, var(--terracotta) 8%, transparent),
-      transparent 24rem
-    );
-}
 
 button,
 input,
@@ -92,8 +93,7 @@ header {
   background: var(--header);
   backdrop-filter: blur(10px);
 
-  border-bottom: 1px solid
-    color-mix(in srgb, var(--green) 18%, var(--line));
+  border-bottom: 3px double var(--gold);
 }
 
 .wrap {
@@ -118,8 +118,8 @@ h1 {
   margin: 0;
   font-size: 20px;
   color: var(--green);
-  font-family: Georgia, "Yu Mincho", serif;
-  letter-spacing: -0.01em;
+  font-family: Georgia, "Hiragino Mincho ProN", "Yu Mincho", serif;
+  letter-spacing: 0.04em;
 }
 
 .sub {
@@ -142,7 +142,8 @@ h1 {
 .btn.primary {
   background: var(--green);
   border-color: var(--green);
-  color: white;
+  color: var(--on-primary);
+  font-weight: 700;
 }
 
 .btn:active {
@@ -193,12 +194,15 @@ h1 {
 }
 
 .card {
-  padding: 13px;
+  padding: 15px;
 
-  border: 1px solid var(--line);
-  border-radius: 14px;
+  border: 1px solid var(--card-border);
+  outline: 3px double var(--card-outline);
+  outline-offset: -7px;
+  border-radius: 6px;
 
-  background: var(--card);
+  background-color: var(--card);
+  background-image: var(--card-image);
   box-shadow: var(--shadow);
 }
 
@@ -219,7 +223,7 @@ h1 {
 
   font-size: 22px;
   font-weight: 750;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, "Hiragino Mincho ProN", "Yu Mincho", "Times New Roman", serif;
 
   overflow-wrap: anywhere;
 }
@@ -285,9 +289,9 @@ h1 {
 }
 
 .pill.level {
-  background: var(--green);
-  border-color: var(--green);
-  color: white;
+  background: linear-gradient(160deg, #8c2f39, #6e222b);
+  border-color: #6e222b;
+  color: #fdf8ea;
 }
 
 .pill.usage {
@@ -312,7 +316,7 @@ h1 {
   color: var(--green);
   font-size: 12px;
   font-weight: 800;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.22em;
 }
 
 .text {
@@ -450,8 +454,8 @@ footer {
     repeat(auto-fill, minmax(150px, 1fr));
   gap: 1px;
   overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 14px;
+  border: 1px solid var(--card-border);
+  border-radius: 6px;
   background: var(--line);
 }
 
@@ -494,7 +498,7 @@ footer {
       repeat(2, minmax(0, 1fr));
   }
 }
-.grade-box{display:flex;gap:8px;align-items:center;margin:10px 0;flex-wrap:wrap}.grades{display:flex;gap:6px}.grade{padding:6px 10px;border-radius:999px;border:1px solid #888;background:transparent;color:inherit}.grade.active{background:#2563eb;color:#fff}.grade-badge{font-size:.75em;opacity:.75}
+.grade-box{display:flex;gap:8px;align-items:center;margin:10px 0;flex-wrap:wrap}.grades{display:flex;gap:6px}.grade{padding:6px 10px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:inherit}.grade.active{background:linear-gradient(160deg,#a07c3c,#7c5a24);border-color:#7c5a24;color:#fdf8ea;font-weight:700}.grade-badge{font-size:.75em;opacity:.75}
 
 .quiz-scopes{display:grid;gap:8px;margin-top:14px}
 .quiz-scopes .btn{padding:12px;text-align:left}

@@ -278,8 +278,8 @@ function applyTheme(theme, persist = true) {
 
   if (themeColor) {
     themeColor.content = dark
-      ? "#111916"
-      : "#176b5b";
+      ? "#1d130c"
+      : "#f7f2e4";
   }
 
   const button = document.getElementById(
