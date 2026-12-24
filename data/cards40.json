@@ -2419,5 +2419,699 @@
         "The novel portrays their union as a marriage of convenience rather than a love match. — その小説は二人の結婚を恋愛結婚ではなく便宜的な結婚として描く。"
       ]
     }
+  },
+  {
+    "id": "inherit",
+    "sid": "2026-03305",
+    "word": "inherit",
+    "level": "C2",
+    "freq": "common",
+    "tags": [
+      "verb",
+      "law",
+      "genetics",
+      "business",
+      "computing"
+    ],
+    "grammar": {
+      "pos": "verb",
+      "transitivity": "transitive / intransitive (especially property sense)",
+      "forms": [
+        "inherit",
+        "inherits",
+        "inherited",
+        "inheriting"
+      ],
+      "patterns": [
+        "inherit + property / trait / problem",
+        "inherit X from Y",
+        "inherit from + person / class",
+        "inherit the right to + verb",
+        "be inherited from + source"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˈherɪt/",
+        "uk": "/ɪnˈherɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to receive property, money, a title or other assets by succession after someone's death",
+        "to receive genetic characteristics through biological descent",
+        "to take over a situation, responsibility, problem or tradition from a predecessor",
+        "in computing, to obtain members or behavior through a class hierarchy or properties through an applicable inheritance mechanism"
+      ],
+      "ja": [
+        "相続する、遺産・爵位などを受け継ぐ",
+        "親・祖先から形質を遺伝的に受け継ぐ",
+        "前任者・先代から問題・責任・慣習などを引き継ぐ",
+        "（情報技術）クラス等の属性・機能を継承する"
+      ]
+    },
+    "nuance": {
+      "en": "Inherit emphasizes receiving something already associated with an earlier owner, generation or source. The typical construction is inherit X from Y. Bequeath or leave X to Y describes the transfer from the giver's side, whereas inherit describes the recipient's side. Receive is general; succeed to commonly concerns a position, title or rights; take over is natural for active assumption of responsibility. In genetics, inherited does not mean inevitable expression of a trait; it refers to transmission through biological descent. Inherited problems are pre-existing difficulties taken over rather than necessarily created by the current person. In object-oriented programming, a subclass can inherit features from a base class, subject to the language's rules; inheritance is distinct from composition. Do not confuse inherit with inherent (intrinsic or integral to something).",
+      "ja": "以前の所有者・世代・起源から何かを受け取ることに重点。基本構文は inherit X from Y。bequeath / leave X to Y は遺す側、inherit は受け継ぐ側。receive は一般的な受領、succeed to は地位・称号・権利などの承継、take over は責任などを引き継ぐことに自然。遺伝において inherited は形質が必ず発現することを意味せず、生物学的な継承に関する。inherited problems は現担当者が作り出したとは限らない既存の問題。オブジェクト指向では言語の規則に従い派生クラスが基底クラスの機能等を継承できる。composition（合成）とは別概念。inherent（内在する、本来的な）と混同しない。"
+    },
+    "minimal": {
+      "en": [
+        "inherit from / bequeath to",
+        "inherit / receive",
+        "inherit / succeed to",
+        "inherit / take over",
+        "inherit / acquire",
+        "inherited / inherent",
+        "inheritance / composition"
+      ],
+      "ja": [
+        "inherit from / bequeath to — 〜から相続する／〜に遺贈する",
+        "inherit / receive — 前の所有者・世代から受け継ぐ／受け取る",
+        "inherit / succeed to — 相続・継承する／地位・権利などを承継する",
+        "inherit / take over — 受け継ぐ／引き継いで担当する",
+        "inherit / acquire — 先代から受け継ぐ／取得する",
+        "inherited / inherent — 受け継がれた／内在する",
+        "inheritance / composition — 継承／合成（プログラミング）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "receive",
+        "note": {
+          "en": "obtain something from a source",
+          "ja": "受け取る"
+        }
+      },
+      {
+        "word": "succeed to",
+        "note": {
+          "en": "take the place of another in a position or right",
+          "ja": "承継する"
+        }
+      },
+      {
+        "word": "come into",
+        "note": {
+          "en": "acquire, especially money or property",
+          "ja": "財産などを手にする"
+        }
+      },
+      {
+        "word": "take over",
+        "note": {
+          "en": "assume responsibility or control",
+          "ja": "引き継ぐ"
+        }
+      },
+      {
+        "word": "derive from",
+        "note": {
+          "en": "obtain or originate from a source",
+          "ja": "〜に由来する、得る"
+        }
+      },
+      {
+        "word": "acquire",
+        "note": {
+          "en": "come to possess something",
+          "ja": "取得する"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French enheriter, ultimately Late Latin inhereditare (appoint as heir), from in- + hereditare (inherit), related to heres, genitive heredis (heir). Early English used it for making someone an heir; later the recipient's sense became dominant. Inheritance, inheritor, inheritable, heir, heredity and hereditary are related; inherent has a different Latin origin.",
+      "ja": "古フランス語 enheriter ← 後期ラテン語 inhereditare（相続人にする）。in- ＋ hereditare（相続する）で、heres（属格 heredis、相続人）に関連。初期英語では相続人にする意味があり、後に受け取る側の意味が主流となった。inheritance、inheritor、inheritable、heir、heredity、hereditary が同語族。inherent は別のラテン語に由来する。"
+    },
+    "equivalents": {
+      "de": "erben / übernehmen / von einer Klasse erben",
+      "it": "ereditare",
+      "fr": "hériter de",
+      "es": "heredar"
+    },
+    "collocations": {
+      "en": [
+        "inherit a fortune",
+        "inherit an estate",
+        "inherit the family business",
+        "inherit a title",
+        "inherit a genetic variant",
+        "inherit a trait from a parent",
+        "inherit a problem",
+        "inherit responsibility",
+        "inherit a cultural tradition",
+        "inherit from a base class",
+        "inherit methods and properties"
+      ],
+      "ja": [
+        "inherit a fortune — 莫大な財産を相続する",
+        "inherit an estate — 遺産を相続する",
+        "inherit the family business — 家業を引き継ぐ",
+        "inherit a title — 称号を継承する",
+        "inherit a genetic variant — 遺伝的変異を受け継ぐ",
+        "inherit a trait from a parent — 親から形質を受け継ぐ",
+        "inherit a problem — 問題を引き継ぐ",
+        "inherit responsibility — 責任を引き継ぐ",
+        "inherit a cultural tradition — 文化的伝統を継承する",
+        "inherit from a base class — 基底クラスから継承する",
+        "inherit methods and properties — メソッドとプロパティを継承する"
+      ]
+    },
+    "example": {
+      "en": [
+        "She inherited a collection of books from her grandmother.",
+        "The new manager inherited a project that was already behind schedule.",
+        "Children inherit genetic information from their biological parents.",
+        "We inherited a rich tradition of craftsmanship from earlier generations.",
+        "The subclass inherits methods from its base class.",
+        "His uncle left him the house, and he inherited it after his uncle's death."
+      ],
+      "ja": [
+        "She inherited a collection of books from her grandmother. — 彼女は祖母から蔵書を相続した。",
+        "The new manager inherited a project that was already behind schedule. — 新任の管理者はすでに遅延していたプロジェクトを引き継いだ。",
+        "Children inherit genetic information from their biological parents. — 子どもは生物学上の両親から遺伝情報を受け継ぐ。",
+        "We inherited a rich tradition of craftsmanship from earlier generations. — 私たちは先代から豊かな職人技の伝統を受け継いだ。",
+        "The subclass inherits methods from its base class. — 派生クラスは基底クラスからメソッドを継承する。",
+        "His uncle left him the house, and he inherited it after his uncle's death. — 叔父は彼に家を遺し、彼は叔父の死後にそれを相続した。"
+      ]
+    }
+  },
+  {
+    "id": "inheritance",
+    "sid": "2026-03306",
+    "word": "inheritance",
+    "level": "C2",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "law",
+      "genetics",
+      "computing",
+      "culture"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable / uncountable",
+      "plural": "inheritances",
+      "forms": [
+        "inheritance",
+        "inheritances",
+        "inherit (verb)",
+        "inheritor (noun)",
+        "inheritable (adjective)"
+      ],
+      "patterns": [
+        "an inheritance from + person",
+        "the inheritance of + trait / property",
+        "receive / come into an inheritance",
+        "by inheritance",
+        "inheritance tax",
+        "single / multiple inheritance"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˈherɪtəns/",
+        "uk": "/ɪnˈherɪtəns/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "money, property or other assets received through succession after someone's death",
+        "the process or fact of receiving something by succession",
+        "the transmission of genetic information or characteristics from parents to offspring",
+        "a legacy or body of traditions received from earlier generations",
+        "a mechanism in programming by which features are inherited from a parent class or another defined source"
+      ],
+      "ja": [
+        "遺産、相続財産",
+        "相続、継承",
+        "遺伝、遺伝的継承",
+        "文化的・歴史的遺産、受け継いだもの",
+        "（情報技術）継承、クラス等の属性・機能を受け継ぐ仕組み"
+      ]
+    },
+    "nuance": {
+      "en": "An inheritance can denote the assets a particular recipient receives; inheritance as a process is usually uncountable. Estate often denotes the property and obligations of a deceased person considered as a whole, while an inheritance concerns what is received. Bequest focuses on something left by a will, and legacy extends widely to enduring influence or cultural inheritance. Heritage emphasizes cultural or historical value. Heredity refers particularly to biological transmission, while genetic inheritance often concerns the pattern of transmission of a particular trait or variant. In programming, inheritance describes an established relationship through which features are available to a derived class. Multiple inheritance refers to deriving from more than one base class where supported. Composition instead builds a component from other components. Do not equate inheritance with a particular tax treatment or legal procedure, which depends on jurisdiction.",
+      "ja": "an inheritance は受取人が受け取る遺産、過程としての inheritance は通常不可算。estate は故人の財産・債務等を全体として扱う語、inheritance は受け継ぐものに重点。bequest は遺言で遺された財産、legacy は後世への影響にも広く使う。heritage は文化的・歴史的価値に重点。heredity は特に生物学的遺伝一般、genetic inheritance は特定形質・変異の伝達様式についても使う。プログラミングでは派生クラスが機能等を継承する仕組み。multiple inheritance は対応する言語で複数の基底クラスから派生すること、composition は他の要素を組み合わせて構築すること。税務・法的手続は法域に依存するため、語義と特定制度上の扱いを混同しない。"
+    },
+    "minimal": {
+      "en": [
+        "inheritance / estate",
+        "inheritance / bequest",
+        "inheritance / legacy",
+        "inheritance / heritage",
+        "genetic inheritance / heredity",
+        "inheritance / succession",
+        "inheritance / composition"
+      ],
+      "ja": [
+        "inheritance / estate — 相続・受け取った遺産／故人の財産等の全体",
+        "inheritance / bequest — 相続財産／遺言による遺贈",
+        "inheritance / legacy — 受け継ぐ財産・要素／遺産・後世への影響",
+        "inheritance / heritage — 相続・継承／文化的・歴史的遺産",
+        "genetic inheritance / heredity — 遺伝的継承・様式／遺伝一般",
+        "inheritance / succession — 相続・継承／地位・権利等の承継",
+        "inheritance / composition — 継承／合成（情報技術）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "legacy",
+        "note": {
+          "en": "something passed down or left behind",
+          "ja": "遺産、後世への影響"
+        }
+      },
+      {
+        "word": "bequest",
+        "note": {
+          "en": "property left under a will",
+          "ja": "遺贈財産"
+        }
+      },
+      {
+        "word": "heritage",
+        "note": {
+          "en": "valued traditions or historical inheritance",
+          "ja": "文化的遺産"
+        }
+      },
+      {
+        "word": "succession",
+        "note": {
+          "en": "passing of a position or property to a successor",
+          "ja": "承継"
+        }
+      },
+      {
+        "word": "heredity",
+        "note": {
+          "en": "biological transmission across generations",
+          "ja": "遺伝"
+        }
+      },
+      {
+        "word": "patrimony",
+        "note": {
+          "en": "inherited property or cultural patrimony",
+          "ja": "相続財産、文化遺産"
+        }
+      },
+      {
+        "word": "transmission",
+        "note": {
+          "en": "passing something from one source to another",
+          "ja": "伝達、継承"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Middle English and Anglo-French inheritance forms related to enheriter, with -ance expressing an action, state or result. Ultimately from Latin heres (heir) through inhereditare. The property sense broadened into metaphorical, biological and technical forms of receiving characteristics from a predecessor. See inherit for the root history.",
+      "ja": "中英語・アングロフランス語の enheriter に関係する名詞形に由来し、-ance は行為・状態・結果を表す。inhereditare を経てラテン語 heres（相続人）に遡る。財産の相続から、前の世代・起源の特徴を受け継ぐ比喩的・生物学的・技術的意味へ。語根の詳細は inherit カード参照。"
+    },
+    "equivalents": {
+      "de": "Erbschaft / Erbe / Vererbung",
+      "it": "eredità / ereditarietà",
+      "fr": "héritage / succession / hérédité",
+      "es": "herencia / sucesión"
+    },
+    "collocations": {
+      "en": [
+        "receive an inheritance",
+        "come into an inheritance",
+        "a substantial inheritance",
+        "inheritance tax",
+        "inheritance rights",
+        "genetic inheritance",
+        "patterns of inheritance",
+        "cultural inheritance",
+        "class inheritance",
+        "single inheritance",
+        "multiple inheritance",
+        "inheritance hierarchy"
+      ],
+      "ja": [
+        "receive an inheritance — 遺産を受け取る",
+        "come into an inheritance — 遺産を相続する",
+        "a substantial inheritance — 相当額の遺産",
+        "inheritance tax — 相続税",
+        "inheritance rights — 相続権",
+        "genetic inheritance — 遺伝的継承",
+        "patterns of inheritance — 遺伝様式",
+        "cultural inheritance — 文化的遺産",
+        "class inheritance — クラス継承",
+        "single inheritance — 単一継承",
+        "multiple inheritance — 多重継承",
+        "inheritance hierarchy — 継承階層"
+      ]
+    },
+    "example": {
+      "en": [
+        "He used part of his inheritance to restore the old house.",
+        "The lecture compared different systems of inheritance.",
+        "The researchers examined patterns of genetic inheritance across generations.",
+        "The city's architecture forms an important part of its cultural inheritance.",
+        "Inheritance allows related classes to share features defined in a base class.",
+        "The programmer chose composition rather than inheritance for this design."
+      ],
+      "ja": [
+        "He used part of his inheritance to restore the old house. — 彼は相続した財産の一部を古い家の修復に使った。",
+        "The lecture compared different systems of inheritance. — 講義では異なる相続制度を比較した。",
+        "The researchers examined patterns of genetic inheritance across generations. — 研究者は世代をまたぐ遺伝様式を調べた。",
+        "The city's architecture forms an important part of its cultural inheritance. — その都市の建築は重要な文化的遺産の一部をなす。",
+        "Inheritance allows related classes to share features defined in a base class. — 継承によって関連クラスは基底クラスで定義された機能を共有できる。",
+        "The programmer chose composition rather than inheritance for this design. — プログラマーはこの設計で継承ではなく合成を選択した。"
+      ]
+    }
+  },
+  {
+    "id": "inheritor",
+    "sid": "2026-03307",
+    "word": "inheritor",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "noun",
+      "formal",
+      "law",
+      "culture",
+      "history"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable",
+      "plural": "inheritors",
+      "forms": [
+        "inheritor",
+        "inheritors"
+      ],
+      "patterns": [
+        "an inheritor of + property / tradition / legacy",
+        "the sole inheritor of + noun",
+        "potential / future inheritors",
+        "become the inheritor of + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˈherɪtər/",
+        "uk": "/ɪnˈherɪtə(r)/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a person who receives money, property or other assets through inheritance",
+        "a person or group that inherits and carries on a tradition, system, responsibility or legacy"
+      ],
+      "ja": [
+        "相続人、遺産を受け取る人",
+        "継承者、伝統・思想・遺産などを受け継ぐ人や集団"
+      ]
+    },
+    "nuance": {
+      "en": "Inheritor emphasizes the recipient of something passed down. Heir is more familiar in ordinary English and often describes someone entitled or expected to inherit, although the senses overlap. Inheritor of a tradition is especially useful for actual cultural or intellectual continuity. Beneficiary emphasizes receiving a benefit, including under a will, trust, insurance arrangement or other scheme; it is not confined to heirs. Successor identifies someone who follows a predecessor in a role or position, not necessarily someone who receives property. Descendant emphasizes genealogical descent rather than succession. The legal definitions and consequences of heir, beneficiary and related terms depend on the relevant jurisdiction or legal instrument. In computer programming, inheritor may occasionally describe a receiving entity, but subclass or derived class is the more established term for a class that inherits from another.",
+      "ja": "引き継がれたものを受け取る人に重点。heir は日常的で、相続する権利・見込みのある人を表すことも多いが意味は重なる。inheritor of a tradition は文化・思想の実質的な継承を表すのに有用。beneficiary は遺言・信託・保険等による利益の受領者で、相続人に限らない。successor は地位・役割上の後継者で財産取得を必ずしも伴わない。descendant は血統上の子孫に重点。heir、beneficiary 等の法的定義・効果は関係法域・文書によって異なる。プログラミングで継承するものを inheritor と呼ぶ場合もあるが、クラスについては subclass / derived class が定型的。"
+    },
+    "minimal": {
+      "en": [
+        "inheritor / heir",
+        "inheritor / beneficiary",
+        "inheritor / successor",
+        "inheritor / descendant",
+        "inheritor / testator",
+        "inheritor / executor",
+        "inheritor / inheritance"
+      ],
+      "ja": [
+        "inheritor / heir — 受け継ぐ人／相続人・相続予定者",
+        "inheritor / beneficiary — 継承者／利益・給付を受ける人",
+        "inheritor / successor — 受け継ぐ人／地位・役割上の後継者",
+        "inheritor / descendant — 継承者／血統上の子孫",
+        "inheritor / testator — 相続する側／遺言を作成する側",
+        "inheritor / executor — 遺産を受け取る人／遺言執行者",
+        "inheritor / inheritance — 継承者／相続・継承されるもの"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "heir",
+        "note": {
+          "en": "person entitled or expected to inherit, or a recipient",
+          "ja": "相続人"
+        }
+      },
+      {
+        "word": "successor",
+        "note": {
+          "en": "one who follows a predecessor",
+          "ja": "後継者"
+        }
+      },
+      {
+        "word": "beneficiary",
+        "note": {
+          "en": "one who receives a benefit under an arrangement",
+          "ja": "受益者"
+        }
+      },
+      {
+        "word": "legatee",
+        "note": {
+          "en": "recipient of a legacy under a will, in relevant legal usage",
+          "ja": "受遺者"
+        }
+      },
+      {
+        "word": "recipient",
+        "note": {
+          "en": "one who receives something",
+          "ja": "受領者"
+        }
+      },
+      {
+        "word": "bearer of a tradition",
+        "note": {
+          "en": "one who carries on a cultural tradition",
+          "ja": "伝統の担い手"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Inherit + agent noun suffix -or, denoting the person who inherits. Inherit ultimately derives from Late Latin inhereditare and Latin heres (heir). Compare the related nouns heir, inheritance and heredity; the sequence inherit / inheritance / inheritor distinguishes verb, act or result, and recipient.",
+      "ja": "inherit ＋ 行為者を表す名詞接尾辞 -or。「受け継ぐ人」を表す。inherit は後期ラテン語 inhereditare、ラテン語 heres（相続人）に遡る。heir、inheritance、heredity と同語族。inherit / inheritance / inheritor は動詞・行為や結果・受取人の違い。"
+    },
+    "equivalents": {
+      "de": "Erbe / Erbin / Nachfolger(in)",
+      "it": "erede",
+      "fr": "héritier / héritière",
+      "es": "heredero / heredera"
+    },
+    "collocations": {
+      "en": [
+        "the sole inheritor",
+        "the inheritor of an estate",
+        "property inheritors",
+        "future inheritors",
+        "the inheritors of a tradition",
+        "the inheritor of a cultural legacy",
+        "intellectual inheritor",
+        "spiritual inheritor",
+        "inheritors of a common heritage"
+      ],
+      "ja": [
+        "the sole inheritor — 唯一の相続人",
+        "the inheritor of an estate — 遺産の相続人",
+        "property inheritors — 財産の相続人たち",
+        "future inheritors — 将来の継承者",
+        "the inheritors of a tradition — 伝統の継承者たち",
+        "the inheritor of a cultural legacy — 文化的遺産の継承者",
+        "intellectual inheritor — 思想的・学問的継承者",
+        "spiritual inheritor — 精神的継承者",
+        "inheritors of a common heritage — 共通の遺産を受け継ぐ人々"
+      ]
+    },
+    "example": {
+      "en": [
+        "The family's documents identify the intended inheritors of the estate.",
+        "The younger generation became the inheritors of a long craft tradition.",
+        "The historian regards the movement as an inheritor of Enlightenment ideals.",
+        "The museum sees itself as both an inheritor and a guardian of the city's cultural heritage.",
+        "Being the successor to the director did not make him an inheritor of her private property."
+      ],
+      "ja": [
+        "The family's documents identify the intended inheritors of the estate. — その一家の文書には遺産を受け継ぐ予定の人々が記載されている。",
+        "The younger generation became the inheritors of a long craft tradition. — 若い世代は長い職人技の伝統の継承者となった。",
+        "The historian regards the movement as an inheritor of Enlightenment ideals. — 歴史家はその運動を啓蒙思想の継承者とみなしている。",
+        "The museum sees itself as both an inheritor and a guardian of the city's cultural heritage. — 博物館は自らをその都市の文化遺産の継承者であるとともに守り手でもあると考えている。",
+        "Being the successor to the director did not make him an inheritor of her private property. — 取締役の後継者になったからといって、彼女の私有財産の相続人になるわけではない。"
+      ]
+    }
+  },
+  {
+    "id": "inheritable",
+    "sid": "2026-03308",
+    "word": "inheritable",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "adjective",
+      "law",
+      "genetics",
+      "computing",
+      "formal"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "inheritable",
+        "non-inheritable",
+        "inheritability (noun)"
+      ],
+      "patterns": [
+        "inheritable + property / right / trait / feature",
+        "be inheritable",
+        "be inheritable by + noun",
+        "inheritable from + source",
+        "inheritable under + rules"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˈherɪtəbəl/",
+        "uk": "/ɪnˈherɪtəbəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "capable of being transferred or received by inheritance",
+        "capable of being passed genetically from a parent to offspring",
+        "capable of being inherited through a defined mechanism in computing"
+      ],
+      "ja": [
+        "相続可能な、相続によって承継できる",
+        "遺伝可能な、遺伝性の",
+        "（情報技術）継承可能な"
+      ]
+    },
+    "nuance": {
+      "en": "The suffix -able expresses possibility or eligibility rather than an accomplished event. Inheritable property can be inherited; inherited property has actually been inherited. In genetics, inheritable and heritable broadly overlap; heritable is especially idiomatic for traits and quantitative genetics, while hereditary commonly characterizes conditions or traits transmitted through generations. Congenital means present at birth and does not necessarily mean inherited; genetic means associated with genes and is not always synonymous with inherited, since genetic changes can arise anew. Heritability in quantitative genetics is a population-level measure under specified conditions, not the probability that a particular person will inherit a trait. In legal usage, whether a right is inheritable depends on the governing rules; transferable is broader and may include transfers during life. In computing, whether a feature is inheritable depends on the language or system's rules. Do not confuse inheritable with inevitable or inherent.",
+      "ja": "-able は実際にそうなったことではなく、可能性・適格性を表す。inheritable property は相続可能な財産、inherited property は実際に相続された財産。遺伝分野の inheritable と heritable は広く重なるが、形質・量的遺伝学では heritable が特に自然。hereditary は世代を通じて遺伝する疾患・形質などの性質を表しやすい。congenital は出生時に存在することで必ずしも遺伝性ではない。genetic は遺伝子に関する意味で、新たな遺伝的変化も含み得るため inherited と常に同じではない。量的遺伝学の heritability（遺伝率）は特定条件における集団の指標であり、個人が形質を受け継ぐ確率ではない。法的な相続可能性は適用規則による。transferable は生前譲渡なども含む広い語。プログラミングも言語・システムの継承規則による。inevitable（避けられない）、inherent（内在的）とは別語。"
+    },
+    "minimal": {
+      "en": [
+        "inheritable / inherited",
+        "inheritable / heritable",
+        "inheritable / hereditary",
+        "inheritable / congenital",
+        "inheritable / genetic",
+        "inheritable / transferable",
+        "inheritable / inherent"
+      ],
+      "ja": [
+        "inheritable / inherited — 相続・遺伝可能な／実際に受け継がれた",
+        "inheritable / heritable — 相続・遺伝可能な／遺伝可能な（遺伝学で特に自然）",
+        "inheritable / hereditary — 遺伝し得る／遺伝性の",
+        "inheritable / congenital — 遺伝可能な／先天性の（出生時に存在）",
+        "inheritable / genetic — 遺伝可能な／遺伝子に関する",
+        "inheritable / transferable — 相続可能な／譲渡可能な",
+        "inheritable / inherent — 継承可能な／内在する"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "heritable",
+        "note": {
+          "en": "capable of being genetically inherited; also legal usage",
+          "ja": "遺伝可能な、相続可能な"
+        }
+      },
+      {
+        "word": "hereditary",
+        "note": {
+          "en": "transmitted through generations",
+          "ja": "遺伝性の、世襲の"
+        }
+      },
+      {
+        "word": "transmissible",
+        "note": {
+          "en": "capable of being passed on, depending on context",
+          "ja": "伝達可能な"
+        }
+      },
+      {
+        "word": "transferable",
+        "note": {
+          "en": "capable of being transferred by applicable means",
+          "ja": "譲渡可能な"
+        }
+      },
+      {
+        "word": "capable of passing by succession",
+        "note": {
+          "en": "able to be received through succession",
+          "ja": "承継可能な"
+        }
+      },
+      {
+        "word": "passable to descendants",
+        "note": {
+          "en": "capable of being passed to descendants",
+          "ja": "子孫に受け継ぎ得る"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Inherit + -able, a productive adjective suffix indicating capacity or possibility. The root inherit comes through Old French enheriter from Late Latin inhereditare and Latin heres (heir). Heritable and hereditary share the historical heir root. Compare inherited, a participial adjective indicating that inheritance has occurred, and inheritability, the corresponding abstract noun.",
+      "ja": "inherit ＋ 可能性を表す形容詞接尾辞 -able。inherit は古フランス語 enheriter、後期ラテン語 inhereditare、ラテン語 heres（相続人）に遡る。heritable、hereditary も歴史的に同語族。実際に受け継いだことを示す分詞形容詞 inherited、抽象名詞 inheritability と比較。"
+    },
+    "equivalents": {
+      "de": "vererbbar / erblich",
+      "it": "ereditabile / ereditario",
+      "fr": "héréditaire / transmissible par succession",
+      "es": "heredable / hereditario"
+    },
+    "collocations": {
+      "en": [
+        "inheritable property",
+        "inheritable rights",
+        "inheritable title",
+        "inheritable interest",
+        "inheritable trait",
+        "inheritable characteristic",
+        "inheritable genetic variation",
+        "inheritable condition",
+        "inheritable feature",
+        "inheritable property of a class"
+      ],
+      "ja": [
+        "inheritable property — 相続可能な財産",
+        "inheritable rights — 相続可能な権利",
+        "inheritable title — 世襲可能な称号",
+        "inheritable interest — 相続可能な権益",
+        "inheritable trait — 遺伝可能な形質",
+        "inheritable characteristic — 遺伝可能な特徴",
+        "inheritable genetic variation — 遺伝可能な遺伝的変異",
+        "inheritable condition — 遺伝性の状態・疾患",
+        "inheritable feature — 継承可能な機能",
+        "inheritable property of a class — クラスの継承可能なプロパティ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The agreement leaves open the question of whether the rights are inheritable.",
+        "The study investigated inheritable traits in several plant populations.",
+        "An inheritable trait is not necessarily expressed in every descendant.",
+        "The documentation explains which class features are inheritable.",
+        "The author distinguishes the accumulation of wealth from its transfer as inheritable property."
+      ],
+      "ja": [
+        "The agreement leaves open the question of whether the rights are inheritable. — その契約は権利が相続可能かという問題を未確定のままにしている。",
+        "The study investigated inheritable traits in several plant populations. — その研究は複数の植物集団の遺伝可能な形質を調査した。",
+        "An inheritable trait is not necessarily expressed in every descendant. — 遺伝可能な形質がすべての子孫に発現するとは限らない。",
+        "The documentation explains which class features are inheritable. — 文書はクラスのどの機能が継承可能かを説明している。",
+        "The author distinguishes the accumulation of wealth from its transfer as inheritable property. — 著者は富の蓄積と、相続可能な財産としての移転を区別している。"
+      ]
+    }
   }
 ]
