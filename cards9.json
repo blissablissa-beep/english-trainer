@@ -3004,7 +3004,7 @@
   ],
   "grammar": {
     "pos": "noun",
-    "countability": "plural; singular proceeding is also possible",
+    "countability": "plural noun; countable singular proceeding (legal)",
     "singular": "proceeding",
     "patterns": [
       "legal / judicial / court proceedings",
@@ -3012,12 +3012,15 @@
       "proceedings concerning / relating to + issue",
       "commence / initiate / bring proceedings",
       "conduct / continue / suspend proceedings",
-      "the proceedings of + conference / meeting"
+      "the proceedings of + conference / meeting",
+      "proceedings + plural verb (the proceedings were stayed)",
+      "publish / appear in conference proceedings",
+      "proceedings before + court / authority"
     ]
   },
   "pronunciation": {
     "ipa": {
-      "us": "/prəˈsiːdɪŋz/",
+      "us": "/proʊˈsiːdɪŋz/",
       "uk": "/prəˈsiːdɪŋz/"
     }
   },
@@ -3036,8 +3039,8 @@
     ]
   },
   "nuance": {
-    "ja": "proceedings は通常複数形で、裁判・審判・行政処分などの正式な手続を包括的に表す。legal proceedings や court proceedings は、一回の期日だけでなく、申立て、審理、証拠提出、判断などを含む一連の過程を指しうる。単数形 proceeding は、a disciplinary proceeding のように個別の正式手続を指す。法律以外では、会議の進行内容や、学会発表をまとめた『会議録・論文集』も proceedings と呼ばれる。",
-    "en": "Proceedings, normally plural, refers collectively to formal procedures before a court, tribunal, administrative body, or similar authority. Legal or court proceedings may encompass multiple stages, including filing, hearings, evidence, and judgment. The singular proceeding can denote one particular formal process, as in a disciplinary proceeding. Outside law, proceedings may mean the events of a formal meeting or a published collection of conference papers."
+    "ja": "proceedings は通常複数形で、裁判・審判・行政処分などの正式な手続を包括的に表す。legal proceedings や court proceedings は、一回の期日だけでなく、申立て、審理、証拠提出、判断などを含む一連の過程を指しうる。単数形 proceeding は、a disciplinary proceeding のように個別の正式手続を指す。法律以外では、会議の進行内容や、学会発表をまとめた『会議録・論文集』も proceedings と呼ばれる。 単数 a proceeding は正式な手続全体を指し得るので、一回の審理に限らない。proceedings は複数扱い（the proceedings were stayed）。学会論文集は必ずしも全発表を収録するわけではなく、論文が in the proceedings に掲載されるという表現が自然。proceeds（収益・売却代金）と混同しない。",
+    "en": "Proceedings, normally plural, refers collectively to formal procedures before a court, tribunal, administrative body, or similar authority. Legal or court proceedings may encompass multiple stages, including filing, hearings, evidence, and judgment. The singular proceeding can denote one particular formal process, as in a disciplinary proceeding. Outside law, proceedings may mean the events of a formal meeting or a published collection of conference papers. A single proceeding may encompass an entire formal action, not merely one hearing. Proceedings takes plural agreement (the proceedings were, not was). Conference proceedings refers to published papers or records, not necessarily every presentation at a conference; a paper may appear in the proceedings. Do not confuse proceeds (money received, e.g. sale proceeds)."
   },
   "minimal": {
     "ja": [
@@ -3045,14 +3048,18 @@
       "litigation：裁判所を通じて当事者間の紛争を争う訴訟活動・過程。",
       "legal action：権利保護や救済獲得のために取る法的措置を広く表す。",
       "lawsuit：一方の当事者が他方に対して提起する個別の民事訴訟事件。",
-      "hearing：当事者の主張・証拠を聴取する特定の審理期日または手続。"
+      "hearing：当事者の主張・証拠を聴取する特定の審理期日または手続。",
+      "proceeding / proceedings — 個別の法的手続（単数）／手続の集合的表現・学会論文集（複数）",
+      "proceedings / proceeds — 手続・論文集／収益・売却代金"
     ],
     "en": [
       "proceedings are a formally conducted series of procedures before a court, tribunal, or authority.",
       "litigation is the process or activity of contesting a dispute through the courts.",
       "legal action broadly refers to steps taken to enforce rights or obtain a legal remedy.",
       "lawsuit is an individual civil case brought by one party against another.",
-      "hearing is a particular session or procedure for receiving arguments, testimony, or evidence."
+      "hearing is a particular session or procedure for receiving arguments, testimony, or evidence.",
+      "proceeding / proceedings",
+      "proceedings / proceeds"
     ]
   },
   "etymology": {
@@ -3087,6 +3094,13 @@
         "ja": "定められた手順または手続。個々の進め方に焦点を置く。",
         "en": "An established method or sequence of steps, with emphasis on how a matter is conducted."
       }
+    },
+    {
+      "word": "conference papers",
+      "note": {
+        "en": "The papers presented at a conference; proceedings are the collected publication or record.",
+        "ja": "学会発表論文。proceedings はそれらをまとめた刊行物・記録。"
+      }
     }
   ],
   "equivalents": {
@@ -3106,7 +3120,11 @@
       "commence proceedings — 手続を開始する",
       "stay the proceedings — 手続を停止する",
       "pending proceedings — 係属中の手続",
-      "conference proceedings — 学会・会議の論文集"
+      "conference proceedings — 学会・会議の論文集",
+      "institute proceedings — 手続を開始する",
+      "opposition proceedings — 異議手続",
+      "proceedings before the patent office — 特許庁における手続",
+      "publish conference proceedings — 学会論文集を刊行する"
     ],
     "en": [
       "legal proceedings",
@@ -3118,7 +3136,11 @@
       "commence proceedings",
       "stay the proceedings",
       "pending proceedings",
-      "conference proceedings"
+      "conference proceedings",
+      "institute proceedings",
+      "opposition proceedings",
+      "proceedings before the patent office",
+      "publish conference proceedings"
     ]
   },
   "example": {
@@ -3127,14 +3149,18 @@
       "The court stayed the proceedings until the related dispute was resolved. — 裁判所は関連する紛争が解決されるまで手続を停止した。",
       "The trademark owner participated in opposition proceedings before the office. — 商標権者は官庁における異議手続に参加した。",
       "Details of the settlement were not disclosed during the proceedings. — 和解の詳細は手続中には開示されなかった。",
-      "Her research paper was published in the conference proceedings. — 彼女の研究論文はその学会の論文集に掲載された。"
+      "Her research paper was published in the conference proceedings. — 彼女の研究論文はその学会の論文集に掲載された。",
+      "The proceedings were stayed pending a decision in the related case. — 関連事件の判断が出るまで手続は停止された。",
+      "The proceedings of the symposium were published online. — シンポジウムの論文集がオンラインで公開された。"
     ],
     "en": [
       "The company commenced legal proceedings against the former employee.",
       "The court stayed the proceedings until the related dispute was resolved.",
       "The trademark owner participated in opposition proceedings before the office.",
       "Details of the settlement were not disclosed during the proceedings.",
-      "Her research paper was published in the conference proceedings."
+      "Her research paper was published in the conference proceedings.",
+      "The proceedings were stayed pending a decision in the related case.",
+      "The proceedings of the symposium were published online."
     ]
   }
 },
