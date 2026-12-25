@@ -2616,5 +2616,350 @@
         "Does your policy include paid parental leave? — 貴社の規定には有給の育児休暇が含まれていますか？"
       ]
     }
+  },
+  {
+    "id": "attempt",
+    "sid": "2026-03361",
+    "word": "attempt",
+    "level": "B1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "core",
+      "daily",
+      "business",
+      "academic",
+      "law"
+    ],
+    "grammar": {
+      "pos": "verb / noun",
+      "transitivity": "transitive (verb)",
+      "countability": "countable (noun)",
+      "forms": [
+        "attempt",
+        "attempts",
+        "attempted (past / past participle)",
+        "attempting"
+      ],
+      "patterns": [
+        "attempt to + infinitive",
+        "attempt + noun",
+        "make an attempt to + infinitive",
+        "an attempt at + noun / gerund",
+        "in an attempt to + infinitive",
+        "at / on the first attempt",
+        "attempt on + someone's life"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈtempt/",
+        "uk": "/əˈtempt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to try to accomplish something, often difficult or uncertain",
+        "to undertake a task, test or undertaking",
+        "an act or instance of trying to achieve something",
+        "a deliberate effort to commit a crime or harm someone, especially in formal contexts"
+      ],
+      "ja": [
+        "（動詞）～を試みる、～しようとする、挑戦する",
+        "（動詞）課題・試験・計画などに取り組んでみる",
+        "（可算名詞）試み、挑戦、企て",
+        "（名詞・法律等）企図、未遂行為（文脈による）"
+      ]
+    },
+    "nuance": {
+      "en": "Attempt is more formal than try and often draws attention to the difficulty or uncertainty of a goal. It does not by itself establish failure: a successful attempt is possible, although a bare past-tense attempt sometimes suggests that success is unconfirmed. The usual verb pattern is attempt to do, or attempt a task; for the noun use an attempt to do or an attempt at doing something. Do not mechanically copy try doing, which often means trying a method experimentally. In an attempt to introduces an action's intended goal without confirming the result; in order to states purpose more neutrally. Make no attempt to means make no effort to do something. At the first attempt and on the first attempt are both encountered; the former is especially common in British English. Effort stresses exertion rather than a distinct trial; strive suggests sustained effort; seek is often formal and focuses on the objective; endeavour (US endeavor) emphasizes deliberate effort. A legal criminal attempt is a specialized concept whose requirements depend on jurisdiction. Attempt and tempt share a Latin root but differ sharply in modern meaning.",
+      "ja": "try より硬めで、難しい・成功が不確実な目的への試みを強調しやすい。語自体は失敗を意味せず successful attempt も可能。ただし単に attempted to と述べると成功は未確認という含みを持つ場合がある。動詞は attempt to do または attempt a task、名詞は an attempt to do / an attempt at doing。try doing（方法として試してみる）の構文をそのまま当てはめない。in an attempt to は目的を示すが成功を保証せず、in order to はより中立的に目的を示す。make no attempt to は～しようともしない。at / on the first attempt はどちらも見られ、前者は特に英語圏の英国で一般的。effort は労力、strive は継続的努力、seek は目標（硬め）、endeavour（米 endeavor）は意識的な努力を強調。犯罪の未遂は専門的な法律概念で要件は法域により異なる。tempt とラテン語の語根を共有するが現代の意味は異なる。"
+    },
+    "minimal": {
+      "en": [
+        "attempt to do / try doing",
+        "attempt / effort",
+        "attempt / strive",
+        "attempt / endeavour",
+        "in an attempt to / in order to",
+        "a failed attempt / a successful attempt",
+        "attempt / tempt"
+      ],
+      "ja": [
+        "attempt to do / try doing — ～しようと試みる／方法として～してみる",
+        "attempt / effort — 個別の試み／労力・努力",
+        "attempt / strive — ある行為を試みる／継続して努力する",
+        "attempt / endeavour — 試みる／努力する（さらに硬めの場合も）",
+        "in an attempt to / in order to — ～しようと試みて／～するために",
+        "a failed attempt / a successful attempt — 失敗した試み／成功した試み",
+        "attempt / tempt — 試みる／誘惑する"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "try",
+        "note": {
+          "en": "Common everyday verb for making an effort or testing a method.",
+          "ja": "日常的な試み・試す。"
+        }
+      },
+      {
+        "word": "effort",
+        "note": {
+          "en": "Exertion directed towards an aim.",
+          "ja": "努力・労力。"
+        }
+      },
+      {
+        "word": "endeavour / endeavor",
+        "note": {
+          "en": "Formal effort to achieve something.",
+          "ja": "努力する、試み。"
+        }
+      },
+      {
+        "word": "seek",
+        "note": {
+          "en": "Formal expression of trying to obtain or achieve an objective.",
+          "ja": "求める、達成しようとする。"
+        }
+      },
+      {
+        "word": "strive",
+        "note": {
+          "en": "Make sustained or determined efforts.",
+          "ja": "懸命に努力する。"
+        }
+      },
+      {
+        "word": "bid",
+        "note": {
+          "en": "An attempt to obtain an objective, often in competition or news reports.",
+          "ja": "獲得などを目指す試み。"
+        }
+      },
+      {
+        "word": "venture",
+        "note": {
+          "en": "Undertake something involving uncertainty or risk.",
+          "ja": "思い切って取り組む。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French atempter, ultimately Latin attemptare (try, test, venture against), formed from ad- (toward, assimilated to at-) + temptare, a variant of tentare (try, test, feel). Modern tempt developed the sense of enticing someone, while attempt retained the sense of trying. French attenter and Italian attentare retain related senses, often of an attack or infringement.",
+      "ja": "古フランス語 atempter、ラテン語 attemptare（試す、試みに及ぶ）← ad-（～へ、at- に同化）＋ temptare（試す、探る、tentare の異形）。現代の tempt は誘惑する意味に発展し、attempt は試みる意味を保持。フランス語 attenter、イタリア語 attentare も同系だが、しばしば攻撃・侵害の意味を持つ。"
+    },
+    "equivalents": {
+      "de": "versuchen; Versuch",
+      "it": "tentare; tentativo",
+      "fr": "tenter; tentative",
+      "es": "intentar; intento"
+    },
+    "collocations": {
+      "en": [
+        "attempt to resolve the issue",
+        "attempt a difficult task",
+        "make an attempt",
+        "in an attempt to",
+        "an attempt at solving the problem",
+        "make no attempt to",
+        "at the first attempt",
+        "a failed / unsuccessful attempt",
+        "a successful attempt",
+        "a last-ditch attempt",
+        "a half-hearted attempt",
+        "a second attempt"
+      ],
+      "ja": [
+        "attempt to resolve the issue — 問題の解決を試みる",
+        "attempt a difficult task — 難しい課題に挑む",
+        "make an attempt — 試みる",
+        "in an attempt to — ～しようとして",
+        "an attempt at solving the problem — 問題解決の試み",
+        "make no attempt to — ～しようともしない",
+        "at the first attempt — 最初の試みで",
+        "a failed / unsuccessful attempt — 失敗した試み",
+        "a successful attempt — 成功した試み",
+        "a last-ditch attempt — 最後の手段としての試み",
+        "a half-hearted attempt — 気の乗らない中途半端な試み",
+        "a second attempt — 二度目の試み"
+      ]
+    },
+    "example": {
+      "en": [
+        "I attempted to repair the device, but the problem persisted.",
+        "She passed the examination at her first attempt.",
+        "The researchers made several attempts to reproduce the results.",
+        "We revised the claims in an attempt to address the examiner's objections.",
+        "He made no attempt to explain the discrepancy.",
+        "The team's third attempt was successful.",
+        "Her first attempt at writing a short story was surprisingly good."
+      ],
+      "ja": [
+        "I attempted to repair the device, but the problem persisted. — 装置を修理しようと試みたが、問題は残った。",
+        "She passed the examination at her first attempt. — 彼女は初回の受験で試験に合格した。",
+        "The researchers made several attempts to reproduce the results. — 研究者は結果を再現する試みを何度か行った。",
+        "We revised the claims in an attempt to address the examiner's objections. — 審査官の指摘に対処しようとして請求項を補正した。",
+        "He made no attempt to explain the discrepancy. — 彼は食い違いを説明しようともしなかった。",
+        "The team's third attempt was successful. — チームの三度目の試みは成功した。",
+        "Her first attempt at writing a short story was surprisingly good. — 彼女が初めて試みた短編小説の執筆は驚くほど出来がよかった。"
+      ]
+    }
+  },
+  {
+    "id": "attempted",
+    "sid": "2026-03362",
+    "word": "attempted",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "participle",
+      "law",
+      "news",
+      "general"
+    ],
+    "grammar": {
+      "pos": "adjective (usually before noun) / past tense and past participle",
+      "forms": [
+        "attempt",
+        "attempts",
+        "attempted",
+        "attempting"
+      ],
+      "patterns": [
+        "attempted + noun",
+        "an attempted + action",
+        "be accused of attempted + offense",
+        "attempted to + infinitive (past-tense verb)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/əˈtemptɪd/",
+        "uk": "/əˈtemptɪd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "describing an action that someone tried to carry out, especially one not completed as intended",
+        "(law, attributive adjective) describing an offense that was attempted rather than completed",
+        "past tense and past participle of attempt"
+      ],
+      "ja": [
+        "試みられた、実行しようとしたが成し遂げられなかった",
+        "（法律・名詞前）未遂の",
+        "attempt の過去形・過去分詞、試みた・試みられた"
+      ]
+    },
+    "nuance": {
+      "en": "As an attributive adjective, attempted typically highlights an incomplete or unsuccessful intended act, especially in legal and news contexts. An attempted robbery is a robbery that was attempted rather than completed; the precise legal classification depends on the jurisdiction and facts. The participial form is also used in noncriminal contexts such as an attempted repair or an attempted explanation. In she attempted to explain, attempted is a past-tense verb and does not by itself establish the outcome. Unsuccessful or failed makes the lack of success explicit; alleged means asserted but not established, not attempted. Proposed means suggested or planned, which need not imply action has begun. The ending -ed is pronounced /ɪd/ after final /t/.",
+      "ja": "名詞を前から修飾する形容詞としては、特にニュース・法務の文脈で、実行が試みられたが目的どおりに完遂されなかった行為を示しやすい。attempted robbery は強盗未遂で、具体的な法律上の分類は法域・事実関係による。an attempted repair（修理の試み）、an attempted explanation（説明の試み）のように犯罪以外にも使用。she attempted to explain では過去形の動詞であり結果そのものは確定しない。unsuccessful / failed は失敗を明示し、alleged は事実として確定していない主張・容疑を意味して未遂とは別。proposed は提案・計画段階で実行開始を含意しない。語末 /t/ の後の -ed は /ɪd/ と発音。"
+    },
+    "minimal": {
+      "en": [
+        "attempt / attempted",
+        "attempted / failed",
+        "attempted / alleged",
+        "attempted / proposed",
+        "an attempted repair / she attempted to repair it"
+      ],
+      "ja": [
+        "attempt / attempted — 試みる・試み／試みられた・未遂の",
+        "attempted / failed — 未完遂の試み（文脈による）／失敗した",
+        "attempted / alleged — 未遂の／申し立てられた・容疑の",
+        "attempted / proposed — 試みられた／提案・予定された",
+        "an attempted repair / she attempted to repair it — 修理の試み（形容詞）／彼女は修理を試みた（動詞）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "unsuccessful",
+        "note": {
+          "en": "Explicitly not successful.",
+          "ja": "成功しなかった。"
+        }
+      },
+      {
+        "word": "failed",
+        "note": {
+          "en": "Did not achieve its intended result.",
+          "ja": "失敗した。"
+        }
+      },
+      {
+        "word": "abortive",
+        "note": {
+          "en": "Ended before achieving its intended result; formal.",
+          "ja": "失敗に終わった、途中で頓挫した。"
+        }
+      },
+      {
+        "word": "uncompleted",
+        "note": {
+          "en": "Not carried through to completion.",
+          "ja": "完遂されていない。"
+        }
+      },
+      {
+        "word": "endeavored",
+        "note": {
+          "en": "Past-tense verb emphasizing effort.",
+          "ja": "努力した（動詞）。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "The regular past and participial form of attempt + -ed. From the participle developed an established attributive adjective used for incomplete acts, particularly in legal terminology. See attempt for the Old French and Latin roots.",
+      "ja": "attempt に規則語尾 -ed を付けた過去形・過去分詞。分詞から未完遂の行為を表す限定形容詞用法が発達し、特に法律語彙で定着。古フランス語・ラテン語の語根は attempt 参照。"
+    },
+    "equivalents": {
+      "de": "versucht; versuchte(r/s) (vor einem Substantiv)",
+      "it": "tentato",
+      "fr": "tenté; tentative de",
+      "es": "intentado; tentativa de"
+    },
+    "collocations": {
+      "en": [
+        "an attempted repair",
+        "an attempted explanation",
+        "an attempted escape",
+        "attempted robbery",
+        "attempted fraud",
+        "attempted access",
+        "an attempted reconciliation",
+        "attempted to resolve"
+      ],
+      "ja": [
+        "an attempted repair — 修理の試み",
+        "an attempted explanation — 説明の試み",
+        "an attempted escape — 脱出の試み",
+        "attempted robbery — 強盗未遂",
+        "attempted fraud — 詐欺未遂",
+        "attempted access — アクセスの試み",
+        "an attempted reconciliation — 和解の試み",
+        "attempted to resolve — 解決しようとした"
+      ]
+    },
+    "example": {
+      "en": [
+        "The attempted repair did not resolve the underlying problem.",
+        "The report recorded several instances of attempted unauthorized access.",
+        "The parties' attempted reconciliation ended without agreement.",
+        "The legal textbook distinguishes attempted fraud from a completed offense.",
+        "She attempted to clarify the instructions before the meeting.",
+        "His attempted explanation raised more questions than it answered."
+      ],
+      "ja": [
+        "The attempted repair did not resolve the underlying problem. — 修理を試みたが根本的な問題は解決しなかった。",
+        "The report recorded several instances of attempted unauthorized access. — 報告書にはいくつかの不正アクセスの試みが記録されていた。",
+        "The parties' attempted reconciliation ended without agreement. — 当事者間の和解の試みは合意なく終わった。",
+        "The legal textbook distinguishes attempted fraud from a completed offense. — 法律の教科書は詐欺未遂と既遂を区別している。",
+        "She attempted to clarify the instructions before the meeting. — 彼女は会議前に指示を明確にしようとした。",
+        "His attempted explanation raised more questions than it answered. — 彼の説明の試みは解決した疑問より多くの疑問を生じさせた。"
+      ]
+    }
   }
 ]
