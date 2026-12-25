@@ -3828,5 +3828,793 @@
         "The algorithm operates on a sequence of input values. — そのアルゴリズムは一連の入力値に作用する。"
       ]
     }
+  },
+  {
+    "id": "freight",
+    "sid": "2026-03368",
+    "word": "freight",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb",
+      "business",
+      "logistics",
+      "transport"
+    ],
+    "grammar": {
+      "pos": "noun / verb",
+      "countability": "usually uncountable",
+      "transitivity": "transitive",
+      "forms": [
+        "freight",
+        "freights",
+        "freighted (past / past participle)",
+        "freighting"
+      ],
+      "patterns": [
+        "freight + train / costs / rates",
+        "by air / rail / ocean freight",
+        "carry / haul freight",
+        "freight + goods + to + destination",
+        "be freighted with + emotion / significance"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/freɪt/",
+        "uk": "/freɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "goods carried commercially by road, rail, air or sea",
+        "the commercial transport of goods",
+        "the charge for transporting goods",
+        "to transport goods commercially",
+        "to load or fill something with associations or emotion (figurative)"
+      ],
+      "ja": [
+        "貨物、商業輸送される物資",
+        "貨物輸送、運送",
+        "運賃、貨物輸送料",
+        "（動詞）貨物を輸送する",
+        "（比喩・硬め）意味・感情などを帯びさせる"
+      ]
+    },
+    "nuance": {
+      "en": "Freight focuses on goods in commercial transportation, the transportation service itself or its charge. It is usually a mass noun: a load of freight, not a freight for an individual package. Cargo focuses on what a vehicle or vessel carries, while a shipment is a particular dispatch or batch of goods. Shipping is the process or service of sending goods, especially common in retail. Freight is not restricted to ships: air freight and rail freight are ordinary terms. Freight costs and freight rates distinguish charges explicitly. A freight forwarder arranges transport for customers; a freighter is a cargo ship or cargo aircraft. Figurative freighted with meaning describes something loaded with implications; fraught with difficulties normally suggests trouble or risk.",
+      "ja": "freight は商業輸送の貨物・輸送サービス・運賃に焦点。通常不可算で、個々の荷物は a load of freight などと表す。cargo は車両・船・航空機が積む貨物そのもの、shipment は特定の発送・発送分、shipping は発送・輸送という工程やサービス（通販でも頻出）。船便に限定されず air freight、rail freight も普通。freight forwarder は輸送を手配する業者、freighter は貨物船・貨物機。比喩の freighted with meaning は意味を帯びた、fraught with difficulties は困難に満ちた、という違いがある。"
+    },
+    "minimal": {
+      "en": [
+        "freight / cargo",
+        "freight / shipment",
+        "freight / shipping",
+        "freight rate / freight",
+        "freighted with / fraught with"
+      ],
+      "ja": [
+        "freight / cargo — 商業貨物・輸送・運賃／積載貨物",
+        "freight / shipment — 貨物輸送全般／個別の発送・発送分",
+        "freight / shipping — 業務上の貨物輸送／発送・輸送サービス",
+        "freight rate / freight — 貨物運賃の料率／貨物・輸送・運賃",
+        "freighted with / fraught with — 意味などを帯びた／困難などに満ちた"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "cargo",
+        "note": {
+          "en": "Goods loaded onto a means of transport.",
+          "ja": "積載貨物。"
+        }
+      },
+      {
+        "word": "goods",
+        "note": {
+          "en": "General term for merchandise.",
+          "ja": "商品、物資。"
+        }
+      },
+      {
+        "word": "shipment",
+        "note": {
+          "en": "A particular consignment or dispatch.",
+          "ja": "発送分、発送。"
+        }
+      },
+      {
+        "word": "transport",
+        "note": {
+          "en": "Carriage of people or goods.",
+          "ja": "人や物の輸送。"
+        }
+      },
+      {
+        "word": "carriage",
+        "note": {
+          "en": "The act or cost of carrying goods, especially in formal commercial English.",
+          "ja": "運送・運賃（商業用語）。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Middle Dutch or Middle Low German vracht/vrecht (freight, transport charge). Fraught is historically related, reflecting an older form of the verb. Compare modern German Fracht and Dutch vracht.",
+      "ja": "中期オランダ語・中期低地ドイツ語の vracht/vrecht（貨物・運賃）に由来。fraught は歴史的に関連する旧形。現代ドイツ語 Fracht、オランダ語 vracht と比較できる。"
+    },
+    "equivalents": {
+      "de": "Fracht; Gütertransport; Frachtkosten",
+      "it": "merci; trasporto merci; nolo",
+      "fr": "fret; transport de marchandises",
+      "es": "carga; transporte de mercancías; flete"
+    },
+    "collocations": {
+      "en": [
+        "air freight",
+        "ocean freight",
+        "rail freight",
+        "freight train",
+        "freight charges",
+        "freight rates",
+        "freight forwarder",
+        "freight terminal",
+        "freighted with meaning"
+      ],
+      "ja": [
+        "air freight — 航空貨物・航空貨物輸送",
+        "ocean freight — 海上貨物輸送",
+        "rail freight — 鉄道貨物輸送",
+        "freight train — 貨物列車",
+        "freight charges — 貨物運賃",
+        "freight rates — 貨物運賃の料率",
+        "freight forwarder — 貨物輸送手配業者",
+        "freight terminal — 貨物ターミナル",
+        "freighted with meaning — 意味を帯びた"
+      ]
+    },
+    "example": {
+      "en": [
+        "The equipment was sent by air freight.",
+        "Freight trains carry goods across the country.",
+        "Ocean freight rates rose sharply last month.",
+        "The freight forwarder arranged transport from the factory to the port.",
+        "The boxes were freighted to an inland warehouse.",
+        "The seemingly ordinary phrase was freighted with historical significance."
+      ],
+      "ja": [
+        "The equipment was sent by air freight. — 機器は航空貨物便で送られた。",
+        "Freight trains carry goods across the country. — 貨物列車は全国各地に物資を運ぶ。",
+        "Ocean freight rates rose sharply last month. — 先月、海上貨物運賃が急上昇した。",
+        "The freight forwarder arranged transport from the factory to the port. — 貨物輸送手配業者が工場から港までの輸送を手配した。",
+        "The boxes were freighted to an inland warehouse. — 箱は内陸の倉庫まで貨物輸送された。",
+        "The seemingly ordinary phrase was freighted with historical significance. — 一見ありふれたその表現には歴史的な意味が込められていた。"
+      ]
+    }
+  },
+  {
+    "id": "cargo",
+    "sid": "2026-03369",
+    "word": "cargo",
+    "level": "C2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "logistics",
+      "transport",
+      "business"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable / uncountable",
+      "forms": [
+        "cargo (singular / mass)",
+        "cargoes / cargos (plural)"
+      ],
+      "patterns": [
+        "a cargo of + goods",
+        "carry / load / unload cargo",
+        "cargo + ship / aircraft / hold",
+        "cargo aboard + vessel"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈkɑːrɡoʊ/",
+        "uk": "/ˈkɑːɡəʊ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "goods or materials carried by a ship, aircraft or other large vehicle",
+        "a particular load of such goods"
+      ],
+      "ja": [
+        "（船・航空機・大型車両などの）積荷、貨物",
+        "一船分・一便分などの積荷"
+      ]
+    },
+    "nuance": {
+      "en": "Cargo highlights the physical load carried, especially on a ship or aircraft. As a mass noun it takes no indefinite article; a cargo of grain describes a specific load. Both cargoes and cargos are accepted plurals. Freight is broader in commercial contexts and can also refer to transport or its cost. Shipment is a batch sent to a destination and need not occupy an entire vehicle. Luggage/baggage normally refers to travelers' belongings; payload emphasizes the useful load a vehicle or system can carry. Cargo pants have large utility pockets, not a connection to a particular shipment.",
+      "ja": "cargo は積載される物そのものに焦点。特に船舶・航空機の貨物で頻出。不可算用法に加え a cargo of grain のように個別の積荷を可算で表せる。複数形は cargoes / cargos。freight は商業輸送や運賃も指せる広い語。shipment は発送単位であり車両一台分とは限らない。luggage / baggage は旅行者の手荷物、payload は輸送機器などが運ぶ有用な積載物・積載量。cargo pants は大型ポケット付きのズボン。"
+    },
+    "minimal": {
+      "en": [
+        "cargo / freight",
+        "cargo / shipment",
+        "cargo / luggage",
+        "cargo / payload",
+        "cargo / goods"
+      ],
+      "ja": [
+        "cargo / freight — 積荷そのもの／貨物輸送・貨物・運賃",
+        "cargo / shipment — 積載貨物／個別の発送分",
+        "cargo / luggage — 輸送用貨物／旅行者の手荷物",
+        "cargo / payload — 積荷／有用な積載物・積載量",
+        "cargo / goods — 積載された物資／商品・物資一般"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "freight",
+        "note": {
+          "en": "Goods in commercial transport.",
+          "ja": "商業輸送される貨物。"
+        }
+      },
+      {
+        "word": "load",
+        "note": {
+          "en": "Material carried by a vehicle or person.",
+          "ja": "積荷・負荷。"
+        }
+      },
+      {
+        "word": "consignment",
+        "note": {
+          "en": "Goods sent together to a recipient.",
+          "ja": "委託・発送された貨物。"
+        }
+      },
+      {
+        "word": "payload",
+        "note": {
+          "en": "Useful load carried by a vehicle, aircraft or spacecraft.",
+          "ja": "有用積載物。"
+        }
+      },
+      {
+        "word": "goods",
+        "note": {
+          "en": "Merchandise or material possessions.",
+          "ja": "商品・物資。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Spanish cargo (load, burden), from cargar (to load), ultimately from Late Latin carricare, related to carrus (wagon). English charge belongs to the same historical family.",
+      "ja": "スペイン語 cargo（積荷・負担）← cargar（積む）← 後期ラテン語 carricare（荷車に積む）、carrus（荷車）に遡る。英語 charge も同じ語源の系統。"
+    },
+    "equivalents": {
+      "de": "Fracht; Ladung",
+      "it": "carico; merci",
+      "fr": "cargaison; fret",
+      "es": "carga; cargamento"
+    },
+    "collocations": {
+      "en": [
+        "cargo ship",
+        "cargo aircraft",
+        "cargo hold",
+        "cargo capacity",
+        "load cargo",
+        "unload cargo",
+        "a cargo of wheat",
+        "dangerous cargo",
+        "cargo pants"
+      ],
+      "ja": [
+        "cargo ship — 貨物船",
+        "cargo aircraft — 貨物機",
+        "cargo hold — 貨物室・船倉",
+        "cargo capacity — 積載容量",
+        "load cargo — 貨物を積み込む",
+        "unload cargo — 貨物を降ろす",
+        "a cargo of wheat — 小麦の積荷",
+        "dangerous cargo — 危険物貨物",
+        "cargo pants — カーゴパンツ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The ship was carrying a cargo of timber.",
+        "The cargo was unloaded at the port.",
+        "The aircraft has a separate cargo hold.",
+        "Some cargo requires temperature-controlled storage.",
+        "The truck's cargo was damaged in transit."
+      ],
+      "ja": [
+        "The ship was carrying a cargo of timber. — 船は木材の積荷を運んでいた。",
+        "The cargo was unloaded at the port. — 貨物は港で荷降ろしされた。",
+        "The aircraft has a separate cargo hold. — その航空機には独立した貨物室がある。",
+        "Some cargo requires temperature-controlled storage. — 貨物によっては温度管理された保管設備が必要だ。",
+        "The truck's cargo was damaged in transit. — トラックの積荷は輸送中に破損した。"
+      ]
+    }
+  },
+  {
+    "id": "ship",
+    "sid": "2026-03370",
+    "word": "ship",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "core",
+      "transport",
+      "business",
+      "technology",
+      "informal"
+    ],
+    "grammar": {
+      "pos": "noun / verb",
+      "countability": "countable (noun)",
+      "transitivity": "transitive / intransitive",
+      "forms": [
+        "ship",
+        "ships",
+        "shipped (past / past participle)",
+        "shipping"
+      ],
+      "patterns": [
+        "travel by ship",
+        "ship + goods + to + destination",
+        "ship from + place",
+        "order / product + ships + on + date",
+        "ship out / ship off",
+        "ship + two characters (fandom)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ʃɪp/",
+        "uk": "/ʃɪp/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a large vessel for travel or transport on water",
+        "to send goods to a destination by any means of transport",
+        "to release or become available for delivery, especially a product or software",
+        "(informal, fandom) to want two people or characters to become a romantic couple; a pairing"
+      ],
+      "ja": [
+        "船、大型船舶",
+        "商品・物資を発送する、輸送する",
+        "製品・ソフトウェアなどを出荷する、リリースする",
+        "（俗・ファンダム）二人の恋愛関係を応援する、推しカップリング"
+      ]
+    },
+    "nuance": {
+      "en": "The noun ship usually refers to a relatively large vessel, while boat often describes a smaller one; the boundary is not absolute. The verb ship is not limited to sea transport: an online shop can ship an order by truck or air. A product ships on Friday means it is dispatched or made available then, not necessarily delivered then. Software teams also use ship for releasing a working product. Double the final p in shipped and shipping. Ship /ʃɪp/ has a short vowel, unlike sheep /ʃiːp/. Jump ship means leave an organization or project; that ship has sailed means an opportunity is gone. Fandom ship is a separate informal development from relationship.",
+      "ja": "名詞 ship は比較的大きな船、boat は一般に小型船を指すが、絶対的な区分ではない。動詞 ship は船便に限らず通販商品をトラック・航空便で発送する場合にも使える。The product ships on Friday は金曜発送・出荷であって金曜到着とは限らない。ソフトウェアのリリースにも使用。shipped / shipping は p を重ねる。ship と sheep は母音が異なる。jump ship は組織・計画から離脱する、that ship has sailed はもうその機会は過ぎた、という比喩。ファンダム用法は relationship の短縮に由来する別の発達。"
+    },
+    "minimal": {
+      "en": [
+        "ship / boat",
+        "ship / send",
+        "ship / deliver",
+        "ship / release",
+        "ship / sheep"
+      ],
+      "ja": [
+        "ship / boat — 比較的大型の船／比較的小型の船",
+        "ship / send — 商品等を発送する／送る一般",
+        "ship / deliver — 発送・出荷する／届ける",
+        "ship / release — 製品を出荷する／公開・発売する",
+        "ship / sheep — 船・発送する／羊（母音注意）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "vessel",
+        "note": {
+          "en": "Formal general term for a watercraft, especially a large one.",
+          "ja": "船舶（硬め）。"
+        }
+      },
+      {
+        "word": "boat",
+        "note": {
+          "en": "Often a smaller watercraft.",
+          "ja": "小型船・ボート。"
+        }
+      },
+      {
+        "word": "send",
+        "note": {
+          "en": "General verb for causing something to go elsewhere.",
+          "ja": "送る。"
+        }
+      },
+      {
+        "word": "dispatch",
+        "note": {
+          "en": "Send goods or people to a destination, often formally.",
+          "ja": "発送する、派遣する。"
+        }
+      },
+      {
+        "word": "deliver",
+        "note": {
+          "en": "Bring something to its recipient or destination.",
+          "ja": "配達・納品する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Old English scip (ship), from Germanic; compare German Schiff and Dutch schip. The verb developed from the noun, extending from loading aboard a ship to sending goods generally. The fandom sense is a clipping of relationship.",
+      "ja": "古英語 scip（船）、ゲルマン語系。ドイツ語 Schiff、オランダ語 schip と同系。動詞は名詞から発達し、船積みから一般的な発送へ意味が拡大。ファンダム用法は relationship の短縮。"
+    },
+    "equivalents": {
+      "de": "Schiff; verschicken; versenden; ausliefern",
+      "it": "nave; spedire; distribuire",
+      "fr": "navire; expédier; livrer",
+      "es": "barco; buque; enviar; despachar"
+    },
+    "collocations": {
+      "en": [
+        "cargo ship",
+        "cruise ship",
+        "by ship",
+        "ship an order",
+        "ship worldwide",
+        "ship directly to customers",
+        "ship a new feature",
+        "ship out",
+        "jump ship",
+        "that ship has sailed"
+      ],
+      "ja": [
+        "cargo ship — 貨物船",
+        "cruise ship — クルーズ船",
+        "by ship — 船で",
+        "ship an order — 注文品を発送する",
+        "ship worldwide — 世界各地へ発送する",
+        "ship directly to customers — 顧客へ直接発送する",
+        "ship a new feature — 新機能をリリースする",
+        "ship out — 出発する・発送する",
+        "jump ship — 組織などを離脱する",
+        "that ship has sailed — その機会はもう過ぎた"
+      ]
+    },
+    "example": {
+      "en": [
+        "We traveled from the mainland to the island by ship.",
+        "The store ships orders to Japan.",
+        "Your order has been shipped but has not arrived yet.",
+        "The new laptop ships next week.",
+        "We need to ship the update before the end of the month.",
+        "Several engineers jumped ship after the merger.",
+        "Fans have been shipping those two characters for years."
+      ],
+      "ja": [
+        "We traveled from the mainland to the island by ship. — 本土から島まで船で移動した。",
+        "The store ships orders to Japan. — その店は注文品を日本に発送する。",
+        "Your order has been shipped but has not arrived yet. — 注文品は発送済みだが、まだ届いていない。",
+        "The new laptop ships next week. — その新型ノートPCは来週出荷される。",
+        "We need to ship the update before the end of the month. — 月末までに更新版をリリースする必要がある。",
+        "Several engineers jumped ship after the merger. — 合併後、何人かの技術者が会社を去った。",
+        "Fans have been shipping those two characters for years. — ファンは何年もその二人のキャラクターの恋愛関係を応援してきた。"
+      ]
+    }
+  },
+  {
+    "id": "shipment",
+    "sid": "2026-03371",
+    "word": "shipment",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "business",
+      "logistics",
+      "transport",
+      "trade"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable / uncountable",
+      "forms": [
+        "shipment",
+        "shipments"
+      ],
+      "patterns": [
+        "a shipment of + goods",
+        "shipment to / from + place",
+        "date of shipment",
+        "ready for shipment",
+        "track / receive / delay a shipment"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈʃɪpmənt/",
+        "uk": "/ˈʃɪpmənt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a quantity of goods sent together to a destination",
+        "the act or process of sending goods"
+      ],
+      "ja": [
+        "（個々の）発送貨物、出荷分",
+        "発送、出荷、発送手続き"
+      ]
+    },
+    "nuance": {
+      "en": "Shipment can be countable for a particular batch (three shipments) or uncountable for the act of dispatch (ready for shipment). It can travel by any mode, not only sea. Shipping tends to describe the general sending process or service, freight the commercial carriage or goods, and cargo the physical load on a vehicle. Delivery focuses on arrival or handover: the date of shipment and the date of delivery may differ. Consignment often refers to a batch entrusted or sent to a recipient in commercial or transport contexts; it can also have a special sales arrangement sense. In trade correspondence, partial shipment means sending an order in portions.",
+      "ja": "shipment は特定の発送分なら可算（three shipments）、発送行為なら不可算（ready for shipment）。船便に限らない。shipping は発送サービスや工程全般、freight は商業貨物輸送、cargo は積載貨物に焦点。delivery は到着・引渡しなので date of shipment（発送日）と date of delivery（納品日）は異なりうる。consignment は商業上の委託・発送貨物（委託販売の意味もある）。partial shipment は分割出荷。"
+    },
+    "minimal": {
+      "en": [
+        "shipment / shipping",
+        "shipment / delivery",
+        "shipment / cargo",
+        "shipment / consignment",
+        "shipment / dispatch"
+      ],
+      "ja": [
+        "shipment / shipping — 個別の発送分・発送行為／発送サービス・工程",
+        "shipment / delivery — 発送・発送分／到着・引渡し",
+        "shipment / cargo — 発送単位／積載貨物",
+        "shipment / consignment — 発送分／商業上の委託・発送貨物",
+        "shipment / dispatch — 発送分・発送行為／発送行為"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "consignment",
+        "note": {
+          "en": "A batch of goods sent together.",
+          "ja": "発送貨物・委託貨物。"
+        }
+      },
+      {
+        "word": "dispatch",
+        "note": {
+          "en": "The act of sending goods off.",
+          "ja": "発送行為。"
+        }
+      },
+      {
+        "word": "delivery",
+        "note": {
+          "en": "Arrival or handover of goods.",
+          "ja": "配達・納品。"
+        }
+      },
+      {
+        "word": "cargo",
+        "note": {
+          "en": "The load carried by a vehicle.",
+          "ja": "積荷。"
+        }
+      },
+      {
+        "word": "load",
+        "note": {
+          "en": "A quantity carried at one time.",
+          "ja": "一度に運ぶ積荷。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from ship (verb) + -ment, a noun-forming suffix indicating an action or its result. The meaning expanded beyond transport by sea.",
+      "ja": "動詞 ship（発送する）＋名詞化接尾辞 -ment（行為・結果）。海上輸送から一般的な発送へ意味が広がった。"
+    },
+    "equivalents": {
+      "de": "Sendung; Lieferung; Versand",
+      "it": "spedizione; partita di merce",
+      "fr": "expédition; envoi",
+      "es": "envío; expedición; remesa"
+    },
+    "collocations": {
+      "en": [
+        "a shipment of electronics",
+        "track a shipment",
+        "receive a shipment",
+        "partial shipment",
+        "date of shipment",
+        "ready for shipment",
+        "delay a shipment",
+        "shipment confirmation",
+        "incoming shipment"
+      ],
+      "ja": [
+        "a shipment of electronics — 電子機器の発送分",
+        "track a shipment — 発送貨物を追跡する",
+        "receive a shipment — 発送貨物を受け取る",
+        "partial shipment — 分割出荷",
+        "date of shipment — 発送日",
+        "ready for shipment — 発送準備ができた",
+        "delay a shipment — 発送を遅らせる",
+        "shipment confirmation — 発送確認",
+        "incoming shipment — 入荷予定の貨物"
+      ]
+    },
+    "example": {
+      "en": [
+        "A shipment of spare parts arrived this morning.",
+        "Your shipment can be tracked online.",
+        "The goods are ready for shipment.",
+        "The buyer agreed to accept partial shipments.",
+        "Please confirm the date of shipment, not the estimated delivery date."
+      ],
+      "ja": [
+        "A shipment of spare parts arrived this morning. — 交換部品の発送貨物が今朝到着した。",
+        "Your shipment can be tracked online. — 発送貨物はオンラインで追跡できる。",
+        "The goods are ready for shipment. — 商品は発送準備ができている。",
+        "The buyer agreed to accept partial shipments. — 買主は分割出荷を受け入れることに同意した。",
+        "Please confirm the date of shipment, not the estimated delivery date. — 到着予定日ではなく発送日を確認してください。"
+      ]
+    }
+  },
+  {
+    "id": "shipping",
+    "sid": "2026-03372",
+    "word": "shipping",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "business",
+      "logistics",
+      "transport",
+      "e-commerce"
+    ],
+    "grammar": {
+      "pos": "noun / adjective-like modifier",
+      "countability": "uncountable (noun)",
+      "patterns": [
+        "free shipping",
+        "shipping + cost / address / label",
+        "shipping and handling",
+        "international / domestic shipping",
+        "shipping industry",
+        "ship → shipping (verb -ing form)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈʃɪpɪŋ/",
+        "uk": "/ˈʃɪpɪŋ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the business or process of transporting goods, particularly by sea or as a delivery service",
+        "ships collectively or commercial maritime transport",
+        "the amount charged for sending an order (especially in retail)"
+      ],
+      "ja": [
+        "貨物輸送、発送、配送サービス",
+        "船舶全体、海運業",
+        "送料、配送料"
+      ]
+    },
+    "nuance": {
+      "en": "In an online shop, shipping usually means the sending service, its cost or arrangements, regardless of transport mode. In shipping industry or merchant shipping, the maritime meaning is prominent. Free shipping means no shipping charge to the customer. Shipping address is the destination, while billing address is the address associated with payment or invoicing. Shipping and handling includes dispatch-related handling charges; British retail also uses postage and packing. Shipment refers to a particular dispatch or batch, whereas shipping is usually uncountable and refers to the general activity. Delivery focuses on getting goods to the recipient. Shipping is also the -ing form of ship.",
+      "ja": "通販では輸送手段を問わず発送・送料・配送手配を指す。shipping industry や merchant shipping では海運の意味が中心。free shipping は購入者の送料負担なし。shipping address は配送先住所、billing address は支払い・請求先住所。shipping and handling は送料・取扱手数料で、英式通販では postage and packing も使われる。shipment は個々の発送分、shipping は通常不可算で発送という活動全般。delivery は届けることに焦点。動詞 ship の -ing 形でもある。"
+    },
+    "minimal": {
+      "en": [
+        "shipping / shipment",
+        "shipping / delivery",
+        "shipping / freight",
+        "shipping address / billing address",
+        "shipping / postage"
+      ],
+      "ja": [
+        "shipping / shipment — 発送サービス・工程／個別の発送分",
+        "shipping / delivery — 発送・配送全般／配達・引渡し",
+        "shipping / freight — 発送・配送／商業貨物輸送・運賃",
+        "shipping address / billing address — 配送先住所／請求先住所",
+        "shipping / postage — 発送・送料／郵便料金"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "transport",
+        "note": {
+          "en": "General movement of goods or people.",
+          "ja": "輸送。"
+        }
+      },
+      {
+        "word": "freight",
+        "note": {
+          "en": "Commercial transport of goods or its charge.",
+          "ja": "貨物輸送・運賃。"
+        }
+      },
+      {
+        "word": "dispatch",
+        "note": {
+          "en": "Sending something off.",
+          "ja": "発送。"
+        }
+      },
+      {
+        "word": "delivery",
+        "note": {
+          "en": "Taking goods to a recipient.",
+          "ja": "配達、引渡し。"
+        }
+      },
+      {
+        "word": "carriage",
+        "note": {
+          "en": "Transport, especially in commercial usage.",
+          "ja": "運送。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From ship + -ing. The noun historically referred to ships collectively and maritime transportation; modern commercial use also covers sending goods by other means.",
+      "ja": "ship（船・発送する）＋ -ing。歴史的には船舶の集合や海上輸送を指し、現代の商業英語では他の手段による発送にも用いられる。"
+    },
+    "equivalents": {
+      "de": "Versand; Versandkosten; Schifffahrt",
+      "it": "spedizione; spese di spedizione; navigazione commerciale",
+      "fr": "expédition; frais de port; transport maritime",
+      "es": "envío; gastos de envío; transporte marítimo"
+    },
+    "collocations": {
+      "en": [
+        "free shipping",
+        "shipping costs",
+        "shipping address",
+        "shipping label",
+        "shipping and handling",
+        "international shipping",
+        "shipping options",
+        "shipping confirmation",
+        "shipping industry",
+        "shipping container"
+      ],
+      "ja": [
+        "free shipping — 送料無料",
+        "shipping costs — 送料",
+        "shipping address — 配送先住所",
+        "shipping label — 配送ラベル",
+        "shipping and handling — 送料・取扱手数料",
+        "international shipping — 国際配送",
+        "shipping options — 配送オプション",
+        "shipping confirmation — 発送確認",
+        "shipping industry — 海運業",
+        "shipping container — 輸送用コンテナ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The website offers free shipping on orders over $50.",
+        "Please enter your shipping address.",
+        "Shipping and handling are not included in the listed price.",
+        "International shipping may take several days.",
+        "The shipping industry plays a major role in global trade.",
+        "We are shipping the replacement part tomorrow."
+      ],
+      "ja": [
+        "The website offers free shipping on orders over $50. — そのサイトは50ドルを超える注文に送料無料を提供する。",
+        "Please enter your shipping address. — 配送先住所を入力してください。",
+        "Shipping and handling are not included in the listed price. — 表示価格には送料・取扱手数料が含まれていない。",
+        "International shipping may take several days. — 国際配送には数日かかることがある。",
+        "The shipping industry plays a major role in global trade. — 海運業は世界貿易で重要な役割を果たしている。",
+        "We are shipping the replacement part tomorrow. — 交換部品は明日発送する予定だ。"
+      ]
+    }
   }
 ]
