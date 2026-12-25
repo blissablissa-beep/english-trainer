@@ -6924,5 +6924,821 @@
         "The scale of the change was without precedent in the organization's history. — その変化の規模は組織の歴史上前例がなかった。"
       ]
     }
+  },
+  {
+    "id": "precedence",
+    "sid": "2026-03332",
+    "word": "precedence",
+    "level": "C2",
+    "freq": "uncommon",
+    "tags": [
+      "noun",
+      "formal",
+      "law",
+      "technology",
+      "protocol"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "uncountable (general)",
+      "forms": [
+        "precedence",
+        "precedency (rare variant)"
+      ],
+      "patterns": [
+        "take / have precedence over + noun",
+        "give precedence to + noun",
+        "the order of precedence",
+        "in order of precedence",
+        "operator precedence"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈpresədəns/",
+        "uk": "/ˈpresɪdəns/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the status of being considered or dealt with before something else",
+        "the ranking of people or things by importance, seniority or formal entitlement",
+        "a rule determining which operation, instruction or provision is applied first or given priority"
+      ],
+      "ja": [
+        "優先、優先権、優先されること",
+        "順位、序列、席次",
+        "（技術・法務等）優先順位、適用・演算の優先関係"
+      ]
+    },
+    "nuance": {
+      "en": "The common construction A takes precedence over B means A has priority; give precedence to A means prioritize A. Priority is a more general word for something important or urgent, while precedence often expresses an established relative ranking or rule. Precedent is an earlier example or judicial authority, not priority. In formal protocol, order of precedence determines relative ceremonial rank; in computing, operator precedence determines grouping of expressions, not necessarily the order in which operands are evaluated. In contracts, precedence clauses can resolve inconsistencies between documents or provisions; their interpretation depends on the wording and governing law. Do not confuse take precedence over with set a precedent.",
+      "ja": "A takes precedence over B はAがBに優先する、give precedence to A はAを優先する。priority は重要・緊急なものを広く表すが、precedence は相対的な順位や優先規則を表すことが多い。precedent は先例・判例であり優先順位ではない。儀礼の order of precedence は席次・序列。情報技術の operator precedence は式の結合の仕方を定めるもので、オペランドの評価順序そのものとは限らない。契約の優先条項は文書・規定の不整合を解決するために設けられることがあり、解釈は文言・準拠法による。take precedence over と set a precedent を混同しない。"
+    },
+    "minimal": {
+      "en": [
+        "precedence / precedent",
+        "precedence / priority",
+        "precedence / preference",
+        "precedence / seniority",
+        "precedence / supremacy",
+        "operator precedence / evaluation order"
+      ],
+      "ja": [
+        "precedence / precedent — 優先順位／前例・判例",
+        "precedence / priority — 相対的優先関係／優先事項・優先度",
+        "precedence / preference — 優先順位／好み・選好",
+        "precedence / seniority — 序列・優先／年功・先任",
+        "precedence / supremacy — 優先順位／最高位・至上性",
+        "operator precedence / evaluation order — 演算子の優先順位／評価順序"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "priority",
+        "note": {
+          "en": "being treated or considered first",
+          "ja": "優先"
+        }
+      },
+      {
+        "word": "primacy",
+        "note": {
+          "en": "the state of being first in importance",
+          "ja": "第一位、優位性"
+        }
+      },
+      {
+        "word": "rank",
+        "note": {
+          "en": "position in a hierarchy",
+          "ja": "順位、地位"
+        }
+      },
+      {
+        "word": "seniority",
+        "note": {
+          "en": "precedence based on length of service or status",
+          "ja": "先任・年功"
+        }
+      },
+      {
+        "word": "preeminence",
+        "note": {
+          "en": "superior importance or distinction",
+          "ja": "卓越・優越性"
+        }
+      },
+      {
+        "word": "order of priority",
+        "note": {
+          "en": "relative ranking for treatment",
+          "ja": "優先順位"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From precedent + -ence or Medieval Latin praecedentia, related to praecedere (go before), prae (before) + cedere (go). The sense of going before another developed into the right or priority to be first. Compare precedent, preceding and predecessor.",
+      "ja": "precedent ＋ -ence、または中世ラテン語 praecedentia に由来し、praecedere（prae「前に」＋ cedere「行く」）に関連。先行することから先に扱われる権利・優先順位へ発達。precedent、preceding、predecessor と比較。"
+    },
+    "equivalents": {
+      "de": "Vorrang / Rangfolge",
+      "it": "precedenza / priorità",
+      "fr": "préséance / priorité",
+      "es": "precedencia / prioridad"
+    },
+    "collocations": {
+      "en": [
+        "take precedence over",
+        "give precedence to",
+        "have precedence over",
+        "order of precedence",
+        "operator precedence",
+        "precedence rules",
+        "precedence clause",
+        "ceremonial precedence",
+        "establish an order of precedence"
+      ],
+      "ja": [
+        "take precedence over — 〜に優先する",
+        "give precedence to — 〜を優先する",
+        "have precedence over — 〜より優先される",
+        "order of precedence — 優先順位、席次",
+        "operator precedence — 演算子の優先順位",
+        "precedence rules — 優先規則",
+        "precedence clause — 優先条項",
+        "ceremonial precedence — 儀礼上の序列",
+        "establish an order of precedence — 優先順位を定める"
+      ]
+    },
+    "example": {
+      "en": [
+        "Safety takes precedence over convenience.",
+        "The agreement specifies an order of precedence for the contract documents.",
+        "The organizer arranged the seating according to the order of precedence.",
+        "The programmer checked the operator precedence rules.",
+        "The committee agreed to give precedence to urgent cases."
+      ],
+      "ja": [
+        "Safety takes precedence over convenience. — 安全は利便性に優先する。",
+        "The agreement specifies an order of precedence for the contract documents. — 契約は契約文書間の優先順位を定めている。",
+        "The organizer arranged the seating according to the order of precedence. — 主催者は儀礼上の序列に従って席を配置した。",
+        "The programmer checked the operator precedence rules. — プログラマーは演算子の優先順位の規則を確認した。",
+        "The committee agreed to give precedence to urgent cases. — 委員会は緊急案件を優先することで合意した。"
+      ]
+    }
+  },
+  {
+    "id": "preceding",
+    "sid": "2026-03333",
+    "word": "preceding",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "adjective",
+      "participle",
+      "formal",
+      "academic",
+      "law"
+    ],
+    "grammar": {
+      "pos": "adjective (usually attributive) / present participle",
+      "forms": [
+        "preceding",
+        "precede",
+        "preceded"
+      ],
+      "patterns": [
+        "the preceding + paragraph / chapter / year",
+        "the immediately preceding + noun",
+        "the preceding three months",
+        "events preceding + noun",
+        "preceding and following + noun"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/prɪˈsiːdɪŋ/",
+        "uk": "/prɪˈsiːdɪŋ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "coming before another item or event in time or order",
+        "occurring during a period before the reference point",
+        "present participle of precede, describing an act or state of coming before another"
+      ],
+      "ja": [
+        "先行する、前の、直前の（文脈による）",
+        "先立つ期間の、前の期間の",
+        "precede の現在分詞：〜に先行する、〜に先立つ"
+      ]
+    },
+    "nuance": {
+      "en": "As an adjective, preceding normally occurs before a noun: the preceding paragraph, the preceding year. It often refers to the immediately prior item in a defined sequence, but can cover a longer period, as in the preceding ten years. Previous is more general and common in everyday speech; prior is formal and need not mean immediately before; former often contrasts past status with present status or the first of two items. Preceding is not proceeding, the -ing form of proceed. In legal and technical drafting, the preceding claim points to a prior claim in the relevant sequence; the exact reference depends on the wording. The participial construction events preceding the filing is equivalent to events that preceded the filing.",
+      "ja": "形容詞では通常名詞前に置く（the preceding paragraph、the preceding year）。定められた系列の直前を指すことが多いが、the preceding ten years のように長い先行期間も表す。previous は一般的、prior は硬めで直前とは限らず、former は以前の地位・状態または二つのうち前者。proceed の -ing 形 proceeding と混同しない。法務・技術文書の preceding claim は関連する系列の先行請求項を示し、正確な参照範囲は文言次第。events preceding the filing は events that preceded the filing とほぼ同じ。"
+    },
+    "minimal": {
+      "en": [
+        "preceding / following",
+        "preceding / previous",
+        "preceding / prior",
+        "preceding / former",
+        "preceding / proceeding",
+        "preceding / antecedent"
+      ],
+      "ja": [
+        "preceding / following — 先行する／後続する",
+        "preceding / previous — 順序上前の／以前の",
+        "preceding / prior — 先行する／先立つ（直前とは限らない）",
+        "preceding / former — 前の順序・期間の／以前の地位・前者",
+        "preceding / proceeding — 先行する／進行中の・手続",
+        "preceding / antecedent — 先行する／先行する・先行事象"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "previous",
+        "note": {
+          "en": "coming or existing before",
+          "ja": "以前の"
+        }
+      },
+      {
+        "word": "prior",
+        "note": {
+          "en": "earlier in time or order",
+          "ja": "先立つ"
+        }
+      },
+      {
+        "word": "earlier",
+        "note": {
+          "en": "at a time before the reference point",
+          "ja": "より早い"
+        }
+      },
+      {
+        "word": "foregoing",
+        "note": {
+          "en": "mentioned earlier in a text",
+          "ja": "前述の"
+        }
+      },
+      {
+        "word": "antecedent",
+        "note": {
+          "en": "preceding in time or order; formal",
+          "ja": "先行する"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Precede + -ing. Precede derives from Latin praecedere (go before), prae + cedere. The present participle became an attributive adjective indicating a position in an earlier sequence. Compare preceding and succeeding.",
+      "ja": "precede ＋ -ing。precede はラテン語 praecedere（prae「前に」＋ cedere「行く」）に由来。現在分詞が名詞を修飾し、先行する順序上の位置を表す。preceding と succeeding を比較。"
+    },
+    "equivalents": {
+      "de": "vorhergehend / vorherig / vorangehend",
+      "it": "precedente",
+      "fr": "précédent",
+      "es": "precedente / anterior"
+    },
+    "collocations": {
+      "en": [
+        "the preceding paragraph",
+        "the preceding chapter",
+        "the immediately preceding sentence",
+        "the preceding year",
+        "the preceding three months",
+        "the preceding claim",
+        "events preceding the decision",
+        "the preceding step",
+        "preceding and following pages"
+      ],
+      "ja": [
+        "the preceding paragraph — 前の段落",
+        "the preceding chapter — 前の章",
+        "the immediately preceding sentence — 直前の文",
+        "the preceding year — 前年",
+        "the preceding three months — それに先立つ3か月",
+        "the preceding claim — 先行する請求項",
+        "events preceding the decision — 決定に先立つ出来事",
+        "the preceding step — 前の工程",
+        "preceding and following pages — 前後のページ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The term is defined in the preceding paragraph.",
+        "The company reviewed sales over the preceding twelve months.",
+        "The immediately preceding claim describes the supporting structure.",
+        "The report describes events preceding the announcement.",
+        "Each stage depends on the result of the preceding stage."
+      ],
+      "ja": [
+        "The term is defined in the preceding paragraph. — その用語は前の段落で定義されている。",
+        "The company reviewed sales over the preceding twelve months. — 会社はそれに先立つ12か月間の売上を確認した。",
+        "The immediately preceding claim describes the supporting structure. — 直前の請求項は支持構造について記載している。",
+        "The report describes events preceding the announcement. — 報告書は発表に先立つ出来事を記述している。",
+        "Each stage depends on the result of the preceding stage. — 各段階は前段階の結果に依存している。"
+      ]
+    }
+  },
+  {
+    "id": "unprecedented",
+    "sid": "2026-03334",
+    "word": "unprecedented",
+    "level": "C2",
+    "freq": "common",
+    "tags": [
+      "adjective",
+      "formal",
+      "news",
+      "business",
+      "history"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "unprecedented",
+        "precedented (rare opposite)"
+      ],
+      "patterns": [
+        "an unprecedented + noun",
+        "on an unprecedented scale",
+        "at an unprecedented level / rate",
+        "be unprecedented in + period / field",
+        "virtually / almost unprecedented"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ʌnˈpresədentɪd/",
+        "uk": "/ʌnˈpresɪdentɪd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "having no known earlier instance of the same kind in a relevant context",
+        "of a scale, degree or nature not previously experienced or recorded"
+      ],
+      "ja": [
+        "前例のない、かつてない",
+        "空前の、未曾有の、従来に例のない規模・程度の"
+      ]
+    },
+    "nuance": {
+      "en": "Unprecedented is stronger than unusual or rare: it makes a claim that no comparable prior instance exists within the relevant scope. It can describe positive or negative developments, and refers to novelty of occurrence or extent rather than necessarily an all-time global first. Specify the comparison: unprecedented in the company's history. Unparalleled emphasizes lack of an equal, extraordinary unusual degree, and novel newness or originality. In patent terminology novel and inventive have specialized meanings; unprecedented is not a substitute for a finding of novelty or inventive step. Avoid using the word simply as an intensifier if historical evidence is lacking. It does not mean unexpected: an expected event can still be unprecedented.",
+      "ja": "unusual や rare より強く、関連する範囲内に比較できる先例がないという主張。良い変化にも悪い変化にも用い、必ずしも世界史上初という意味ではない。unprecedented in the company's history のように比較範囲を明示できる。unparalleled は匹敵するものがない、extraordinary は程度が並外れる、novel は新しさ・独創性。特許用語 novel・inventive には専門的意味があり、unprecedented は新規性・進歩性の判断に代わるものではない。歴史的裏付けなしに単なる強調語として使うのは避ける。unexpected（予想外）とは異なり、予想された出来事でも前例がない場合はある。"
+    },
+    "minimal": {
+      "en": [
+        "unprecedented / unusual",
+        "unprecedented / unexpected",
+        "unprecedented / unparalleled",
+        "unprecedented / historic",
+        "unprecedented / novel",
+        "unprecedented / record-breaking"
+      ],
+      "ja": [
+        "unprecedented / unusual — 前例のない／通常と異なる",
+        "unprecedented / unexpected — 前例のない／予想外の",
+        "unprecedented / unparalleled — 前例のない／比類のない",
+        "unprecedented / historic — 前例のない／歴史的に重要な",
+        "unprecedented / novel — かつて例がない／新しい、斬新な",
+        "unprecedented / record-breaking — 前例のない／過去の記録を更新する"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "without precedent",
+        "note": {
+          "en": "having no comparable earlier instance",
+          "ja": "前例のない"
+        }
+      },
+      {
+        "word": "unheard-of",
+        "note": {
+          "en": "not previously known; often emphatic",
+          "ja": "前代未聞の"
+        }
+      },
+      {
+        "word": "unparalleled",
+        "note": {
+          "en": "having no equal in relevant respects",
+          "ja": "比類のない"
+        }
+      },
+      {
+        "word": "unexampled",
+        "note": {
+          "en": "without an earlier example; formal",
+          "ja": "先例のない"
+        }
+      },
+      {
+        "word": "never-before-seen",
+        "note": {
+          "en": "not observed previously",
+          "ja": "従来見られなかった"
+        }
+      },
+      {
+        "word": "extraordinary",
+        "note": {
+          "en": "very unusual or remarkable",
+          "ja": "並外れた"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Un- (not) + precedented, historically the participial form of the now rare verb precedent (provide an earlier example). Recorded in the seventeenth century. Precedent ultimately derives from Latin praecedere (go before), via its present participle. The modern adjective literally signifies having no prior example.",
+      "ja": "un-（否定）＋ precedented（歴史的には現在まれな動詞 precedent「先例を与える」の分詞形）。17世紀に用例がある。precedent は現在分詞を経てラテン語 praecedere（前に行く）に由来。現代の形容詞は文字どおり先例がないことを意味する。"
+    },
+    "equivalents": {
+      "de": "beispiellos / noch nie dagewesen",
+      "it": "senza precedenti / inedito",
+      "fr": "sans précédent / inédit",
+      "es": "sin precedentes / inédito"
+    },
+    "collocations": {
+      "en": [
+        "unprecedented scale",
+        "unprecedented demand",
+        "unprecedented growth",
+        "unprecedented levels",
+        "an unprecedented step",
+        "an unprecedented situation",
+        "unprecedented challenges",
+        "virtually unprecedented",
+        "unprecedented in its history"
+      ],
+      "ja": [
+        "unprecedented scale — 前例のない規模",
+        "unprecedented demand — かつてない需要",
+        "unprecedented growth — 空前の成長",
+        "unprecedented levels — 未曾有の水準",
+        "an unprecedented step — 前例のない措置",
+        "an unprecedented situation — 前例のない状況",
+        "unprecedented challenges — かつてない課題",
+        "virtually unprecedented — ほぼ前例のない",
+        "unprecedented in its history — その歴史上前例のない"
+      ]
+    },
+    "example": {
+      "en": [
+        "The exhibition attracted an unprecedented number of visitors for the museum.",
+        "The organization faced challenges on an unprecedented scale.",
+        "The historian questioned whether the change was truly unprecedented.",
+        "The company experienced unprecedented demand for its new product.",
+        "An unprecedented design is not necessarily an effective one."
+      ],
+      "ja": [
+        "The exhibition attracted an unprecedented number of visitors for the museum. — その展覧会は同館にとって前例のない数の来館者を集めた。",
+        "The organization faced challenges on an unprecedented scale. — その組織はかつてない規模の課題に直面した。",
+        "The historian questioned whether the change was truly unprecedented. — 歴史家はその変化が本当に前例のないものか疑問を呈した。",
+        "The company experienced unprecedented demand for its new product. — 会社は新製品についてかつてない需要を経験した。",
+        "An unprecedented design is not necessarily an effective one. — 前例のない設計が必ずしも効果的とは限らない。"
+      ]
+    }
+  },
+  {
+    "id": "proceed",
+    "sid": "2026-03335",
+    "word": "proceed",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "verb",
+      "general",
+      "formal",
+      "law",
+      "business"
+    ],
+    "grammar": {
+      "pos": "verb",
+      "transitivity": "intransitive",
+      "forms": [
+        "proceed",
+        "proceeds",
+        "proceeded (past / past participle)",
+        "proceeding"
+      ],
+      "patterns": [
+        "proceed with + noun",
+        "proceed to + place",
+        "proceed to do something",
+        "proceed from + source (formal)",
+        "proceed against + person (legal)",
+        "How should we proceed?"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/proʊˈsiːd/",
+        "uk": "/prəˈsiːd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to continue or go ahead with an activity, plan, or process",
+        "to move forward to a place or stage",
+        "to go on to perform a further action",
+        "to originate from a source (formal)",
+        "to take legal action against someone (legal)"
+      ],
+      "ja": [
+        "（計画・作業・手続などを）続行する、進める",
+        "（場所・次の段階へ）進む",
+        "続いて～する",
+        "（原因・源から）生じる、由来する",
+        "（人に対し）法的手続を進める"
+      ]
+    },
+    "nuance": {
+      "en": "A relatively formal verb focusing on moving ahead, often after a decision, interruption or completed step. Proceed with introduces the activity; proceed to introduces a destination or, before an infinitive, the next action. It is normally intransitive: proceed with the plan, not proceed the plan. Proceed to do can also highlight an unexpected or irritating next action. In legal contexts proceed against means to pursue legal action, without specifying a particular remedy. Do not confuse precede (come before) or proceeds (plural noun: money received).",
+      "ja": "決定・中断・一段階の終了などを踏まえて先に進むことを表す、比較的硬めの自動詞。proceed with は進める対象、proceed to は行き先または次の行為を導く。proceed the plan ではなく proceed with the plan。proceed to do は意外・不快な次の行為を描写することもある。法律では proceed against が相手に対する法的手続を進める意。precede（先行する）や proceeds（収益・売却代金）の名詞とは区別。"
+    },
+    "minimal": {
+      "en": [
+        "We decided to proceed with the application.",
+        "After introducing herself, she proceeded to explain the proposal.",
+        "A short introduction precedes the discussion.",
+        "The proceeds from the sale were donated."
+      ],
+      "ja": [
+        "We decided to proceed with the application. — 出願を進めることにした。",
+        "After introducing herself, she proceeded to explain the proposal. — 自己紹介の後、続いて提案を説明した。",
+        "A short introduction precedes the discussion. — 短い導入が議論に先行する（precede）。",
+        "The proceeds from the sale were donated. — 売却代金は寄付された（名詞 proceeds）。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "continue",
+        "note": {
+          "en": "Emphasizes keeping an activity going.",
+          "ja": "活動を続ける。"
+        }
+      },
+      {
+        "word": "go ahead",
+        "note": {
+          "en": "Natural in conversation; often implies permission or a decision.",
+          "ja": "口語的な実行・許可。"
+        }
+      },
+      {
+        "word": "advance",
+        "note": {
+          "en": "Emphasizes forward movement or development.",
+          "ja": "前進・発展。"
+        }
+      },
+      {
+        "word": "progress",
+        "note": {
+          "en": "Emphasizes improvement or movement towards a goal.",
+          "ja": "進捗・進展。"
+        }
+      },
+      {
+        "word": "precede",
+        "note": {
+          "en": "Means to come before, not to move forward.",
+          "ja": "時間・順序で先行する。"
+        }
+      },
+      {
+        "word": "process",
+        "note": {
+          "en": "As a verb, means to handle or treat something.",
+          "ja": "処理する（他動詞として使える）。"
+        }
+      },
+      {
+        "word": "ensue",
+        "note": {
+          "en": "Means to happen afterwards, often as a consequence.",
+          "ja": "結果として後に起こる。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin procedere, from pro- (forward) + cedere (go, yield); its past participle processus is the source of process. Compare precede (prae-, before) and succeed (sub-, following).",
+      "ja": "ラテン語 procedere（前へ進む）に由来。pro-（前方へ）＋ cedere（行く・譲る）。過去分詞 processus は process の語源。precede の prae-（前に）、succeed の sub- と同系統。"
+    },
+    "equivalents": {
+      "de": "fortfahren; vorgehen; weitergehen",
+      "it": "procedere; proseguire",
+      "fr": "procéder; poursuivre; avancer",
+      "es": "proceder; continuar; avanzar"
+    },
+    "collocations": {
+      "en": [
+        "proceed with caution",
+        "proceed with the application",
+        "proceed as planned",
+        "proceed to the next stage",
+        "proceed to explain",
+        "proceed without delay",
+        "proceed to the gate",
+        "proceed against the defendant",
+        "permission to proceed"
+      ],
+      "ja": [
+        "proceed with caution — 慎重に進める",
+        "proceed with the application — 申請・出願を進める",
+        "proceed as planned — 予定どおり進む",
+        "proceed to the next stage — 次の段階に進む",
+        "proceed to explain — 続いて説明する",
+        "proceed without delay — 遅滞なく進める",
+        "proceed to the gate — 搭乗口に進む",
+        "proceed against the defendant — 被告に対する法的手続を進める",
+        "permission to proceed — 続行する許可"
+      ]
+    },
+    "example": {
+      "en": [
+        "Once we receive your approval, we can proceed with the filing.",
+        "Passengers are requested to proceed to Gate 12.",
+        "She thanked the audience and proceeded to outline her findings.",
+        "How should we proceed if the negotiations fail?",
+        "The claimant may choose to proceed against the company.",
+        "Much of the confusion proceeds from a misunderstanding of the term."
+      ],
+      "ja": [
+        "Once we receive your approval, we can proceed with the filing. — ご承認をいただき次第、出願手続を進められます。",
+        "Passengers are requested to proceed to Gate 12. — 乗客の皆様は12番搭乗口へお進みください。",
+        "She thanked the audience and proceeded to outline her findings. — 彼女は聴衆に感謝し、続いて研究成果を概説した。",
+        "How should we proceed if the negotiations fail? — 交渉が決裂したら、どのように進めるべきだろうか。",
+        "The claimant may choose to proceed against the company. — 申立人は当該企業に対して法的手続を進めることを選択できる。",
+        "Much of the confusion proceeds from a misunderstanding of the term. — 混乱の多くはその用語の誤解に由来する。"
+      ]
+    }
+  },
+  {
+    "id": "proceeding",
+    "sid": "2026-03336",
+    "word": "proceeding",
+    "level": "C1",
+    "freq": "uncommon",
+    "tags": [
+      "noun",
+      "participle",
+      "law",
+      "formal",
+      "grammar"
+    ],
+    "grammar": {
+      "pos": "noun; verb (present participle / gerund)",
+      "countability": "countable (legal noun); plural proceedings",
+      "forms": [
+        "proceeding",
+        "proceedings (plural noun)",
+        "proceed (base verb)"
+      ],
+      "patterns": [
+        "a legal proceeding",
+        "a proceeding before + tribunal / authority",
+        "in the course of a proceeding",
+        "before proceeding with + noun",
+        "proceeding to + noun / infinitive"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/proʊˈsiːdɪŋ/",
+        "uk": "/prəˈsiːdɪŋ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a formal legal action or process before a court or other competent authority",
+        "a particular formal step within a legal process (depending on context)",
+        "continuing or moving forward (present participle / gerund of proceed)"
+      ],
+      "ja": [
+        "（可算名詞）裁判・審判などの法的手続、事件",
+        "（文脈により）法的手続の個別段階",
+        "（現在分詞・動名詞）進む、続行すること"
+      ]
+    },
+    "nuance": {
+      "en": "As a countable legal noun, a proceeding may denote an entire case or formal action, or a particular procedural step; it does not necessarily mean just one hearing. Proceedings is more usual when referring collectively to formal legal activity, a series of events or published conference records. Procedure instead refers to the prescribed method or steps. In before proceeding, the word is a gerund, not the legal noun; proceeding with the application similarly belongs to the verb proceed. Contrast preceding (coming before) and proceeding (going ahead).",
+      "ja": "可算の法律名詞 a proceeding は、事件・正式な手続全体、または手続の個別段階を指し得る。一回の審理だけを意味するわけではない。法律手続を集合的に、あるいは一連の出来事や会議論文集をいう場合は proceedings が一般的。procedure は決められた手順・方法を指す。before proceeding は動名詞、proceeding with the application は動詞 proceed の用法。preceding（先行する）との綴り・方向の違いにも注意。"
+    },
+    "minimal": {
+      "en": [
+        "A separate proceeding may be necessary.",
+        "The proceedings were stayed.",
+        "Check the details before proceeding.",
+        "The preceding paragraph defines the term."
+      ],
+      "ja": [
+        "A separate proceeding may be necessary. — 別個の法的手続が必要になる場合がある。",
+        "The proceedings were stayed. — 手続は停止された。",
+        "Check the details before proceeding. — 先に進む前に詳細を確認すること。",
+        "The preceding paragraph defines the term. — 直前の段落がその用語を定義している。"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "legal action",
+        "note": {
+          "en": "A formal attempt to enforce or protect legal rights.",
+          "ja": "権利の実現・保護を求める法的措置。"
+        }
+      },
+      {
+        "word": "case",
+        "note": {
+          "en": "A matter brought before a court or tribunal.",
+          "ja": "裁判所・審判機関に係属する事件。"
+        }
+      },
+      {
+        "word": "hearing",
+        "note": {
+          "en": "A session at which arguments or evidence are heard.",
+          "ja": "審理・聴聞の一回の場。"
+        }
+      },
+      {
+        "word": "procedure",
+        "note": {
+          "en": "The method or rules followed, rather than the action itself.",
+          "ja": "手続のやり方・規則。"
+        }
+      },
+      {
+        "word": "proceedings",
+        "note": {
+          "en": "Plural noun for formal activity or conference records.",
+          "ja": "手続全般・議事・学会論文集。"
+        }
+      },
+      {
+        "word": "preceding",
+        "note": {
+          "en": "Coming before; not continuing forward.",
+          "ja": "先行する、直前の。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Proceed + -ing; proceed ultimately comes from Latin procedere (pro-, forward + cedere, go). The legal noun developed from the sense of action or manner of proceeding.",
+      "ja": "proceed（進む）＋ -ing。proceed はラテン語 procedere（pro- 前方へ＋ cedere 行く）に由来。進行する行為・進め方の意味から法律上の名詞用法が発達した。"
+    },
+    "equivalents": {
+      "de": "Verfahren; Fortfahren",
+      "it": "procedimento; procedere",
+      "fr": "instance; procédure; poursuite",
+      "es": "procedimiento; proceso; continuación"
+    },
+    "collocations": {
+      "en": [
+        "a civil proceeding",
+        "a judicial proceeding",
+        "an administrative proceeding",
+        "a separate proceeding",
+        "a pending proceeding",
+        "initiate a proceeding",
+        "a proceeding before the patent office",
+        "before proceeding",
+        "proceeding with the investigation"
+      ],
+      "ja": [
+        "a civil proceeding — 民事手続",
+        "a judicial proceeding — 司法手続",
+        "an administrative proceeding — 行政手続",
+        "a separate proceeding — 別個の手続",
+        "a pending proceeding — 係属中の手続",
+        "initiate a proceeding — 手続を開始する",
+        "a proceeding before the patent office — 特許庁における手続",
+        "before proceeding — 先に進む前に",
+        "proceeding with the investigation — 調査を進めていること"
+      ]
+    },
+    "example": {
+      "en": [
+        "The dispute may be resolved in a separate administrative proceeding.",
+        "The applicant was allowed to submit evidence in the proceeding.",
+        "The court dismissed the proceeding on procedural grounds.",
+        "Please confirm the applicant’s name before proceeding with the filing.",
+        "The negotiations are proceeding more slowly than expected.",
+        "The parties agreed to stay the proceeding pending the outcome of another case."
+      ],
+      "ja": [
+        "The dispute may be resolved in a separate administrative proceeding. — その紛争は別個の行政手続で解決される場合がある。",
+        "The applicant was allowed to submit evidence in the proceeding. — 出願人は当該手続で証拠を提出することを認められた。",
+        "The court dismissed the proceeding on procedural grounds. — 裁判所は手続上の理由から当該事件を退けた。",
+        "Please confirm the applicant’s name before proceeding with the filing. — 出願を進める前に出願人名を確認してください。",
+        "The negotiations are proceeding more slowly than expected. — 交渉は予想よりもゆっくり進んでいる。",
+        "The parties agreed to stay the proceeding pending the outcome of another case. — 当事者は別件の結果が出るまで当該手続を停止することに合意した。"
+      ]
+    }
   }
 ]
