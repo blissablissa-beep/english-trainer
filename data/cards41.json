@@ -1239,5 +1239,387 @@
         "The paperwork seemed to send us round a bureaucratic merry-go-round. — 書類手続のせいで私たちは官僚的な堂々巡りに陥ったようだった。"
       ]
     }
+  },
+  {
+    "id": "day-off",
+    "sid": "2026-03353",
+    "word": "day off",
+    "level": "A2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "phrase",
+      "core",
+      "daily",
+      "business",
+      "workplace"
+    ],
+    "grammar": {
+      "pos": "noun phrase",
+      "countability": "countable",
+      "forms": [
+        "a day off",
+        "days off (plural)"
+      ],
+      "patterns": [
+        "have / take / get a day off",
+        "have / take + number + days off",
+        "on my / your day off",
+        "a day off work / school",
+        "take the day off",
+        "I have Friday off. / I'm off on Friday."
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌdeɪ ˈɔːf/ (also /ˌdeɪ ˈɑːf/)",
+        "uk": "/ˌdeɪ ˈɒf/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a day when someone is free from their usual work, school or routine duties",
+        "a day away from a regular activity for rest or personal reasons, whether scheduled or specially arranged"
+      ],
+      "ja": [
+        "（仕事・学校・日常の義務からの）休みの日、休日",
+        "定休日、休養日、個人的な理由で取る一日の休み"
+      ]
+    },
+    "nuance": {
+      "en": "A day off focuses on someone being free from their ordinary duties for a particular day. It can be a regular day off, a day arranged individually, or a public holiday on which that person does not work. It does not imply a vacation trip, and it does not specify whether the day is paid. Have a day off describes having the free day; take a day off emphasizes choosing or arranging to be away; get a day off emphasizes being given or obtaining it. Take the day off generally refers to a particular day. The noun day is pluralized, so two days off, not two day offs. As a standalone noun phrase, day off is written with a space. The related patterns I'm off today and I have tomorrow off are common conversational equivalents. On my day off means during that free day; off today describes one's schedule. Holiday can be an official festive day or a British vacation; vacation is especially American for a longer period of leisure or leave, although a vacation need not involve travel. Time off covers a period of varying length, including part of a day. A weekday can be a day off, and a weekend can be a working day for some people.",
+      "ja": "day off は特定の日に通常の仕事・学校などの義務から解放されていることに焦点を当てる。シフト上の定休、個人的に取った休み、その人が働かない祝日などを含む。旅行を含意せず、有給か無給かも語自体では決まらない。have a day off は休みがある、take a day off は自分で休みを取る、get a day off は休みを与えられる・得る点が中心。take the day off は特定の日を休みにする。複数形は day を複数にして days off（day offs ではない）。名詞句としては通常スペースで表記する。I'm off today（今日は休み）、I have tomorrow off（明日は休み）も自然な会話表現。on my day off は休日に、off today は今日の勤務状況を表す。holiday は祝日・英語の休暇、vacation は特に米語でまとまった休暇などを指し、旅行は必須ではない。time off は半日など長さを限定しない休み。平日でも day off になり得るし、週末に働く人もいる。"
+    },
+    "minimal": {
+      "en": [
+        "a day off / days off",
+        "have a day off / take a day off",
+        "day off / public holiday",
+        "day off / vacation",
+        "day off / time off",
+        "day off / sick day",
+        "day off / weekend",
+        "on my day off / I'm off today."
+      ],
+      "ja": [
+        "a day off / days off — 一日の休み／複数日の休み",
+        "have a day off / take a day off — 休みがある／休みを取る",
+        "day off / public holiday — 個人の休みの日／公的な祝日",
+        "day off / vacation — 休みの日／休暇全般・まとまった休暇",
+        "day off / time off — 一日単位の休み／長さを問わない休み時間",
+        "day off / sick day — 休みの日一般／病気を理由とする休みの日",
+        "day off / weekend — 休みの日（曜日を問わない）／週末",
+        "on my day off / I'm off today. — 休みの日に／今日は休みだ"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "day of rest",
+        "note": {
+          "en": "A day devoted to resting or free from usual work.",
+          "ja": "休養日、休息日。"
+        }
+      },
+      {
+        "word": "time off",
+        "note": {
+          "en": "Time away from usual duties of any length.",
+          "ja": "長さを問わない休み。"
+        }
+      },
+      {
+        "word": "leave",
+        "note": {
+          "en": "Authorized absence from work, not necessarily for leisure.",
+          "ja": "許可された休暇・休職。"
+        }
+      },
+      {
+        "word": "rest day",
+        "note": {
+          "en": "A scheduled day of rest, often in work or training.",
+          "ja": "定期的な休養日（仕事・運動など）。"
+        }
+      },
+      {
+        "word": "holiday",
+        "note": {
+          "en": "A festive or official day, or leisure period in British English.",
+          "ja": "祝日・英語の休暇。"
+        }
+      },
+      {
+        "word": "personal day",
+        "note": {
+          "en": "A day of leave for personal matters, especially US workplaces.",
+          "ja": "個人的な用事のための休暇日（主に米）。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A transparent English phrase from day (Old English dæg) and off, historically related to of and used here with the sense of being away from work or duty. Compare off duty, have the afternoon off and time off. The grammatical head is day, which explains days off.",
+      "ja": "day（古英語 dæg）＋ off の句。off は歴史的に of と関連し、ここでは仕事・義務から離れた状態を示す。off duty（非番）、have the afternoon off（午後が休み）、time off と比較。中心語は day なので複数形は days off。"
+    },
+    "equivalents": {
+      "de": "freier Tag; einen Tag frei haben",
+      "it": "giorno libero; giorno di riposo",
+      "fr": "jour de congé; jour de repos",
+      "es": "día libre; día de descanso"
+    },
+    "collocations": {
+      "en": [
+        "have a day off",
+        "take a day off",
+        "take the day off",
+        "get a day off",
+        "on my day off",
+        "a regular day off",
+        "a well-deserved day off",
+        "two consecutive days off",
+        "a day off work",
+        "ask for a day off",
+        "have Friday off"
+      ],
+      "ja": [
+        "have a day off — 休みの日がある",
+        "take a day off — 一日休みを取る",
+        "take the day off — その日を休みにする",
+        "get a day off — 一日の休みを得る",
+        "on my day off — 自分の休みの日に",
+        "a regular day off — 定期的な休みの日",
+        "a well-deserved day off — 当然の休息日",
+        "two consecutive days off — 二日連続の休み",
+        "a day off work — 仕事を休む一日",
+        "ask for a day off — 一日の休みを申し出る",
+        "have Friday off — 金曜日が休みである"
+      ]
+    },
+    "example": {
+      "en": [
+        "Wednesday is my regular day off.",
+        "I'm taking a day off next week to spend time with my family.",
+        "What do you usually do on your days off?",
+        "I have two consecutive days off this week.",
+        "Are you working tomorrow, or do you have the day off?",
+        "I had the afternoon off, but it wasn't a full day off.",
+        "I spent my day off reading and running errands."
+      ],
+      "ja": [
+        "Wednesday is my regular day off. — 水曜日はぼくの定休日だ。",
+        "I'm taking a day off next week to spend time with my family. — 来週は家族と過ごすために一日休みを取る予定だ。",
+        "What do you usually do on your days off? — 休みの日は普段何をしているの？",
+        "I have two consecutive days off this week. — 今週は二日連続の休みがある。",
+        "Are you working tomorrow, or do you have the day off? — 明日は仕事？それとも休み？",
+        "I had the afternoon off, but it wasn't a full day off. — 午後は休みだったが、丸一日の休みではなかった。",
+        "I spent my day off reading and running errands. — 休みの日は読書や用事を済ませて過ごした。"
+      ]
+    }
+  },
+  {
+    "id": "vacation",
+    "sid": "2026-03354",
+    "word": "vacation",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "core",
+      "daily",
+      "travel",
+      "workplace",
+      "law"
+    ],
+    "grammar": {
+      "pos": "noun / verb (mainly US); attributive noun",
+      "countability": "countable / uncountable (noun); often uncountable for leave generally",
+      "transitivity": "intransitive (verb)",
+      "forms": [
+        "vacation",
+        "vacations",
+        "vacationed (past / past participle)",
+        "vacationing",
+        "vacationer (person)"
+      ],
+      "patterns": [
+        "go / be on vacation",
+        "take / have a vacation",
+        "a two-week vacation",
+        "take vacation (leave generally, mainly US)",
+        "vacation in / at + place (verb)",
+        "vacation + noun (days / time / home)",
+        "vacation of + order / judgment (formal legal noun)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/veɪˈkeɪʃən/ (also /vəˈkeɪʃən/)",
+        "uk": "/veɪˈkeɪʃən/ (also /vəˈkeɪʃən/)"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(mainly US) a period free from normal work, used for rest, recreation or travel",
+        "a scheduled break in school, university or court activity",
+        "time away from work available or granted to an employee",
+        "(verb, mainly US) to spend a period of leisure away from one's usual routine",
+        "(formal or legal noun) an act of vacating, such as setting aside a judgment"
+      ],
+      "ja": [
+        "（主に米）休暇、旅行・休養のための休み",
+        "学校・大学の長期休み、裁判所などの休廷期間",
+        "（特に米）勤務先で付与される休暇、休暇時間・日数",
+        "（動詞・主に米）休暇を過ごす、休暇旅行をする",
+        "（硬め・法律）明け渡し、判決などの取消し・破棄（文脈による）"
+      ]
+    },
+    "nuance": {
+      "en": "Vacation is the ordinary American English counterpart of British holiday in the leisure sense, while American holiday commonly denotes a festive or official day. Vacation is not restricted to travel: a vacation at home is possible (staycation emphasizes staying at or near home). A vacation can be short or long; day off focuses on an individual day free from work rather than a leisure period. On vacation is the standard idiom, and on a vacation is also possible when referring to a particular trip. Countable a vacation refers to an individual period or trip, while vacation time and take vacation concern leave as an entitlement or general activity. Paid vacation explicitly indicates payment; vacation alone does not guarantee that it is paid. British vacation remains common in university or court contexts even though holiday is usual for a leisure trip. Vacation as an intransitive verb means spend a vacation (vacationed, vacationing); vacate is a separate verb meaning leave a place, make it empty, or set aside a legal decision. A rare formal noun sense of vacation names the act of vacating, as in vacation of a judgment, not leisure in that context. Compare annual leave, time off, break, sabbatical and public holiday. The related colloquial American form vacay is informal.",
+      "ja": "米語でレジャー休暇を表す一般的な語で、英語の holiday に対応。米語の holiday は祝日・祭日が中心。旅行は必須ではなく、自宅で過ごす休暇も vacation（staycation は自宅・近場で過ごす休暇を強調）。長短は問わず、day off は休みの一日そのものに焦点。定型表現は on vacation で、特定の旅行なら on a vacation も可。a vacation は個別の休暇・旅行、vacation time / take vacation は休暇時間・休暇取得一般。paid vacation と言えば有給だが vacation 単体では有給と決まらない。英国でも大学や裁判所の休みを指す vacation は使われるが、旅行休暇には holiday が通常。自動詞 vacation は休暇を過ごす（vacationed, vacationing）。別動詞 vacate は場所を明け渡す・空ける、法的判断を取り消すなど。硬めの名詞 vacation には明け渡し・取消しの行為という用法もあり、vacation of a judgment は休暇ではない。annual leave、time off、break、sabbatical、public holiday と比較。米口語 vacay はくだけた略語。"
+    },
+    "minimal": {
+      "en": [
+        "vacation (US) / holiday (UK)",
+        "vacation / public holiday",
+        "vacation / day off",
+        "vacation / annual leave",
+        "vacation / staycation",
+        "vacation / sabbatical",
+        "vacation (verb) / vacate (verb)",
+        "on vacation / on holiday"
+      ],
+      "ja": [
+        "vacation (US) / holiday (UK) — 休暇・旅行（米）／休暇・旅行（英）",
+        "vacation / public holiday — 休暇／公的な祝日",
+        "vacation / day off — 休暇一般／一日の休み",
+        "vacation / annual leave — 休暇一般／年次休暇制度・付与された休暇",
+        "vacation / staycation — 休暇／自宅・近場で過ごす休暇",
+        "vacation / sabbatical — 休暇／研究・職業上の長期休暇など",
+        "vacation (verb) / vacate (verb) — 休暇を過ごす／明け渡す、空ける、取り消す",
+        "on vacation / on holiday — 休暇中（主に米）／休暇中（主に英）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "holiday",
+        "note": {
+          "en": "The ordinary British term for a leisure vacation; also an official festive day.",
+          "ja": "英語の休暇、または祝日。"
+        }
+      },
+      {
+        "word": "break",
+        "note": {
+          "en": "A pause or period away from usual activity.",
+          "ja": "休憩・中断期間・休暇。"
+        }
+      },
+      {
+        "word": "time off",
+        "note": {
+          "en": "Time away from work or duties, of any length.",
+          "ja": "長さを問わない休み。"
+        }
+      },
+      {
+        "word": "annual leave",
+        "note": {
+          "en": "Regular yearly allowance of leave from employment.",
+          "ja": "年次休暇。"
+        }
+      },
+      {
+        "word": "getaway",
+        "note": {
+          "en": "A short leisure trip away from everyday life.",
+          "ja": "気晴らしの小旅行。"
+        }
+      },
+      {
+        "word": "recess",
+        "note": {
+          "en": "A scheduled suspension of activity, especially in institutions.",
+          "ja": "学校・議会・裁判所などの休み。"
+        }
+      },
+      {
+        "word": "staycation",
+        "note": {
+          "en": "A vacation spent at home or nearby.",
+          "ja": "自宅・近場で過ごす休暇。"
+        }
+      },
+      {
+        "word": "vacatur",
+        "note": {
+          "en": "A specialist legal noun referring to the setting aside of a decision.",
+          "ja": "法律用語で判断の取消し・破棄。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Late Middle English vacacioun, through Old French vacacion and from Latin vacatio (release from duty, leisure), related to vacare (be empty, free or at leisure). The semantic link is being free from occupation or obligations. The modern US leisure sense developed later. Vacant, vacancy, vacate and vacuum share the Latin family; vacation as a verb was formed from the noun.",
+      "ja": "中英語後期 vacacioun、古フランス語 vacacion、ラテン語 vacatio（義務からの解放・余暇）に由来。vacare（空いている、自由である、余暇がある）と関連し、職務や義務から解放されるという意味が中心。現代米語の旅行休暇の意味は後に発展。vacant（空いた）、vacancy（空き）、vacate（明け渡す）、vacuum（真空）と同じラテン語系統。動詞 vacation は名詞から派生。"
+    },
+    "equivalents": {
+      "de": "Urlaub; Ferien; Gerichtsferien",
+      "it": "vacanza; ferie; sospensione delle attività",
+      "fr": "vacances; congé",
+      "es": "vacaciones; receso"
+    },
+    "collocations": {
+      "en": [
+        "go on vacation",
+        "be on vacation",
+        "take a vacation",
+        "summer vacation",
+        "a two-week vacation",
+        "paid vacation",
+        "vacation days",
+        "vacation time",
+        "vacation plans",
+        "vacation home",
+        "vacation in Italy",
+        "court vacation",
+        "vacation of a judgment"
+      ],
+      "ja": [
+        "go on vacation — 休暇に出かける（米）",
+        "be on vacation — 休暇中である（米）",
+        "take a vacation — 休暇を取る",
+        "summer vacation — 夏休み",
+        "a two-week vacation — 二週間の休暇",
+        "paid vacation — 有給休暇",
+        "vacation days — 休暇日数・休暇日",
+        "vacation time — 休暇時間・付与された休暇",
+        "vacation plans — 休暇の計画",
+        "vacation home — 別荘、休暇用住宅",
+        "vacation in Italy — イタリアで休暇を過ごす",
+        "court vacation — 裁判所の休廷期間",
+        "vacation of a judgment — 判決の取消し・破棄（法律用語）"
+      ]
+    },
+    "example": {
+      "en": [
+        "We're going on vacation in January.",
+        "I used two vacation days to make a long weekend.",
+        "The children are looking forward to summer vacation.",
+        "She spent her vacation at home rather than traveling.",
+        "They vacationed in the mountains last year.",
+        "The university library has shorter opening hours during the vacation.",
+        "Counsel requested the vacation of the judgment.",
+        "I'm on vacation this week, but Monday is normally my day off."
+      ],
+      "ja": [
+        "We're going on vacation in January. — 一月に休暇旅行に行く予定だ（米）。",
+        "I used two vacation days to make a long weekend. — 休暇を二日使って長めの連休にした。",
+        "The children are looking forward to summer vacation. — 子どもたちは夏休みを楽しみにしている。",
+        "She spent her vacation at home rather than traveling. — 彼女は旅行せず、自宅で休暇を過ごした。",
+        "They vacationed in the mountains last year. — 彼らは昨年山で休暇を過ごした（動詞用法）。",
+        "The university library has shorter opening hours during the vacation. — 大学図書館は休暇期間中、開館時間が短くなる。",
+        "Counsel requested the vacation of the judgment. — 代理人は判決の取消しを求めた（法律用法）。",
+        "I'm on vacation this week, but Monday is normally my day off. — 今週は休暇中だが、普段は月曜日が定休日だ。"
+      ]
+    }
   }
 ]
