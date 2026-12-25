@@ -1,1 +1,397 @@
-[]
+[
+  {
+    "id": "christmas",
+    "sid": "2026-03346",
+    "word": "Christmas",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "core",
+      "daily",
+      "culture",
+      "religion",
+      "seasonal"
+    ],
+    "grammar": {
+      "pos": "noun (proper noun); attributive noun",
+      "countability": "usually uncountable as festival name; countable for particular celebrations",
+      "forms": [
+        "Christmas",
+        "Christmases (plural, individual celebrations)",
+        "Xmas (written abbreviation)"
+      ],
+      "patterns": [
+        "at Christmas (around the festival, especially UK)",
+        "on Christmas Day (the day itself)",
+        "on Christmas Eve",
+        "for Christmas (for the occasion, gift or plans)",
+        "over Christmas (during the period)",
+        "spend / celebrate Christmas",
+        "a merry / wonderful Christmas",
+        "Christmas + noun (tree / market / present)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈkrɪsməs/",
+        "uk": "/ˈkrɪsməs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the Christian festival celebrating the birth of Jesus Christ, commonly observed on December 25",
+        "the period surrounding the festival, including its celebrations and customs",
+        "a particular celebration or experience of this festival, as in a wonderful Christmas"
+      ],
+      "ja": [
+        "クリスマス、降誕祭（一般に12月25日に祝われるイエス・キリストの誕生を記念する祭日）",
+        "クリスマスの時期、クリスマスシーズン・行事",
+        "ある年・特定のクリスマスの過ごし方、クリスマスの思い出"
+      ]
+    },
+    "nuance": {
+      "en": "Christmas is capitalized and normally takes no article when naming the festival: celebrate Christmas, not celebrate the Christmas. With a descriptive modifier or a particular celebration, a wonderful Christmas is natural; individual years can be counted as Christmases. At Christmas generally refers to the festive period; on Christmas Day means December 25 itself, and on Christmas is also common in American English. For Christmas can introduce a gift or plans for the occasion, while over Christmas means during the period. Christmas Eve is December 24; Boxing Day traditionally falls on December 26 in the UK and a number of other countries. Merry Christmas is widely used; Happy Christmas is also familiar, particularly in Britain. Happy holidays is a broader greeting, especially in North American contexts. Christmas has religious origins but can also be celebrated culturally or secularly. The date marks a traditional celebration, not a historically established birthday; some Christian communities observe it on another civil-calendar date. The t is silent, and the first vowel differs from Christ. Xmas is a conventional written abbreviation rather than a different festival; in formal writing Christmas is generally preferable. In Jesus Christ, Christ is a title that became part of the name.",
+      "ja": "固有名詞なので大文字で始め、祭日名としては通常冠詞を付けない（celebrate Christmas）。ただし特定の年の過ごし方なら a wonderful Christmas、複数年なら Christmases と数えられる。at Christmas はクリスマスの時期（特に英）、on Christmas Day は12月25日当日、米語では on Christmas もよく使う。for Christmas は贈り物や当日の予定、over Christmas はその期間中。Christmas Eve は12月24日、Boxing Day は英などで伝統的に12月26日。Merry Christmas は広く使われ、Happy Christmas は特に英国で親しまれる。Happy holidays はより広い季節の挨拶（特に北米）。宗教的由来がある一方、世俗的・文化的にも祝われる。12月25日は伝統的な記念日で、史実上確定した誕生日という意味ではなく、教会・暦によって異なる日付になることもある。t は発音せず、Christ と最初の母音が異なる。Xmas は慣用的な書き言葉の略記で、別の行事ではない。改まった文では Christmas が無難。Jesus Christ の Christ は名の一部となった称号。"
+    },
+    "minimal": {
+      "en": [
+        "Christmas / Christmas Day",
+        "Christmas Eve / Christmas Day",
+        "at Christmas / on Christmas Day",
+        "for Christmas / over Christmas",
+        "Merry Christmas / Happy holidays",
+        "Christmas / Xmas",
+        "Christmas / the holiday season"
+      ],
+      "ja": [
+        "Christmas / Christmas Day — クリスマス全般・時期／12月25日当日",
+        "Christmas Eve / Christmas Day — 12月24日／12月25日",
+        "at Christmas / on Christmas Day — クリスマスの時期に／当日に",
+        "for Christmas / over Christmas — 贈り物・予定などクリスマスに向けて／クリスマス期間中",
+        "Merry Christmas / Happy holidays — クリスマスおめでとう／年末年始の祝祭期を楽しんで",
+        "Christmas / Xmas — 通常の綴り／慣用的な略記",
+        "Christmas / the holiday season — クリスマス／クリスマス以外も含み得る年末の祝祭期"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "Christmas Day",
+        "note": {
+          "en": "The day itself, narrower than Christmas as a period.",
+          "ja": "12月25日当日。"
+        }
+      },
+      {
+        "word": "Christmastime",
+        "note": {
+          "en": "The season or period around Christmas.",
+          "ja": "クリスマスの時期。"
+        }
+      },
+      {
+        "word": "Noel",
+        "note": {
+          "en": "A literary or festive term for Christmas.",
+          "ja": "ノエル、文学的・祝祭的表現。"
+        }
+      },
+      {
+        "word": "Yule",
+        "note": {
+          "en": "Historical or literary name associated with Midwinter and Christmas.",
+          "ja": "冬至期の祭礼に由来する古風・文学的な呼称。"
+        }
+      },
+      {
+        "word": "Yuletide",
+        "note": {
+          "en": "An old-fashioned or literary name for the Christmas season.",
+          "ja": "クリスマスの季節を表す古風な語。"
+        }
+      },
+      {
+        "word": "the holiday season",
+        "note": {
+          "en": "A broader seasonal period, especially in North America.",
+          "ja": "年末年始の祝祭期。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Late Old English Cristes mæsse, literally the Mass of Christ (Cristes is the genitive of Crist). Christ ultimately derives from Greek khristos, the anointed one, through Latin Christus. Mass here means the Christian liturgical service, not a physical quantity or a crowd. The compound acquired its modern spelling and pronunciation over time.",
+      "ja": "古英語後期の Cristes mæsse（キリストのミサ）に由来。Cristes は Crist の属格。Christ はラテン語 Christus を経てギリシャ語 khristos（油を注がれた者）に遡る。mass はここではキリスト教のミサであって質量や集団の mass ではない。複合語が時代とともに現在の綴り・発音になった。"
+    },
+    "equivalents": {
+      "de": "Weihnachten; Frohe Weihnachten!",
+      "it": "Natale; Buon Natale!",
+      "fr": "Noël; Joyeux Noël !",
+      "es": "Navidad; ¡Feliz Navidad!"
+    },
+    "collocations": {
+      "en": [
+        "Merry Christmas!",
+        "Happy Christmas!",
+        "a wonderful Christmas",
+        "Christmas Eve",
+        "Christmas Day",
+        "Christmas tree",
+        "Christmas market",
+        "Christmas present / gift",
+        "Christmas carol",
+        "Christmas decorations",
+        "Christmas dinner",
+        "Christmas break",
+        "in the run-up to Christmas"
+      ],
+      "ja": [
+        "Merry Christmas! — メリークリスマス！",
+        "Happy Christmas! — よいクリスマスを！（特に英）",
+        "a wonderful Christmas — 素晴らしいクリスマス",
+        "Christmas Eve — クリスマスイブ",
+        "Christmas Day — クリスマス当日",
+        "Christmas tree — クリスマスツリー",
+        "Christmas market — クリスマスマーケット",
+        "Christmas present / gift — クリスマスプレゼント",
+        "Christmas carol — クリスマスキャロル",
+        "Christmas decorations — クリスマスの飾り",
+        "Christmas dinner — クリスマスの食事",
+        "Christmas break — クリスマス休暇",
+        "in the run-up to Christmas — クリスマスを前にした時期に"
+      ]
+    },
+    "example": {
+      "en": [
+        "Merry Christmas! I hope you have a lovely day.",
+        "We visited a Christmas market in Hamburg last winter.",
+        "Many people travel home at Christmas.",
+        "What would you like for Christmas?",
+        "We are having dinner with our family on Christmas Day.",
+        "The office will be closed over Christmas.",
+        "We had a quiet Christmas at home.",
+        "I still remember the Christmases we spent with our grandparents."
+      ],
+      "ja": [
+        "Merry Christmas! I hope you have a lovely day. — メリークリスマス！素敵な一日になりますように。",
+        "We visited a Christmas market in Hamburg last winter. — 昨冬、ハンブルクでクリスマスマーケットを訪れた。",
+        "Many people travel home at Christmas. — 多くの人がクリスマスの時期に帰省する。",
+        "What would you like for Christmas? — クリスマスプレゼントは何がいい？",
+        "We are having dinner with our family on Christmas Day. — クリスマス当日は家族と食事をする予定だ。",
+        "The office will be closed over Christmas. — オフィスはクリスマス期間中休業となる。",
+        "We had a quiet Christmas at home. — 自宅で静かなクリスマスを過ごした。",
+        "I still remember the Christmases we spent with our grandparents. — 祖父母と過ごした何度ものクリスマスを今も覚えている。"
+      ]
+    }
+  },
+  {
+    "id": "holiday",
+    "sid": "2026-03347",
+    "word": "holiday",
+    "level": "A1",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "verb",
+      "core",
+      "daily",
+      "travel",
+      "business",
+      "culture"
+    ],
+    "grammar": {
+      "pos": "noun / verb (mainly UK); attributive noun",
+      "countability": "countable or uncountable (UK vacation / leave); countable (official or festive day); plural the holidays (season)",
+      "transitivity": "intransitive (verb)",
+      "forms": [
+        "holiday",
+        "holidays",
+        "holidayed (past / past participle)",
+        "holidaying"
+      ],
+      "patterns": [
+        "go / be on holiday (UK; US on vacation)",
+        "take / have a holiday",
+        "a public / national / bank holiday",
+        "on a public holiday",
+        "during / over the holidays",
+        "holiday in + place (mainly UK verb)",
+        "holiday + noun (plans / season / destination)",
+        "a payment / tax holiday"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈhɑːlədeɪ/",
+        "uk": "/ˈhɒlədeɪ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(especially British English) a period of time away from work or school for rest, travel or leisure",
+        "an official day on which work or school is commonly suspended, or a special festive or religious day",
+        "(the holidays, especially North American English) the festive period around the end of the year",
+        "a temporary period of suspension or exemption from a usual payment or obligation",
+        "(verb, chiefly British English) to spend time away on vacation"
+      ],
+      "ja": [
+        "（特に英）休暇、旅行・保養のための休み",
+        "（英米）祝日、祭日、休日",
+        "（特に北米・複数形）クリスマスや年末年始などの祝祭期",
+        "（複合語）返済・支払・課税などの一時的な免除・猶予期間",
+        "（主に英・動詞）休暇を過ごす、休暇旅行をする"
+      ]
+    },
+    "nuance": {
+      "en": "British English uses holiday for a vacation or a period of leave: go on holiday, a skiing holiday, or two weeks' holiday. American English typically uses vacation for a leisure trip or a period away from work and uses holiday especially for a public or special festive day. The differences are tendencies, not absolute rules; both varieties use public or national holiday, and holiday also has a vacation sense in Canada. A day off is any day free from normal work or study, including a personal day or regular rest day, not necessarily a public holiday. Leave means authorized time away from work and can be for purposes other than travel or rest. In North America the holidays often refers to the festive period near year-end; Happy holidays is a greeting that can encompass celebrations other than Christmas. British the holidays can also refer to school breaks. A bank holiday is an official UK category and is not necessarily identical to every public holiday or an entitlement to time off for all workers; a holiday weekend is a weekend extended by or associated with a holiday. For travel use on holiday in British English, not in holiday; compare holidaying in Spain, using holiday as a verb. Holiday can modify nouns such as holiday plans and holiday season. In compounds such as payment holiday or tax holiday it figuratively denotes a temporary pause or exemption, with details depending on the arrangement. Weekend is a regular part of the week, not necessarily a holiday.",
+      "ja": "英国英語は休暇・旅行の意味で holiday を使う（go on holiday、a skiing holiday、two weeks' holiday）。米国英語ではレジャー旅行・仕事を離れた休暇は vacation、祝日・特別な祭日は holiday が一般的。ただし絶対的な区別ではなく、英米とも public holiday、national holiday を使い、カナダでは holiday に休暇の意味もある。day off は個人的な休み・定休日など仕事や学校が休みの日一般で、祝日とは限らない。leave は仕事を離れる許可された休暇で、旅行・休養以外の目的も含む。北米の the holidays は年末の祝祭期、Happy holidays はクリスマス以外の行事も包含しうる挨拶。英国では the holidays が学校の休暇を指すことも。bank holiday は英国の公的休日の区分で、すべての祝日・全労働者の休日取得権と同一ではない。holiday weekend は祝日と重なったり連休になったりする週末。旅行休暇は英語で on holiday（in holiday ではない）、動詞なら holidaying in Spain。holiday plans、holiday season では名詞が別の名詞を修飾。payment holiday、tax holiday は支払・課税などの一時的停止・免除を比喩的に表し、具体的条件は制度・契約次第。weekend は週末で、必ずしも祝日ではない。"
+    },
+    "minimal": {
+      "en": [
+        "holiday (UK) / vacation (US)",
+        "public holiday / day off",
+        "holiday / leave",
+        "holiday / holy day",
+        "holiday / weekend",
+        "on holiday / on vacation",
+        "a holiday / the holidays",
+        "Christmas / the holiday season"
+      ],
+      "ja": [
+        "holiday (UK) / vacation (US) — 休暇・旅行（英）／休暇・旅行（米）",
+        "public holiday / day off — 公的な祝日／個人的な休みも含む休日",
+        "holiday / leave — 休暇・祝日／許可された休職・休暇",
+        "holiday / holy day — 休日・休暇／宗教的な聖日（語源は共通）",
+        "holiday / weekend — 祝日・休暇／週末",
+        "on holiday / on vacation — 休暇中（英）／休暇中（米）",
+        "a holiday / the holidays — 一つの休暇・祝日／特定の休暇期間・年末の祝祭期",
+        "Christmas / the holiday season — クリスマス／より広い年末の祝祭期"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "vacation",
+        "note": {
+          "en": "Usual American term for a holiday trip or period of leave.",
+          "ja": "主に米語の休暇・旅行。"
+        }
+      },
+      {
+        "word": "day off",
+        "note": {
+          "en": "A day free of regular work or school.",
+          "ja": "仕事・学校が休みの日。"
+        }
+      },
+      {
+        "word": "break",
+        "note": {
+          "en": "A pause or rest period, often shorter or tied to an academic calendar.",
+          "ja": "休憩・中断期間・休暇。"
+        }
+      },
+      {
+        "word": "leave",
+        "note": {
+          "en": "Authorized time away from work, including medical or parental leave.",
+          "ja": "許可された休暇・休職。"
+        }
+      },
+      {
+        "word": "festivity",
+        "note": {
+          "en": "A celebration or festive activity rather than an absence from work.",
+          "ja": "祝祭・お祝いの行事。"
+        }
+      },
+      {
+        "word": "public holiday",
+        "note": {
+          "en": "An officially recognized holiday.",
+          "ja": "公的な祝日。"
+        }
+      },
+      {
+        "word": "time off",
+        "note": {
+          "en": "General phrase for time away from work or usual duties.",
+          "ja": "仕事などを休む時間。"
+        }
+      },
+      {
+        "word": "getaway",
+        "note": {
+          "en": "A short leisure trip away from everyday surroundings.",
+          "ja": "日常を離れる小旅行。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old English hāligdæg, composed of hālig (holy) + dæg (day), originally a day set aside for religious observance. The meaning expanded from religious celebrations to days free from work and later to leisure time or vacations. Modern holiday and the phrase holy day have diverged in pronunciation and meaning, but share the historical roots. The verb was formed from the noun.",
+      "ja": "古英語 hāligdæg（聖日）← hālig（holy、神聖な）＋ dæg（day、日）に由来。当初は宗教的な祭祀のための日を指し、労働を免除された日、さらに余暇・休暇へと意味が広がった。現代の holiday と holy day は発音・意味の点で分化したが語源は共通。動詞は名詞から派生。"
+    },
+    "equivalents": {
+      "de": "Urlaub (holiday trip); Feiertag (public holiday); Ferien (school holidays)",
+      "it": "vacanza; giorno festivo; ferie",
+      "fr": "vacances; jour férié; congé",
+      "es": "vacaciones; día festivo; permiso"
+    },
+    "collocations": {
+      "en": [
+        "go on holiday",
+        "be on holiday",
+        "take a holiday",
+        "a summer holiday",
+        "school holidays",
+        "public holiday",
+        "national holiday",
+        "bank holiday",
+        "a holiday weekend",
+        "the holiday season",
+        "Happy holidays!",
+        "holiday destination",
+        "holiday entitlement",
+        "a payment holiday",
+        "a tax holiday"
+      ],
+      "ja": [
+        "go on holiday — 休暇旅行に行く（主に英）",
+        "be on holiday — 休暇中である（主に英）",
+        "take a holiday — 休暇を取る",
+        "a summer holiday — 夏休暇",
+        "school holidays — 学校の休暇",
+        "public holiday — 祝日、公的休日",
+        "national holiday — 国の祝日",
+        "bank holiday — 英国などの公的休日",
+        "a holiday weekend — 祝日と重なる週末・連休",
+        "the holiday season — 年末の祝祭期",
+        "Happy holidays! — よいホリデーシーズンを！",
+        "holiday destination — 休暇旅行先",
+        "holiday entitlement — 休暇の付与日数・取得権",
+        "a payment holiday — 支払猶予期間",
+        "a tax holiday — 一時的な課税免除期間"
+      ]
+    },
+    "example": {
+      "en": [
+        "We're going on holiday to Italy next summer.",
+        "I'm on vacation next week.",
+        "Is the museum open on public holidays?",
+        "The children are looking forward to the school holidays.",
+        "I'm spending the holidays with my family.",
+        "Happy holidays, and all the best for the new year!",
+        "They are holidaying in Spain this month.",
+        "The agreement provides for a temporary payment holiday under certain conditions."
+      ],
+      "ja": [
+        "We're going on holiday to Italy next summer. — 来年の夏、イタリアへ休暇旅行に行く予定だ（主に英）。",
+        "I'm on vacation next week. — 来週は休暇です（米）。",
+        "Is the museum open on public holidays? — その博物館は祝日も開いている？",
+        "The children are looking forward to the school holidays. — 子どもたちは学校の休みを楽しみにしている。",
+        "I'm spending the holidays with my family. — 年末の祝祭期は家族と過ごすつもりだ（主に北米の文脈）。",
+        "Happy holidays, and all the best for the new year! — よいホリデーシーズンを、そして新しい年が素晴らしいものになりますように！",
+        "They are holidaying in Spain this month. — 彼らは今月スペインで休暇を過ごしている（英の動詞用法）。",
+        "The agreement provides for a temporary payment holiday under certain conditions. — 契約には一定の条件下で一時的な支払猶予が規定されている。"
+      ]
+    }
+  }
+]
