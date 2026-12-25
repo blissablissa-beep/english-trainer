@@ -2961,5 +2961,872 @@
         "His attempted explanation raised more questions than it answered. — 彼の説明の試みは解決した疑問より多くの疑問を生じさせた。"
       ]
     }
+  },
+  {
+    "id": "surgery",
+    "sid": "2026-03363",
+    "word": "surgery",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "medical",
+      "daily",
+      "UK",
+      "core"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "uncountable (treatment or field); countable (individual procedure, especially US; UK office/session)",
+      "forms": [
+        "surgery",
+        "surgeries",
+        "surgeon",
+        "surgical"
+      ],
+      "patterns": [
+        "have / undergo surgery",
+        "perform surgery on + patient",
+        "surgery on + body part",
+        "surgery for + condition",
+        "surgery to + infinitive",
+        "have an operation",
+        "at the doctor's surgery (UK)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsɝːdʒəri/",
+        "uk": "/ˈsɜːdʒəri/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "treatment of a condition or injury by an operative procedure on the body",
+        "the area of medicine concerned with operative treatment",
+        "an individual operation (especially US countable usage)",
+        "(UK) a doctor's or dentist's office, or a session for seeing patients",
+        "(UK) a session at which an elected representative or other adviser meets people to discuss their concerns"
+      ],
+      "ja": [
+        "手術、外科的治療",
+        "外科学、外科",
+        "（特に米・可算）個別の手術",
+        "（英）診療所、診察室、診療時間",
+        "（英）議員などの面談・相談会、個別相談時間"
+      ]
+    },
+    "nuance": {
+      "en": "The usual general treatment sense is uncountable: have surgery, undergo surgery, perform surgery. An operation is a countable individual procedure; American English also commonly counts surgeries, so a surgery or two surgeries can be natural in that variety. UK English often prefers an operation for one procedure, while surgery can mean treatment or the specialty. In British usage a doctor's surgery means a clinic or consulting office, not necessarily a place where surgery is performed; US English normally says doctor's office. An MP's surgery is a constituency consultation session, not a medical procedure. Treatment is broader than surgery; procedure is broader and can include non-operative tests or treatments. Operate on is the corresponding verb phrase, and a surgeon is the clinician. Surgical describes equipment, methods or interventions. In veterinary contexts the word can also refer to operations on animals. Prepositions distinguish surgery on the knee, surgery for a condition, and surgery to repair something.",
+      "ja": "治療一般の surgery は通常不可算で have surgery、undergo surgery、perform surgery。個別の一回は an operation が可算だが、米語では a surgery、two surgeries も自然。英語の英国用法は一回の手術に an operation を好む傾向。英国の doctor's surgery は診療所・診察室で、手術施設とは限らない（米 doctor's office）。MP's surgery は議員の地域住民向け相談会。treatment（治療全般）、procedure（処置・検査を含む手順）はより広い。対応する動詞は operate on、行う人は surgeon、形容詞は surgical。獣医分野にも用いる。surgery on the knee は部位、for a condition は対象疾患、to repair something は目的。"
+    },
+    "minimal": {
+      "en": [
+        "surgery / an operation",
+        "have surgery / have an operation",
+        "surgery / procedure",
+        "surgery / treatment",
+        "surgery / surgeon",
+        "doctor's surgery (UK) / doctor's office (US)"
+      ],
+      "ja": [
+        "surgery / an operation — 外科的治療一般／個別の手術",
+        "have surgery / have an operation — 手術を受ける（不可算）／個別の手術を受ける",
+        "surgery / procedure — 手術／処置・手順一般",
+        "surgery / treatment — 外科的治療／治療全般",
+        "surgery / surgeon — 手術・外科／外科医",
+        "doctor's surgery (UK) / doctor's office (US) — 診療所（英）／診療所（米）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "operation",
+        "note": {
+          "en": "A particular operative procedure.",
+          "ja": "個別の手術。"
+        }
+      },
+      {
+        "word": "surgical procedure",
+        "note": {
+          "en": "More explicit and formal description of a surgical intervention.",
+          "ja": "外科的処置。"
+        }
+      },
+      {
+        "word": "surgical treatment",
+        "note": {
+          "en": "Treatment through surgery.",
+          "ja": "外科的治療。"
+        }
+      },
+      {
+        "word": "procedure",
+        "note": {
+          "en": "A medical intervention or process, broader than surgery.",
+          "ja": "医療処置、手順。"
+        }
+      },
+      {
+        "word": "clinic",
+        "note": {
+          "en": "A place for consultation or treatment.",
+          "ja": "診療所（英国の場所の語義に近い）。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via Old French surgerie and Late Latin chirurgia, from Greek kheirourgia, literally manual work: kheir (hand) + ergon (work). Compare German Chirurgie, Italian chirurgia and French chirurgie, which retain a more transparent learned form. Surgeon and surgical share the root.",
+      "ja": "古フランス語 surgerie、後期ラテン語 chirurgia、ギリシャ語 kheirourgia（手仕事）に由来。kheir（手）＋ ergon（仕事）。ドイツ語 Chirurgie、イタリア語 chirurgia、フランス語 chirurgie は学術的な語形をより明瞭に保持。surgeon・surgical と同系。"
+    },
+    "equivalents": {
+      "de": "Chirurgie; Operation; Arztpraxis (UK sense)",
+      "it": "chirurgia; intervento chirurgico; ambulatorio",
+      "fr": "chirurgie; opération; cabinet médical",
+      "es": "cirugía; operación; consulta médica"
+    },
+    "collocations": {
+      "en": [
+        "undergo surgery",
+        "perform surgery",
+        "major / minor surgery",
+        "emergency surgery",
+        "elective surgery",
+        "outpatient surgery",
+        "plastic surgery",
+        "recover from surgery",
+        "surgery on the knee",
+        "doctor's surgery",
+        "constituency surgery"
+      ],
+      "ja": [
+        "undergo surgery — 手術を受ける",
+        "perform surgery — 手術を行う",
+        "major / minor surgery — 大手術／小規模手術",
+        "emergency surgery — 緊急手術",
+        "elective surgery — 予定された手術",
+        "outpatient surgery — 外来手術",
+        "plastic surgery — 形成外科、美容外科（文脈による）",
+        "recover from surgery — 手術から回復する",
+        "surgery on the knee — 膝の手術",
+        "doctor's surgery — 診療所（英）",
+        "constituency surgery — 選挙区での議員相談会（英）"
+      ]
+    },
+    "example": {
+      "en": [
+        "She underwent surgery last month.",
+        "The patient has had two operations.",
+        "He had two surgeries within a year.",
+        "The hospital specializes in reconstructive surgery.",
+        "I have an appointment at the doctor's surgery.",
+        "The MP holds a regular surgery for local residents."
+      ],
+      "ja": [
+        "She underwent surgery last month. — 彼女は先月手術を受けた。",
+        "The patient has had two operations. — 患者は二回手術を受けた。",
+        "He had two surgeries within a year. — 彼は一年以内に二回手術を受けた（米語の可算用法）。",
+        "The hospital specializes in reconstructive surgery. — その病院は再建外科を専門とする。",
+        "I have an appointment at the doctor's surgery. — 診療所の予約があります（英）。",
+        "The MP holds a regular surgery for local residents. — 議員は地域住民向けの定期相談会を開いている（英）。"
+      ]
+    }
+  },
+  {
+    "id": "operation",
+    "sid": "2026-03364",
+    "word": "operation",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "noun",
+      "core",
+      "medical",
+      "business",
+      "engineering",
+      "mathematics",
+      "law"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable (procedure, activity, business, calculation); uncountable (functioning or operation in general)",
+      "forms": [
+        "operation",
+        "operations",
+        "operate (verb)",
+        "operational (adjective)",
+        "operator (noun)"
+      ],
+      "patterns": [
+        "have / undergo / perform an operation",
+        "in operation",
+        "come into / go out of operation",
+        "put / bring + system + into operation",
+        "the operation of + device / rule",
+        "carry out an operation",
+        "business operations"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌɑːpəˈreɪʃən/",
+        "uk": "/ˌɒpəˈreɪʃən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a particular medical surgical procedure",
+        "the process or state of functioning, using or managing a system",
+        "an organized activity undertaken to achieve a particular objective",
+        "a business or organized set of commercial activities",
+        "a defined mathematical or computing action",
+        "the effect or application of a rule or principle"
+      ],
+      "ja": [
+        "（可算）手術、一回の外科的処置",
+        "（不可算）動作、稼働、運転、操作、運用",
+        "（可算）組織的活動、作戦、事業、作業",
+        "事業所、事業活動、業務（複数形 operations が多い）",
+        "（数学・情報）演算、処理、操作",
+        "（法・一般）作用、効力、適用"
+      ]
+    },
+    "nuance": {
+      "en": "Operation covers far more than surgery. In medicine an operation is one countable procedure; surgery usually describes treatment or discipline, though American usage also counts surgeries. In operation is a state of functioning; operation of a device may describe its use or the manner in which it works. Operational is an adjective describing readiness, functioning or practical operations; operator identifies a person, organization or mathematical symbol that operates. Business operations means ongoing activities that keep an organization running, not merely its ownership. A rescue operation is an organized effort; mathematical operations apply defined rules to inputs. In patent and technical documents, an operation may mean a step, action or process, whereas mode of operation describes a way of functioning. By operation of law is a formal phrase meaning as a consequence of the law itself, rather than directly by an explicit act of a person; exact implications depend on context and jurisdiction. Distinguish procedure (a method or sequence of steps), process (a progression), and operation (the working or action).",
+      "ja": "手術だけでなく広い多義語。医療の an operation は一回の手術、surgery は一般に外科的治療・分野（米語では surgeries とも数える）。in operation は稼働中、operation of a device は装置の使い方・動作。operational は稼働・運用に関する形容詞、operator は操作者・運営主体・演算子。business operations は組織の日常業務。rescue operation は組織的な救助活動、mathematical operation は入力等への演算。特許文献では operation が処理・動作・工程、mode of operation は動作方式を表す。by operation of law は法の作用によって、という法務定型句で、具体的な効果は法域・文脈による。procedure は手順、process は過程、operation は動作・実行に焦点。"
+    },
+    "minimal": {
+      "en": [
+        "operation / surgery",
+        "operation / procedure",
+        "operation / process",
+        "in operation / operational",
+        "operation / operator",
+        "operation / business operations"
+      ],
+      "ja": [
+        "operation / surgery — 一回の手術・動作等／外科的治療",
+        "operation / procedure — 動作・実行／手順・処置",
+        "operation / process — 動作・作業／一連の過程",
+        "in operation / operational — 稼働中（句）／稼働可能な・運用上の",
+        "operation / operator — 操作・演算／操作者・演算子",
+        "operation / business operations — 個別の事業・活動／日常業務全体"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "surgery",
+        "note": {
+          "en": "Operative medical treatment.",
+          "ja": "外科的治療。"
+        }
+      },
+      {
+        "word": "procedure",
+        "note": {
+          "en": "Established method or particular procedure.",
+          "ja": "手順・処置。"
+        }
+      },
+      {
+        "word": "functioning",
+        "note": {
+          "en": "State or activity of working.",
+          "ja": "機能すること、稼働。"
+        }
+      },
+      {
+        "word": "activity",
+        "note": {
+          "en": "General action or organized work.",
+          "ja": "活動一般。"
+        }
+      },
+      {
+        "word": "process",
+        "note": {
+          "en": "Sequence of actions or changes.",
+          "ja": "過程。"
+        }
+      },
+      {
+        "word": "enterprise",
+        "note": {
+          "en": "Business undertaking, sometimes an organization.",
+          "ja": "事業、企業。"
+        }
+      },
+      {
+        "word": "calculation",
+        "note": {
+          "en": "A mathematical computation.",
+          "ja": "計算。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via Old French operacion from Latin operatio, based on operari (work), from opera (effort, work), related to opus, genitive operis (a work). Also related to operate, operator, cooperate, and the musical or artistic term opus. The common semantic theme is work or action.",
+      "ja": "古フランス語 operacion、ラテン語 operatio ← operari（働く）← opera（労力・仕事）に由来。opus（作品・仕事、属格 operis）と同系。operate、operator、cooperate、作品番号などでの opus と関連し、共通のイメージは仕事・作用。"
+    },
+    "equivalents": {
+      "de": "Operation; Betrieb; Vorgang; Rechenoperation",
+      "it": "operazione; funzionamento; attività",
+      "fr": "opération; fonctionnement; activité",
+      "es": "operación; funcionamiento; actividad"
+    },
+    "collocations": {
+      "en": [
+        "undergo an operation",
+        "perform an operation",
+        "a rescue operation",
+        "day-to-day operations",
+        "business operations",
+        "in operation",
+        "come into operation",
+        "put into operation",
+        "normal operation",
+        "mode of operation",
+        "mathematical operation",
+        "by operation of law"
+      ],
+      "ja": [
+        "undergo an operation — 手術を受ける",
+        "perform an operation — 手術・操作を行う",
+        "a rescue operation — 救助活動",
+        "day-to-day operations — 日常業務",
+        "business operations — 事業活動",
+        "in operation — 稼働中",
+        "come into operation — 稼働・施行を開始する",
+        "put into operation — 稼働させる",
+        "normal operation — 正常動作",
+        "mode of operation — 動作方式",
+        "mathematical operation — 数学的演算",
+        "by operation of law — 法の作用によって"
+      ]
+    },
+    "example": {
+      "en": [
+        "She had an operation on her shoulder.",
+        "The new production line is now in operation.",
+        "The company has expanded its overseas operations.",
+        "The patent specification describes the operation of the control circuit.",
+        "The software performs a separate operation for each input.",
+        "The document discusses rights transferred by operation of law."
+      ],
+      "ja": [
+        "She had an operation on her shoulder. — 彼女は肩の手術を受けた。",
+        "The new production line is now in operation. — 新しい生産ラインは現在稼働中だ。",
+        "The company has expanded its overseas operations. — 会社は海外事業を拡大した。",
+        "The patent specification describes the operation of the control circuit. — 特許明細書には制御回路の動作が記載されている。",
+        "The software performs a separate operation for each input. — ソフトウェアは入力ごとに別個の処理を実行する。",
+        "The document discusses rights transferred by operation of law. — その文書は法の作用により移転する権利を論じている。"
+      ]
+    }
+  },
+  {
+    "id": "surgeon",
+    "sid": "2026-03365",
+    "word": "surgeon",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "medical",
+      "daily",
+      "profession"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable",
+      "forms": [
+        "surgeon",
+        "surgeons",
+        "surgery",
+        "surgical"
+      ],
+      "patterns": [
+        "a surgeon specializing in + field",
+        "consult / see a surgeon",
+        "a surgeon performs / carries out an operation",
+        "a surgeon operates on + patient"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsɝːdʒən/",
+        "uk": "/ˈsɜːdʒən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a doctor trained in performing surgical operations",
+        "in some titles, a medical officer or specialist with related responsibilities"
+      ],
+      "ja": [
+        "外科医、手術を専門とする医師",
+        "（職名・肩書き）医官・特定の医療職（文脈による）"
+      ]
+    },
+    "nuance": {
+      "en": "A surgeon is a medical professional specializing in operative treatment. Doctor and physician are broader terms, though physician can contrast with surgeon in British specialist terminology. A surgeon may also assess and advise patients or provide non-operative care. Surgical specialties include orthopedic (UK orthopaedic), cardiac, plastic and neurosurgery. A veterinary surgeon (especially UK) means a veterinarian and does not necessarily identify someone who specializes only in operations; a dental surgeon may refer to a dentist depending on jurisdiction and title. Surgeon general is an official title whose function varies between systems and does not imply the officeholder personally performs surgery. A surgeon performs an operation or operates on a patient; the patient has or undergoes surgery. Do not confuse surgeon with surge, which is unrelated in meaning.",
+      "ja": "外科的治療を専門とする医師。doctor・physician は通常より広い語だが、英国の専門職文脈では physician が内科医として surgeon と対比される場合がある。外科医も診察・説明・非手術的治療を行う。orthopedic（英 orthopaedic）surgeon は整形外科医、cardiac surgeon は心臓外科医など。英国 veterinary surgeon は獣医師一般を指すことがあり、手術専門に限らない。dental surgeon は法域・肩書きによって歯科医師。surgeon general は制度上の医官の肩書きで、必ずしも本人が手術を行う意味ではない。外科医は perform an operation / operate on、患者は have / undergo surgery。surge（急増する）とは別語。"
+    },
+    "minimal": {
+      "en": [
+        "surgeon / surgery",
+        "surgeon / doctor",
+        "surgeon / physician",
+        "surgeon / anesthesiologist",
+        "surgeon / surgical team",
+        "surgeon / neurosurgeon"
+      ],
+      "ja": [
+        "surgeon / surgery — 外科医／外科・手術",
+        "surgeon / doctor — 外科医／医師一般",
+        "surgeon / physician — 外科医／医師一般、英では内科医との対比も",
+        "surgeon / anesthesiologist — 外科医／麻酔科医",
+        "surgeon / surgical team — 外科医／手術を担当するチーム",
+        "surgeon / neurosurgeon — 外科医一般／脳神経外科医"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "doctor",
+        "note": {
+          "en": "General term for a medical doctor.",
+          "ja": "医師一般。"
+        }
+      },
+      {
+        "word": "surgical specialist",
+        "note": {
+          "en": "Doctor specializing in surgery.",
+          "ja": "外科専門医。"
+        }
+      },
+      {
+        "word": "physician",
+        "note": {
+          "en": "Medical doctor (may contrast with surgeon in UK contexts).",
+          "ja": "医師、文脈により内科医。"
+        }
+      },
+      {
+        "word": "consultant surgeon",
+        "note": {
+          "en": "Senior specialist title in systems such as the UK.",
+          "ja": "コンサルタント外科医（英など）。"
+        }
+      },
+      {
+        "word": "medical practitioner",
+        "note": {
+          "en": "Broad formal term for a medical professional.",
+          "ja": "医療従事者・医師（制度による）。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Anglo-French surgien, a contracted form of Old French cirurgien, ultimately Greek kheirourgia (manual work or surgery). Kheir means hand and ergon work. Compare German Chirurg, Italian chirurgo, French chirurgien and Spanish cirujano, cognate forms.",
+      "ja": "アングロフランス語 surgien（古フランス語 cirurgien の短縮形）、ギリシャ語 kheirourgia（手仕事・手術）に遡る。kheir（手）＋ ergon（仕事）。ドイツ語 Chirurg、イタリア語 chirurgo、フランス語 chirurgien、スペイン語 cirujano と同系。"
+    },
+    "equivalents": {
+      "de": "Chirurg / Chirurgin",
+      "it": "chirurgo / chirurga",
+      "fr": "chirurgien / chirurgienne",
+      "es": "cirujano / cirujana"
+    },
+    "collocations": {
+      "en": [
+        "a general surgeon",
+        "a cardiac surgeon",
+        "an orthopedic / orthopaedic surgeon",
+        "a plastic surgeon",
+        "a neurosurgeon",
+        "a veterinary surgeon",
+        "consult a surgeon",
+        "a surgical team",
+        "a surgeon's assessment"
+      ],
+      "ja": [
+        "a general surgeon — 一般外科医",
+        "a cardiac surgeon — 心臓外科医",
+        "an orthopedic / orthopaedic surgeon — 整形外科医（米／英）",
+        "a plastic surgeon — 形成外科医",
+        "a neurosurgeon — 脳神経外科医",
+        "a veterinary surgeon — 獣医師（主に英）",
+        "consult a surgeon — 外科医に相談する",
+        "a surgical team — 手術チーム",
+        "a surgeon's assessment — 外科医の評価"
+      ]
+    },
+    "example": {
+      "en": [
+        "The surgeon explained the procedure to the patient.",
+        "She trained as a cardiac surgeon.",
+        "The hospital employs surgeons from several specialties.",
+        "I have an appointment with an orthopedic surgeon.",
+        "The surgeon worked closely with the anesthesiologist.",
+        "The veterinary surgeon examined the dog."
+      ],
+      "ja": [
+        "The surgeon explained the procedure to the patient. — 外科医は患者に手術の内容を説明した。",
+        "She trained as a cardiac surgeon. — 彼女は心臓外科医として研修を受けた。",
+        "The hospital employs surgeons from several specialties. — その病院には複数の専門分野の外科医が勤務している。",
+        "I have an appointment with an orthopedic surgeon. — 整形外科医の診察の予約がある。",
+        "The surgeon worked closely with the anesthesiologist. — 外科医は麻酔科医と密接に連携した。",
+        "The veterinary surgeon examined the dog. — 獣医師は犬を診察した（英）。"
+      ]
+    }
+  },
+  {
+    "id": "surgical",
+    "sid": "2026-03366",
+    "word": "surgical",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "medical",
+      "science",
+      "figurative",
+      "engineering"
+    ],
+    "grammar": {
+      "pos": "adjective (usually attributive; also predicative)",
+      "forms": [
+        "surgical",
+        "surgically (adverb)",
+        "surgery",
+        "surgeon",
+        "non-surgical"
+      ],
+      "patterns": [
+        "surgical + procedure / instrument / team",
+        "surgical intervention",
+        "surgical precision",
+        "surgical or non-surgical + treatment"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsɝːdʒɪkəl/",
+        "uk": "/ˈsɜːdʒɪkəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "relating to surgery or to treatment by operative intervention",
+        "used or involved in operations",
+        "(figurative) highly precise, targeted or narrowly focused"
+      ],
+      "ja": [
+        "外科の、手術に関する、外科的な",
+        "手術用の、手術に従事する",
+        "（比喩）外科手術のように精密な、対象を絞った"
+      ]
+    },
+    "nuance": {
+      "en": "Surgical describes something related to surgery, such as instruments, methods, staff or treatment. A surgical procedure is an operative procedure rather than an ordinary examination; invasive is broader and may describe a non-surgical procedure. Sterile describes the absence of viable microorganisms in an appropriate technical sense and is not synonymous with surgical. Surgical precision and a surgical approach figuratively suggest careful, targeted work with little unnecessary disturbance, but the expression does not prove that a technique or action actually has no unintended effects. Surgical strike is a military or figurative expression for a claimed narrowly targeted action; it should not be taken as a guarantee of its outcome. Non-surgical and minimally invasive are not interchangeable: an intervention can be minimally invasive surgery. Surgical is related to surgeon and surgery; surgically is the adverb.",
+      "ja": "手術器具・手技・スタッフ・治療など外科手術に関連する形容詞。surgical procedure は外科的処置、invasive は手術以外の侵襲的処置にも使える広い形容詞。sterile は無菌の意味で surgical とは別。surgical precision / surgical approach は不要な影響を抑えた精密な作業を比喩的に表すが、実際に副次的影響がないことを保証しない。surgical strike は限定的・精密とされる攻撃を示す軍事・比喩表現で、結果の保証ではない。non-surgical と minimally invasive は同義でなく、低侵襲手術もある。surgeon・surgery と同族で、副詞は surgically。"
+    },
+    "minimal": {
+      "en": [
+        "surgical / surgery",
+        "surgical / medical",
+        "surgical / invasive",
+        "surgical / sterile",
+        "surgical / non-surgical",
+        "surgical precision / accuracy"
+      ],
+      "ja": [
+        "surgical / surgery — 外科的な（形容詞）／外科・手術（名詞）",
+        "surgical / medical — 外科的な／医学・医療一般の",
+        "surgical / invasive — 手術に関連する／侵襲的な（広義）",
+        "surgical / sterile — 手術用の／無菌の",
+        "surgical / non-surgical — 外科的／非外科的",
+        "surgical precision / accuracy — 外科手術のような精密さ／正確さ一般"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "operative",
+        "note": {
+          "en": "Relating to surgical operation, especially in medical terminology.",
+          "ja": "手術の、外科的な。"
+        }
+      },
+      {
+        "word": "medical",
+        "note": {
+          "en": "Broader term relating to medicine.",
+          "ja": "医学・医療一般の。"
+        }
+      },
+      {
+        "word": "clinical",
+        "note": {
+          "en": "Relating to patient care or clinical practice.",
+          "ja": "臨床の。"
+        }
+      },
+      {
+        "word": "precise",
+        "note": {
+          "en": "Exact, careful or accurately targeted (figurative).",
+          "ja": "精密な。"
+        }
+      },
+      {
+        "word": "targeted",
+        "note": {
+          "en": "Directed at a limited target (figurative).",
+          "ja": "対象を絞った。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from surgery + -ical, replacing older chirurgical. Surgery ultimately comes from Greek kheirourgia, manual work (hand + work). The figurative sense draws on the image of a surgeon's precision.",
+      "ja": "surgery ＋形容詞接尾辞 -ical から、古形 chirurgical に代わって成立。surgery はギリシャ語 kheirourgia（手仕事）に遡る。比喩義は外科医の精密な作業のイメージに由来。"
+    },
+    "equivalents": {
+      "de": "chirurgisch; präzise",
+      "it": "chirurgico; preciso",
+      "fr": "chirurgical; précis",
+      "es": "quirúrgico; preciso"
+    },
+    "collocations": {
+      "en": [
+        "surgical procedure",
+        "surgical intervention",
+        "surgical instrument",
+        "surgical gloves",
+        "surgical mask",
+        "surgical team",
+        "surgical technique",
+        "surgical site",
+        "surgical precision",
+        "non-surgical treatment"
+      ],
+      "ja": [
+        "surgical procedure — 外科的処置",
+        "surgical intervention — 外科的介入",
+        "surgical instrument — 手術器具",
+        "surgical gloves — 手術用手袋",
+        "surgical mask — サージカルマスク",
+        "surgical team — 手術チーム",
+        "surgical technique — 手術手技",
+        "surgical site — 手術部位",
+        "surgical precision — 外科手術のような精密さ",
+        "non-surgical treatment — 非外科的治療"
+      ]
+    },
+    "example": {
+      "en": [
+        "The study compares two surgical techniques.",
+        "The patent describes a surgical instrument with a detachable component.",
+        "The surgical team reviewed the records before the procedure.",
+        "The paper distinguishes surgical from non-surgical interventions.",
+        "She edited the manuscript with surgical precision.",
+        "The instrument is designed for use in surgical procedures."
+      ],
+      "ja": [
+        "The study compares two surgical techniques. — 研究では二種類の手術手技を比較している。",
+        "The patent describes a surgical instrument with a detachable component. — その特許には着脱可能な部品を備えた手術器具が記載されている。",
+        "The surgical team reviewed the records before the procedure. — 手術チームは処置前に記録を確認した。",
+        "The paper distinguishes surgical from non-surgical interventions. — その論文は外科的介入と非外科的介入を区別している。",
+        "She edited the manuscript with surgical precision. — 彼女は原稿を外科手術のような精密さで編集した。",
+        "The instrument is designed for use in surgical procedures. — その器具は手術に使用するために設計されている。"
+      ]
+    }
+  },
+  {
+    "id": "operate",
+    "sid": "2026-03367",
+    "word": "operate",
+    "level": "B2",
+    "freq": "often",
+    "tags": [
+      "verb",
+      "core",
+      "medical",
+      "business",
+      "engineering",
+      "technology",
+      "law"
+    ],
+    "grammar": {
+      "pos": "verb",
+      "transitivity": "transitive / intransitive",
+      "forms": [
+        "operate",
+        "operates",
+        "operated (past / past participle)",
+        "operating"
+      ],
+      "patterns": [
+        "operate + machine / device / business",
+        "machine / system + operates",
+        "operate in / from / across + place",
+        "operate as + role",
+        "operate at + capacity / speed",
+        "operate under + conditions / rules",
+        "operate on + patient / body part",
+        "operate on + data (technical)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈɑːpəreɪt/",
+        "uk": "/ˈɒpəreɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to control or use equipment or machinery",
+        "to function, work or be active",
+        "to run a business, service or system, or conduct activity in an area",
+        "to perform surgery on a patient or body part",
+        "to act upon data, a rule or a factor; to have a particular effect"
+      ],
+      "ja": [
+        "（他動詞）機器・機械を操作する、運転する",
+        "（自動詞）動作する、稼働する、機能する",
+        "事業・サービスを運営する、活動する",
+        "（自動詞）手術する（operate on）",
+        "（技術・一般）データ等に作用する、効力を及ぼす"
+      ]
+    },
+    "nuance": {
+      "en": "Operate has a transitive/intransitive alternation: an operator operates the machine, and the machine operates. Run is more conversational for many machine and business senses, while function emphasizes working as intended. A business operates in a market or operates a service. Medical operate is usually intransitive with on: a surgeon operates on a patient; the patient undergoes surgery. Do not say operate the patient in ordinary medical English. In technical contexts operate on data means perform a transformation or other action, not surgery. Operate under specified conditions often appears in patent documents; an operating system is the software platform, while operating conditions describe circumstances of operation. Operation is the noun; operator is a person, entity or symbol performing an operation; operational describes functioning or practical activities. Operate to someone's advantage means have an effect benefiting that person. The word does not necessarily imply manual operation.",
+      "ja": "機械用法では他動詞・自動詞が対応（人が operate the machine、機械が operates）。run は機械・事業でより日常的、function は機能することに焦点。事業は operates in a market（市場で活動）、operates a service（サービスを運営）。医療の operate は通常自動詞＋ on（operate on a patient）。普通の医療英語では operate the patient とせず、患者側は undergo surgery。技術の operate on data はデータに処理を施す意味。operate under specified conditions は特許文献にも有用。operating system はOS、operating conditions は動作条件。operation は名詞、operator は操作者・運営主体・演算子、operational は稼働・実務上の形容詞。operate to someone's advantage は人に有利に作用する。手動操作に限定されない。"
+    },
+    "minimal": {
+      "en": [
+        "operate a machine / the machine operates",
+        "operate / run",
+        "operate / function",
+        "operate / manage",
+        "operate on a patient / undergo surgery",
+        "operate on data / process data",
+        "operate / operation"
+      ],
+      "ja": [
+        "operate a machine / the machine operates — 機械を操作する／機械が動作する",
+        "operate / run — 操作・稼働・運営する／動かす・運営する（口語的）",
+        "operate / function — 作動・運営する／機能する",
+        "operate / manage — 運営・操作する／管理する",
+        "operate on a patient / undergo surgery — 患者を手術する／手術を受ける",
+        "operate on data / process data — データに作用する／データを処理する",
+        "operate / operation — 動詞／名詞"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "run",
+        "note": {
+          "en": "Everyday alternative for machinery or business operation.",
+          "ja": "動かす、運営する。"
+        }
+      },
+      {
+        "word": "function",
+        "note": {
+          "en": "Work or act as intended.",
+          "ja": "機能する。"
+        }
+      },
+      {
+        "word": "control",
+        "note": {
+          "en": "Direct the behavior of a device or system.",
+          "ja": "制御する。"
+        }
+      },
+      {
+        "word": "manage",
+        "note": {
+          "en": "Organize and administer an activity or organization.",
+          "ja": "管理する、運営する。"
+        }
+      },
+      {
+        "word": "conduct",
+        "note": {
+          "en": "Carry out an activity or business.",
+          "ja": "活動を行う。"
+        }
+      },
+      {
+        "word": "perform surgery",
+        "note": {
+          "en": "Explicit expression for the medical sense.",
+          "ja": "手術を行う。"
+        }
+      },
+      {
+        "word": "work",
+        "note": {
+          "en": "General verb for functioning.",
+          "ja": "働く、作動する。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Ultimately Latin operari, to work, from opera (effort, work), related to opus (a work). English operate may have been formed back from operation or taken from Latin operatus. Its machine and surgical senses developed from the broader notion of working or acting.",
+      "ja": "ラテン語 operari（働く）← opera（労力・仕事）、opus（作品・仕事）と同系。英語 operate は operation からの逆成、またはラテン語 operatus に由来するとされる。働く・作用するという広い概念から機械・手術の用法へ展開。"
+    },
+    "equivalents": {
+      "de": "betreiben; bedienen; funktionieren; operieren",
+      "it": "operare; funzionare; gestire; azionare",
+      "fr": "fonctionner; exploiter; actionner; opérer",
+      "es": "operar; funcionar; manejar; gestionar"
+    },
+    "collocations": {
+      "en": [
+        "operate a machine",
+        "operate a business",
+        "operate efficiently",
+        "operate in multiple markets",
+        "operate at full capacity",
+        "operate under specified conditions",
+        "operate independently",
+        "operate on a patient",
+        "operate on input data",
+        "operating system",
+        "operating conditions"
+      ],
+      "ja": [
+        "operate a machine — 機械を操作する",
+        "operate a business — 事業を運営する",
+        "operate efficiently — 効率よく稼働する",
+        "operate in multiple markets — 複数市場で活動する",
+        "operate at full capacity — フル稼働する",
+        "operate under specified conditions — 所定条件下で動作する",
+        "operate independently — 独立して動作・活動する",
+        "operate on a patient — 患者を手術する",
+        "operate on input data — 入力データに処理を施す",
+        "operating system — オペレーティングシステム",
+        "operating conditions — 動作条件"
+      ]
+    },
+    "example": {
+      "en": [
+        "The device can operate without an external power supply.",
+        "Only trained staff may operate the equipment.",
+        "The company operates in several European countries.",
+        "The patent claims specify the conditions under which the circuit operates.",
+        "The surgeon operated on the patient yesterday.",
+        "The algorithm operates on a sequence of input values."
+      ],
+      "ja": [
+        "The device can operate without an external power supply. — その装置は外部電源なしに動作できる。",
+        "Only trained staff may operate the equipment. — 研修を受けた職員だけがその機器を操作できる。",
+        "The company operates in several European countries. — その会社は欧州の複数の国で事業を展開する。",
+        "The patent claims specify the conditions under which the circuit operates. — 特許請求の範囲は回路が動作する条件を規定する。",
+        "The surgeon operated on the patient yesterday. — 外科医は昨日患者を手術した。",
+        "The algorithm operates on a sequence of input values. — そのアルゴリズムは一連の入力値に作用する。"
+      ]
+    }
   }
 ]
