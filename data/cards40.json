@@ -7740,5 +7740,691 @@
         "The parties agreed to stay the proceeding pending the outcome of another case. — 当事者は別件の結果が出るまで当該手続を停止することに合意した。"
       ]
     }
+  },
+  {
+    "id": "dose",
+    "sid": "2026-03337",
+    "word": "dose",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "verb",
+      "medical",
+      "science",
+      "daily",
+      "idiom"
+    ],
+    "grammar": {
+      "pos": "noun / verb",
+      "countability": "countable (noun)",
+      "transitivity": "transitive (verb)",
+      "forms": [
+        "dose",
+        "doses",
+        "dosed (past / past participle)",
+        "dosing"
+      ],
+      "patterns": [
+        "a dose of + substance / abstract noun",
+        "take / receive / administer a dose",
+        "in small doses",
+        "dose + person / system + with + substance",
+        "dose oneself up with + medicine (informal, especially UK)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/doʊs/",
+        "uk": "/dəʊs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a specified or measured quantity of a medicine or other substance",
+        "a quantity of radiation received or absorbed",
+        "an amount or experience of something, often figuratively",
+        "to administer a measured quantity of a substance to a person or system",
+        "(informal, chiefly British) an occurrence of an illness, as in a dose of flu"
+      ],
+      "ja": [
+        "（薬物・物質の）投与量、服用量、一回分",
+        "放射線量、被ばく線量、吸収線量（文脈による）",
+        "（比喩）一定量の経験・刺激・感情など",
+        "（動詞）薬などを投与する、物質を一定量添加する",
+        "（主に英・口語）病気にかかること、ひとしきりの病気"
+      ]
+    },
+    "nuance": {
+      "en": "Dose focuses on a quantity actually given, taken, received or specified. A single dose is one administration; a daily or cumulative dose may refer to a total, so dose does not invariably mean one administration. Dosage can also mean the amount, especially in formal instructions, while dosing focuses on administration and its scheduling. A dosage form describes the physical pharmaceutical form (e.g. tablet or solution), not merely the amount. Figuratively, a healthy dose of skepticism means a useful degree of doubt, whereas a dose of reality is a corrective encounter with reality. In small doses can describe something tolerable only in limited amounts. As a verb, dose someone with a drug is distinct from take a dose yourself. Final s is voiceless /s/, unlike doze (sleep lightly).",
+      "ja": "dose は与える・服用する・受ける量、または指定された量に焦点を当てる。a single dose は一回分だが、daily dose や cumulative dose は合計量なので常に一回量とは限らない。dosage は指示や専門文脈での投与量にも使われ、dosing は投与の行為・実施方法に焦点を置く。dosage form は量ではなく錠剤・溶液などの剤形。比喩では a healthy dose of skepticism（適度な懐疑心）、a dose of reality（現実を思い知らされる経験）、in small doses（少量・短時間なら）など。動詞 dose someone with a drug は人に薬を投与すること。語末は /s/ で doze（うたた寝する）の /z/ と区別。"
+    },
+    "minimal": {
+      "en": [
+        "dose / dosage",
+        "dose / dosing",
+        "dose / dosage form",
+        "a daily dose / a single dose",
+        "dose / doze",
+        "a dose of reality / a reality check"
+      ],
+      "ja": [
+        "dose / dosage — 投与量・一回分／用量・投与量（意味は重なる）",
+        "dose / dosing — 投与量／投与すること・投与方法",
+        "dose / dosage form — 投与量／剤形",
+        "a daily dose / a single dose — 一日量／一回分",
+        "dose / doze — 投与量／うたた寝（語末音も異なる）",
+        "a dose of reality / a reality check — 現実を思い知らされる経験／現実に即して考え直す機会"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "amount",
+        "note": {
+          "en": "General quantity, not necessarily a measured medicinal amount.",
+          "ja": "一般的な量。"
+        }
+      },
+      {
+        "word": "quantity",
+        "note": {
+          "en": "Neutral or technical term for how much there is.",
+          "ja": "数量、分量。"
+        }
+      },
+      {
+        "word": "dosage",
+        "note": {
+          "en": "Often overlaps with dose in medical instructions.",
+          "ja": "用量。専門的な投与量・投与法の文脈。"
+        }
+      },
+      {
+        "word": "portion",
+        "note": {
+          "en": "A separated part or share of something.",
+          "ja": "取り分、一部分。"
+        }
+      },
+      {
+        "word": "administer",
+        "note": {
+          "en": "Give a treatment or substance; no particular measured amount implied by the verb alone.",
+          "ja": "薬などを投与する。"
+        }
+      },
+      {
+        "word": "exposure",
+        "note": {
+          "en": "Contact with radiation or a substance; not the same as the quantified dose.",
+          "ja": "曝露。量そのものを表すとは限らない。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From French dose or Medieval Latin dosis, ultimately Greek dosis, a giving, from didonai, to give. The medical meaning developed from the notion of a prescribed portion. The verb derives from the noun; related forms include dosage, dosing and overdose.",
+      "ja": "フランス語 dose または中世ラテン語 dosis を経て、ギリシャ語 dosis（与えること、与えられる量）← didonai（与える）に由来。処方された分量から医学用語へ。動詞は名詞から派生し、dosage、dosing、overdose と同族。"
+    },
+    "equivalents": {
+      "de": "Dosis; dosieren",
+      "it": "dose; dosare",
+      "fr": "dose; doser",
+      "es": "dosis; dosificar"
+    },
+    "collocations": {
+      "en": [
+        "a single dose",
+        "daily dose",
+        "recommended dose",
+        "a dose of medicine",
+        "administer a dose",
+        "cumulative dose",
+        "radiation dose",
+        "dose-response relationship",
+        "dose reduction",
+        "a healthy dose of skepticism",
+        "a dose of reality",
+        "in small doses"
+      ],
+      "ja": [
+        "a single dose — 一回分",
+        "daily dose — 一日量",
+        "recommended dose — 推奨用量",
+        "a dose of medicine — 薬の一回分・投与量",
+        "administer a dose — 薬を一回分投与する",
+        "cumulative dose — 累積投与量・累積線量",
+        "radiation dose — 放射線量",
+        "dose-response relationship — 用量反応関係",
+        "dose reduction — 減量（投与量の低減）",
+        "a healthy dose of skepticism — 適度な懐疑心",
+        "a dose of reality — 現実を思い知らされる経験",
+        "in small doses — 少量ずつ、短時間なら"
+      ]
+    },
+    "example": {
+      "en": [
+        "The study compared two different doses of the same drug.",
+        "The researchers measured the radiation dose received by each detector.",
+        "The report describes a dose-response relationship.",
+        "The automated system doses the water with a treatment chemical.",
+        "We approached the announcement with a healthy dose of skepticism.",
+        "I enjoy his sense of humor, but only in small doses."
+      ],
+      "ja": [
+        "The study compared two different doses of the same drug. — 研究では同じ薬剤の異なる二つの投与量を比較した。",
+        "The researchers measured the radiation dose received by each detector. — 研究者は各検出器が受けた放射線量を測定した。",
+        "The report describes a dose-response relationship. — 報告書には用量反応関係が記載されている。",
+        "The automated system doses the water with a treatment chemical. — 自動装置が水に処理用薬剤を一定量添加する。",
+        "We approached the announcement with a healthy dose of skepticism. — ぼくたちはその発表を適度な懐疑心をもって受け止めた。",
+        "I enjoy his sense of humor, but only in small doses. — 彼のユーモアは好きだが、ほどほどならね。"
+      ]
+    }
+  },
+  {
+    "id": "dosing",
+    "sid": "2026-03338",
+    "word": "dosing",
+    "level": "C1",
+    "freq": "uncommon",
+    "tags": [
+      "noun",
+      "participle",
+      "medical",
+      "pharmaceutical",
+      "engineering",
+      "technical"
+    ],
+    "grammar": {
+      "pos": "noun / present participle / gerund",
+      "countability": "uncountable (process noun)",
+      "forms": [
+        "dose (base verb)",
+        "doses",
+        "dosed",
+        "dosing"
+      ],
+      "patterns": [
+        "dosing + schedule / regimen / interval",
+        "dosing of + substance",
+        "dosing with + substance",
+        "dosing + pump / system",
+        "before / during dosing"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdoʊsɪŋ/",
+        "uk": "/ˈdəʊsɪŋ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the administration of measured quantities of medicine, especially as a planned process",
+        "the controlled introduction of quantities of a substance into a system",
+        "the present participle or gerund of dose"
+      ],
+      "ja": [
+        "投薬、薬剤の投与、用量を管理した投与の実施",
+        "（化学・工学）薬剤などの定量添加、注入",
+        "動詞 dose の現在分詞・動名詞（投与している、投与すること）"
+      ]
+    },
+    "nuance": {
+      "en": "Dosing shifts attention from the quantity itself to the process of administering or delivering measured quantities. A dosing regimen is the planned pattern of administration, potentially specifying amount, interval, duration and route; a dosing schedule highlights timing, and a dosing interval is the time between administrations. In engineering, chemical dosing means adding controlled quantities to a process stream, often using a dosing pump. Dosing is normally uncountable as a process noun, but individual administrations can be counted as doses. Compare dosage, which often refers to the prescribed amount and sometimes the broader regimen. Spell dosing with a single s and no final e from dose; dozing comes from doze.",
+      "ja": "dosing は数量そのものより、一定量を投与・供給する行為や仕組みに焦点を置く。dosing regimen は投与量・間隔・期間・経路などを定め得る投与計画、dosing schedule は特に投与時期・日程、dosing interval は各投与の間隔。工学では流体などへの定量添加を指し、dosing pump は定量注入ポンプ。過程を表す名詞 dosing は通常不可算で、個別の投与は doses と数える。dosage は規定された量や広い意味での用量・用法。dose の末尾の e を落として dosing。dozing（うたた寝）は別語。"
+    },
+    "minimal": {
+      "en": [
+        "dosing / dose",
+        "dosing / dosage",
+        "dosing regimen / dosing schedule",
+        "dosing interval / dose",
+        "dosing / dozing",
+        "dosing pump / dosage form"
+      ],
+      "ja": [
+        "dosing / dose — 投与という過程／投与量・一回分",
+        "dosing / dosage — 投与方法・実施／用量（意味が重なる場合も）",
+        "dosing regimen / dosing schedule — 投与計画全体／特に投与の時間的スケジュール",
+        "dosing interval / dose — 投与間隔／投与量",
+        "dosing / dozing — 投与／うたた寝",
+        "dosing pump / dosage form — 定量注入ポンプ／医薬品の剤形"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "administration",
+        "note": {
+          "en": "Broader act of giving medicine or treatment.",
+          "ja": "投与・施行。"
+        }
+      },
+      {
+        "word": "drug administration",
+        "note": {
+          "en": "Explicitly the act of giving a drug.",
+          "ja": "薬剤投与。"
+        }
+      },
+      {
+        "word": "dispensing",
+        "note": {
+          "en": "Preparing and supplying medicine; not necessarily administering it.",
+          "ja": "調剤・交付。"
+        }
+      },
+      {
+        "word": "metering",
+        "note": {
+          "en": "Measuring and controlling the quantity delivered.",
+          "ja": "定量計量・制御。"
+        }
+      },
+      {
+        "word": "injection",
+        "note": {
+          "en": "Introduction into a body or system; one possible delivery method.",
+          "ja": "注射・注入という方法。"
+        }
+      },
+      {
+        "word": "dosage",
+        "note": {
+          "en": "Amount or prescribed manner of dosing.",
+          "ja": "用量・投与法。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Present participle and gerund of dose, formed with -ing after dropping the silent e. Its technical noun senses developed naturally from administering measured quantities. See dose for the Greek root.",
+      "ja": "dose の末尾の黙字 e を落とし -ing を付けた現在分詞・動名詞。一定量を投与する行為から定量添加などの専門用法へ。ギリシャ語に遡る語根は dose を参照。"
+    },
+    "equivalents": {
+      "de": "Dosierung; Dosieren; Verabreichung",
+      "it": "dosaggio; somministrazione",
+      "fr": "dosage; administration",
+      "es": "dosificación; administración"
+    },
+    "collocations": {
+      "en": [
+        "dosing regimen",
+        "dosing schedule",
+        "dosing interval",
+        "dosing frequency",
+        "dosing instructions",
+        "dosing error",
+        "individualized dosing",
+        "chemical dosing",
+        "automated dosing system",
+        "dosing pump",
+        "dosing mechanism"
+      ],
+      "ja": [
+        "dosing regimen — 投与計画、投与レジメン",
+        "dosing schedule — 投与スケジュール",
+        "dosing interval — 投与間隔",
+        "dosing frequency — 投与頻度",
+        "dosing instructions — 投与に関する指示",
+        "dosing error — 投与上の誤り",
+        "individualized dosing — 個別化した投与",
+        "chemical dosing — 薬剤の定量添加",
+        "automated dosing system — 自動定量添加装置",
+        "dosing pump — 定量注入ポンプ",
+        "dosing mechanism — 定量供給機構"
+      ]
+    },
+    "example": {
+      "en": [
+        "The trial compared two dosing regimens.",
+        "The protocol specifies the dosing schedule and method of administration.",
+        "The investigators recorded dosing errors separately.",
+        "The patent describes a dosing mechanism for a liquid dispenser.",
+        "The dosing pump is controlled by a flow sensor.",
+        "Automated dosing reduced variation in the manufacturing process."
+      ],
+      "ja": [
+        "The trial compared two dosing regimens. — 試験では二種類の投与計画を比較した。",
+        "The protocol specifies the dosing schedule and method of administration. — 試験実施計画書には投与スケジュールと投与方法が定められている。",
+        "The investigators recorded dosing errors separately. — 研究者は投与上の誤りを別途記録した。",
+        "The patent describes a dosing mechanism for a liquid dispenser. — その特許には液体ディスペンサーの定量供給機構が記載されている。",
+        "The dosing pump is controlled by a flow sensor. — 定量注入ポンプは流量センサーによって制御される。",
+        "Automated dosing reduced variation in the manufacturing process. — 自動定量添加により製造工程でのばらつきが減少した。"
+      ]
+    }
+  },
+  {
+    "id": "dosage",
+    "sid": "2026-03339",
+    "word": "dosage",
+    "level": "C1",
+    "freq": "uncommon",
+    "tags": [
+      "noun",
+      "medical",
+      "pharmaceutical",
+      "formal",
+      "science"
+    ],
+    "grammar": {
+      "pos": "noun",
+      "countability": "countable (usually singular); uncountable in process or general use",
+      "forms": [
+        "dosage",
+        "dosages"
+      ],
+      "patterns": [
+        "the dosage of + medicine",
+        "a high / low dosage",
+        "adjust / change the dosage",
+        "dosage instructions",
+        "dosage form",
+        "dosage regimen"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈdoʊsɪdʒ/",
+        "uk": "/ˈdəʊsɪdʒ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the specified amount of medicine to be administered",
+        "the manner or pattern of administering a medicine, especially its amount and sometimes timing",
+        "the amount or proportion of a substance or exposure in technical contexts"
+      ],
+      "ja": [
+        "（薬の）用量、投与量、服用量",
+        "（広義）投与量・用法、投与方法",
+        "（専門）物質の添加量、放射線などの量"
+      ]
+    },
+    "nuance": {
+      "en": "Dosage is more formal or technical than dose and is often used when discussing the prescribed or recommended quantity. Both words can denote the amount given at one time, so the distinction is not absolute: a high dose and a high dosage can both be natural. Dosage sometimes implies the administration pattern, but a dosing regimen or dosage regimen specifies it more explicitly. Dosage form refers to the physical formulation presented for use, such as a tablet, capsule or solution; it is not synonymous with dose or strength (the amount or concentration of active ingredient per unit). In genetics, gene dosage refers to the number or relative quantity of gene copies and their dosage effects.",
+      "ja": "dose より硬め・専門的で、処方上・推奨上の用量を述べるときによく使う。dose と dosage はどちらも一回投与量を指し得るので、両者の違いは絶対ではない。dosage は投与のパターンも含み得るが、dosing regimen / dosage regimen の方が投与計画を明示する。dosage form は錠剤・カプセル・溶液などの剤形で、dose（投与量）や strength（単位製剤あたりの有効成分量・濃度等）と異なる。遺伝学の gene dosage は遺伝子のコピー数・相対量に関係する概念。"
+    },
+    "minimal": {
+      "en": [
+        "dosage / dose",
+        "dosage / dosing",
+        "dosage form / strength",
+        "dosage instructions / dosing schedule",
+        "gene dosage / drug dosage"
+      ],
+      "ja": [
+        "dosage / dose — 用量・規定投与量／投与量・一回分（重なる）",
+        "dosage / dosing — 量・用法／投与の過程・実施",
+        "dosage form / strength — 剤形／有効成分の含量・濃度など",
+        "dosage instructions / dosing schedule — 用量・用法の指示／投与スケジュール",
+        "gene dosage / drug dosage — 遺伝子コピー数・相対量／薬剤の用量"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "dose",
+        "note": {
+          "en": "Measured amount administered or received.",
+          "ja": "投与量・一回分。"
+        }
+      },
+      {
+        "word": "amount",
+        "note": {
+          "en": "A general quantity; wider in meaning.",
+          "ja": "量一般。"
+        }
+      },
+      {
+        "word": "dosing regimen",
+        "note": {
+          "en": "The planned pattern of administration.",
+          "ja": "投与計画。"
+        }
+      },
+      {
+        "word": "strength",
+        "note": {
+          "en": "Amount or concentration of active ingredient per unit, not directly the administered amount.",
+          "ja": "有効成分の単位あたり含量・濃度等。"
+        }
+      },
+      {
+        "word": "posology",
+        "note": {
+          "en": "Specialist term for the study or determination of medicinal doses.",
+          "ja": "薬物用量学・用量設定に関する専門語。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Dose + the noun suffix -age, possibly modeled on French dosage. Recorded in chemistry and then medicine in the nineteenth century; the formation once emphasized the practice of administering measured portions. See dose for the deeper Greek origin.",
+      "ja": "dose ＋ 行為・過程・状態などを表す名詞接尾辞 -age。フランス語 dosage に倣った可能性がある。19世紀に化学、続いて医学の用例が確認される。語根の詳細は dose を参照。"
+    },
+    "equivalents": {
+      "de": "Dosierung; Dosis",
+      "it": "dosaggio; dose",
+      "fr": "posologie; dosage",
+      "es": "dosificación; dosis; posología"
+    },
+    "collocations": {
+      "en": [
+        "recommended dosage",
+        "prescribed dosage",
+        "dosage adjustment",
+        "dosage instructions",
+        "dosage recommendations",
+        "dosage regimen",
+        "dosage form",
+        "solid oral dosage form",
+        "unit dosage form",
+        "gene dosage",
+        "dosage-dependent effect"
+      ],
+      "ja": [
+        "recommended dosage — 推奨用量",
+        "prescribed dosage — 処方された用量",
+        "dosage adjustment — 用量調整",
+        "dosage instructions — 用量・用法の指示",
+        "dosage recommendations — 用量に関する推奨事項",
+        "dosage regimen — 投与計画",
+        "dosage form — 剤形",
+        "solid oral dosage form — 経口固形剤形",
+        "unit dosage form — 単位剤形",
+        "gene dosage — 遺伝子量",
+        "dosage-dependent effect — 用量依存的効果"
+      ]
+    },
+    "example": {
+      "en": [
+        "The report explains why the dosage varied among the study groups.",
+        "The dosage instructions are provided in the product information.",
+        "The patent application relates to a novel oral dosage form.",
+        "The formulation is available in several strengths and dosage forms.",
+        "Researchers investigated the relationship between gene dosage and protein expression.",
+        "The study assessed variability in the prescribed dosage."
+      ],
+      "ja": [
+        "The report explains why the dosage varied among the study groups. — 報告書は研究群によって用量が異なった理由を説明している。",
+        "The dosage instructions are provided in the product information. — 用量・用法の指示は製品情報に記載されている。",
+        "The patent application relates to a novel oral dosage form. — その特許出願は新規の経口剤形に関するものである。",
+        "The formulation is available in several strengths and dosage forms. — その製剤には複数の含量・濃度および剤形がある。",
+        "Researchers investigated the relationship between gene dosage and protein expression. — 研究者は遺伝子量とタンパク質発現の関係を調査した。",
+        "The study assessed variability in the prescribed dosage. — その研究では処方用量のばらつきが評価された。"
+      ]
+    }
+  },
+  {
+    "id": "overdose",
+    "sid": "2026-03340",
+    "word": "overdose",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "verb",
+      "medical",
+      "news",
+      "health",
+      "figurative"
+    ],
+    "grammar": {
+      "pos": "noun / verb",
+      "countability": "countable (noun)",
+      "transitivity": "intransitive (take excessively); transitive (administer excessively, less common)",
+      "forms": [
+        "overdose",
+        "overdoses",
+        "overdosed (past / past participle)",
+        "overdosing"
+      ],
+      "patterns": [
+        "an overdose of + substance",
+        "a drug overdose",
+        "take / experience an overdose",
+        "overdose on + substance",
+        "overdose + person (less common, transitive)",
+        "an overdose of + abstract noun (figurative)"
+      ]
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈoʊvɚˌdoʊs/ (also verb /ˌoʊvɚˈdoʊs/)",
+        "uk": "/ˈəʊvədəʊs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "an excessive amount of a drug or medicine taken or administered",
+        "an episode or event involving excessive drug consumption or administration",
+        "to take an excessive amount of a drug; less commonly, to administer too much",
+        "an excessive amount of something, or to experience too much of something (figurative, often humorous)"
+      ],
+      "ja": [
+        "（薬物・医薬品の）過量、過剰摂取・過量投与",
+        "過量摂取・過量投与の事例",
+        "（動詞）薬物を過量摂取する、過量投与する",
+        "（比喩・しばしばユーモラス）～の過剰、～を浴びるほど経験する"
+      ]
+    },
+    "nuance": {
+      "en": "An overdose may be accidental or intentional; the word alone does not specify intent, consequences or severity. Use an overdose of a substance for the noun and overdose on a substance for the ordinary intransitive verb. OD is an informal or abbreviated form. Overdose concerns excessive quantity; poisoning and intoxication concern harmful effects or an affected state, which need not result from excessive dosage alone. An adverse reaction can also occur at ordinary doses. The opposite process underdosing means administering too little for a specified purpose, not necessarily the absence of treatment. In figurative use, an overdose of nostalgia or overdosing on holiday music conveys excess humorously; avoid joking with the term in serious medical contexts.",
+      "ja": "過量摂取・投与は偶発的または意図的に起こり得るが、overdose 自体は意図・症状・重症度を特定しない。名詞は an overdose of、通常の自動詞は overdose on。略語 OD は口語・略記。overdose は量の過剰、poisoning や intoxication は有害な作用・中毒状態が焦点で、必ずしも過量だけが原因ではない。adverse reaction は通常用量でも起こり得る有害反応。逆の underdosing は目的に対して投与量が不足すること。比喩では an overdose of nostalgia（懐旧感の過剰）、overdose on holiday music（季節の音楽を聴きすぎる）など。深刻な医学文脈では冗談として使わない。"
+    },
+    "minimal": {
+      "en": [
+        "overdose / overdosage",
+        "overdose / overdosing",
+        "overdose / poisoning",
+        "overdose / adverse drug reaction",
+        "overdose / underdose",
+        "an overdose of / overdose on"
+      ],
+      "ja": [
+        "overdose / overdosage — 過量摂取・投与の量や事例／過量投与（専門的・硬め）",
+        "overdose / overdosing — 過量摂取・投与の事例／過量摂取・投与する行為",
+        "overdose / poisoning — 過量／中毒・有害な作用",
+        "overdose / adverse drug reaction — 過量摂取・投与／薬物有害反応",
+        "overdose / underdose — 過量／不足量",
+        "an overdose of / overdose on — ～の過量摂取（名詞）／～を過量摂取する（動詞）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "excessive dose",
+        "note": {
+          "en": "Neutral description of an amount exceeding what is appropriate.",
+          "ja": "過量。"
+        }
+      },
+      {
+        "word": "overdosage",
+        "note": {
+          "en": "More technical noun describing excessive dosing.",
+          "ja": "過量投与。"
+        }
+      },
+      {
+        "word": "drug poisoning",
+        "note": {
+          "en": "Harmful effects caused by a drug, not identical to overdose.",
+          "ja": "薬物中毒。"
+        }
+      },
+      {
+        "word": "intoxication",
+        "note": {
+          "en": "Affected or toxic state after substance exposure.",
+          "ja": "酩酊・中毒状態。"
+        }
+      },
+      {
+        "word": "excess",
+        "note": {
+          "en": "General state or amount beyond what is needed.",
+          "ja": "過剰一般。"
+        }
+      },
+      {
+        "word": "overindulgence",
+        "note": {
+          "en": "Excessive indulgence, typically in a nonmedical context.",
+          "ja": "（非医学）度を越した享楽・摂取。"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Over- (excessively) + dose. The noun and transitive verb are recorded from the eighteenth century; the intransitive sense of taking too much developed later. Related: overdosing, overdosage, underdose and OD.",
+      "ja": "over-（過度に）＋ dose。18世紀に名詞と他動詞の用例が確認され、後に自分で過量摂取する自動詞用法が発達。overdosing、overdosage、underdose、OD と関連する。"
+    },
+    "equivalents": {
+      "de": "Überdosis; überdosieren",
+      "it": "sovradosaggio; assumere una dose eccessiva",
+      "fr": "surdose; surdosage; faire une overdose",
+      "es": "sobredosis; sufrir una sobredosis"
+    },
+    "collocations": {
+      "en": [
+        "drug overdose",
+        "accidental overdose",
+        "suspected overdose",
+        "overdose prevention",
+        "risk of overdose",
+        "overdose case",
+        "overdose on medication",
+        "overdose warning",
+        "an overdose of nostalgia",
+        "overdose on entertainment"
+      ],
+      "ja": [
+        "drug overdose — 薬物の過量摂取・投与",
+        "accidental overdose — 偶発的な過量摂取・投与",
+        "suspected overdose — 過量摂取・投与の疑い",
+        "overdose prevention — 過量摂取・投与の予防",
+        "risk of overdose — 過量摂取・投与のリスク",
+        "overdose case — 過量摂取・投与の事例",
+        "overdose on medication — 薬を過量摂取する",
+        "overdose warning — 過量摂取に関する警告",
+        "an overdose of nostalgia — 過剰な懐旧感",
+        "overdose on entertainment — 娯楽を楽しみすぎる（比喩）"
+      ]
+    },
+    "example": {
+      "en": [
+        "The hospital revised its procedures for suspected drug overdose.",
+        "The safety report identified an accidental overdose.",
+        "The investigators examined reports of patients who had overdosed on medication.",
+        "The campaign focused on overdose prevention.",
+        "The software flags potential dosing errors and overdoses.",
+        "After a week of festive songs, I felt I had overdosed on holiday music."
+      ],
+      "ja": [
+        "The hospital revised its procedures for suspected drug overdose. — 病院は薬物の過量摂取・投与が疑われる場合の手順を改訂した。",
+        "The safety report identified an accidental overdose. — 安全性報告書では偶発的な過量投与が確認された。",
+        "The investigators examined reports of patients who had overdosed on medication. — 調査担当者は薬を過量摂取した患者に関する報告を検討した。",
+        "The campaign focused on overdose prevention. — その活動は過量摂取の予防に重点を置いていた。",
+        "The software flags potential dosing errors and overdoses. — そのソフトウェアは投与上の誤りや過量投与の可能性を検出する。",
+        "After a week of festive songs, I felt I had overdosed on holiday music. — 一週間お祝いの曲を聴いていたら、季節の音楽を聴きすぎた気分になった。"
+      ]
+    }
   }
 ]
