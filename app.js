@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-12-26-3";
+const CARDS_VERSION = "2026-12-26-4";
 
 const STORAGE = {
   language: "et_language",
@@ -179,7 +179,8 @@ const CARD_FILES = [
   "./data/cards43.json",
   "./data/cards44.json",
   "./data/cards45.json",
-  "./data/cards46.json"
+  "./data/cards46.json",
+  "./data/cards47.json"
 ];
 
 const WORDS_PAGE_SIZE = 120;
