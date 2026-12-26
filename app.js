@@ -176,7 +176,8 @@ const CARD_FILES = [
   "./data/cards40.json",
   "./data/cards41.json",
   "./data/cards42.json",
-  "./data/cards43.json"
+  "./data/cards43.json",
+  "./data/cards44.json"
 ];
 
 const WORDS_PAGE_SIZE = 120;
