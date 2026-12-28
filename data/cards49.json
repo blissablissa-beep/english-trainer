@@ -6976,5 +6976,645 @@
         "Perseverance and the willingness to change course can complement each other. — 粘り強さと、方針を変える柔軟性とは互いに補い合える。"
       ]
     }
+  },
+  {
+    "id": "persistence",
+    "sid": "2026-03937",
+    "word": "persistence",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "effort",
+      "personality",
+      "technology",
+      "business",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "noun (uncountable)",
+      "forms": [
+        "persistence",
+        "persist (verb)",
+        "persistent (adjective)",
+        "persistently (adverb)"
+      ],
+      "patterns": [
+        "persistence in + noun / gerund",
+        "the persistence of + noun",
+        "with persistence",
+        "through sheer persistence",
+        "show / demonstrate persistence",
+        "data persistence"
+      ],
+      "note": "Usually uncountable. In the sense of continued existence, the persistent thing follows of; when referring to continued human effort, in + noun or gerund is common. The adjective is persistent, not persistant."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/pɚˈsɪs.təns/",
+        "uk": "/pəˈsɪs.təns/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "continued or repeated efforts despite difficulty, refusal, or lack of immediate success",
+        "the state or fact of something continuing to exist or occur over time",
+        "(computing) the property of data remaining available beyond the lifetime of the process or session that created it"
+      ],
+      "ja": [
+        "粘り強さ、根気、繰り返し試みること、場合によっては執拗さ",
+        "持続、持続性、残存、長引くこと",
+        "（情報技術）永続性、データがプロセスやセッション終了後も保持される性質"
+      ]
+    },
+    "nuance": {
+      "en": "Persistence emphasizes continuing or recurring rather than stopping. Unlike perseverance (2026-03936), which generally praises sustained effort despite adversity, persistence can be admirable, neutral, or unwelcome: the persistence of an error, an unwanted caller's persistence. Tenacity (2026-03939) suggests a particularly firm grip on a goal; determination (2026-01907) is the resolve to achieve it. Endurance (2026-03938) is the ability to withstand prolonged strain, and resilience (2026-03940) the ability to recover from disruption. In software, persistence concerns survival of state after the process or session ends, not simply a long-running task. See persist (2026-00162).",
+      "ja": "停止せず継続すること・繰り返すことが核。苦難に負けず努力することを一般に称賛する perseverance（2026-03936）に対し、persistence は褒める場合だけでなく、エラーの長期化、迷惑な電話のしつこさなど中立・否定的にも使う。tenacity（2026-03939）は目標を特に強くつかんで離さない粘り、determination（2026-01907）は達成する決意。endurance（2026-03938）は長時間の負荷への耐性、resilience（2026-03940）は打撃から回復する力。ITでは単に処理が長時間続くことではなく、プロセス・セッションが終了しても状態が保持されること。動詞 persist（2026-00162）も参照。"
+    },
+    "minimal": {
+      "en": [
+        "persistence in seeking a solution",
+        "perseverance through setbacks",
+        "the persistence of an error",
+        "tenacity in negotiations",
+        "data persistence"
+      ],
+      "ja": [
+        "persistence in seeking a solution — 解決策を求め続ける粘り強さ",
+        "perseverance through setbacks — 挫折にもかかわらず努力を続ける根気",
+        "the persistence of an error — エラーが解消されず残ること",
+        "tenacity in negotiations — 交渉における不屈の粘り強さ",
+        "data persistence — データの永続性"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "perseverance",
+        "note": {
+          "en": "sustained effort despite adversity, usually approving",
+          "ja": "困難に負けずやり抜く根気（肯定的）"
+        }
+      },
+      {
+        "word": "tenacity",
+        "note": {
+          "en": "firm attachment to an aim or position",
+          "ja": "目標・立場を離さない粘り"
+        }
+      },
+      {
+        "word": "determination",
+        "note": {
+          "en": "firm resolve to achieve an aim",
+          "ja": "達成しようとする決意"
+        }
+      },
+      {
+        "word": "doggedness",
+        "note": {
+          "en": "unyielding pursuit despite obstacles",
+          "ja": "頑強な粘り強さ"
+        }
+      },
+      {
+        "word": "continuance",
+        "note": {
+          "en": "the fact of continuing to exist",
+          "ja": "継続・存続"
+        }
+      },
+      {
+        "word": "durability",
+        "note": {
+          "en": "capacity to last without deterioration, in some technical contexts",
+          "ja": "耐久性（一部の技術的文脈で関連）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From French persistance and ultimately Latin persistens, present participle of persistere, formed from per- (through, thoroughly) and sistere (cause to stand, stand fast). The underlying image is of remaining firmly in place. See persist (2026-00162). The same Latin root is reflected in French persistance, Italian persistenza and Spanish persistencia.",
+      "ja": "フランス語 persistance を経て、ラテン語 persistere の現在分詞 persistens にさかのぼる。per-（通して、徹底して）＋sistere（立たせる、踏みとどまる）。根底にあるのはその場にしっかり踏みとどまるイメージ。persist（2026-00162）参照。仏 persistance・伊 persistenza・西 persistencia と同源。"
+    },
+    "equivalents": {
+      "de": "Beharrlichkeit / Hartnäckigkeit / Fortbestehen / Persistenz",
+      "it": "perseveranza / persistenza / ostinazione",
+      "fr": "persévérance / persistance / obstination",
+      "es": "perseverancia / persistencia / insistencia"
+    },
+    "collocations": {
+      "en": [
+        "show remarkable persistence",
+        "persistence in the face of rejection",
+        "reward one's persistence",
+        "the persistence of symptoms",
+        "the persistence of an error",
+        "ensure data persistence",
+        "persistent storage"
+      ],
+      "ja": [
+        "show remarkable persistence — 並外れた粘り強さを示す",
+        "persistence in the face of rejection — 拒絶にもかかわらず追求し続けること",
+        "reward one's persistence — 人の粘り強さに報いる",
+        "the persistence of symptoms — 症状の持続",
+        "the persistence of an error — エラーの残存",
+        "ensure data persistence — データの永続性を確保する",
+        "persistent storage — 永続ストレージ（関連表現）"
+      ]
+    },
+    "example": {
+      "en": [
+        "Her persistence in contacting the relevant authorities eventually paid off.",
+        "His persistence was no longer welcome once she had made her refusal clear.",
+        "The persistence of the same fault suggests that the underlying cause has not been addressed.",
+        "The application relies on local storage to ensure data persistence between sessions.",
+        "Persistence matters, but repeating an ineffective approach is not necessarily productive."
+      ],
+      "ja": [
+        "Her persistence in contacting the relevant authorities eventually paid off. — 関係当局に粘り強く連絡し続けた彼女の努力は、ついに実を結んだ。",
+        "His persistence was no longer welcome once she had made her refusal clear. — 彼女が拒絶の意思を明確にした後、彼のしつこさはもはや歓迎されなかった。",
+        "The persistence of the same fault suggests that the underlying cause has not been addressed. — 同じ不具合が残り続けていることは、根本原因への対処がなされていないことを示唆する。",
+        "The application relies on local storage to ensure data persistence between sessions. — そのアプリはセッション間のデータ保持を確保するためにローカルストレージを利用している。",
+        "Persistence matters, but repeating an ineffective approach is not necessarily productive. — 粘り強さは重要だが、効果のない手法を繰り返すことが必ずしも生産的とは限らない。"
+      ]
+    }
+  },
+  {
+    "id": "endurance",
+    "sid": "2026-03938",
+    "word": "endurance",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "effort",
+      "sports",
+      "physical ability",
+      "engineering",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "noun (uncountable); attributive noun",
+      "forms": [
+        "endurance",
+        "endure (verb)",
+        "enduring (adjective)",
+        "endurable (adjective)"
+      ],
+      "patterns": [
+        "physical / mental endurance",
+        "a test of endurance",
+        "beyond endurance",
+        "build / improve endurance",
+        "endurance + noun",
+        "the endurance of a system"
+      ],
+      "note": "Usually uncountable. Often modifies another noun (endurance training, endurance athlete, endurance test). In sports it refers to sustained performance; in equipment contexts it can refer to operating time or tolerance of repeated stress."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ɪnˈdʊr.əns/",
+        "uk": "/ɪnˈdʒʊə.rəns/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the capacity to withstand prolonged exertion, pain, hardship, or stress",
+        "the capacity of a device, material, or system to keep functioning under prolonged or repeated demands; sometimes the length of time a vehicle or device can operate"
+      ],
+      "ja": [
+        "持久力、忍耐力、長時間の苦痛・負荷に耐える力",
+        "耐久力、長時間の運用能力、（機器・乗り物などの）持続運用時間"
+      ]
+    },
+    "nuance": {
+      "en": "Endurance focuses on how long a person or system can withstand a demand. It need not involve pursuing a goal, whereas perseverance (2026-03936) focuses on sustained goal-directed effort despite difficulty. Stamina especially refers to sustained physical or mental energy; endurance can also emphasize bearing pain or hardship. Durability is the ability of an object or material to resist deterioration over time; resilience (2026-03940) emphasizes recovery or adaptation after a shock. Endurance and persistence (2026-03937) overlap in continuing, but persistence describes continued action or existence rather than the capacity to withstand load. See endure (2026-00163).",
+      "ja": "長時間かかる負荷にどこまで耐えられるかに焦点を置く。必ずしも目標追求を含まず、困難があっても目標に向け努力し続ける perseverance（2026-03936）と異なる。stamina はとくに身体的・精神的エネルギーを維持する力、endurance は痛みや苦難に耐える面にも使われる。durability は物体や材料の劣化しにくさ、resilience（2026-03940）は打撃後の回復・適応力。persistence（2026-03937）とは継続という点では重なるが、persistence は行為・状態の継続を表し、負荷への耐性そのものではない。endure（2026-00163）参照。"
+    },
+    "minimal": {
+      "en": [
+        "physical endurance",
+        "mental endurance",
+        "perseverance in learning",
+        "the durability of a component",
+        "resilience after a setback"
+      ],
+      "ja": [
+        "physical endurance — 身体的持久力",
+        "mental endurance — 精神的な長時間の負荷への耐性",
+        "perseverance in learning — 学習をやり抜く根気",
+        "the durability of a component — 部品の劣化しにくさ・耐久性",
+        "resilience after a setback — 挫折後の回復力"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "stamina",
+        "note": {
+          "en": "capacity to sustain physical or mental effort",
+          "ja": "持久力、スタミナ"
+        }
+      },
+      {
+        "word": "staying power",
+        "note": {
+          "en": "ability to remain effective over time, informal",
+          "ja": "長く力を維持する能力（口語）"
+        }
+      },
+      {
+        "word": "fortitude",
+        "note": {
+          "en": "courage and strength in suffering or adversity",
+          "ja": "苦難に耐える精神力"
+        }
+      },
+      {
+        "word": "perseverance",
+        "note": {
+          "en": "continued effort toward a goal despite hardship",
+          "ja": "困難にも負けず努力を続ける根気"
+        }
+      },
+      {
+        "word": "durability",
+        "note": {
+          "en": "ability of something to resist wear or deterioration",
+          "ja": "物の耐久性"
+        }
+      },
+      {
+        "word": "tolerance",
+        "note": {
+          "en": "ability to bear a particular stress or condition",
+          "ja": "特定の負荷・条件に対する耐性"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Endurance developed from endure (2026-00163), via French forms derived from endurer, ultimately Latin indurare (make hard), with in- and durare (harden), from durus (hard). The historical sense of hardening connects with bearing difficulty without giving way. Durable and duration share the Latin dur- family.",
+      "ja": "endure（2026-00163）に基づく名詞で、仏語 endurer の系統を経てラテン語 indurare（硬くする）にさかのぼる。in-＋durare（硬くする）、さらに durus（硬い）に由来。硬くなって屈しないという歴史的なイメージが、苦難への耐性と結びつく。durable・duration も同じラテン語 dur- 語族。"
+    },
+    "equivalents": {
+      "de": "Ausdauer / Durchhaltevermögen / Belastbarkeit",
+      "it": "resistenza / capacità di sopportazione",
+      "fr": "endurance / résistance",
+      "es": "resistencia / aguante"
+    },
+    "collocations": {
+      "en": [
+        "build cardiovascular endurance",
+        "endurance training",
+        "an endurance athlete",
+        "a test of mental endurance",
+        "push the limits of endurance",
+        "beyond human endurance",
+        "conduct an endurance test"
+      ],
+      "ja": [
+        "build cardiovascular endurance — 心肺持久力を高める",
+        "endurance training — 持久力トレーニング",
+        "an endurance athlete — 持久系競技の選手",
+        "a test of mental endurance — 精神的忍耐力を試す試練",
+        "push the limits of endurance — 持久力の限界に挑む",
+        "beyond human endurance — 人間の耐え得る限界を超えて",
+        "conduct an endurance test — 耐久試験を行う"
+      ]
+    },
+    "example": {
+      "en": [
+        "The final stage of the race tested the runners' endurance rather than their speed.",
+        "Long hours of concentration are a test of mental endurance.",
+        "The new battery increases the drone's endurance without adding significant weight.",
+        "The bearings underwent an endurance test under repeated loading.",
+        "Endurance helps us bear prolonged pressure, whereas resilience helps us recover when pressure disrupts our lives."
+      ],
+      "ja": [
+        "The final stage of the race tested the runners' endurance rather than their speed. — レースの最終区間で試されたのは、走者の速度よりも持久力だった。",
+        "Long hours of concentration are a test of mental endurance. — 長時間の集中は精神的な持久力を試すものだ。",
+        "The new battery increases the drone's endurance without adding significant weight. — 新しい電池は重量を大幅に増やさずにドローンの飛行持続時間を延ばす。",
+        "The bearings underwent an endurance test under repeated loading. — 軸受には繰り返し荷重下での耐久試験が行われた。",
+        "Endurance helps us bear prolonged pressure, whereas resilience helps us recover when pressure disrupts our lives. — 忍耐力は長期の圧力に耐える助けとなり、回復力は圧力によって生活が乱れた際に立ち直る助けとなる。"
+      ]
+    }
+  },
+  {
+    "id": "tenacity",
+    "sid": "2026-03939",
+    "word": "tenacity",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "effort",
+      "personality",
+      "business",
+      "materials",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "noun (uncountable)",
+      "forms": [
+        "tenacity",
+        "tenacious (adjective)",
+        "tenaciously (adverb)"
+      ],
+      "patterns": [
+        "show / demonstrate tenacity",
+        "with great tenacity",
+        "the tenacity of + noun",
+        "tenacity in + noun / gerund",
+        "sheer tenacity",
+        "tenacity of a fiber"
+      ],
+      "note": "Usually uncountable. The adjective is tenacious (not tenacitous). In materials science, fiber tenacity is breaking force per unit linear density (e.g., cN/tex), a more specific concept than ordinary tensile strength."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/təˈnæs.ə.t̬i/",
+        "uk": "/təˈnæs.ə.ti/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the quality of holding firmly to a purpose, belief, or pursuit despite resistance or difficulty",
+        "the quality of holding together or holding fast to something; in fiber testing, breaking force divided by linear density"
+      ],
+      "ja": [
+        "不屈の粘り強さ、頑強な意志、しぶとさ、執念",
+        "強固に保持する性質、付着・結合の強さ、（繊維試験）比強度、繊度当たりの破断力"
+      ]
+    },
+    "nuance": {
+      "en": "From a metaphor of gripping firmly, tenacity suggests refusing to let go. It is often admiring (a lawyer's tenacity, a researcher's tenacity), but it can also suggest stubbornness or an unwelcome grip. Persistence (2026-03937) is broader and emphasizes continued or repeated action or existence. Perseverance (2026-03936) emphasizes sustained effort in the face of obstacles, and determination (2026-01907) the decision or resolve not to abandon an aim. Tenacity can suggest a stronger, more forceful attitude than perseverance. In textile engineering, tenacity is a specific strength measure normalized to linear density; it is not the same as toughness (energy absorbed before fracture).",
+      "ja": "しっかりつかんで離さないという比喩から、目標や立場を手放さない強い粘りを表す。弁護士や研究者の粘り強さなど称賛に用いることが多いが、頑固さや望ましくない執着を含む場合もある。persistence（2026-03937）はより広く行為・状態の継続や反復を指す。perseverance（2026-03936）は障害にもかかわらず努力を続けること、determination（2026-01907）は目標を諦めまいとする決意。tenacity は perseverance より力強く意志を貫く印象を与えうる。繊維工学では単位線密度あたりの破断力という特定の指標であり、破壊までに吸収するエネルギーを表す toughness（靱性）とは異なる。"
+    },
+    "minimal": {
+      "en": [
+        "tenacity in negotiations",
+        "persistence in following up",
+        "perseverance in learning",
+        "determination to succeed",
+        "high-tenacity fibers"
+      ],
+      "ja": [
+        "tenacity in negotiations — 交渉で簡単には譲らない粘り強さ",
+        "persistence in following up — 繰り返しフォローアップする根気",
+        "perseverance in learning — 学習を継続する忍耐力",
+        "determination to succeed — 成功するという固い決意",
+        "high-tenacity fibers — 高強度繊維（比強度が高い繊維）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "persistence",
+        "note": {
+          "en": "continued effort despite resistance",
+          "ja": "持続的な努力、粘り強さ"
+        }
+      },
+      {
+        "word": "perseverance",
+        "note": {
+          "en": "continued goal-directed effort despite hardship",
+          "ja": "困難に屈しない根気"
+        }
+      },
+      {
+        "word": "determination",
+        "note": {
+          "en": "firm resolution to achieve a goal",
+          "ja": "達成する決意"
+        }
+      },
+      {
+        "word": "doggedness",
+        "note": {
+          "en": "stubbornly unrelenting effort",
+          "ja": "頑強な粘り強さ"
+        }
+      },
+      {
+        "word": "resolve",
+        "note": {
+          "en": "firmness of purpose",
+          "ja": "固い意志、決意"
+        }
+      },
+      {
+        "word": "grit",
+        "note": {
+          "en": "courage and sustained resolve, informal",
+          "ja": "気概、根性、やり抜く力（口語）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Through Old French ténacité and Latin tenacitas, from tenax (tenacis), meaning firm in one's grip, from tenere (hold). Tenacious, tenet, retain and contain are members of the broader Latin tenere family. French ténacité, Italian tenacità and Spanish tenacidad preserve the same root.",
+      "ja": "古仏語 ténacité とラテン語 tenacitas に由来し、強く握って離さないことを表す tenax（属格 tenacis）を経て tenere（保持する）にさかのぼる。tenacious・tenet・retain・contain は広い意味で同じ tenere 語族。仏 ténacité・伊 tenacità・西 tenacidad も同根。"
+    },
+    "equivalents": {
+      "de": "Hartnäckigkeit / Beharrlichkeit / Zähigkeit",
+      "it": "tenacia / determinazione",
+      "fr": "ténacité / opiniâtreté",
+      "es": "tenacidad / firmeza"
+    },
+    "collocations": {
+      "en": [
+        "show remarkable tenacity",
+        "with dogged tenacity",
+        "sheer tenacity",
+        "tenacity in the face of opposition",
+        "admire someone's tenacity",
+        "high-tenacity yarn",
+        "measure fiber tenacity"
+      ],
+      "ja": [
+        "show remarkable tenacity — 並外れた粘り強さを示す",
+        "with dogged tenacity — 不屈の粘り強さをもって",
+        "sheer tenacity — ひたむきな粘り強さ",
+        "tenacity in the face of opposition — 反対に直面しても引き下がらない粘り",
+        "admire someone's tenacity — 人のしぶとさ・粘り強さに感心する",
+        "high-tenacity yarn — 高強度糸",
+        "measure fiber tenacity — 繊維の比強度を測定する"
+      ]
+    },
+    "example": {
+      "en": [
+        "Her tenacity in pursuing the opposing party's missing documents impressed the litigation team.",
+        "The negotiator's tenacity prevented the talks from collapsing when disagreements arose.",
+        "The researcher pursued the unusual finding with admirable tenacity.",
+        "The specification describes a high-tenacity yarn intended for industrial use.",
+        "Tenacity can be an asset, provided it does not turn into an unwillingness to reconsider one's position."
+      ],
+      "ja": [
+        "Her tenacity in pursuing the opposing party's missing documents impressed the litigation team. — 相手方の未提出書類を粘り強く追求した彼女に、訴訟チームは感心した。",
+        "The negotiator's tenacity prevented the talks from collapsing when disagreements arose. — 意見の対立が生じたとき、交渉担当者の粘り強さが協議の決裂を防いだ。",
+        "The researcher pursued the unusual finding with admirable tenacity. — 研究者は称賛に値する粘り強さでその異例の発見を追究した。",
+        "The specification describes a high-tenacity yarn intended for industrial use. — 明細書には産業用途を想定した高強度糸が記載されている。",
+        "Tenacity can be an asset, provided it does not turn into an unwillingness to reconsider one's position. — 粘り強さは長所となりうるが、自らの立場を再考しようとしない頑固さになってはならない。"
+      ]
+    }
+  },
+  {
+    "id": "resilience",
+    "sid": "2026-03940",
+    "word": "resilience",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "psychology",
+      "engineering",
+      "business",
+      "ecology",
+      "technology",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "noun (uncountable)",
+      "forms": [
+        "resilience",
+        "resiliency (variant noun)",
+        "resilient (adjective)",
+        "resiliently (adverb)"
+      ],
+      "patterns": [
+        "resilience to + noun",
+        "resilience in the face of + noun",
+        "build / strengthen resilience",
+        "psychological / emotional resilience",
+        "the resilience of + noun",
+        "operational / supply-chain resilience"
+      ],
+      "note": "Usually uncountable. Resiliency is an alternative form, especially in some American and technical usage; resilience is the ordinary default. In the engineering sense, modulus of resilience is elastic strain energy per unit volume up to the elastic limit."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/rɪˈzɪl.jəns/",
+        "uk": "/rɪˈzɪl.jəns/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the capacity to recover, adapt, or regain functioning after stress, adversity, or disruption",
+        "the capacity of a material to spring back after deformation; in mechanics, the ability to absorb and release energy elastically",
+        "the ability of an organization, economy, ecosystem, or technical system to withstand disturbance, adapt, and maintain or restore essential functioning"
+      ],
+      "ja": [
+        "回復力、立ち直る力、逆境からの適応力、レジリエンス",
+        "（材料）復元力、弾性回復性、（力学）弾性的にエネルギーを吸収し放出する能力",
+        "（組織・経済・生態系・システム）強靱性、障害耐性、回復・適応能力"
+      ]
+    },
+    "nuance": {
+      "en": "The central image is springing back. Psychological resilience is adaptation and recovery after difficulties, not being immune to sadness or stress. Endurance (2026-03938) is capacity to bear a prolonged load; perseverance (2026-03936) is continuing effort toward a goal; persistence (2026-03937) is the fact of continuing; tenacity (2026-03939) is holding firmly to the pursuit. A resilient person may change tactics or goals in order to recover. Robustness often emphasizes maintaining performance under disturbance, while resilience may include recovery or adaptation after performance is impaired; definitions vary by field. In mechanics, resilience is associated with recoverable elastic energy, distinct from toughness (energy absorption to fracture). See resilient (2026-01697).",
+      "ja": "中心イメージは押し戻されても跳ね返ること。心理的なレジリエンスとは困難の後に適応・回復する力であって、悲しみやストレスを一切感じないことではない。endurance（2026-03938）は長い負荷に耐える力、perseverance（2026-03936）は目標への努力を続けること、persistence（2026-03937）は継続すること、tenacity（2026-03939）は目的を強く保持すること。resilient な人は回復のために戦略や目標を変えることもある。robustness は外乱の下でも性能を維持する側面、resilience は性能低下後の回復・適応も含み得るが、厳密な定義は分野により異なる。力学では回復可能な弾性エネルギーと関連し、破断までの吸収エネルギーを表す toughness（靱性）とは異なる。resilient（2026-01697）参照。"
+    },
+    "minimal": {
+      "en": [
+        "emotional resilience",
+        "physical endurance",
+        "perseverance through difficulty",
+        "the robustness of a system",
+        "the resilience of a system"
+      ],
+      "ja": [
+        "emotional resilience — 感情面での回復力",
+        "physical endurance — 身体的持久力",
+        "perseverance through difficulty — 困難にもかかわらず努力を続ける根気",
+        "the robustness of a system — 外乱の下でも性能を維持するシステムの頑健性",
+        "the resilience of a system — 障害から回復・適応するシステムの能力"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "recoverability",
+        "note": {
+          "en": "ability to restore a previous or acceptable state",
+          "ja": "回復可能性（技術的）"
+        }
+      },
+      {
+        "word": "adaptability",
+        "note": {
+          "en": "ability to adjust to changing circumstances",
+          "ja": "適応力"
+        }
+      },
+      {
+        "word": "elasticity",
+        "note": {
+          "en": "ability of a material to recover from deformation",
+          "ja": "弾性"
+        }
+      },
+      {
+        "word": "robustness",
+        "note": {
+          "en": "ability to maintain functioning under disturbances",
+          "ja": "頑健性・外乱への強さ"
+        }
+      },
+      {
+        "word": "fortitude",
+        "note": {
+          "en": "mental strength in adversity",
+          "ja": "苦難に耐える精神力"
+        }
+      },
+      {
+        "word": "hardiness",
+        "note": {
+          "en": "ability to tolerate difficult conditions",
+          "ja": "丈夫さ・耐性"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin resiliens, present participle of resilire (spring back), formed from re- (back) and salire (leap). The same root salire is behind salient; result derives from a related Latin verb. The original image of rebounding is preserved in material science and the figurative senses of recovery and adaptation. See resilient (2026-01697).",
+      "ja": "ラテン語 resilire（跳ね返る）の現在分詞 resiliens に由来。re-（戻って）＋salire（跳ぶ）。salient も salire にさかのぼり、result は関連するラテン語動詞に由来する。跳ね返るという原義が材料科学における復元力と比喩的な回復・適応力に残る。resilient（2026-01697）参照。"
+    },
+    "equivalents": {
+      "de": "Resilienz / Widerstands- und Erholungsfähigkeit / Rückstellvermögen",
+      "it": "resilienza / capacità di ripresa",
+      "fr": "résilience / capacité de rebond",
+      "es": "resiliencia / capacidad de recuperación"
+    },
+    "collocations": {
+      "en": [
+        "build emotional resilience",
+        "demonstrate remarkable resilience",
+        "resilience in the face of adversity",
+        "supply-chain resilience",
+        "improve operational resilience",
+        "ecosystem resilience",
+        "modulus of resilience"
+      ],
+      "ja": [
+        "build emotional resilience — 心理的・感情的な回復力を育む",
+        "demonstrate remarkable resilience — 並外れた回復力を示す",
+        "resilience in the face of adversity — 逆境に直面した際の回復・適応力",
+        "supply-chain resilience — サプライチェーンの強靱性",
+        "improve operational resilience — 業務継続・回復能力を高める",
+        "ecosystem resilience — 生態系の回復・適応能力",
+        "modulus of resilience — レジリエンス係数（単位体積当たりの弾性ひずみエネルギーの限界値）"
+      ]
+    },
+    "example": {
+      "en": [
+        "Resilience does not mean never feeling discouraged; it means finding ways to adapt and recover.",
+        "The team strengthened its operational resilience by introducing redundant systems.",
+        "Diversifying suppliers can improve the resilience of the supply chain to disruptions.",
+        "The elastomer's resilience allows it to return toward its original shape after the load is removed.",
+        "The forest's resilience depends in part on its ability to regenerate after disturbance."
+      ],
+      "ja": [
+        "Resilience does not mean never feeling discouraged; it means finding ways to adapt and recover. — レジリエンスとは決して落胆しないことではなく、適応して立ち直る方法を見つけることだ。",
+        "The team strengthened its operational resilience by introducing redundant systems. — チームは冗長システムを導入して業務継続・回復能力を強化した。",
+        "Diversifying suppliers can improve the resilience of the supply chain to disruptions. — 供給業者を多様化することで、サプライチェーンの途絶に対する強靱性を高められる。",
+        "The elastomer's resilience allows it to return toward its original shape after the load is removed. — このエラストマーは復元力があるため、荷重を除去すると元の形状に戻ろうとする。",
+        "The forest's resilience depends in part on its ability to regenerate after disturbance. — その森林の回復力は、一部には攪乱後に再生する能力に依存している。"
+      ]
+    }
   }
 ]
