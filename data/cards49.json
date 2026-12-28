@@ -4163,5 +4163,463 @@
         "Of the three samples we tested, this is the one that best meets the specification. — 試験した三つのサンプルのうち、これが仕様を最もよく満たすものだ（一般用法）。"
       ]
     }
+  },
+  {
+    "id": "interval",
+    "sid": "2026-03919",
+    "word": "interval",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "time",
+      "space",
+      "music",
+      "mathematics",
+      "daily conversation",
+      "British English"
+    ],
+    "grammar": {
+      "pos": "noun (countable)",
+      "forms": [
+        "interval",
+        "intervals",
+        "intervallic (adjective, especially music)"
+      ],
+      "patterns": [
+        "an interval between A and B",
+        "at regular / irregular intervals",
+        "at intervals of + duration / distance",
+        "at ten-minute intervals",
+        "during the interval (BrE, performance)",
+        "a confidence interval"
+      ],
+      "note": "Countable; at intervals (plural) can mean from time to time; a ten-minute interval (at ten-minute intervals) uses a singular unit in the hyphenated modifier. Compare interval between events with duration of an event."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈɪn.t̬ɚ.vəl/",
+        "uk": "/ˈɪn.tə.vəl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the elapsed time or gap separating two events or points in time",
+        "the physical separation between two points or regularly spaced objects",
+        "a break between the sections of a play, concert or other performance (particularly British English)",
+        "in music, the difference in pitch between two notes",
+        "in mathematics, a set of real numbers lying between given bounds, with endpoints included or excluded as specified; may be unbounded"
+      ],
+      "ja": [
+        "（時間の）間隔、合間、間の時間",
+        "（空間の）間隔、距離",
+        "（主に英）幕間、休憩時間",
+        "（音楽）音程",
+        "（数学）区間（端点を含むかどうかにより開区間・閉区間などに分かれ、無限区間もある）"
+      ]
+    },
+    "nuance": {
+      "en": "Interval primarily describes the measurable or identifiable space or time between points, whether or not an activity is interrupted. The interval between departures is not necessarily the duration of either journey. At regular intervals means repeated with consistent spacing, whereas at intervals alone may simply mean occasionally. Gap is less technical and can suggest something missing; duration measures how long an event itself lasts; period can be any span of time, whether defined by two neighboring events or not. For a scheduled break in a theatre, interval is especially British and intermission especially North American. A pause is an actual temporary cessation; interval need not imply stopping. In music an interval measures pitch separation, not a period of silence. In mathematics and statistics the term refers to a range delimited by values rather than an interruption.",
+      "ja": "基本は二つの時点・地点の間の測定可能な、または特定できる空間・時間であり、活動が中断するとは限らない。出発時刻同士の interval は各移動の所要時間（duration）とは別物。at regular intervals は一定の間隔で繰り返すことだが、at intervals だけなら時折という意味にもなる。gap はより一般的で欠落を示唆することがあり、duration は出来事そのものの継続時間、period は隣り合う出来事を基準としない時間のまとまりにも使う。劇場などの予定された休憩では英国寄りの interval に対して北米寄りの intermission が対応。pause は実際の一時停止だが interval には停止の意味が必須ではない。音楽では音程であり無音時間ではない。数学・統計では中断ではなく値によって区切られた範囲を意味する。"
+    },
+    "minimal": {
+      "en": [
+        "interval",
+        "intermission",
+        "duration",
+        "gap"
+      ],
+      "ja": [
+        "interval — 二つの時点・地点・数値などの間の間隔",
+        "intermission — 公演・活動などの途中での休止時間",
+        "duration — ある出来事自体が続く長さ",
+        "gap — 隙間、隔たり、欠落している部分"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "gap",
+        "note": {
+          "en": "a space or period separating things, often with something missing",
+          "ja": "隙間、隔たり"
+        }
+      },
+      {
+        "word": "span",
+        "note": {
+          "en": "a stretch of time or distance between limits",
+          "ja": "時間・距離の幅"
+        }
+      },
+      {
+        "word": "period",
+        "note": {
+          "en": "an amount or section of time",
+          "ja": "期間"
+        }
+      },
+      {
+        "word": "intermission",
+        "note": {
+          "en": "a break between parts of a performance or activity",
+          "ja": "幕間、休止時間"
+        }
+      },
+      {
+        "word": "spacing",
+        "note": {
+          "en": "the arrangement of separations between objects or events",
+          "ja": "配置間隔"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Old French intervalle and Latin intervallum, historically associated with the space separating defensive earthworks or palisades: inter- (between) + vallum (rampart or palisade). The spatial image also developed into a temporal gap in Latin. Modern English extends it to distances, musical pitches and mathematical ranges. Italian intervallo, French intervalle, Spanish intervalo and German Intervall reflect the same Latin word; interval is not formed from mittere, the root of intermit and intermission.",
+      "ja": "古フランス語 intervalle およびラテン語 intervallum に由来。歴史的には防御用の土塁・柵の間の空間を表し、inter-（間に）＋ vallum（土塁、柵）からなる。ラテン語の時点で時間的な合間にも意味が拡張され、現代英語では空間的距離、音程、数学の区間などを表す。伊 intervallo・仏 intervalle・西 intervalo・独 Intervall は同じラテン語を受け継ぐ。intermit・intermission の語根 mittere とは異なる語族。"
+    },
+    "equivalents": {
+      "de": "Intervall / Abstand / Pause (Theater)",
+      "it": "intervallo / pausa",
+      "fr": "intervalle / entracte",
+      "es": "intervalo / intermedio"
+    },
+    "collocations": {
+      "en": [
+        "at regular intervals",
+        "at irregular intervals",
+        "at intervals of ten minutes",
+        "a brief interval between meetings",
+        "at evenly spaced intervals",
+        "during the interval",
+        "a musical interval",
+        "a confidence interval"
+      ],
+      "ja": [
+        "at regular intervals — 一定の間隔で",
+        "at irregular intervals — 不規則な間隔で",
+        "at intervals of ten minutes — 10分間隔で",
+        "a brief interval between meetings — 会議の合間の短い時間",
+        "at evenly spaced intervals — 等間隔で",
+        "during the interval — 幕間に（主に英）",
+        "a musical interval — 音程",
+        "a confidence interval — 信頼区間"
+      ]
+    },
+    "example": {
+      "en": [
+        "The trains depart at fifteen-minute intervals during the afternoon.",
+        "The trees were planted at regular intervals along the avenue.",
+        "There was a short interval between the first and second interviews.",
+        "Shall we get a drink during the interval?",
+        "An octave is an interval between two notes whose fundamental frequencies are in a two-to-one ratio.",
+        "The solution lies in the closed interval from zero to one, including both endpoints."
+      ],
+      "ja": [
+        "The trains depart at fifteen-minute intervals during the afternoon. — 午後には列車が15分間隔で出発する。",
+        "The trees were planted at regular intervals along the avenue. — 並木道沿いに木々が等間隔で植えられた。",
+        "There was a short interval between the first and second interviews. — 最初の面接と二回目の面接との間には短い合間があった。",
+        "Shall we get a drink during the interval? — 幕間に何か飲み物を買おうか？（主に英）",
+        "An octave is an interval between two notes whose fundamental frequencies are in a two-to-one ratio. — オクターブは二つの音の基本周波数の比が2対1となる音程である。",
+        "The solution lies in the closed interval from zero to one, including both endpoints. — 解は両端を含む0から1までの閉区間にある。"
+      ]
+    }
+  },
+  {
+    "id": "intermission",
+    "sid": "2026-03920",
+    "word": "intermission",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "theatre",
+      "music",
+      "film",
+      "sports",
+      "American English",
+      "time"
+    ],
+    "grammar": {
+      "pos": "noun (countable / uncountable)",
+      "forms": [
+        "intermission",
+        "intermissions"
+      ],
+      "patterns": [
+        "an intermission of + duration",
+        "during / before / after the intermission",
+        "at intermission (AmE)",
+        "with / without intermission",
+        "an intermission between + activities / parts"
+      ],
+      "note": "Countable for a particular break (a fifteen-minute intermission); at / during / after intermission without the article is natural especially in North American usage; without intermission = without a break. Related verb intermit is rare."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌɪn.t̬ɚˈmɪʃ.ən/",
+        "uk": "/ˌɪn.təˈmɪʃ.ən/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a scheduled pause between sections of a show, play, concert or film, particularly in North American usage",
+        "a pause between periods of a sporting event, especially in North American English",
+        "a temporary interruption in the continuation of an event or activity, in more general or formal usage"
+      ],
+      "ja": [
+        "（主に米）公演・映画・演劇などの途中に設けられる休憩、幕間",
+        "（主に北米）スポーツの試合のピリオド間の休憩",
+        "（一般的・硬めの用法）活動や出来事の一時的な休止、中断"
+      ]
+    },
+    "nuance": {
+      "en": "The central everyday use is a break in the middle of a performance, often giving the audience time to leave their seats. In British English the corresponding everyday word is usually interval; intermission is still understood and occurs in general or formal uses. A break is the flexible everyday term for work, lessons or meetings. Halftime specifically divides a game into two halves, whereas an intermission may separate periods of an ice hockey game. Interlude can refer to an intervening event or piece of music, not necessarily silence or time off. Interruption often suggests an unexpected disruption; intermission in a show is usually planned, although its general meaning does not require that. Without intermission is a formal way of stressing continuity. Compare interval, which can simply measure the spacing between occurrences without any pause in an activity.",
+      "ja": "日常用法の中心は公演の途中の休憩で、観客が席を立てる時間を表すことが多い。英語圏の地域差ではイギリスの日常的な対応語は通常 interval だが、intermission も理解され、一般的・硬い文脈では使われる。break は仕事・授業・会議などにも使える柔軟な日常語。halftime は試合を前後半に分ける休憩だが、intermission はアイスホッケーのピリオド間休憩にも使える。interlude は途中に挿入される出来事や間奏曲も指し、無音や休憩とは限らない。interruption は予期しない妨害を示唆することが多く、公演の intermission は通常予定された休憩だが、一般的語義では予定されている必要はない。without intermission は途切れず続くことを強調する硬い言い方。interval は活動が休止しなくても出来事同士の間隔を表せる点に注意。"
+    },
+    "minimal": {
+      "en": [
+        "intermission",
+        "interval",
+        "interlude",
+        "interruption"
+      ],
+      "ja": [
+        "intermission — 公演・試合などの途中休憩、一般的な一時休止",
+        "interval — 間隔（英では幕間の通常の語）",
+        "interlude — 途中に挿入される出来事・間奏など",
+        "interruption — 継続が妨げられること、しばしば予期しない中断"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "break",
+        "note": {
+          "en": "a period of rest or temporary cessation",
+          "ja": "休憩、中休み"
+        }
+      },
+      {
+        "word": "interval",
+        "note": {
+          "en": "the break between sections of a performance, chiefly BrE",
+          "ja": "幕間（主に英）"
+        }
+      },
+      {
+        "word": "pause",
+        "note": {
+          "en": "a temporary stop before continuation",
+          "ja": "一時停止、間"
+        }
+      },
+      {
+        "word": "recess",
+        "note": {
+          "en": "a scheduled suspension of a proceeding or class",
+          "ja": "休廷、休会、休み時間"
+        }
+      },
+      {
+        "word": "hiatus",
+        "note": {
+          "en": "a break in the continuity of an activity or sequence, often extended",
+          "ja": "中断、休止期間"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin intermissio (genitive intermissionis), an action noun connected to the past-participle stem intermiss- of intermittere, formed from inter- (between) and mittere (send, release, let go). See intermit for the wider mit-/miss- word family. The older meaning of temporary cessation narrowed in theatrical usage to the audience's break between parts of a show.",
+      "ja": "ラテン語 intermissio（属格 intermissionis）に由来し、intermittere の過去分詞語幹 intermiss- に基づく動作名詞。inter-（間に）＋ mittere（送り出す、放す）からなる。mit-/miss- の語族全体は intermit を参照。古くからの一時休止の意味が演劇用語として、公演の途中に観客が取る休憩を指すようになった。"
+    },
+    "equivalents": {
+      "de": "Pause (Theater) / Unterbrechung",
+      "it": "intervallo / interruzione",
+      "fr": "entracte / interruption",
+      "es": "intermedio / entreacto / interrupción"
+    },
+    "collocations": {
+      "en": [
+        "a fifteen-minute intermission",
+        "during intermission",
+        "at the first intermission",
+        "after the intermission",
+        "an intermission between acts",
+        "without intermission",
+        "an intermission between periods"
+      ],
+      "ja": [
+        "a fifteen-minute intermission — 15分間の幕間",
+        "during intermission — 幕間の間に",
+        "at the first intermission — 最初の休憩時に",
+        "after the intermission — 休憩後に",
+        "an intermission between acts — 幕と幕の間の休憩",
+        "without intermission — 中断なしに",
+        "an intermission between periods — ピリオド間の休憩"
+      ]
+    },
+    "example": {
+      "en": [
+        "The opera has a twenty-minute intermission after the second act.",
+        "During intermission, we stepped out into the lobby to discuss the first half of the play.",
+        "The orchestra returned to the stage promptly after the intermission.",
+        "The home team was a goal ahead at the first intermission.",
+        "The steady humming continued for hours without intermission."
+      ],
+      "ja": [
+        "The opera has a twenty-minute intermission after the second act. — そのオペラには第2幕の後に20分間の休憩がある。",
+        "During intermission, we stepped out into the lobby to discuss the first half of the play. — 幕間にロビーへ出て、芝居の前半について話し合った。",
+        "The orchestra returned to the stage promptly after the intermission. — 休憩後、オーケストラは時間どおりに舞台へ戻った。",
+        "The home team was a goal ahead at the first intermission. — 最初のピリオド間休憩の時点で、ホームチームが1点リードしていた。",
+        "The steady humming continued for hours without intermission. — 一定の低い唸り音が何時間も途切れることなく続いた。"
+      ]
+    }
+  },
+  {
+    "id": "intermit",
+    "sid": "2026-03921",
+    "word": "intermit",
+    "level": "C2",
+    "freq": "rare",
+    "tags": [
+      "verb",
+      "formal",
+      "rare",
+      "literary",
+      "time",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "verb (transitive / intransitive; rare or formal)",
+      "forms": [
+        "intermit",
+        "intermits",
+        "intermitted",
+        "intermitting"
+      ],
+      "patterns": [
+        "intermit + activity / work / practice (transitive)",
+        "activity / sound / rain + intermit (intransitive)",
+        "intermit for + period",
+        "be intermitted for + period"
+      ],
+      "note": "intermit – intermitted – intermitted; double final t before -ed and -ing (intermitted, intermitting). In ordinary modern usage prefer pause, suspend, stop temporarily, or occur intermittently, as appropriate. Related: intermission, intermittent, intermittently, intermittence, intermittency."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌɪn.tɚˈmɪt/",
+        "uk": "/ˌɪn.təˈmɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(transitive, rare) to bring an activity to a temporary halt or suspend it at intervals",
+        "(intransitive, rare) to stop temporarily or repeatedly break off and resume"
+      ],
+      "ja": [
+        "（他動詞・まれ）活動を一時中断する、間を置いて休止させる",
+        "（自動詞・まれ）一時的に止まる、途切れ途切れになる"
+      ]
+    },
+    "nuance": {
+      "en": "Although intermit remains a valid dictionary word, it is unusual in contemporary everyday English and may sound highly literary, old-fashioned or technical. Both transitive and intransitive uses are attested. The central concept is cessation for a time, often with continuation after a gap; it does not necessarily mean permanent discontinuation. Interrupt often focuses on something breaking into ongoing activity, sometimes unexpectedly; suspend emphasizes deliberately halting something pending further action; pause is the natural everyday word. In modern reports, descriptions such as the signal drops out intermittently or the rain stopped and started are much more idiomatic than the signal intermits or the rain intermitted. The related adjective intermittent and adverb intermittently are substantially more useful in contemporary descriptions of recurring problems, noise, rain or activity. Do not confuse intermit with intermittent itself, which is an adjective, or with interval, which has a different Latin root.",
+      "ja": "辞書に載る有効な単語だが、現代の日常英語では珍しく、文芸的・古風・専門的な響きが強い。他動詞・自動詞の両用法がある。中心は一定時間の休止で、合間を置いて再開することが多く、恒久的な中止を意味するとは限らない。interrupt は進行中の行為に割り込んで中断させる点（ときに予期しない中断）、suspend は今後の対応まで意図的に停止する点が中心で、pause は日常的な一時停止の自然な語。現代の報告では the signal drops out intermittently（信号が断続的に途切れる）や the rain stopped and started（雨が降ったりやんだりした）の方が intermit を用いる言い方よりずっと自然。関連形容詞 intermittent と副詞 intermittently は繰り返す不具合・騒音・雨・活動などの記述においてはるかに実用的。形容詞 intermittent と動詞 intermit を混同せず、ラテン語語根の異なる interval にも注意。"
+    },
+    "minimal": {
+      "en": [
+        "intermit",
+        "interrupt",
+        "suspend",
+        "intermittent"
+      ],
+      "ja": [
+        "intermit — （まれ）一時休止する、させる／断続的に止まる",
+        "interrupt — （継続中のことを）妨げて中断する",
+        "suspend — 一時停止する（とりわけ意図的な手続・活動）",
+        "intermittent — 断続的な、途中で途切れて再開する（形容詞）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "pause",
+        "note": {
+          "en": "stop momentarily before continuing",
+          "ja": "一時停止する"
+        }
+      },
+      {
+        "word": "suspend",
+        "note": {
+          "en": "temporarily halt an ongoing activity or process",
+          "ja": "一時中断する、停止する"
+        }
+      },
+      {
+        "word": "break off",
+        "note": {
+          "en": "stop an ongoing action, speech or activity",
+          "ja": "中途で打ち切る"
+        }
+      },
+      {
+        "word": "cease temporarily",
+        "note": {
+          "en": "come to a stop for a limited period",
+          "ja": "一時的に止む"
+        }
+      },
+      {
+        "word": "be intermittent",
+        "note": {
+          "en": "occur with gaps or repeated interruptions",
+          "ja": "断続的である"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin intermittere, built from inter- (between) and mittere (to send, release or let go), with the historical sense of leaving a gap or discontinuing something for a time. The Latin present participle intermittens / intermittentem gives English intermittent, and the past-participle stem intermiss- is the basis of intermission. The stem alternation mit(t)- / miss- also occurs in cognate pairs such as permit / permission, transmit / transmission, admit / admission and remit / remission; the differing prefixes account for their different meanings. Intermittently is the adverb of intermittent; intermittence and intermittency denote the quality or pattern of being intermittent. Interval shares inter- but derives from vallum rather than mittere.",
+      "ja": "ラテン語 intermittere に由来。inter-（間に）＋ mittere（送り出す、放す）で、合間を残す、一時的にやめるという歴史的な意味がある。ラテン語現在分詞 intermittens / intermittentem が英語 intermittent の由来で、過去分詞語幹 intermiss- が intermission の基礎。mit(t)- / miss- の語幹交替は permit / permission（許可する／許可）、transmit / transmission（伝送する／伝送）、admit / admission（認める・入れる／入場・承認）、remit / remission（送金する・免除する／免除・寛解）などにも現れ、接頭辞により意味が異なる。intermittently は intermittent の副詞、intermittence・intermittency は断続性・断続的な状態。interval は inter- を共有するが語根は mittere ではなく vallum。"
+    },
+    "equivalents": {
+      "de": "zeitweise aussetzen / zeitweilig unterbrechen",
+      "it": "sospendere temporaneamente / interrompersi a intervalli",
+      "fr": "suspendre temporairement / s'interrompre par intermittence",
+      "es": "interrumpir temporalmente / cesar por intervalos"
+    },
+    "collocations": {
+      "en": [
+        "intermit work (rare)",
+        "intermit one's studies (rare)",
+        "intermit for a time (rare)",
+        "the noise intermitted (rare)",
+        "intermittent rain",
+        "an intermittent signal",
+        "occur intermittently"
+      ],
+      "ja": [
+        "intermit work (rare) — 仕事を一時中断する（まれ）",
+        "intermit one's studies (rare) — 勉学を一時中断する（まれ）",
+        "intermit for a time (rare) — しばらく休止する（まれ）",
+        "the noise intermitted (rare) — 騒音が一時的にやんだ（まれ）",
+        "intermittent rain — 断続的な雨（関連形容詞）",
+        "an intermittent signal — 断続的な信号（関連形容詞）",
+        "occur intermittently — 断続的に生じる（現代的な言い換え）"
+      ]
+    },
+    "example": {
+      "en": [
+        "The old chronicle relates that the builders intermitted their work during the winter.",
+        "The rain intermitted briefly before setting in again.",
+        "He was obliged to intermit his studies for several months.",
+        "For a few moments the distant noise intermitted, and then it returned.",
+        "In a modern technical report, write 'the signal drops out intermittently' rather than 'the signal intermits.'"
+      ],
+      "ja": [
+        "The old chronicle relates that the builders intermitted their work during the winter. — その古い年代記には、建設者が冬の間に作業を一時中断したとある。",
+        "The rain intermitted briefly before setting in again. — 雨は束の間やんだ後、再び降り始めた。（古風・文芸的）",
+        "He was obliged to intermit his studies for several months. — 彼は数か月間、勉学の中断を余儀なくされた。（硬い・古風な言い方）",
+        "For a few moments the distant noise intermitted, and then it returned. — 数瞬、遠くの騒音が途切れ、それからまた聞こえ始めた。（文芸的）",
+        "In a modern technical report, write 'the signal drops out intermittently' rather than 'the signal intermits.' — 現代の技術報告では「the signal intermits」より「the signal drops out intermittently（信号が断続的に途切れる）」と書く方が自然だ。"
+      ]
+    }
   }
 ]
