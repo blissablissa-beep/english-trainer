@@ -2426,5 +2426,1864 @@
         "The audit team documented the known risks before its review, following the principle that forewarned is forearmed. — 監査チームは事前の認識が備えになるという考えに従い、審査前に既知のリスクを書き出した。"
       ]
     }
+  },
+  {
+    "id": "leg",
+    "sid": "2026-03971",
+    "word": "leg",
+    "level": "A1",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "verb",
+      "body",
+      "engineering",
+      "travel",
+      "sports",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "noun (countable); verb (informal, mainly in leg it)",
+      "forms": [
+        "leg — legs (noun)",
+        "leg — legged — legged — legging (verb)",
+        "legged (adjective)",
+        "legless (adjective)",
+        "legroom (noun)",
+        "legwork (noun)"
+      ],
+      "patterns": [
+        "stand on one leg",
+        "cross / stretch one's legs",
+        "the leg of a table / trousers",
+        "the first / second / final leg of a journey",
+        "a two-legged tie",
+        "a leg of a right triangle",
+        "leg it (informal)"
+      ],
+      "note": "Countable noun with regular plural legs. In everyday usage leg denotes the lower limb, whereas strict anatomical usage sometimes distinguishes the leg (knee to ankle) from the thigh and foot. In the informal verb leg it, the final consonant doubles before -ed/-ing. Do not confuse leg with foot; foot denotes the part below the ankle."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/leɡ/",
+        "uk": "/leɡ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "one of the limbs used by a human or animal for standing, walking or running; in strict anatomical usage, the portion between knee and ankle",
+        "a supporting, projecting or limb-like part of a piece of furniture or equipment; a part of trousers covering a leg",
+        "the meat from an animal's leg",
+        "a stage or section of a journey, flight, race or sporting contest",
+        "one of the two perpendicular sides of a right triangle, or a branch/section of certain technical arrangements",
+        "(verb, chiefly informal in leg it) go on foot or hurry away"
+      ],
+      "ja": [
+        "脚、下肢、（狭義の解剖学）下腿",
+        "椅子・机の脚、支持脚、脚状の部材、ズボンの片脚部分",
+        "脚肉、もも肉（部位や動物による）",
+        "旅程・飛行・競技の一区間、行程、二試合制の片方の試合",
+        "直角三角形の直角を挟む辺の一方、（技術）枝・区間",
+        "（動・主に口語の leg it）歩いて行く、急いで立ち去る"
+      ]
+    },
+    "nuance": {
+      "en": "Everyday leg extends roughly from hip to ankle or refers to the limb as a whole; foot (2026-03814) is below the ankle, and lower leg specifically denotes the knee-to-ankle region. Limb is a broader anatomical term for an arm or leg. In furniture and patent descriptions support leg specifies an upright or projecting support; arm (2026-03943) instead often suggests a projecting component or manipulator. In air travel a flight leg is one segment, not necessarily the entire itinerary. In a two-legged sporting tie each leg is one match. In geometry a leg is one of the two sides meeting at the right angle, distinct from the hypotenuse. Leg it is informal; the related plural figurative have legs means an idea has potential or staying power.",
+      "ja": "日常語の leg はおおむね股関節から足首まで、または下肢全体を指す。foot（2026-03814）は足首より先、lower leg は特に膝から足首の下腿部分。limb は腕も脚も含む広い解剖学語。家具や特許明細書の support leg は支持脚を特定し、arm（2026-03943）は突き出した部品やマニピュレーターなどを指しやすい。航空旅行の flight leg は一つの区間で、旅程全体ではない。二試合制競技の leg は各試合。幾何では直角を挟む二辺の一方で、斜辺 hypotenuse とは異なる。leg it は口語。比喩的な have legs はアイデアに将来性・持続性があることを指す。"
+    },
+    "minimal": {
+      "en": [
+        "leg",
+        "foot",
+        "lower leg",
+        "a table leg",
+        "the final leg of a trip",
+        "a leg of a right triangle",
+        "leg it"
+      ],
+      "ja": [
+        "leg — 脚、下肢",
+        "foot — 足首より先の足",
+        "lower leg — 下腿",
+        "a table leg — テーブルの脚",
+        "the final leg of a trip — 旅の最終区間",
+        "a leg of a right triangle — 直角三角形の斜辺以外の一辺",
+        "leg it — 急いで行く（口語）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "limb",
+        "note": {
+          "en": "general term for an arm or leg",
+          "ja": "四肢の一つ"
+        }
+      },
+      {
+        "word": "lower limb",
+        "note": {
+          "en": "anatomical term for the entire lower extremity",
+          "ja": "下肢"
+        }
+      },
+      {
+        "word": "support",
+        "note": {
+          "en": "a structure that bears a load, broader",
+          "ja": "支持部材"
+        }
+      },
+      {
+        "word": "strut",
+        "note": {
+          "en": "structural member resisting loads, technical and not always a leg",
+          "ja": "支柱・構造部材"
+        }
+      },
+      {
+        "word": "stage",
+        "note": {
+          "en": "one part of a journey or process",
+          "ja": "段階・行程"
+        }
+      },
+      {
+        "word": "segment",
+        "note": {
+          "en": "a part into which a whole is divided",
+          "ja": "区間、部分"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Borrowed from a Scandinavian source, probably Old Norse leggr, meaning a leg or limb bone. Cognates include Danish læg and Swedish lägg (calf); the more remote origin is uncertain. Replaced Old English shank as the general body-part term. The travel-stage sense developed from older nautical usage; compare French jambe and German Bein in their body-part meanings, but these are not direct sources of English leg.",
+      "ja": "スカンディナヴィア語系、恐らく古ノルド語 leggr（脚、腕や脚の骨）からの借用。デンマーク語 læg、スウェーデン語 lägg（ふくらはぎ）と同系。より遠い語源には不確実性がある。身体語の一般語として古英語 shank に取って代わった。旅の区間の意味は古い航海用語を経て発達した。独 Bein、仏 jambe は語義上の対応語だが英 leg の直接の語源ではない。"
+    },
+    "equivalents": {
+      "de": "Bein / Stützbein / Etappe / Abschnitt",
+      "it": "gamba / sostegno / tratta",
+      "fr": "jambe / pied (de meuble) / étape / tronçon",
+      "es": "pierna / pata / tramo / etapa"
+    },
+    "collocations": {
+      "en": [
+        "stretch one's legs",
+        "cross one's legs",
+        "a chair leg",
+        "a support leg",
+        "a retractable leg",
+        "the first leg of a trip",
+        "the return leg",
+        "a chicken leg"
+      ],
+      "ja": [
+        "stretch one's legs — 脚を伸ばす・少し歩く",
+        "cross one's legs — 脚を組む",
+        "a chair leg — 椅子の脚",
+        "a support leg — 支持脚",
+        "a retractable leg — 引き込み可能な脚",
+        "the first leg of a trip — 旅の最初の区間",
+        "the return leg — 復路区間・二試合制の第二戦",
+        "a chicken leg — 鶏の脚肉"
+      ]
+    },
+    "example": {
+      "en": [
+        "My legs were tired after walking around the city all day.",
+        "The support legs are pivotably connected to the lower surface of the frame.",
+        "The first leg of our journey took us from Tokyo to Zurich.",
+        "The team won the first leg of the two-legged tie.",
+        "The two legs of the right triangle meet at a right angle.",
+        "We rolled up our trouser legs before crossing the shallow stream."
+      ],
+      "ja": [
+        "My legs were tired after walking around the city all day. — 一日中街を歩き回ったので脚が疲れた。",
+        "The support legs are pivotably connected to the lower surface of the frame. — 支持脚はフレームの下面に回動可能に連結されている。",
+        "The first leg of our journey took us from Tokyo to Zurich. — 旅の最初の区間は東京からチューリヒまでだった。",
+        "The team won the first leg of the two-legged tie. — そのチームは二試合制の対戦の第一戦に勝った。",
+        "The two legs of the right triangle meet at a right angle. — 直角三角形の二つの脚辺は直角で交わる。",
+        "We rolled up our trouser legs before crossing the shallow stream. — 浅い小川を渡る前にズボンの裾をまくり上げた。"
+      ]
+    }
+  },
+  {
+    "id": "legroom",
+    "sid": "2026-03972",
+    "word": "legroom",
+    "level": "B1",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "travel",
+      "ergonomics",
+      "transport",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "noun (uncountable)",
+      "forms": [
+        "legroom",
+        "leg room (alternative spelling)",
+        "extra-legroom (attributive modifier)",
+        "headroom (related noun)"
+      ],
+      "patterns": [
+        "more / less / plenty of legroom",
+        "a seat with extra legroom",
+        "provide / offer / maximize legroom",
+        "adequate / limited legroom",
+        "legroom for + noun"
+      ],
+      "note": "Normally uncountable: more legroom, not more legrooms. Written legroom or leg room. Seat pitch (distance between corresponding points of adjacent rows) is related but not identical to actual usable legroom."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈleɡ.ruːm/ (also /ˈleɡ.rʊm/)",
+        "uk": "/ˈleɡ.ruːm/ (also /ˈleɡ.rʊm/)"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the amount of space available for one's legs when seated, especially in vehicles, aircraft or rows of seats",
+        "(less commonly figurative) space or scope to maneuver or act"
+      ],
+      "ja": [
+        "座席の足元の空間、脚を置いたり伸ばしたりできる余裕、レッグルーム",
+        "（比較的まれな比喩）行動の余地、自由度"
+      ]
+    },
+    "nuance": {
+      "en": "Legroom is the usable space for the seated passenger's legs, not necessarily the seat's row spacing, width or overall comfort. Headroom is space above the head; elbow room denotes space for the arms and commonly has the figurative sense of freedom of action. In ordinary figurative contexts room for maneuver or leeway is more conventional than legroom. Compare leg rest (2026-03980), an actual support component.",
+      "ja": "legroom は着席者が脚を置いたり伸ばしたりできる空間で、座席ピッチ・幅・座り心地全体を必ずしも意味しない。headroom は頭上空間、elbow room は肘を動かす余裕で行動の自由度の比喩にもよく使う。比喩的な「余地」一般には room for maneuver・leeway がより定着した表現。leg rest（2026-03980）は空間ではなく実際の脚支持部材。"
+    },
+    "minimal": {
+      "en": [
+        "legroom",
+        "extra legroom",
+        "headroom",
+        "seat pitch",
+        "leg rest",
+        "leeway"
+      ],
+      "ja": [
+        "legroom — 足元空間",
+        "extra legroom — 通常より広い足元",
+        "headroom — 頭上空間",
+        "seat pitch — 座席の列間ピッチ",
+        "leg rest — 脚を支える部材",
+        "leeway — 行動や判断の余地"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "space for one's legs",
+        "note": {
+          "en": "direct paraphrase",
+          "ja": "脚を置く空間"
+        }
+      },
+      {
+        "word": "knee room",
+        "note": {
+          "en": "space specifically around seated knees",
+          "ja": "膝周りの空間"
+        }
+      },
+      {
+        "word": "footwell space",
+        "note": {
+          "en": "space in a vehicle's footwell, related",
+          "ja": "車両の足元部分の空間"
+        }
+      },
+      {
+        "word": "clearance",
+        "note": {
+          "en": "available gap for objects or movement, broader technical term",
+          "ja": "クリアランス、隙間"
+        }
+      },
+      {
+        "word": "room for maneuver",
+        "note": {
+          "en": "scope for action, figurative related sense",
+          "ja": "行動の余地"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Leg (2026-03971) + room in its space sense, not a separate enclosed room. Similar compounds are headroom and elbow room.",
+      "ja": "leg（2026-03971）＋room（空間・余裕）。ここでの room は独立した部屋ではない。headroom・elbow room と同様の構成。"
+    },
+    "equivalents": {
+      "de": "Beinfreiheit / Beinraum",
+      "it": "spazio per le gambe",
+      "fr": "espace pour les jambes",
+      "es": "espacio para las piernas"
+    },
+    "collocations": {
+      "en": [
+        "extra legroom",
+        "limited legroom",
+        "plenty of legroom",
+        "a seat with more legroom",
+        "rear-seat legroom",
+        "maximize legroom",
+        "offer adequate legroom"
+      ],
+      "ja": [
+        "extra legroom — 広めの足元空間",
+        "limited legroom — 限られた足元空間",
+        "plenty of legroom — 十分な足元空間",
+        "a seat with more legroom — 足元の広い座席",
+        "rear-seat legroom — 後部座席の足元空間",
+        "maximize legroom — 足元空間を最大限にする",
+        "offer adequate legroom — 十分な足元空間を確保する"
+      ]
+    },
+    "example": {
+      "en": [
+        "I chose an aisle seat with extra legroom for the long flight.",
+        "The revised seat layout provides more legroom without increasing the cabin length.",
+        "There was barely enough legroom under the desk.",
+        "The new model offers generous rear-seat legroom.",
+        "Seat pitch is one factor affecting legroom, but seat design also matters."
+      ],
+      "ja": [
+        "I chose an aisle seat with extra legroom for the long flight. — 長時間の飛行に備え、足元の広い通路側座席を選んだ。",
+        "The revised seat layout provides more legroom without increasing the cabin length. — 改良された座席配置は客室の長さを増やさずにより広い足元空間を確保する。",
+        "There was barely enough legroom under the desk. — 机の下には脚を置く余裕がほとんどなかった。",
+        "The new model offers generous rear-seat legroom. — 新型車は後部座席に広い足元空間を備えている。",
+        "Seat pitch is one factor affecting legroom, but seat design also matters. — 座席ピッチは足元空間に影響する要因の一つだが、座席の設計も重要だ。"
+      ]
+    }
+  },
+  {
+    "id": "legwork",
+    "sid": "2026-03973",
+    "word": "legwork",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "informal",
+      "work",
+      "research",
+      "business",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "noun (uncountable)",
+      "forms": [
+        "legwork",
+        "leg work (less common spelling)",
+        "do the legwork",
+        "preliminary work (related expression)"
+      ],
+      "patterns": [
+        "do / handle / carry out the legwork",
+        "a lot of legwork",
+        "do the legwork for + person / project",
+        "the legwork involved in + noun / gerund",
+        "months of legwork"
+      ],
+      "note": "Usually uncountable, often with the: do the legwork or do some legwork. Informal but common in workplace conversation. It is not necessarily physical walking in modern usage."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈleɡ.wɝːk/",
+        "uk": "/ˈleɡ.wɜːk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "the practical, time-consuming or painstaking work needed to collect information and complete an undertaking, especially preliminary research or follow-up"
+      ],
+      "ja": [
+        "地道な下調べ、足で稼ぐ調査、実務的な下準備・裏方作業"
+      ]
+    },
+    "nuance": {
+      "en": "Legwork emphasizes the hands-on effort behind a result: visiting sources, checking documents, gathering information, following up. It is often less glamorous than the final analysis or presentation but need not be unskilled. Groundwork is foundational preparation; legwork stresses doing the labor-intensive tasks. Fieldwork specifically denotes work carried out in a real-world setting, while legwork can include desk research, emails and calls. Drudgery emphasizes dullness or hardship and is more negative; due diligence may describe a more formal examination and is not simply synonymous with legwork.",
+      "ja": "成果の裏側にある実務的な労力を表す。資料を調べ、現地を回り、確認し、情報を集めるなど。最終分析や発表より地味なことが多いが、技能不要とは限らない。groundwork は基礎作り、legwork は手間をかけて作業することを強調。fieldwork は現場での調査を特定するが、legwork は机上で行う調査、電子メール、電話にも使える。drudgery は退屈さ・苦労を強調しより否定的。due diligence はより正式な調査を意味する場合があり、同義とは限らない。"
+    },
+    "minimal": {
+      "en": [
+        "do the legwork",
+        "lay the groundwork",
+        "fieldwork",
+        "desk research",
+        "due diligence",
+        "drudgery"
+      ],
+      "ja": [
+        "do the legwork — 地道な下調べ・実務を引き受ける",
+        "lay the groundwork — 基礎・土台を築く",
+        "fieldwork — 現場調査",
+        "desk research — 文献・公開資料などによる調査",
+        "due diligence — 正式な事前調査・精査",
+        "drudgery — 退屈で骨の折れる仕事"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "groundwork",
+        "note": {
+          "en": "preparatory work laying a foundation",
+          "ja": "基礎的な準備作業"
+        }
+      },
+      {
+        "word": "spadework",
+        "note": {
+          "en": "preparatory or laborious foundational tasks",
+          "ja": "地道な基礎作業"
+        }
+      },
+      {
+        "word": "research",
+        "note": {
+          "en": "systematic investigation, broader",
+          "ja": "調査、研究"
+        }
+      },
+      {
+        "word": "fieldwork",
+        "note": {
+          "en": "investigation in the field, more specific",
+          "ja": "現地調査"
+        }
+      },
+      {
+        "word": "fact-finding",
+        "note": {
+          "en": "collection and verification of information",
+          "ja": "事実調査"
+        }
+      },
+      {
+        "word": "preliminary work",
+        "note": {
+          "en": "work done in advance of a main task",
+          "ja": "下準備"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "A compound of leg (2026-03971) and work, evoking practical work that once frequently required traveling on foot. Extended to any labor-intensive investigative or preparatory effort, even when it is performed at a desk.",
+      "ja": "leg（2026-03971）＋work（仕事）。足を使って各所へ出向く作業のイメージから、現代では机上調査も含めた手間のかかる情報収集・準備作業に広がった。"
+    },
+    "equivalents": {
+      "de": "Laufarbeit / Recherchearbeit / Vorarbeit",
+      "it": "lavoro preparatorio / lavoro di ricerca",
+      "fr": "travail de terrain / travail préparatoire",
+      "es": "trabajo de campo / trabajo preliminar"
+    },
+    "collocations": {
+      "en": [
+        "do the legwork",
+        "do much of the legwork",
+        "months of legwork",
+        "the necessary legwork",
+        "do the legwork for a report",
+        "share the legwork",
+        "save someone a lot of legwork"
+      ],
+      "ja": [
+        "do the legwork — 地道な実務を引き受ける",
+        "do much of the legwork — 下調べの大部分を行う",
+        "months of legwork — 数か月に及ぶ地道な調査",
+        "the necessary legwork — 必要な下準備",
+        "do the legwork for a report — 報告書のための実務的な下調べをする",
+        "share the legwork — 地道な作業を分担する",
+        "save someone a lot of legwork — 人の下準備の手間を大幅に省く"
+      ]
+    },
+    "example": {
+      "en": [
+        "Our junior associate did much of the legwork for the prior-art search.",
+        "The final report rested on months of careful legwork.",
+        "I'll do the legwork while you prepare the presentation.",
+        "The database can save researchers a great deal of legwork.",
+        "Good analysis is much easier when the necessary legwork has already been done."
+      ],
+      "ja": [
+        "Our junior associate did much of the legwork for the prior-art search. — 先行技術調査の地道な作業の大部分を若手担当者が行った。",
+        "The final report rested on months of careful legwork. — 最終報告書は数か月に及ぶ丹念な下調べに基づいていた。",
+        "I'll do the legwork while you prepare the presentation. — 君が発表資料を作る間、ぼくが下準備を引き受けるよ。",
+        "The database can save researchers a great deal of legwork. — そのデータベースは研究者の調査の手間を大幅に省ける。",
+        "Good analysis is much easier when the necessary legwork has already been done. — 必要な下調べが既に済んでいれば、良質な分析はずっと行いやすい。"
+      ]
+    }
+  },
+  {
+    "id": "leggings",
+    "sid": "2026-03974",
+    "word": "leggings",
+    "level": "A2",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "clothing",
+      "fashion",
+      "sports",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "plural noun",
+      "forms": [
+        "leggings (plural)",
+        "a pair of leggings",
+        "legging (singular in specialized or historical use)"
+      ],
+      "patterns": [
+        "wear / put on leggings",
+        "a pair of + adjective + leggings",
+        "leggings under a skirt / dress",
+        "high-waisted / fitted leggings",
+        "protective leggings"
+      ],
+      "note": "Normally plural when referring to the modern garment: these leggings are..., a pair of leggings, two pairs of leggings. A singular legging can refer to a separate historical or protective leg covering. Distinguish leggings from legwarmers and tights."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈleɡ.ɪŋz/",
+        "uk": "/ˈleɡ.ɪŋz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "close-fitting, usually stretchy trousers that cover the legs and generally leave the feet uncovered",
+        "protective garments covering the legs, especially in historical, occupational or sporting contexts"
+      ],
+      "ja": [
+        "レギンス、伸縮性がありぴったりしたズボン・脚衣",
+        "（歴史・作業・スポーツ等）脚を保護する脚衣、防護用レギンス"
+      ]
+    },
+    "nuance": {
+      "en": "Modern leggings generally cover the legs from waist toward ankle without enclosing the feet. Tights, especially in British usage, are usually thinner hosiery and often cover the feet, although footless tights exist. Stockings typically cover separate legs rather than forming trousers. Legwarmers (2026-03981) cover part of the lower legs for warmth, usually without covering the feet or waist. Yoga pants and athletic tights may overlap stylistically with leggings; the categories are not rigid.",
+      "ja": "現代の leggings は通常腰から足首付近までぴったり覆い、足先は覆わない。tights（特に英語のタイツ）は通常より薄いホージャリーで足先まで覆うことが多いが、footless tights もある。stockings は通常左右別々の脚衣。legwarmers（2026-03981）は保温のため下腿の一部を覆うもので、腰や足先を包まないことが多い。ヨガパンツ・スポーツタイツとの境界は厳密ではない。"
+    },
+    "minimal": {
+      "en": [
+        "a pair of leggings",
+        "tights",
+        "stockings",
+        "legwarmers",
+        "joggers"
+      ],
+      "ja": [
+        "a pair of leggings — レギンス一着",
+        "tights — タイツ（通常足先を含む）",
+        "stockings — ストッキング（左右別々の脚衣）",
+        "legwarmers — レッグウォーマー",
+        "joggers — ジョガーパンツ（一般にゆとりのある運動着）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "stretch trousers",
+        "note": {
+          "en": "stretchy close-fitting trousers, descriptive",
+          "ja": "伸縮性のあるズボン"
+        }
+      },
+      {
+        "word": "footless tights",
+        "note": {
+          "en": "thin close-fitting garment without feet, overlapping category",
+          "ja": "足先のないタイツ"
+        }
+      },
+      {
+        "word": "athletic tights",
+        "note": {
+          "en": "fitted legwear designed for sports, context-dependent",
+          "ja": "スポーツタイツ"
+        }
+      },
+      {
+        "word": "yoga pants",
+        "note": {
+          "en": "stretch trousers for yoga or casual wear, broader",
+          "ja": "ヨガパンツ"
+        }
+      },
+      {
+        "word": "leg coverings",
+        "note": {
+          "en": "broader or historical descriptive term",
+          "ja": "脚を覆う衣類"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From leg (2026-03971) with a noun-forming ending -ing, originally a covering for a leg, then commonly plural leggings for garments covering both legs. The modern fitted stretch-garment sense is a development of the broader leg-covering meaning.",
+      "ja": "leg（2026-03971）＋名詞形成語尾 -ing。元来は脚を覆うものを指し、両脚の衣類として複数形 leggings が一般化した。現在の伸縮性のある身体に沿った衣類の語義は、より広い脚衣の意味から発達した。"
+    },
+    "equivalents": {
+      "de": "Leggings / Beinbekleidung",
+      "it": "leggings / pantaloni aderenti",
+      "fr": "leggings / caleçons moulants",
+      "es": "mallas / leggings"
+    },
+    "collocations": {
+      "en": [
+        "a pair of black leggings",
+        "high-waisted leggings",
+        "stretch leggings",
+        "wear leggings under a dress",
+        "sports leggings",
+        "protective leggings",
+        "fitted leggings"
+      ],
+      "ja": [
+        "a pair of black leggings — 黒いレギンス一着",
+        "high-waisted leggings — ハイウエストのレギンス",
+        "stretch leggings — 伸縮性のあるレギンス",
+        "wear leggings under a dress — ワンピースの下にレギンスを履く",
+        "sports leggings — スポーツ用レギンス",
+        "protective leggings — 防護用の脚衣",
+        "fitted leggings — 体に沿うレギンス"
+      ]
+    },
+    "example": {
+      "en": [
+        "She wore a pair of black leggings under a long sweater.",
+        "These leggings are made from a lightweight stretch fabric.",
+        "The exhibition includes protective leggings worn by workers in the past.",
+        "The sportswear collection includes both leggings and loose-fitting trousers.",
+        "Leggings and legwarmers serve different clothing functions."
+      ],
+      "ja": [
+        "She wore a pair of black leggings under a long sweater. — 彼女は長めのセーターに黒いレギンスを合わせていた。",
+        "These leggings are made from a lightweight stretch fabric. — このレギンスは軽量の伸縮素材でできている。",
+        "The exhibition includes protective leggings worn by workers in the past. — その展示には昔の作業者が使用した防護用脚衣が含まれている。",
+        "The sportswear collection includes both leggings and loose-fitting trousers. — そのスポーツウェアのコレクションにはレギンスとゆったりしたズボンの両方がある。",
+        "Leggings and legwarmers serve different clothing functions. — レギンスとレッグウォーマーは異なる衣類としての機能を持つ。"
+      ]
+    }
+  },
+  {
+    "id": "leggy",
+    "sid": "2026-03975",
+    "word": "leggy",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "appearance",
+      "plants",
+      "gardening",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "adjective (gradable)",
+      "forms": [
+        "leggy — leggier — leggiest",
+        "legginess (noun)",
+        "long-legged (adjective)"
+      ],
+      "patterns": [
+        "a leggy + person / animal / plant",
+        "look / become / grow leggy",
+        "leggy seedlings / growth",
+        "a rather leggy plant",
+        "prevent leggy growth"
+      ],
+      "note": "Spelling doubles g before -y: leggy. Comparative leggier and superlative leggiest. When describing people, the word can focus on attractiveness or body proportions and may sound objectifying or overly familiar depending on context; long-legged is generally more neutral."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈleɡ.i/",
+        "uk": "/ˈleɡ.i/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "having conspicuously long legs, especially relative to the rest of the body",
+        "(gardening) having long, thin, often weak stems or relatively sparse foliage, usually considered undesirable"
+      ],
+      "ja": [
+        "脚の長い、すらりと長い脚をした",
+        "（園芸）徒長した、茎がひょろ長く伸びた、葉がまばらな"
+      ]
+    },
+    "nuance": {
+      "en": "Leggy can be an approving or descriptive appearance word, but it is often used with emphasis on a person's physical attractiveness; use care when speaking about someone. Long-legged is more objective. Lanky suggests a tall, thin and sometimes ungainly person and is not specifically about legs. In the plant sense leggy is usually critical and refers to elongated stems, not legs; spindly emphasizes thin, weak-looking growth. The same image of disproportionate length connects these meanings.",
+      "ja": "leggy は好意的な外見描写にもなるが、身体的魅力に焦点を置きやすいため、人物に使う際は相手や場面に配慮する。long-legged はより客観的。lanky は背が高く細身で時にひょろ長い全体像を示す。園芸の leggy は通常望ましくない徒長を指し、脚ではなく茎が不均衡に長く伸びること。spindly は細く弱々しい外見を強調する。長さのアンバランスというイメージが両義をつなぐ。"
+    },
+    "minimal": {
+      "en": [
+        "a long-legged bird",
+        "a leggy animal",
+        "a lanky teenager",
+        "leggy seedlings",
+        "spindly stems"
+      ],
+      "ja": [
+        "a long-legged bird — 脚の長い鳥（中立）",
+        "a leggy animal — 脚が目立って長い動物",
+        "a lanky teenager — ひょろ長い10代の若者",
+        "leggy seedlings — 徒長した苗",
+        "spindly stems — ひょろひょろした茎"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "long-legged",
+        "note": {
+          "en": "having long legs, neutral descriptive term",
+          "ja": "脚が長い"
+        }
+      },
+      {
+        "word": "lanky",
+        "note": {
+          "en": "tall and thin, sometimes awkward-looking",
+          "ja": "ひょろ長い"
+        }
+      },
+      {
+        "word": "rangy",
+        "note": {
+          "en": "long-limbed and slender",
+          "ja": "手足が長く細身の"
+        }
+      },
+      {
+        "word": "spindly",
+        "note": {
+          "en": "long, thin and weak-looking, especially of stems",
+          "ja": "ひょろひょろした"
+        }
+      },
+      {
+        "word": "etiolated",
+        "note": {
+          "en": "pale and elongated due to insufficient light, technical plant term and narrower",
+          "ja": "黄化・徒長した（植物学、より狭い）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Leg (2026-03971) + adjective-forming -y, with spelling doubling of g. The elongated-leg image is extended to plant stems. Compare long-legged and legged (2026-03977).",
+      "ja": "leg（2026-03971）＋形容詞形成語尾 -y。綴り上 g が重なる。脚の長さのイメージを植物の茎に転用した語義がある。long-legged・legged（2026-03977）参照。"
+    },
+    "equivalents": {
+      "de": "langbeinig; vergeilt / langtriebig",
+      "it": "dalle gambe lunghe; filato / sviluppato in altezza",
+      "fr": "aux longues jambes; étiolé / trop allongé",
+      "es": "de piernas largas; ahilado / etiolado"
+    },
+    "collocations": {
+      "en": [
+        "a leggy bird",
+        "a leggy silhouette",
+        "leggy seedlings",
+        "leggy plant growth",
+        "become leggy",
+        "prevent leggy growth",
+        "a rather leggy houseplant"
+      ],
+      "ja": [
+        "a leggy bird — 脚の長い鳥",
+        "a leggy silhouette — 脚の長さが目立つシルエット",
+        "leggy seedlings — 徒長した苗",
+        "leggy plant growth — 植物の徒長",
+        "become leggy — 徒長する",
+        "prevent leggy growth — 徒長を防ぐ",
+        "a rather leggy houseplant — かなりひょろ長い観葉植物"
+      ]
+    },
+    "example": {
+      "en": [
+        "The illustration features a leggy bird with a small body.",
+        "The seedlings had become leggy before they were transplanted.",
+        "The photographer composed the shot to emphasize the animal's leggy silhouette.",
+        "The leggy plant had long stems and relatively few leaves.",
+        "Long-legged is often a more neutral term than leggy when describing a person."
+      ],
+      "ja": [
+        "The illustration features a leggy bird with a small body. — そのイラストには小さな胴体に長い脚を持つ鳥が描かれている。",
+        "The seedlings had become leggy before they were transplanted. — 苗は移植前に徒長していた。",
+        "The photographer composed the shot to emphasize the animal's leggy silhouette. — 写真家は動物の長い脚が際立つシルエットを強調する構図にした。",
+        "The leggy plant had long stems and relatively few leaves. — 徒長した植物は茎が長く、葉が比較的少なかった。",
+        "Long-legged is often a more neutral term than leggy when describing a person. — 人を描写するときには long-legged のほうが leggy より中立的なことが多い。"
+      ]
+    }
+  },
+  {
+    "id": "legless",
+    "sid": "2026-03976",
+    "word": "legless",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "biology",
+      "engineering",
+      "British English",
+      "slang",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "adjective (usually non-gradable in literal sense; predicative slang)",
+      "forms": [
+        "legless",
+        "leglessness (rare noun)",
+        "get / be legless (UK slang)",
+        "legged (adjective)"
+      ],
+      "patterns": [
+        "a legless + animal / robot / piece of furniture",
+        "be naturally legless",
+        "legless locomotion",
+        "be / get absolutely legless (UK slang)"
+      ],
+      "note": "Literal sense means without legs. The UK slang sense is generally predicative (be/get legless), and is very informal. When referring to people with limb differences use neutral phrasing appropriate to the person and context; avoid using legless as a label. No relation to the suffix -less beyond its ordinary meaning of absence."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈleɡ.ləs/",
+        "uk": "/ˈleɡ.ləs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "having no legs, whether naturally or by design",
+        "(UK slang, usually predicative) extremely drunk"
+      ],
+      "ja": [
+        "脚のない、脚部を持たない",
+        "（英俗語）泥酔した、へべれけの"
+      ]
+    },
+    "nuance": {
+      "en": "Legless is literal for reptiles such as legless lizards, mechanical systems without walking legs, or furniture without legs. Limbless is broader and can include absence of arms as well. In British slang a person who is legless is extremely drunk, evoking impaired ability to stand or walk; the word does not literally describe limb absence in that context. The slang is unsuitable for formal medical or professional reporting; intoxicated or severely intoxicated is more neutral. Do not use the literal adjective to mock someone's disability.",
+      "ja": "脚のないトカゲ、歩行脚を持たない機械、脚部のない家具には文字どおり使う。limbless は腕の欠如も含む広い語。英国俗語の be/get legless は立ったり歩いたりするのが難しいほど泥酔したという誇張で、文字どおり脚がないわけではない。この俗語は正式な医療・業務報告には不適切で、intoxicated などがより中立的。身体障害をからかう目的で使わない。"
+    },
+    "minimal": {
+      "en": [
+        "a legless lizard",
+        "a legless robot",
+        "a limbless animal",
+        "be completely legless",
+        "be intoxicated"
+      ],
+      "ja": [
+        "a legless lizard — 脚のないトカゲ",
+        "a legless robot — 脚部を持たないロボット",
+        "a limbless animal — 四肢のない動物",
+        "be completely legless — べろんべろんに酔っている（英俗語）",
+        "be intoxicated — 酔っている（比較的中立）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "limbless",
+        "note": {
+          "en": "having no limbs, broader literal term",
+          "ja": "四肢のない"
+        }
+      },
+      {
+        "word": "without legs",
+        "note": {
+          "en": "neutral descriptive paraphrase",
+          "ja": "脚を持たない"
+        }
+      },
+      {
+        "word": "apodous",
+        "note": {
+          "en": "without feet or legs, specialized zoological term",
+          "ja": "無足の（動物学）"
+        }
+      },
+      {
+        "word": "extremely drunk",
+        "note": {
+          "en": "direct paraphrase of the slang sense",
+          "ja": "泥酔した"
+        }
+      },
+      {
+        "word": "intoxicated",
+        "note": {
+          "en": "under the effect of alcohol or other intoxicants, more formal",
+          "ja": "酔った・中毒性物質の影響下にある"
+        }
+      },
+      {
+        "word": "plastered",
+        "note": {
+          "en": "very drunk, informal slang",
+          "ja": "へべれけの（俗語）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Leg (2026-03971) + -less (without). The British slang sense figuratively refers to the inability to use one's legs normally when extremely drunk.",
+      "ja": "leg（2026-03971）＋-less（～のない）。英国俗語の泥酔義は、脚を正常に使えないほど酔っている状態の比喩。"
+    },
+    "equivalents": {
+      "de": "beinlos / ohne Beine; stockbesoffen (ugs.)",
+      "it": "senza zampe / gambe; ubriaco fradicio (coll.)",
+      "fr": "sans pattes / jambes; complètement ivre (familier)",
+      "es": "sin patas / piernas; borracho perdido (coloq.)"
+    },
+    "collocations": {
+      "en": [
+        "a legless lizard",
+        "legless locomotion",
+        "a legless robot",
+        "a legless form",
+        "be absolutely legless",
+        "get legless",
+        "legless furniture"
+      ],
+      "ja": [
+        "a legless lizard — 脚のないトカゲ",
+        "legless locomotion — 脚を使わない移動",
+        "a legless robot — 脚部のないロボット",
+        "a legless form — 脚を持たない形態",
+        "be absolutely legless — ひどく泥酔している（英俗語）",
+        "get legless — 泥酔する（英俗語）",
+        "legless furniture — 脚のない家具"
+      ]
+    },
+    "example": {
+      "en": [
+        "A legless lizard is not necessarily a snake.",
+        "The researchers compared legged and legless locomotion.",
+        "The prototype is a legless mobile robot.",
+        "In the British sitcom, one character says the other was absolutely legless.",
+        "The formal report used intoxicated rather than the slang adjective legless."
+      ],
+      "ja": [
+        "A legless lizard is not necessarily a snake. — 脚のないトカゲが必ずしもヘビであるわけではない。",
+        "The researchers compared legged and legless locomotion. — 研究者たちは脚を用いる移動と脚を用いない移動を比較した。",
+        "The prototype is a legless mobile robot. — その試作品は歩行脚を持たない移動ロボットだ。",
+        "In the British sitcom, one character says the other was absolutely legless. — その英国のシットコムでは、一人の登場人物がもう一人はひどく泥酔していたと言う。",
+        "The formal report used intoxicated rather than the slang adjective legless. — その正式な報告では、俗語である legless ではなく intoxicated が使われた。"
+      ]
+    }
+  },
+  {
+    "id": "legged",
+    "sid": "2026-03977",
+    "word": "legged",
+    "level": "B1",
+    "freq": "common",
+    "tags": [
+      "adjective",
+      "word formation",
+      "robotics",
+      "animals",
+      "engineering",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "adjective; combining form -legged; past participle of leg",
+      "forms": [
+        "legged",
+        "-legged (combining form)",
+        "two-legged / four-legged / three-legged",
+        "long-legged / short-legged",
+        "leg — legged — legged"
+      ],
+      "patterns": [
+        "a number + -legged + noun",
+        "long- / short-legged + noun",
+        "legged robot / legged locomotion",
+        "two- / four-legged robot",
+        "a legged platform"
+      ],
+      "note": "In the possession-of-legs adjective, /ˈleɡ.ɪd/ and /leɡd/ occur; pronunciation depends on word and speaker. The past tense/participle of the verb leg, as in legged it, is /leɡd/. Usually hyphenate the compound before a noun (a four-legged robot). A standalone adjective legged is especially useful in technical contrasts with wheeled or legless."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈleɡ.ɪd/ or /leɡd/",
+        "uk": "/ˈleɡ.ɪd/ or /leɡd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "having or fitted with legs, especially in contrasts such as legged and wheeled robots",
+        "(combining form -legged) having legs of a specified number, length, shape or kind",
+        "(past tense/participle of leg, mainly legged it) went on foot or hurried away"
+      ],
+      "ja": [
+        "脚を持つ、脚部を備えた",
+        "（複合語形成）～本の脚を持つ、～のような脚を持つ",
+        "（動詞 leg の過去形・過去分詞、主に legged it）歩いて行った、急いで逃げた・立ち去った"
+      ]
+    },
+    "nuance": {
+      "en": "The combining form is productive: two-legged, four-legged and long-legged describe number or shape. Bipedal and quadrupedal primarily describe walking on two or four legs, especially in biology or robotics; a two-legged chair has two supports but is not bipedal in the locomotion sense. In engineering, legged robots use articulated or other walking legs, distinct from wheeled robots. Leggy (2026-03975) emphasizes relatively long legs, whereas long-legged is a more neutral physical description. Legless (2026-03976) is the direct literal opposite. The verb past tense has a potentially different pronunciation and grammatical function.",
+      "ja": "複合語を作る -legged は生産的で、two-legged・four-legged・long-legged など脚の本数や形状を表す。bipedal・quadrupedal は特に生物学・ロボティクスで二足・四足による移動を表し、脚が二本ある椅子を移動の意味で bipedal とは言わない。技術では legged robot が歩行脚を使うロボット、wheeled robot が車輪式。leggy（2026-03975）は相対的な脚の長さを強調するが long-legged はより中立的な身体描写。legless（2026-03976）は文字どおりの反対語。動詞の過去形と形容詞は文法・発音が異なる場合がある。"
+    },
+    "minimal": {
+      "en": [
+        "a three-legged stool",
+        "a two-legged robot",
+        "bipedal locomotion",
+        "a long-legged bird",
+        "legless locomotion",
+        "we legged it"
+      ],
+      "ja": [
+        "a three-legged stool — 三本脚の腰掛け",
+        "a two-legged robot — 二脚ロボット",
+        "bipedal locomotion — 二足歩行",
+        "a long-legged bird — 脚の長い鳥",
+        "legless locomotion — 脚を使わない移動",
+        "we legged it — 私たちは急いで行った（動詞）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "with legs",
+        "note": {
+          "en": "direct descriptive equivalent",
+          "ja": "脚を備えた"
+        }
+      },
+      {
+        "word": "leg-supported",
+        "note": {
+          "en": "supported by legs, technical compound",
+          "ja": "脚で支持された"
+        }
+      },
+      {
+        "word": "bipedal",
+        "note": {
+          "en": "moving on two legs, more specific",
+          "ja": "二足歩行の"
+        }
+      },
+      {
+        "word": "quadrupedal",
+        "note": {
+          "en": "moving on four legs, more specific",
+          "ja": "四足歩行の"
+        }
+      },
+      {
+        "word": "long-limbed",
+        "note": {
+          "en": "having long limbs, broader",
+          "ja": "手足の長い"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Leg (2026-03971) + adjective-forming -ed, which can mean provided with or characterized by something (compare bearded and winged). It is also written identically to the regular past form of the verb leg; the functions and sometimes their pronunciations differ.",
+      "ja": "leg（2026-03971）＋「～を備えた・特徴とする」を表す形容詞形成語尾 -ed。bearded・winged と同様の構成。動詞 leg の規則的過去形と綴りが同じだが、文法機能や発音が異なる場合がある。"
+    },
+    "equivalents": {
+      "de": "-beinig / mit Beinen; gelaufen (Verb)",
+      "it": "a ... gambe / zampe; dotato di gambe",
+      "fr": "à ... jambes / pattes; muni de pieds",
+      "es": "de ... patas / piernas; provisto de patas"
+    },
+    "collocations": {
+      "en": [
+        "a four-legged robot",
+        "a three-legged stool",
+        "a long-legged bird",
+        "legged locomotion",
+        "legged mobile robot",
+        "a multi-legged mechanism",
+        "legged platforms"
+      ],
+      "ja": [
+        "a four-legged robot — 四脚ロボット",
+        "a three-legged stool — 三本脚の腰掛け",
+        "a long-legged bird — 脚の長い鳥",
+        "legged locomotion — 脚による移動",
+        "legged mobile robot — 脚式移動ロボット",
+        "a multi-legged mechanism — 多脚機構",
+        "legged platforms — 脚部を有するプラットフォーム"
+      ]
+    },
+    "example": {
+      "en": [
+        "The research team compared wheeled and legged mobile robots.",
+        "A three-legged stool can remain stable on an uneven surface.",
+        "The document describes a four-legged robotic platform.",
+        "The long-legged bird waded through the shallow water.",
+        "We were late, so we legged it to the station."
+      ],
+      "ja": [
+        "The research team compared wheeled and legged mobile robots. — 研究チームは車輪式移動ロボットと脚式移動ロボットを比較した。",
+        "A three-legged stool can remain stable on an uneven surface. — 三本脚の腰掛けは不均一な面上でも安定した状態を保てる。",
+        "The document describes a four-legged robotic platform. — 文書は四脚を備えるロボットプラットフォームを記載している。",
+        "The long-legged bird waded through the shallow water. — 脚の長い鳥が浅瀬を歩いた。",
+        "We were late, so we legged it to the station. — 遅れていたので、駅まで急いだ。"
+      ]
+    }
+  },
+  {
+    "id": "cross-legged",
+    "sid": "2026-03978",
+    "word": "cross-legged",
+    "level": "B1",
+    "freq": "common",
+    "tags": [
+      "adjective",
+      "adverb",
+      "body",
+      "posture",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "adverb; adjective (posture)",
+      "forms": [
+        "cross-legged",
+        "sit cross-legged",
+        "a cross-legged posture",
+        "with one's legs crossed (related phrase)"
+      ],
+      "patterns": [
+        "sit / be seated cross-legged",
+        "cross-legged on the floor / a mat / a cushion",
+        "a cross-legged position",
+        "sit with one's legs crossed"
+      ],
+      "note": "Hyphenated compound. Both /leɡd/ and /leɡ.ɪd/ endings occur. Usually describes a floor-seated posture with the knees bent outward and the legs crossed, rather than merely crossing one leg over the other at the knee while seated on a chair."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˌkrɑːsˈleɡd/ or /ˌkrɑːsˈleɡ.ɪd/",
+        "uk": "/ˌkrɒsˈleɡd/ or /ˌkrɒsˈleɡ.ɪd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "in a sitting position with the legs bent and crossed, usually with the knees apart on the floor"
+      ],
+      "ja": [
+        "あぐらをかいて、脚を交差させて座った状態で"
+      ]
+    },
+    "nuance": {
+      "en": "Sit cross-legged most naturally describes sitting on the floor or a low surface with the knees bent outwards and the feet or lower legs crossed. Sit with one's legs crossed is broader and commonly describes one leg crossed over the other on a chair. The lotus position is a particular posture in which the feet, rather than merely being crossed, rest on the opposite thighs; not all cross-legged sitting is a lotus position. Kneeling, squatting and seiza are different postures. The word is useful for describing figures, drawing poses and seating ergonomics.",
+      "ja": "sit cross-legged は普通、床や低い面で膝を外に開き、脚を交差させたあぐらの姿勢を表す。sit with one's legs crossed はより広く、椅子で片脚をもう片方の上に組む姿勢にもよく使う。lotus position は両足を反対側の大腿に載せる特定の結跏趺坐で、あぐら一般とは異なる。kneeling（跪く）、squatting（しゃがむ）、seiza（正座）も別の姿勢。人物描写、絵のポーズ、着席姿勢の説明に便利な語。"
+    },
+    "minimal": {
+      "en": [
+        "sit cross-legged on the floor",
+        "sit with one's legs crossed",
+        "sit in the lotus position",
+        "kneel",
+        "squat"
+      ],
+      "ja": [
+        "sit cross-legged on the floor — 床にあぐらをかいて座る",
+        "sit with one's legs crossed — （椅子などで）脚を組んで座る",
+        "sit in the lotus position — 結跏趺坐で座る",
+        "kneel — 膝をつく",
+        "squat — しゃがむ"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "with legs crossed",
+        "note": {
+          "en": "broader descriptive equivalent",
+          "ja": "脚を交差させて"
+        }
+      },
+      {
+        "word": "in a cross-legged position",
+        "note": {
+          "en": "direct descriptive paraphrase",
+          "ja": "あぐらの姿勢で"
+        }
+      },
+      {
+        "word": "in the lotus position",
+        "note": {
+          "en": "specific cross-legged posture, narrower",
+          "ja": "結跏趺坐で"
+        }
+      },
+      {
+        "word": "sitting tailor-fashion",
+        "note": {
+          "en": "older or descriptive expression for sitting cross-legged",
+          "ja": "あぐらをかいて（古風な表現）"
+        }
+      },
+      {
+        "word": "seated on the floor",
+        "note": {
+          "en": "broader description without specifying leg position",
+          "ja": "床に座って（姿勢は限定しない）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Cross (intersect or place across) + legged (2026-03977), a compound describing the arrangement of the legs. Compare cross one's legs and sit with one's legs crossed.",
+      "ja": "cross（交差させる）＋legged（2026-03977）の複合語で、脚の配置を表す。cross one's legs や sit with one's legs crossed と比較。"
+    },
+    "equivalents": {
+      "de": "im Schneidersitz / mit gekreuzten Beinen",
+      "it": "a gambe incrociate",
+      "fr": "en tailleur / les jambes croisées",
+      "es": "con las piernas cruzadas"
+    },
+    "collocations": {
+      "en": [
+        "sit cross-legged",
+        "sit cross-legged on a cushion",
+        "a cross-legged pose",
+        "a cross-legged posture",
+        "be seated cross-legged",
+        "a cross-legged figure",
+        "sit cross-legged on the floor"
+      ],
+      "ja": [
+        "sit cross-legged — あぐらをかいて座る",
+        "sit cross-legged on a cushion — 座布団にあぐらをかいて座る",
+        "a cross-legged pose — あぐらのポーズ",
+        "a cross-legged posture — 脚を交差させた姿勢",
+        "be seated cross-legged — あぐらをかいて座っている",
+        "a cross-legged figure — あぐらをかいた人物像",
+        "sit cross-legged on the floor — 床にあぐらをかいて座る"
+      ]
+    },
+    "example": {
+      "en": [
+        "The children sat cross-legged on the classroom floor.",
+        "The statue depicts a figure seated cross-legged.",
+        "The artist sketched a model in a cross-legged pose.",
+        "She sat cross-legged on a cushion while reading.",
+        "The illustration distinguishes a cross-legged floor posture from sitting in a chair with one leg crossed over the other."
+      ],
+      "ja": [
+        "The children sat cross-legged on the classroom floor. — 子どもたちは教室の床にあぐらをかいて座った。",
+        "The statue depicts a figure seated cross-legged. — その彫像はあぐらをかいて座る人物を表している。",
+        "The artist sketched a model in a cross-legged pose. — 画家はあぐらのポーズをとるモデルをスケッチした。",
+        "She sat cross-legged on a cushion while reading. — 彼女は座布団にあぐらをかいて本を読んでいた。",
+        "The illustration distinguishes a cross-legged floor posture from sitting in a chair with one leg crossed over the other. — その図は床でのあぐらと椅子で片脚をもう片方の上に組む姿勢を区別している。"
+      ]
+    }
+  },
+  {
+    "id": "bow-legged",
+    "sid": "2026-03979",
+    "word": "bow-legged",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "body",
+      "appearance",
+      "anatomy",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "bow-legged / bowlegged",
+        "bowlegs (noun)",
+        "bowed legs (description)",
+        "genu varum (medical term)"
+      ],
+      "patterns": [
+        "be / appear bow-legged",
+        "a bow-legged figure",
+        "slightly / noticeably bow-legged",
+        "bow-legged stance"
+      ],
+      "note": "Bow-legged and bowlegged are both used. Bow here rhymes with go and means a curved bow, not bow meaning bend forward (which rhymes with cow). The adjective is descriptive; avoid mocking or unsolicited evaluation of someone's appearance. Genu varum is the formal anatomical/clinical term, not a diagnosis based on the vocabulary alone."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈboʊ.leɡd/ or /ˈboʊ.leɡ.ɪd/",
+        "uk": "/ˈbəʊ.leɡd/ or /ˈbəʊ.leɡ.ɪd/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "having legs that curve outward at the knees so that the knees remain relatively far apart when the feet are close together"
+      ],
+      "ja": [
+        "O脚の、膝が外側に湾曲した脚を持つ"
+      ]
+    },
+    "nuance": {
+      "en": "Bow-legged describes outward curvature or alignment of the legs, with the knees relatively apart. Knock-kneed describes the contrasting inward-knee configuration (X脚). Genu varum is the clinical name for varus alignment at the knee; everyday bow-legged is not a medical assessment of severity or cause. Do not confuse the curved-bow pronunciation with the verb bow meaning lower one's head. The word may occur in neutral character descriptions or anatomy, but commenting on someone's posture or physique can feel intrusive.",
+      "ja": "膝が相対的に外側に離れる脚の形を描写する。knock-kneed は対照的な内側へ膝が近づく形（X脚）。医学用語 genu varum（内反膝）は膝の内反アライメントの名称であり、日常語の bow-legged は重症度や原因を診断するものではない。弓の意味の bow（/boʊ/）と頭を下げる意味の bow（/baʊ/）の発音を混同しない。中立的な人物・解剖描写にも使えるが、本人の姿勢・体格に言及する際は配慮する。"
+    },
+    "minimal": {
+      "en": [
+        "bow-legged",
+        "knock-kneed",
+        "straight-legged",
+        "genu varum",
+        "genu valgum"
+      ],
+      "ja": [
+        "bow-legged — O脚の",
+        "knock-kneed — X脚の",
+        "straight-legged — 脚をまっすぐにした・まっすぐな",
+        "genu varum — 内反膝（医学）",
+        "genu valgum — 外反膝（医学、対照概念）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "bowlegged",
+        "note": {
+          "en": "alternative spelling",
+          "ja": "O脚の（異綴り）"
+        }
+      },
+      {
+        "word": "having bowed legs",
+        "note": {
+          "en": "neutral descriptive paraphrase",
+          "ja": "外側に湾曲した脚を持つ"
+        }
+      },
+      {
+        "word": "outward-curving legs",
+        "note": {
+          "en": "description of the leg shape",
+          "ja": "外に湾曲する脚"
+        }
+      },
+      {
+        "word": "varus alignment",
+        "note": {
+          "en": "clinical description, context-specific",
+          "ja": "内反アライメント（専門用語）"
+        }
+      },
+      {
+        "word": "genu varum",
+        "note": {
+          "en": "formal anatomical term, noun",
+          "ja": "内反膝（医学名詞）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Bow (a curved object) + legged (2026-03977). The legs are compared to the outward curvature of a bow. The bow in this compound is pronounced /boʊ/ or /bəʊ/.",
+      "ja": "bow（弓、湾曲した物）＋legged（2026-03977）。脚の外側への湾曲を弓に見立てた。ここでの bow は /boʊ/ または /bəʊ/ の発音。"
+    },
+    "equivalents": {
+      "de": "o-beinig / mit O-Beinen",
+      "it": "con le gambe arcuate",
+      "fr": "aux jambes arquées",
+      "es": "con las piernas arqueadas"
+    },
+    "collocations": {
+      "en": [
+        "a bow-legged figure",
+        "a bow-legged stance",
+        "slightly bow-legged",
+        "appear bow-legged",
+        "bowlegged alignment",
+        "bow-legged and knock-kneed"
+      ],
+      "ja": [
+        "a bow-legged figure — O脚の人物像",
+        "a bow-legged stance — O脚状の立ち姿",
+        "slightly bow-legged — 軽くO脚の",
+        "appear bow-legged — O脚のように見える",
+        "bowlegged alignment — O脚状のアライメント",
+        "bow-legged and knock-kneed — O脚とX脚"
+      ]
+    },
+    "example": {
+      "en": [
+        "The anatomy illustration contrasts bow-legged and knock-kneed alignment.",
+        "The animator created a character with a slightly bow-legged stance.",
+        "In the drawing, the figure appears bow-legged when viewed from the front.",
+        "The text uses genu varum as the formal anatomical term for bowlegged alignment.",
+        "A neutral description of leg alignment is preferable to jokes about someone being bow-legged."
+      ],
+      "ja": [
+        "The anatomy illustration contrasts bow-legged and knock-kneed alignment. — 解剖図はO脚とX脚のアライメントを対比している。",
+        "The animator created a character with a slightly bow-legged stance. — アニメーターはややO脚の立ち姿を持つキャラクターを制作した。",
+        "In the drawing, the figure appears bow-legged when viewed from the front. — その絵では人物は正面から見るとO脚に見える。",
+        "The text uses genu varum as the formal anatomical term for bowlegged alignment. — その文献ではO脚状のアライメントを示す正式な解剖学用語として genu varum を用いている。",
+        "A neutral description of leg alignment is preferable to jokes about someone being bow-legged. — 人がO脚であることをからかうより、脚の配置を中立的に記述するほうが望ましい。"
+      ]
+    }
+  },
+  {
+    "id": "leg rest",
+    "sid": "2026-03980",
+    "word": "leg rest",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "furniture",
+      "ergonomics",
+      "engineering",
+      "technical",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "noun (countable)",
+      "forms": [
+        "leg rest — leg rests",
+        "legrest (technical/alternative spelling)",
+        "leg-rest (variant)",
+        "legrest assembly"
+      ],
+      "patterns": [
+        "an adjustable / elevating / retractable leg rest",
+        "raise / lower / extend the leg rest",
+        "support one's legs on a leg rest",
+        "leg rest assembly",
+        "leg rest pivot / linkage"
+      ],
+      "note": "Written as leg rest, legrest or leg-rest depending on field and editorial style. In equipment descriptions distinguish a leg rest supporting the legs (often calves) from a footrest supporting the feet. Actual assemblies and naming conventions vary by product and standard."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈleɡ.rest/",
+        "uk": "/ˈleɡ.rest/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a component or extension of a seat, chair, wheelchair or similar equipment intended to support the legs, often the lower legs"
+      ],
+      "ja": [
+        "脚支持部、レッグレスト、脚を載せる支持台・座面の延長部"
+      ]
+    },
+    "nuance": {
+      "en": "Leg rest denotes an actual support, whereas legroom (2026-03972) denotes available space. A footrest typically supports the foot or feet rather than the length of the leg. A calf rest specifically supports the calf; an ottoman may support the legs or feet but is typically a separate upholstered piece of furniture. In wheelchair and reclining-seat descriptions legrest assembly may include a frame, leg supports, foot supports and mounting hardware. Terminology varies; technical specifications should define components by function. Compare armrest (2026-03956).",
+      "ja": "leg rest は実物の支持部材、legroom（2026-03972）は足元の空間。footrest は通常脚の長さ全体ではなく足部を支持する。calf rest はふくらはぎ支持部を特定し、ottoman は脚や足を載せることもある独立した布張り家具など。車椅子・リクライニング座席の legrest assembly はフレーム、脚支持部、足支持部、取付機構を含みうる。用語法は製品によって異なるので、仕様書では機能で部材を定義すると明確。armrest（2026-03956）と比較。"
+    },
+    "minimal": {
+      "en": [
+        "leg rest",
+        "footrest",
+        "calf rest",
+        "armrest",
+        "legroom",
+        "legrest assembly"
+      ],
+      "ja": [
+        "leg rest — 脚支持部",
+        "footrest — 足部支持部・足置き",
+        "calf rest — ふくらはぎ支持部",
+        "armrest — 腕支持部",
+        "legroom — 足元空間",
+        "legrest assembly — 脚支持ユニット"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "leg support",
+        "note": {
+          "en": "support for the leg, broader functional term",
+          "ja": "脚支持部"
+        }
+      },
+      {
+        "word": "lower-leg support",
+        "note": {
+          "en": "support specifically for the lower leg",
+          "ja": "下腿支持部"
+        }
+      },
+      {
+        "word": "calf rest",
+        "note": {
+          "en": "support for the calf, narrower",
+          "ja": "ふくらはぎ支持部"
+        }
+      },
+      {
+        "word": "footrest",
+        "note": {
+          "en": "support for the feet, related but different",
+          "ja": "足置き（別部位）"
+        }
+      },
+      {
+        "word": "ottoman",
+        "note": {
+          "en": "separate upholstered support for feet or legs in some uses",
+          "ja": "オットマン（関連家具）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Leg (2026-03971) + rest in the sense of a supporting object. Parallel formations include armrest (2026-03956), headrest and footrest.",
+      "ja": "leg（2026-03971）＋rest（物を載せて支持するもの）。armrest（2026-03956）、headrest、footrest と平行した複合語。"
+    },
+    "equivalents": {
+      "de": "Beinauflage / Beinstütze",
+      "it": "poggiagambe / supporto per le gambe",
+      "fr": "repose-jambes / appui-jambes",
+      "es": "reposapiernas / soporte para las piernas"
+    },
+    "collocations": {
+      "en": [
+        "adjustable leg rest",
+        "elevating leg rest",
+        "a retractable leg rest",
+        "extend the leg rest",
+        "legrest assembly",
+        "leg rest angle adjustment",
+        "a pivotable leg rest"
+      ],
+      "ja": [
+        "adjustable leg rest — 調節可能なレッグレスト",
+        "elevating leg rest — 昇降式脚支持部",
+        "a retractable leg rest — 引き込み可能な脚支持部",
+        "extend the leg rest — 脚支持部を展開する",
+        "legrest assembly — 脚支持ユニット",
+        "leg rest angle adjustment — 脚支持部の角度調節",
+        "a pivotable leg rest — 回動可能な脚支持部"
+      ]
+    },
+    "example": {
+      "en": [
+        "The reclining chair features an adjustable leg rest.",
+        "The leg rest is movable between a retracted position and an extended position.",
+        "The wheelchair includes a detachable legrest assembly.",
+        "The description distinguishes the leg rest from the footrest.",
+        "The seat's leg rest pivots relative to the seat frame."
+      ],
+      "ja": [
+        "The reclining chair features an adjustable leg rest. — そのリクライニングチェアには調節可能な脚支持部が備わっている。",
+        "The leg rest is movable between a retracted position and an extended position. — 脚支持部は収納位置と展開位置との間で移動可能である。",
+        "The wheelchair includes a detachable legrest assembly. — その車椅子は着脱可能な脚支持ユニットを備える。",
+        "The description distinguishes the leg rest from the footrest. — 明細書は脚支持部と足置きを区別している。",
+        "The seat's leg rest pivots relative to the seat frame. — 座席の脚支持部は座席フレームに対して回動する。"
+      ]
+    }
+  },
+  {
+    "id": "legwarmers",
+    "sid": "2026-03981",
+    "word": "legwarmers",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "clothing",
+      "dance",
+      "fashion",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "plural noun; singular legwarmer / leg warmer",
+      "forms": [
+        "legwarmers / leg warmers",
+        "a legwarmer / leg warmer",
+        "a pair of legwarmers"
+      ],
+      "patterns": [
+        "wear / put on legwarmers",
+        "a pair of legwarmers",
+        "knitted / woolen legwarmers",
+        "legwarmers over tights",
+        "dancers' legwarmers"
+      ],
+      "note": "Usually plural because they are commonly worn as a pair. Both legwarmers and leg warmers are used. A singular leg warmer is one item. Distinguish leggings, which usually extend up to the waist."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈleɡˌwɔːr.mɚz/",
+        "uk": "/ˈleɡˌwɔː.məz/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "tubular or sock-like coverings for the lower legs, usually without enclosed feet and worn for warmth or fashion"
+      ],
+      "ja": [
+        "レッグウォーマー、足先を覆わず下腿などを温める筒状の脚衣"
+      ]
+    },
+    "nuance": {
+      "en": "Legwarmers generally cover the calves or lower legs, and may be worn over tights or other garments. They do not form trousers or cover the entire foot as socks do. Leggings (2026-03974) normally cover the hips and both legs as a close-fitting garment. Gaiters are outer protective coverings, commonly intended to keep debris or moisture out of footwear, not primarily warmth or fashion. Arm warmers follow an analogous naming pattern.",
+      "ja": "レッグウォーマーは通常ふくらはぎ・下腿を覆い、タイツなどの上に重ね着することもある。ズボンの構造を持たず、靴下のように足先まで覆うものではない。leggings（2026-03974）は普通、腰と両脚をぴったり覆う衣類。gaiters は一般に靴に異物・水分が入らないようにする外側の保護具で、保温やファッションを主目的とするとは限らない。arm warmers は同様の命名法。"
+    },
+    "minimal": {
+      "en": [
+        "legwarmers",
+        "leggings",
+        "socks",
+        "knee-high socks",
+        "gaiters",
+        "arm warmers"
+      ],
+      "ja": [
+        "legwarmers — レッグウォーマー",
+        "leggings — レギンス",
+        "socks — 靴下",
+        "knee-high socks — 膝丈の靴下",
+        "gaiters — ゲートル・登山用スパッツ",
+        "arm warmers — アームウォーマー"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "leg warmers",
+        "note": {
+          "en": "two-word spelling variant",
+          "ja": "レッグウォーマー"
+        }
+      },
+      {
+        "word": "knitted leg coverings",
+        "note": {
+          "en": "descriptive phrase for knitted types",
+          "ja": "編み物の脚カバー"
+        }
+      },
+      {
+        "word": "calf warmers",
+        "note": {
+          "en": "similar covering for the calf",
+          "ja": "ふくらはぎ用保温カバー"
+        }
+      },
+      {
+        "word": "footless socks",
+        "note": {
+          "en": "descriptive but informal near-equivalent",
+          "ja": "足先のない靴下状の衣類"
+        }
+      },
+      {
+        "word": "gaiters",
+        "note": {
+          "en": "outer protective coverings, related but different purpose",
+          "ja": "ゲートル（用途の異なる関連語）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Leg (2026-03971) + warmer (something that warms). The plural form reflects wearing them on both legs; compare arm warmer and hand warmer.",
+      "ja": "leg（2026-03971）＋warmer（温めるもの）。複数形は両脚に装着することを反映する。arm warmer・hand warmer と比較。"
+    },
+    "equivalents": {
+      "de": "Beinstulpen / Stulpen",
+      "it": "scaldamuscoli",
+      "fr": "jambières",
+      "es": "calientapiernas"
+    },
+    "collocations": {
+      "en": [
+        "a pair of legwarmers",
+        "knitted legwarmers",
+        "wear legwarmers over tights",
+        "woolen legwarmers",
+        "dancers' legwarmers",
+        "striped legwarmers",
+        "footless legwarmers"
+      ],
+      "ja": [
+        "a pair of legwarmers — レッグウォーマー一組",
+        "knitted legwarmers — 編み物のレッグウォーマー",
+        "wear legwarmers over tights — タイツの上にレッグウォーマーを着ける",
+        "woolen legwarmers — ウールのレッグウォーマー",
+        "dancers' legwarmers — ダンサー用レッグウォーマー",
+        "striped legwarmers — 縞模様のレッグウォーマー",
+        "footless legwarmers — 足先を覆わないレッグウォーマー"
+      ]
+    },
+    "example": {
+      "en": [
+        "The dancer wore knitted legwarmers during rehearsal.",
+        "Her outfit included striped legwarmers over black tights.",
+        "The shop sells a pair of woolen legwarmers in several colors.",
+        "Unlike socks, these legwarmers leave the feet uncovered.",
+        "Legwarmers are often associated with dancewear and retro fashion."
+      ],
+      "ja": [
+        "The dancer wore knitted legwarmers during rehearsal. — ダンサーはリハーサル中に編み物のレッグウォーマーを着けていた。",
+        "Her outfit included striped legwarmers over black tights. — 彼女の服装は黒いタイツに縞模様のレッグウォーマーを合わせていた。",
+        "The shop sells a pair of woolen legwarmers in several colors. — その店ではさまざまな色のウールのレッグウォーマーを一組ずつ販売している。",
+        "Unlike socks, these legwarmers leave the feet uncovered. — 靴下とは異なり、このレッグウォーマーは足先を覆わない。",
+        "Legwarmers are often associated with dancewear and retro fashion. — レッグウォーマーはダンスウェアやレトロファッションと結び付けられることが多い。"
+      ]
+    }
+  },
+  {
+    "id": "bootleg",
+    "sid": "2026-03982",
+    "word": "bootleg",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "verb",
+      "adjective",
+      "history",
+      "intellectual property",
+      "sports",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "noun (countable); adjective (attributive); verb (transitive and intransitive)",
+      "forms": [
+        "bootleg — bootlegs (noun)",
+        "bootleg — bootlegged — bootlegged — bootlegging (verb)",
+        "bootlegger (noun)",
+        "bootleg recording (noun phrase)",
+        "bootcut (related clothing adjective)"
+      ],
+      "patterns": [
+        "a bootleg + recording / copy / product",
+        "bootleg + goods / liquor",
+        "bootleg + copyrighted material",
+        "bootlegged / bootlegging + noun",
+        "a bootleg of + noun",
+        "bootleg jeans / trousers (clothing sense)"
+      ],
+      "note": "The modern unauthorized-product sense is informal. When used as a verb, double the final g before -ed and -ing. Bootleg may also be used for a style of trousers (bootcut) or a named play in American football. The ordinary label bootleg does not establish which particular legal right has been infringed or whether a specific product is unlawful under applicable law."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈbuːt.leɡ/",
+        "uk": "/ˈbuːt.leɡ/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(adjective) made, copied, distributed or sold illicitly or without the required authorization",
+        "(noun) an illicit or unauthorized product, copy or recording",
+        "(verb) produce, copy, distribute or sell something illicitly or without authorization",
+        "(clothing adjective) shaped like bootcut trousers; (American football noun) a play involving a feigned handoff and the quarterback keeping the ball"
+      ],
+      "ja": [
+        "（形）密造・密売の、無許可の、海賊版の",
+        "（名）密造品、海賊版、無許可録音・複製物",
+        "（動）密造・密売する、無許可で複製・流通させる",
+        "（衣類）ブーツカットの；（アメフト）ボールを渡すと見せかけてクォーターバックが保持するプレー"
+      ]
+    },
+    "nuance": {
+      "en": "Bootleg often refers to unofficial recordings, reproductions or historically illicit liquor. Pirated usually emphasizes unauthorized reproduction or distribution of protected material; counterfeit emphasizes an imitation passed off as genuine; a bootleg recording may be unpublished or unofficial without pretending to be a genuine branded copy. Illicit is a broad formal adjective for unlawful or forbidden conduct. Unauthorized does not by itself establish illegality, and a bootleg label is not a legal conclusion; the rights and conduct must be considered in context. Bootleg jeans, unlike bootleg recordings, use a clothing sense unrelated to infringement. See leg (2026-03971).",
+      "ja": "bootleg は無許可録音・複製物や歴史的には密造酒に多い。pirated は保護対象物を無許可で複製・流通させる点、counterfeit は真正品と見せかけた偽物という点を強調。bootleg recording は真正品と偽らずに非公式録音・未公認録音を指す場合もある。illicit は違法・禁止の広い硬い語。unauthorized だけで違法と断定できるわけではなく、bootleg という呼称も法的判断そのものではない。権利と行為を個別の文脈で検討する。bootleg jeans は衣類の語義で権利侵害とは無関係。leg（2026-03971）参照。"
+    },
+    "minimal": {
+      "en": [
+        "a bootleg recording",
+        "a pirated copy",
+        "a counterfeit product",
+        "an unauthorized release",
+        "bootleg liquor",
+        "bootleg jeans"
+      ],
+      "ja": [
+        "a bootleg recording — 非公式・無許可録音",
+        "a pirated copy — 海賊版複製物",
+        "a counterfeit product — 真正品を装う模倣品",
+        "an unauthorized release — 無許可での公開・リリース",
+        "bootleg liquor — 密造酒・密売酒（歴史的文脈）",
+        "bootleg jeans — ブーツカットのジーンズ（衣類の別義）"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "unauthorized",
+        "note": {
+          "en": "without the required permission, broader",
+          "ja": "無許可の"
+        }
+      },
+      {
+        "word": "illicit",
+        "note": {
+          "en": "unlawful or forbidden, more formal",
+          "ja": "違法な、禁じられた"
+        }
+      },
+      {
+        "word": "pirated",
+        "note": {
+          "en": "unauthorized reproduction or distribution, overlapping copyright context",
+          "ja": "海賊版の"
+        }
+      },
+      {
+        "word": "counterfeit",
+        "note": {
+          "en": "imitation presented as genuine, not identical",
+          "ja": "真正品を装った偽物の"
+        }
+      },
+      {
+        "word": "unofficial",
+        "note": {
+          "en": "not formally authorized or endorsed, not necessarily illegal",
+          "ja": "非公式の"
+        }
+      },
+      {
+        "word": "bootcut",
+        "note": {
+          "en": "trouser shape widened toward the ankle, clothing sense",
+          "ja": "ブーツカットの"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Originally bootleg referred to the part of a boot that covers the leg: boot + leg (2026-03971). The American illicit-liquor sense is historically associated with hiding prohibited liquor in a high boot, and spread through bootlegging vocabulary associated with Prohibition. The meaning subsequently broadened to unauthorized copies and recordings. The garment sense follows the shape of footwear-compatible trousers.",
+      "ja": "元来 boot（ブーツ）＋leg（2026-03971）でブーツの脚を覆う部分。米国での密売酒の語義は、禁じられた酒を長靴に隠したことと歴史的に結び付き、禁酒法時代の bootlegging 関連語として広まった。のちに無許可複製物・録音へ意味が広がった。衣類の意味はブーツに合わせられるズボンの形に関連する。"
+    },
+    "equivalents": {
+      "de": "Raubkopie / nicht autorisiert / illegal hergestellt; Bootcut",
+      "it": "copia pirata / non autorizzato / clandestino; a zampa (bootcut)",
+      "fr": "copie pirate / non autorisé / clandestin; coupe bootcut",
+      "es": "copia pirata / no autorizado / clandestino; corte bota"
+    },
+    "collocations": {
+      "en": [
+        "a bootleg copy",
+        "a bootleg recording",
+        "bootleg merchandise",
+        "bootleg distribution",
+        "an unauthorized bootleg release",
+        "bootlegging activities",
+        "bootleg jeans"
+      ],
+      "ja": [
+        "a bootleg copy — 海賊版複製物",
+        "a bootleg recording — 無許可録音",
+        "bootleg merchandise — 無許可商品",
+        "bootleg distribution — 無許可の流通",
+        "an unauthorized bootleg release — 無許可の非公式リリース",
+        "bootlegging activities — 密造・密売・無許可複製行為",
+        "bootleg jeans — ブーツカットジーンズ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The rights holder raised concerns about bootleg merchandise.",
+        "The article discusses the historical circulation of bootleg recordings.",
+        "The parties disagreed over whether the distributed copies had been authorized, and the complaint described them as bootlegs.",
+        "The museum exhibition explores bootlegging during the Prohibition era.",
+        "The retailer uses bootleg and bootcut to describe similar jean styles."
+      ],
+      "ja": [
+        "The rights holder raised concerns about bootleg merchandise. — 権利者は無許可商品に関して懸念を表明した。",
+        "The article discusses the historical circulation of bootleg recordings. — 記事は無許可録音物の歴史的な流通について論じている。",
+        "The parties disagreed over whether the distributed copies had been authorized, and the complaint described them as bootlegs. — 当事者は流通した複製物が許諾されていたかを巡って争い、申立書はそれらを海賊版と記載した。",
+        "The museum exhibition explores bootlegging during the Prohibition era. — 博物館の展示は禁酒法時代の密造・密売について扱っている。",
+        "The retailer uses bootleg and bootcut to describe similar jean styles. — その小売店は似た形のジーンズを表すために bootleg と bootcut を使う。"
+      ]
+    }
   }
 ]
