@@ -7616,5 +7616,352 @@
         "The forest's resilience depends in part on its ability to regenerate after disturbance. — その森林の回復力は、一部には攪乱後に再生する能力に依存している。"
       ]
     }
+  },
+  {
+    "id": "persistent",
+    "sid": "2026-03941",
+    "word": "persistent",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "adjective",
+      "effort",
+      "personality",
+      "health",
+      "environment",
+      "technology",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "persistent",
+        "more persistent",
+        "most persistent",
+        "persist (verb; persisted, persisted)",
+        "persistence (noun; 2026-03937)",
+        "persistently (adverb)"
+      ],
+      "patterns": [
+        "be persistent in + noun / gerund",
+        "remain persistent",
+        "persistent + person / effort / problem / symptom",
+        "persistent attempts to + verb",
+        "persistent storage / connection"
+      ],
+      "note": "Used both before a noun and after a linking verb. Comparative forms normally use more / most. The preposition in is common for a person's sustained efforts. Persistent can describe recurring trouble or a state that does not go away; it need not mean literally uninterrupted. Spell persistent with -ent, not -ant."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/pɚˈsɪs.tənt/",
+        "uk": "/pəˈsɪs.tənt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "continuing to pursue or attempt something despite difficulty, opposition, or refusal",
+        "continuing or repeatedly appearing for a long time, often despite efforts to remove or resolve it",
+        "(computing) remaining stored or available beyond the lifetime of a program or session; in some contexts, maintained rather than newly established for each operation"
+      ],
+      "ja": [
+        "粘り強い、根気強い、諦めない、場合により執拗な・しつこい",
+        "持続する、長引く、繰り返し起こる、なかなか消えない",
+        "（IT）永続的な、セッション・プロセス終了後も保持される；処理ごとに再確立せず維持される（接続など）"
+      ]
+    },
+    "nuance": {
+      "en": "The common thread is continuation. A persistent researcher may deserve praise, but a persistent caller can be intrusive; persistent pain, errors, or pollution cannot be understood as mentally determined. Tenacious (2026-03942) emphasizes holding firmly to a goal, position or object and often conveys more forceful resolve; determined highlights a firm decision; steadfast (2026-01769) emphasizes constancy of commitment or belief. Relentless (2026-01793) suggests little or no respite or easing of intensity; persistent does not require uninterrupted action. Permanent implies lasting indefinitely, whereas persistent can mean merely difficult to eliminate or unusually long-lasting. Persistent storage is intended to retain data beyond a process or session; a persistent connection is an ongoing connection reused for multiple exchanges, not a promise of permanent availability. See persist (2026-00162) and persistence (2026-03937).",
+      "ja": "核は「継続する・なかなかやまない」。persistent researcher は称賛されることもある一方、persistent caller は迷惑な場合もある。痛み・エラー・汚染などにも使われ、その場合は意志の強さではない。tenacious（2026-03942）は目標、立場、物を強くつかんで離さない印象で、より力強い粘りを表しやすい。determined は固い決意、steadfast（2026-01769）は信念・忠誠心の揺るがなさ。relentless（2026-01793）は休む間も緩む間もない強さを示唆するが、persistent は断続的な反復でも使える。permanent は恒久的であることを示すのに対し、persistent は単に解消されにくい・長く続くことも表す。persistent storage は処理やセッション終了後のデータ保持、persistent connection は複数のやり取りに再利用できる継続的な接続であり、永久に利用可能という意味ではない。persist（2026-00162）・persistence（2026-03937）参照。"
+    },
+    "minimal": {
+      "en": [
+        "a persistent researcher",
+        "a tenacious opponent",
+        "a persistent cough",
+        "relentless pressure",
+        "persistent storage",
+        "permanent damage"
+      ],
+      "ja": [
+        "a persistent researcher — 粘り強く研究を続ける研究者",
+        "a tenacious opponent — 容易には引き下がらない手ごわい相手",
+        "a persistent cough — なかなか治まらない咳",
+        "relentless pressure — 緩むことのない圧力",
+        "persistent storage — 永続ストレージ",
+        "permanent damage — 恒久的な損傷"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "tenacious",
+        "note": {
+          "en": "holding firmly to an aim or position",
+          "ja": "強固に目標や立場を持ち続ける"
+        }
+      },
+      {
+        "word": "determined",
+        "note": {
+          "en": "firmly resolved to achieve something",
+          "ja": "固く決意している"
+        }
+      },
+      {
+        "word": "dogged",
+        "note": {
+          "en": "continuing with firm resolve despite difficulty",
+          "ja": "頑強に諦めず粘る"
+        }
+      },
+      {
+        "word": "relentless",
+        "note": {
+          "en": "unceasing or not diminishing in intensity",
+          "ja": "容赦なく続く、休みのない"
+        }
+      },
+      {
+        "word": "lingering",
+        "note": {
+          "en": "remaining longer than expected, often unpleasantly",
+          "ja": "長引く、残留する"
+        }
+      },
+      {
+        "word": "recurrent",
+        "note": {
+          "en": "occurring again at intervals",
+          "ja": "断続的に繰り返し起こる"
+        }
+      },
+      {
+        "word": "long-lasting",
+        "note": {
+          "en": "continuing for an extended period",
+          "ja": "長持ちする、長く続く"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From persistence or directly from Latin persistentem (nominative persistens), the present participle of persistere (continue firmly), consisting of per- (thoroughly, through) and sistere (stand fast, cause to stand). Sistere belongs to the Latin standing family connected with stare. The sense is that of remaining firmly in a course or state. See persist (2026-00162) and persistence (2026-03937). French persistant, Italian persistente and Spanish persistente share this ancestry.",
+      "ja": "persistence に基づくか、ラテン語 persistere（しっかり踏みとどまる）の現在分詞 persistentem（主格 persistens）に直接由来。per-（徹底して、通して）＋sistere（立ち止まる、立たせる）。sistere は stare（立つ）と関連するラテン語語族。行動や状態に踏みとどまり続けるイメージがある。persist（2026-00162）・persistence（2026-03937）参照。仏 persistant・伊 persistente・西 persistente も同源。"
+    },
+    "equivalents": {
+      "de": "beharrlich / hartnäckig / anhaltend / persistent",
+      "it": "persistente / tenace / ostinato",
+      "fr": "persistant / tenace / obstiné",
+      "es": "persistente / tenaz / insistente"
+    },
+    "collocations": {
+      "en": [
+        "a persistent problem",
+        "a persistent cough",
+        "persistent rumors",
+        "persistent efforts",
+        "a persistent offender",
+        "persistent organic pollutants",
+        "persistent storage",
+        "a persistent connection"
+      ],
+      "ja": [
+        "a persistent problem — 解消されず続く問題",
+        "a persistent cough — 長引く咳",
+        "persistent rumors — 絶えず流れるうわさ",
+        "persistent efforts — 粘り強い努力",
+        "a persistent offender — 繰り返し違反・犯罪を行う者",
+        "persistent organic pollutants — 残留性有機汚染物質（POPs）",
+        "persistent storage — 永続ストレージ",
+        "a persistent connection — 継続的な接続"
+      ]
+    },
+    "example": {
+      "en": [
+        "She was persistent in her efforts to obtain permission to inspect the original documents.",
+        "Persistent requests after a clear refusal may be perceived as intrusive.",
+        "The engineers traced the persistent error to a fault in the initialization routine.",
+        "The application saves user preferences in persistent storage so that they survive a restart.",
+        "The report considers the accumulation of persistent pollutants in the environment."
+      ],
+      "ja": [
+        "She was persistent in her efforts to obtain permission to inspect the original documents. — 彼女は原本を閲覧する許可を得ようと粘り強く努力した。",
+        "Persistent requests after a clear refusal may be perceived as intrusive. — 明確に断られた後も繰り返す要求は、迷惑なものと受け取られることがある。",
+        "The engineers traced the persistent error to a fault in the initialization routine. — 技術者たちは長引くエラーの原因を初期化ルーチンの不具合に突き止めた。",
+        "The application saves user preferences in persistent storage so that they survive a restart. — そのアプリは再起動後もユーザー設定が残るように永続ストレージに保存する。",
+        "The report considers the accumulation of persistent pollutants in the environment. — その報告書は環境中に残留し続ける汚染物質の蓄積を考察している。"
+      ]
+    }
+  },
+  {
+    "id": "tenacious",
+    "sid": "2026-03942",
+    "word": "tenacious",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "adjective",
+      "effort",
+      "personality",
+      "business",
+      "science",
+      "materials",
+      "word family"
+    ],
+    "grammar": {
+      "pos": "adjective",
+      "forms": [
+        "tenacious",
+        "more tenacious",
+        "most tenacious",
+        "tenacity (noun; 2026-03939)",
+        "tenaciously (adverb)",
+        "tenaciousness (less common noun)"
+      ],
+      "patterns": [
+        "a tenacious + opponent / researcher / advocate",
+        "be tenacious in + noun / gerund",
+        "a tenacious grip on + noun",
+        "tenacious resistance to + noun",
+        "tenacious adhesion",
+        "remain tenacious"
+      ],
+      "note": "Used attributively and predicatively; normally more / most tenacious. The noun tenacity is more usual than tenaciousness. Stress the second syllable, and note the vowel difference between tenacious and tenacity. In technical fiber specifications, high-tenacity is a more precise conventional modifier than tenacious."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/təˈneɪ.ʃəs/",
+        "uk": "/təˈneɪ.ʃəs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "holding on to a goal, belief or course of action very firmly despite obstacles or opposition",
+        "gripping, adhering to, or retaining something firmly; difficult to detach or dislodge"
+      ],
+      "ja": [
+        "不屈の、粘り強い、決して手を引かない、しぶとい、ときに頑固な",
+        "しっかりつかむ、付着力が強い、離れにくい、強固に保持する"
+      ]
+    },
+    "nuance": {
+      "en": "The central metaphor is a firm grip: a tenacious advocate does not easily let go of a position, and a tenacious grip is literally hard to loosen. Compared with persistent (2026-03941), which focuses on continued or repeated action or a lasting condition, tenacious highlights forceful attachment to an aim or position, often with admiration. Dogged stresses refusing to give up despite obstacles; stubborn often implies an unreasonable refusal to reconsider; determined emphasizes resolve rather than the strength of the ongoing grip. Steadfast (2026-01769) suggests stable commitment, and resilient (2026-01697) recovery or adaptation after setbacks, not necessarily maintaining the same position. The adjective also describes firm physical adhesion or grip. For textile strength normalized to linear density, use high-tenacity fibers rather than assuming every use of tenacious is the technical measure. See tenacity (2026-03939).",
+      "ja": "中心となる比喩は「しっかりつかんで離さない」。tenacious advocate は立場を容易に譲らず、tenacious grip は実際に緩めにくい握りを指す。persistent（2026-03941）は行為の継続・反復や状態の長期化を重視するのに対し、tenacious は目標や立場を強く保持する粘りを強調し、称賛を込めて使うことも多い。dogged は障害にもかかわらず諦めない点、stubborn はしばしば合理的でなく再考を拒む頑固さ、determined は保持の強さより固い決意。steadfast（2026-01769）は揺るがない信念・忠誠、resilient（2026-01697）は挫折後の回復・適応であり、同じ立場を守ることとは限らない。物理的な把持・付着の強さにも用いる。繊維の線密度当たりの強さを表す技術用語では high-tenacity fibers が一般的であり、tenacious のすべての用例がその指標を意味するわけではない。tenacity（2026-03939）参照。"
+    },
+    "minimal": {
+      "en": [
+        "a tenacious negotiator",
+        "a persistent caller",
+        "a tenacious grip",
+        "a determined applicant",
+        "a stubborn refusal",
+        "a resilient team"
+      ],
+      "ja": [
+        "a tenacious negotiator — 簡単には譲らない粘り強い交渉担当者",
+        "a persistent caller — 繰り返し電話する、しつこい人",
+        "a tenacious grip — 容易に緩まない強い握り",
+        "a determined applicant — 達成の意志を固く持つ応募者",
+        "a stubborn refusal — 頑固で再考しようとしない拒絶",
+        "a resilient team — 挫折後に回復・適応できるチーム"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "persistent",
+        "note": {
+          "en": "continuing despite obstacles or resistance",
+          "ja": "継続を止めない、粘り強い"
+        }
+      },
+      {
+        "word": "dogged",
+        "note": {
+          "en": "unyielding in sustained pursuit",
+          "ja": "頑強に追い続ける"
+        }
+      },
+      {
+        "word": "determined",
+        "note": {
+          "en": "firmly resolved rather than hesitant",
+          "ja": "決意が固い"
+        }
+      },
+      {
+        "word": "resolute",
+        "note": {
+          "en": "firm and unwavering in purpose",
+          "ja": "断固とした、意志が固い"
+        }
+      },
+      {
+        "word": "steadfast",
+        "note": {
+          "en": "constant in commitment or allegiance",
+          "ja": "揺るぎない、忠実な"
+        }
+      },
+      {
+        "word": "stubborn",
+        "note": {
+          "en": "unwilling to change one's position, often disapproving",
+          "ja": "頑固な（否定的になりやすい）"
+        }
+      },
+      {
+        "word": "adhesive",
+        "note": {
+          "en": "capable of sticking firmly to a surface, physical sense",
+          "ja": "接着性のある（物理的語義）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Formed from the Latin stem tenac- of tenax (genitive tenacis, holding firmly) with the adjectival suffix -ious / -ous, ultimately from tenere (hold). The noun tenacity (2026-03939) comes from Latin tenacitas, so they are historically related but have different stress-vowel pronunciations. The broader tenere family includes tenet, retain, contain and maintain. Compare French tenace, Italian tenace and Spanish tenaz.",
+      "ja": "ラテン語 tenax（属格 tenacis、強くつかむ）の語幹 tenac- に形容詞語尾 -ious / -ous がついたもの。さらに tenere（保持する）にさかのぼる。名詞 tenacity（2026-03939）はラテン語 tenacitas に由来する同族語だが、強勢のある母音が異なる。tenet・retain・contain・maintain も広い意味で同じ tenere 語族。仏 tenace・伊 tenace・西 tenaz と比較。"
+    },
+    "equivalents": {
+      "de": "hartnäckig / beharrlich / zäh / fest haftend",
+      "it": "tenace / determinato / aderente",
+      "fr": "tenace / opiniâtre / adhérent",
+      "es": "tenaz / firme / adherente"
+    },
+    "collocations": {
+      "en": [
+        "a tenacious opponent",
+        "a tenacious negotiator",
+        "a tenacious advocate for reform",
+        "a tenacious pursuit of the truth",
+        "tenacious resistance to change",
+        "maintain a tenacious grip",
+        "tenacious adhesion to a substrate",
+        "be tenacious in defending one's position"
+      ],
+      "ja": [
+        "a tenacious opponent — しぶとい相手、手ごわい対戦相手",
+        "a tenacious negotiator — 粘り強い交渉担当者",
+        "a tenacious advocate for reform — 改革を粘り強く支持する人",
+        "a tenacious pursuit of the truth — 真実の不屈の追究",
+        "tenacious resistance to change — 変化に対する根強い抵抗",
+        "maintain a tenacious grip — 強い握りを保つ",
+        "tenacious adhesion to a substrate — 基材への強固な付着",
+        "be tenacious in defending one's position — 自分の立場を粘り強く守る"
+      ]
+    },
+    "example": {
+      "en": [
+        "The tenacious negotiator refused to abandon the proposal without exploring every viable compromise.",
+        "She was tenacious in her pursuit of evidence but willing to revise her theory when the facts changed.",
+        "The child maintained a tenacious grip on the toy even as she fell asleep.",
+        "The coating showed tenacious adhesion to the metal surface even after repeated temperature cycles.",
+        "A tenacious researcher may persist with a difficult question while changing the method used to answer it."
+      ],
+      "ja": [
+        "The tenacious negotiator refused to abandon the proposal without exploring every viable compromise. — 粘り強い交渉担当者は、可能な妥協案をすべて検討せずに提案を断念することを拒んだ。",
+        "She was tenacious in her pursuit of evidence but willing to revise her theory when the facts changed. — 彼女は証拠を粘り強く追究したが、事実が変われば仮説を修正することにも前向きだった。",
+        "The child maintained a tenacious grip on the toy even as she fell asleep. — その子は眠りに落ちても玩具をしっかり握ったままだった。",
+        "The coating showed tenacious adhesion to the metal surface even after repeated temperature cycles. — その被膜は温度サイクルを繰り返した後も金属表面に強固に付着していた。",
+        "A tenacious researcher may persist with a difficult question while changing the method used to answer it. — 粘り強い研究者は困難な問いを追究し続けながら、その解明に用いる手法を変えることもある。"
+      ]
+    }
   }
 ]
