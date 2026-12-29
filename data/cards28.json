@@ -6444,10 +6444,13 @@
     "level": "C2",
     "freq": "sometimes",
     "tags": [
-      "noun"
+      "noun",
+      "negotiation",
+      "business",
+      "figurative"
     ],
     "grammar": {
-      "pos": "countable noun",
+      "pos": "countable noun, usually singular; also used uncountably in some expressions",
       "forms": [
         "impasse",
         "impasses"
@@ -6458,11 +6461,12 @@
         "break the impasse",
         "an impasse over + issue",
         "an impasse in + talks / negotiations"
-      ]
+      ],
+      "note": "Use reach/hit an impasse for the transition to a blocked state and be/remain at an impasse for the resulting state. The singular is conventional in these collocations. An impasse can arise even when there is no opponent, for example when a project has no workable way forward."
     },
     "pronunciation": {
       "ipa": {
-        "us": "/ˈɪmpæs/",
+        "us": "/ˈɪm.pæs/",
         "uk": "/æmˈpæs/"
       }
     },
@@ -6475,17 +6479,19 @@
       ]
     },
     "nuance": {
-      "en": "Often used when talks stall because the parties cannot agree. It can also describe a project, discussion, or decision with no clear way forward. Reach an impasse marks the point when progress stops, while be at an impasse describes the resulting situation.",
-      "ja": "当事者間で合意できず交渉が止まった場面によく使う。解決策が見つからず、計画・議論・意思決定が先に進まない場合にも使える。reach an impasse は「行き詰まる」、be at an impasse は「行き詰まっている」。"
+      "en": "Often used when talks stall because the parties cannot agree. It can also describe a project, discussion, or decision with no clear way forward. Reach an impasse marks the point when progress stops, while be at an impasse describes the resulting situation. Unlike deadlock, which often emphasizes mutual obstruction, or stalemate, which suggests neither side can gain an advantage, impasse foregrounds the absence of a viable way forward. Gridlock suggests paralysis of a wider network or institution. A bottleneck or chokepoint can restrict progress without necessarily making further progress impossible.",
+      "ja": "当事者間で合意できず交渉が止まった場面によく使う。解決策が見つからず、計画・議論・意思決定が先に進まない場合にも使える。reach an impasse は「行き詰まる」、be at an impasse は「行き詰まっている」。 相互阻害を強調する deadlock、双方が優位に立てない stalemate と異なり、impasse は前進できる道がないことに重点がある。gridlock はより広いネットワーク・制度の麻痺を表す。bottleneck・chokepoint は流れを制限する箇所であり、進行が完全に不可能とは限らない。"
     },
     "minimal": {
       "en": [
         "The negotiations hit a snag. / The negotiations reached an impasse.",
-        "The talks reached an impasse. / The talks are now at an impasse."
+        "The talks reached an impasse. / The talks are now at an impasse.",
+        "The approval process has a bottleneck. / The approval process has reached an impasse."
       ],
       "ja": [
         "hit a snag は途中で問題にぶつかったこと。reach an impasse はそのままでは先に進めない段階に至ったこと。",
-        "reached は行き詰まった時点を、are at は現在の膠着状態を表す。"
+        "reached は行き詰まった時点を、are at は現在の膠着状態を表す。",
+        "bottleneck は流れを制限する箇所があること、impasse はそのままでは先に進めなくなったこと。"
       ]
     },
     "synonyms": [
@@ -6515,6 +6521,13 @@
         "note": {
           "en": "Often suggests that a particular route, approach, or line of inquiry offers no way forward.",
           "ja": "道筋・手法・調査の方向などをそのまま続けても先に進めないことを表しやすい。"
+        }
+      },
+      {
+        "word": "gridlock",
+        "note": {
+          "en": "A wider system or institution is so obstructed that it cannot function or make progress.",
+          "ja": "より広いシステムや制度が麻痺して進行できない状態。"
         }
       }
     ],
@@ -6548,12 +6561,16 @@
       "en": [
         "The licensing negotiations reached an impasse over royalty rates.",
         "A mediator was brought in to break the impasse.",
-        "The project is at an impasse because neither proposal meets all the requirements."
+        "The project is at an impasse because neither proposal meets all the requirements.",
+        "The research team reached an impasse after exhausting the available approaches.",
+        "The two sides remained at an impasse until they agreed on a revised timetable."
       ],
       "ja": [
         "The licensing negotiations reached an impasse over royalty rates. — ライセンス交渉は、ロイヤルティ率をめぐって行き詰まった。",
         "A mediator was brought in to break the impasse. — 膠着状態を打開するため、仲介者が呼ばれた。",
-        "The project is at an impasse because neither proposal meets all the requirements. — どちらの案もすべての要件を満たさず、プロジェクトは行き詰まっている。"
+        "The project is at an impasse because neither proposal meets all the requirements. — どちらの案もすべての要件を満たさず、プロジェクトは行き詰まっている。",
+        "The research team reached an impasse after exhausting the available approaches. — 研究チームは考えられる手法を試し尽くし、行き詰まった。",
+        "The two sides remained at an impasse until they agreed on a revised timetable. — 両者は改訂された日程に合意するまで膠着状態のままだった。"
       ]
     }
   },
