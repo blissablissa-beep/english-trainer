@@ -7009,5 +7009,308 @@
         "Noah advised choosing out of one's depth to describe inexperience without resorting to that insult. — ノアはその罵りに頼らず経験不足を述べるには out of one's depth を選ぶとよいと助言した。"
       ]
     }
+  },
+  {
+    "id": "radius",
+    "sid": "2026-04211",
+    "word": "radius",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "mathematics",
+      "geometry",
+      "engineering",
+      "anatomy",
+      "geography"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "radius; radii (classical plural); radiuses (regular plural)",
+        "radial (adjective)",
+        "radially (adverb)",
+        "radian (related noun)"
+      ],
+      "patterns": [
+        "a radius of + length",
+        "within a + number-unit + radius of + place",
+        "the radius of a circle/sphere",
+        "the radius of curvature",
+        "a turning radius",
+        "the distal/proximal radius (anatomy)"
+      ],
+      "note": "Countable. Radii (/ˈreɪ.di.aɪ/) is the common technical and mathematical plural; radiuses is an accepted regular plural. With an attributive measurement, use the singular unit and hyphenation (a five-kilometre radius). Within a radius of X means at a distance no greater than X from the chosen centre. The related adjective is radial."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈreɪ.di.əs/",
+        "uk": "/ˈreɪ.di.əs/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(geometry) a line segment from the centre of a circle or sphere to its boundary or surface, or its length",
+        "a specified distance outward from a central point, or the area within that distance",
+        "(engineering) the radius specifying the size or curvature of a circular or rounded feature, or the distance that determines a turning path",
+        "(anatomy) the forearm bone on the thumb side in the anatomical position, paired with the ulna"
+      ],
+      "ja": [
+        "（幾何学）半径、円・球の中心から円周・球面までの距離または線分",
+        "ある地点からの一定距離、その範囲、圏内",
+        "（工学）丸み・曲率・旋回などを規定する半径",
+        "（解剖学）橈骨（とうこつ、解剖学的肢位で前腕の親指側の骨）"
+      ]
+    },
+    "nuance": {
+      "en": "The geometric radius is half the diameter of a circle or sphere. A radius of five kilometres defines the distance from the centre, not a distance across the entire circle; within that radius refers to locations in that range. Radius of curvature is a technical description of local curvature, and a turning radius describes the size of a turning path. Anatomical radius is a different sense: the thumb-side forearm bone, whereas ulna is the little-finger-side bone in the anatomical position. Do not confuse radius with radian, a unit of angular measure.",
+      "ja": "幾何学では円・球の直径の半分。半径5kmは中心からの距離で、全体を横切る距離ではない。within that radius はその範囲内。radius of curvature は局所的な曲率を表す専門語、turning radius は旋回の軌跡の大きさ。解剖学の意味は別で、橈骨は解剖学的肢位で親指側の前腕骨、ulna（尺骨）は小指側。radian（角度の単位）とは区別する。"
+    },
+    "minimal": {
+      "en": [
+        "radius",
+        "diameter",
+        "circumference",
+        "range",
+        "radius of curvature"
+      ],
+      "ja": [
+        "radius — （幾何学）半径、円・球の中心から円周・球面までの距離または線分",
+        "diameter — 直径（半径の2倍）",
+        "circumference — 円周、円周の長さ",
+        "range — 範囲、到達範囲",
+        "radius of curvature — 曲率半径"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "diameter",
+        "note": {
+          "en": "distance across a circle through its centre; twice the radius",
+          "ja": "直径（半径の2倍）"
+        }
+      },
+      {
+        "word": "circumference",
+        "note": {
+          "en": "the boundary of a circle or its length",
+          "ja": "円周、円周の長さ"
+        }
+      },
+      {
+        "word": "range",
+        "note": {
+          "en": "the extent or distance over which something applies or reaches",
+          "ja": "範囲、到達範囲"
+        }
+      },
+      {
+        "word": "radius of curvature",
+        "note": {
+          "en": "the radius of the locally approximating circle of a curve",
+          "ja": "曲率半径"
+        }
+      },
+      {
+        "word": "ulna",
+        "note": {
+          "en": "the other forearm bone, on the little-finger side in anatomical position",
+          "ja": "尺骨（解剖学的肢位で小指側の骨）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Latin radius, referring to a rod, a wheel spoke, a ray of light and a geometrical radius; Latin also used it for the forearm bone. English radiate, radiation, radiant, radial and radian belong to this family; ray is related through French. The deeper origin of Latin radius is uncertain, and it should not be conflated with radix (root).",
+      "ja": "ラテン語 radius「棒、車輪のスポーク、光線、半径」に由来。ラテン語では前腕骨の名称としても用いられた。英語 radiate・radiation・radiant・radial・radian は同じ語族で、ray もフランス語を経て関係する。ラテン語のさらに古い語源は不明で、radix「根」と同一視しない。"
+    },
+    "equivalents": {
+      "de": "der Radius; der Halbmesser; der Umkreis; die Speiche (Anatomie)",
+      "it": "il raggio; il radio (anatomia)",
+      "fr": "le rayon; le radius (anatomie)",
+      "es": "el radio (geometría y anatomía)"
+    },
+    "collocations": {
+      "en": [
+        "the radius of a circle",
+        "within a five-kilometre radius",
+        "radius of curvature",
+        "turning radius",
+        "distal end of the radius"
+      ],
+      "ja": [
+        "the radius of a circle — 円の半径",
+        "within a five-kilometre radius — 半径5キロメートル以内に",
+        "radius of curvature — 曲率半径",
+        "turning radius — 旋回半径",
+        "distal end of the radius — 橈骨遠位端"
+      ]
+    },
+    "example": {
+      "en": [
+        "A circle with a radius of four centimetres has a diameter of eight centimetres.",
+        "All the facilities are located within a two-kilometre radius of the station.",
+        "The engineering drawing specifies different radii for the rounded corners.",
+        "The designer compared the turning radii of the two vehicles.",
+        "The anatomy diagram shows the radius beside the ulna."
+      ],
+      "ja": [
+        "A circle with a radius of four centimetres has a diameter of eight centimetres. — 半径4センチメートルの円の直径は8センチメートルである。",
+        "All the facilities are located within a two-kilometre radius of the station. — すべての施設は駅から半径2キロメートル以内にある。",
+        "The engineering drawing specifies different radii for the rounded corners. — 技術図面は丸めた各角について異なる半径を指定している。",
+        "The designer compared the turning radii of the two vehicles. — 設計者は二台の車両の旋回半径を比較した。",
+        "The anatomy diagram shows the radius beside the ulna. — 解剖図には尺骨の隣に橈骨が描かれている。"
+      ]
+    }
+  },
+  {
+    "id": "radial",
+    "sid": "2026-04212",
+    "word": "radial",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "mathematics",
+      "engineering",
+      "anatomy",
+      "biology",
+      "transport"
+    ],
+    "grammar": {
+      "pos": "adjective; countable noun (tire/tyre)",
+      "forms": [
+        "radial",
+        "radially (adverb)",
+        "radius; radii (noun)",
+        "a radial; radials (tire/tyre)",
+        "radial-ply (compound modifier)"
+      ],
+      "patterns": [
+        "a radial pattern/arrangement",
+        "radial symmetry",
+        "in the radial direction",
+        "radial force/load",
+        "radial artery/nerve",
+        "radial tire (US)/radial tyre (UK)"
+      ],
+      "note": "Generally a relational adjective rather than a gradable adjective. Radially is the corresponding adverb. A radial can be a countable noun meaning a radial-ply tire; plural radials. Radial direction can be inward or outward along a radius; it need not imply radiation or emission."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈreɪ.di.əl/",
+        "uk": "/ˈreɪ.di.əl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "arranged like the radii of a circle, spreading toward or away from a central point",
+        "(engineering) acting or measured along a radius, often relative to an axis of rotation rather than along that axis",
+        "(anatomy) belonging to the radius bone or the anatomical structures associated with its side of the forearm and hand",
+        "(noun, automotive) a tire constructed with cords oriented radially across the carcass"
+      ],
+      "ja": [
+        "中心から放射状の、半径に沿った、動径方向の",
+        "（工学）半径方向の、ラジアル方向の",
+        "（解剖学）橈骨の、橈側の",
+        "（名詞・自動車）ラジアルタイヤ"
+      ]
+    },
+    "nuance": {
+      "en": "Radial describes orientation or organization relative to a centre or axis; it does not necessarily mean something is moving outwards. In mechanical descriptions radial contrasts with axial (along an axis) and tangential (along a tangent, perpendicular to a radius in a circle's plane). Concentric describes circles sharing a centre, not lines extending from it. Anatomical radial refers to the radius or associated region, unlike ulnar. A radial tire is named for its structural cord arrangement, not the circular appearance common to all tires.",
+      "ja": "radial は中心・軸との関係における方向や配置を表し、必ずしも外側へ移動することではない。機械工学では axial（軸方向）・tangential（接線方向、円の平面内で半径に垂直）と区別する。concentric（同心の）は共通の中心を持つ円などを指し、中心から伸びる線ではない。解剖学では radius（橈骨）に関係し、ulnar（尺側の）とは異なる。ラジアルタイヤの名称は内部コードの配列に由来し、タイヤが円形だからではない。"
+    },
+    "minimal": {
+      "en": [
+        "radial",
+        "radiating",
+        "axial",
+        "tangential",
+        "concentric"
+      ],
+      "ja": [
+        "radial — 中心から放射状の、半径に沿った、動径方向の",
+        "radiating — 放射する、中心から広がる",
+        "axial — 軸方向の、軸の",
+        "tangential — 接線方向の",
+        "concentric — 同心の"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "radiating",
+        "note": {
+          "en": "spreading out from a centre, often with a sense of movement",
+          "ja": "放射する、中心から広がる"
+        }
+      },
+      {
+        "word": "axial",
+        "note": {
+          "en": "along or relating to an axis",
+          "ja": "軸方向の、軸の"
+        }
+      },
+      {
+        "word": "tangential",
+        "note": {
+          "en": "along a tangent; in a circle perpendicular to its radius",
+          "ja": "接線方向の"
+        }
+      },
+      {
+        "word": "concentric",
+        "note": {
+          "en": "sharing a common centre",
+          "ja": "同心の"
+        }
+      },
+      {
+        "word": "ulnar",
+        "note": {
+          "en": "relating to the ulna or the little-finger side of the forearm or hand",
+          "ja": "尺骨の、尺側の"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Medieval Latin radialis, derived from Latin radius (rod, spoke, ray, radius). The common conceptual image is a line like a spoke in relation to a centre. The anatomical sense continues the Latin name for the radius bone. See radius for the word family's fuller etymology.",
+      "ja": "中世ラテン語 radialis に由来し、ラテン語 radius「棒、車輪のスポーク、光線、半径」から形成された。共通するイメージは中心に対するスポーク状の線。解剖学の語義は橈骨のラテン語名につながる。語族の詳しい語源は radius を参照。"
+    },
+    "equivalents": {
+      "de": "radial; speichenförmig; speichenseitig; der Radialreifen",
+      "it": "radiale; il pneumatico radiale",
+      "fr": "radial; le pneu radial",
+      "es": "radial; el neumático radial"
+    },
+    "collocations": {
+      "en": [
+        "radial symmetry",
+        "radial direction",
+        "radial load",
+        "radial artery",
+        "radial tire/tyre"
+      ],
+      "ja": [
+        "radial symmetry — 放射相称、放射対称性",
+        "radial direction — 半径方向",
+        "radial load — ラジアル荷重、半径方向荷重",
+        "radial artery — 橈骨動脈",
+        "radial tire/tyre — ラジアルタイヤ"
+      ]
+    },
+    "example": {
+      "en": [
+        "The streets form a radial pattern around the central square.",
+        "The engineer distinguished radial loads from axial loads in the specification.",
+        "Many adult sea stars exhibit a form of fivefold radial symmetry.",
+        "The anatomy diagram labels the radial artery and the ulnar artery.",
+        "The catalogue lists several sizes of radial tires for this model."
+      ],
+      "ja": [
+        "The streets form a radial pattern around the central square. — 通りは中心の広場を囲んで放射状に配置されている。",
+        "The engineer distinguished radial loads from axial loads in the specification. — 技術者は仕様書でラジアル荷重とアキシアル荷重を区別した。",
+        "Many adult sea stars exhibit a form of fivefold radial symmetry. — 多くの成体のヒトデは五放射相称の一形態を示す。",
+        "The anatomy diagram labels the radial artery and the ulnar artery. — 解剖図には橈骨動脈と尺骨動脈が表示されている。",
+        "The catalogue lists several sizes of radial tires for this model. — カタログにはこの型式向けのラジアルタイヤが何種類か掲載されている。"
+      ]
+    }
   }
 ]
