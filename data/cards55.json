@@ -2188,5 +2188,607 @@
         "The designers widened the corridor to ease congestion at the chokepoint. — 設計者たちは狭窄箇所の混雑を緩和するため廊下を広げた。"
       ]
     }
+  },
+  {
+    "id": "standoff",
+    "sid": "2026-04316",
+    "word": "standoff",
+    "level": "C1",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "politics",
+      "negotiation",
+      "conflict",
+      "engineering",
+      "patent"
+    ],
+    "grammar": {
+      "pos": "countable noun; attributive noun or adjective in technical compounds",
+      "forms": [
+        "a standoff; standoffs",
+        "stand-off; stand-offs (alternative spelling)",
+        "standoff distance (technical collocation)",
+        "standoffish (related adjective, aloof)"
+      ],
+      "patterns": [
+        "a standoff between A and B",
+        "a standoff over something",
+        "be locked in a standoff",
+        "end/resolve a standoff",
+        "a threaded mounting standoff",
+        "maintain a standoff distance"
+      ],
+      "note": "Both standoff and stand-off occur; the closed form is common in American English. The noun typically takes between for the parties and over for the disputed issue. Do not confuse it with the separate verb phrase stand off or with standoffish, meaning aloof. In engineering it can denote a physical spacer or specified clearance."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈstænd.ɑːf/",
+        "uk": "/ˈstænd.ɒf/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a tense confrontation between opposing sides in which neither side is prepared to yield or make the next move",
+        "a contest or disagreement that ends or continues without a clear winner",
+        "(engineering, electronics) a distancing or mounting component that keeps parts separated, often a threaded support"
+      ],
+      "ja": [
+        "双方が譲らない対峙、にらみ合い、膠着状態",
+        "決着がつかない勝負・対立、引き分け",
+        "（機械・電気工学）スタンドオフ、部品間の間隔を保持する支持部材・取付スペーサー"
+      ]
+    },
+    "nuance": {
+      "en": "Standoff emphasizes opposing parties facing each other and refusing to yield, often with heightened tension. Deadlock focuses on the inability to reach a decision, stalemate on neither side gaining an advantage, and standstill simply on activity ceasing. An impasse need not involve an opponent. A political standoff may lead to legislative gridlock but is not itself the whole institution's paralysis. In engineering, a standoff is often a threaded support that holds a circuit board away from another surface, whereas a spacer is a broader term for a part maintaining separation and need not be threaded. Standoff distance denotes clearance or separation; its exact meaning depends on the application.",
+      "ja": "standoff は対立する当事者が向き合い、互いに譲らない緊迫した状況を強調する。deadlock は決定不能、stalemate は双方が優位に立てないこと、standstill は活動が止まった状態そのものに重点。impasse は対立相手がいなくても使える。政治的な standoff が立法の gridlock を引き起こすことはあるが、standoff 自体は制度全体の麻痺を指すわけではない。工学では基板を別の面から離して固定する、しばしばねじ付きの支持部材。spacer は間隔保持部材の広い名称でねじ付きとは限らない。standoff distance は間隔・離隔距離を表し、具体的意味は用途による。"
+    },
+    "minimal": {
+      "en": [
+        "standoff",
+        "deadlock",
+        "stalemate",
+        "confrontation",
+        "impasse"
+      ],
+      "ja": [
+        "standoff — 双方が譲らない対峙、にらみ合い、膠着状態",
+        "deadlock — 相互阻害による膠着・行き詰まり",
+        "stalemate — 双方が優位に立てない膠着",
+        "confrontation — 対峙、対立、衝突",
+        "impasse — 行き詰まり"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "deadlock",
+        "note": {
+          "en": "mutual obstruction preventing a decision or further progress",
+          "ja": "相互阻害による膠着・行き詰まり"
+        }
+      },
+      {
+        "word": "stalemate",
+        "note": {
+          "en": "a contest in which neither side can gain the upper hand",
+          "ja": "双方が優位に立てない膠着"
+        }
+      },
+      {
+        "word": "confrontation",
+        "note": {
+          "en": "direct opposition or conflict, not necessarily prolonged",
+          "ja": "対峙、対立、衝突"
+        }
+      },
+      {
+        "word": "impasse",
+        "note": {
+          "en": "a point beyond which progress cannot be made",
+          "ja": "行き詰まり"
+        }
+      },
+      {
+        "word": "spacer",
+        "note": {
+          "en": "a component that maintains separation between parts, broader technical term",
+          "ja": "スペーサー、間隔保持部材（工学上の広い語）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From stand and off, conveying the idea of standing apart or holding one's position at a distance. The image motivates both the figurative confrontation sense and the technical component that maintains physical separation.",
+      "ja": "stand「立つ」と off「離れて」の組合せ。離れた位置を保って立つイメージが、対峙の比喩と物理的な間隔を保持する部材の用法につながる。"
+    },
+    "equivalents": {
+      "de": "die Konfrontation; die Pattsituation; der Abstandshalter",
+      "it": "lo stallo; il confronto; il distanziale",
+      "fr": "le face-à-face; le bras de fer; l'entretoise (f.)",
+      "es": "el enfrentamiento; el punto muerto; el separador"
+    },
+    "collocations": {
+      "en": [
+        "a political standoff",
+        "a standoff between the parties",
+        "resolve a standoff",
+        "a threaded standoff",
+        "a standoff distance"
+      ],
+      "ja": [
+        "a political standoff — 政治的な対峙・膠着",
+        "a standoff between the parties — 当事者間のにらみ合い",
+        "resolve a standoff — 対峙・膠着を解消する",
+        "a threaded standoff — ねじ付きスタンドオフ",
+        "a standoff distance — 離隔距離"
+      ]
+    },
+    "example": {
+      "en": [
+        "Neither side would concede, and the budget talks turned into a standoff.",
+        "The mediator tried to resolve the standoff between the two companies.",
+        "A prolonged diplomatic standoff delayed the agreement.",
+        "The circuit board is mounted on four threaded standoffs.",
+        "The specification requires a minimum standoff distance between the two components."
+      ],
+      "ja": [
+        "Neither side would concede, and the budget talks turned into a standoff. — どちらも譲らず、予算交渉は対峙状態になった。",
+        "The mediator tried to resolve the standoff between the two companies. — 仲介者は両社の膠着状態を解消しようとした。",
+        "A prolonged diplomatic standoff delayed the agreement. — 長引く外交上の対峙により合意が遅れた。",
+        "The circuit board is mounted on four threaded standoffs. — 回路基板は4個のねじ付きスタンドオフで支持されている。",
+        "The specification requires a minimum standoff distance between the two components. — 仕様書では二つの部品間に最低限の離隔距離を確保することが求められている。"
+      ]
+    }
+  },
+  {
+    "id": "standstill",
+    "sid": "2026-04317",
+    "word": "standstill",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "transport",
+      "business",
+      "movement",
+      "figurative"
+    ],
+    "grammar": {
+      "pos": "noun, usually singular",
+      "forms": [
+        "a standstill",
+        "at a standstill",
+        "stand still (separate verb phrase)"
+      ],
+      "patterns": [
+        "come to a standstill",
+        "bring something to a standstill",
+        "be at a standstill",
+        "grind to a standstill",
+        "a virtual/complete standstill"
+      ],
+      "note": "The noun is written as one word, most often with the article a in the fixed constructions at a standstill and to a standstill. Stand still is a separate verb phrase: Stand still! means do not move; the past tense is stood still. Do not say standstilled as an ordinary past tense."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈstænd.stɪl/",
+        "uk": "/ˈstænd.stɪl/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a state in which movement has stopped",
+        "a state in which work, activity or development has ceased"
+      ],
+      "ja": [
+        "停止状態、動きが止まった状態",
+        "活動・業務・進行の停止、停滞"
+      ]
+    },
+    "nuance": {
+      "en": "Standstill describes the result of motion or activity stopping, without specifying why. A train can come to a standstill even with no congestion or conflict. Gridlock specifically evokes a severely obstructed road network or system, while deadlock involves mutual obstruction and stalemate involves opposing sides unable to advance. A virtual standstill means activity has almost completely stopped. Grind to a standstill suggests a gradual or difficult slowing to a halt, in contrast to an abrupt stop.",
+      "ja": "standstill は動きや活動が止まった結果を表し、原因は特定しない。電車は混雑や対立がなくても停止できる。gridlock は深刻に詰まった交通網や制度、deadlock は相互阻害、stalemate は対立する双方が前進できない状態。virtual standstill はほぼ完全な停止。grind to a standstill は徐々に、あるいは困難を伴って動きが止まる感じで、突然の停止とは異なる。"
+    },
+    "minimal": {
+      "en": [
+        "standstill",
+        "halt",
+        "stoppage",
+        "gridlock",
+        "deadlock"
+      ],
+      "ja": [
+        "standstill — 停止状態、動きが止まった状態",
+        "halt — 停止、中断",
+        "stoppage — 停止、操業停止",
+        "gridlock — 交通・制度の麻痺",
+        "deadlock — 対立による膠着"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "halt",
+        "note": {
+          "en": "a stop or interruption in movement or activity",
+          "ja": "停止、中断"
+        }
+      },
+      {
+        "word": "stoppage",
+        "note": {
+          "en": "a cessation of work or movement, sometimes temporary",
+          "ja": "停止、操業停止"
+        }
+      },
+      {
+        "word": "gridlock",
+        "note": {
+          "en": "extreme congestion or paralysis of a broader system",
+          "ja": "交通・制度の麻痺"
+        }
+      },
+      {
+        "word": "deadlock",
+        "note": {
+          "en": "mutual obstruction that makes progress impossible",
+          "ja": "対立による膠着"
+        }
+      },
+      {
+        "word": "stagnation",
+        "note": {
+          "en": "lack of growth, development or progress, often over a period",
+          "ja": "停滞、不振（長期的な変化の欠如）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Compound of stand and still, expressing the condition of standing without movement. As a noun it extends from physical immobility to the suspension of work or progress.",
+      "ja": "stand「立つ」と still「動かない」の複合語。静止している状態から、業務や進行が止まることにも広がった。"
+    },
+    "equivalents": {
+      "de": "der Stillstand; zum Stillstand kommen",
+      "it": "l'arresto; la situazione di stallo; la paralisi",
+      "fr": "l'arrêt; l'immobilisation (f.); le point mort",
+      "es": "la paralización; el estancamiento; la detención"
+    },
+    "collocations": {
+      "en": [
+        "come to a standstill",
+        "bring traffic to a standstill",
+        "be at a standstill",
+        "grind to a standstill",
+        "a virtual standstill"
+      ],
+      "ja": [
+        "come to a standstill — 停止する",
+        "bring traffic to a standstill — 交通を完全に止める",
+        "be at a standstill — 停止・停滞している",
+        "grind to a standstill — 徐々に停止する、完全に行き詰まる",
+        "a virtual standstill — ほぼ完全な停止状態"
+      ]
+    },
+    "example": {
+      "en": [
+        "The train slowly came to a standstill.",
+        "Traffic came to a standstill during the snowstorm.",
+        "The project is at a standstill while we wait for the necessary approval.",
+        "Production ground to a standstill when deliveries were delayed.",
+        "The outage brought communication across the office to a virtual standstill."
+      ],
+      "ja": [
+        "The train slowly came to a standstill. — 列車はゆっくりと停止した。",
+        "Traffic came to a standstill during the snowstorm. — 吹雪で交通が完全に止まった。",
+        "The project is at a standstill while we wait for the necessary approval. — 必要な承認を待っている間、プロジェクトは停止状態だ。",
+        "Production ground to a standstill when deliveries were delayed. — 納品が遅れて生産は徐々に停止した。",
+        "The outage brought communication across the office to a virtual standstill. — 通信障害でオフィス全体の連絡がほぼ完全に止まった。"
+      ]
+    }
+  },
+  {
+    "id": "checkmate",
+    "sid": "2026-04318",
+    "word": "checkmate",
+    "level": "B2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "verb",
+      "chess",
+      "games",
+      "figurative",
+      "strategy"
+    ],
+    "grammar": {
+      "pos": "uncountable noun; transitive verb; exclamation",
+      "forms": [
+        "checkmate (noun)",
+        "checkmate; checkmates; checkmated; checkmated; checkmating (verb)",
+        "mate (short chess term)"
+      ],
+      "patterns": [
+        "achieve/deliver checkmate",
+        "checkmate the opponent's king",
+        "be in checkmate",
+        "be checkmated",
+        "checkmate in three moves",
+        "checkmate a rival's plans"
+      ],
+      "note": "As a noun usually uncountable; in chess a player may announce Checkmate! as an exclamation. The verb is transitive: checkmate someone or their king. Distinguish checkmate from check (king under attack but potentially able to escape) and stalemate (no legal move while king is not in check)."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈtʃek.meɪt/",
+        "uk": "/ˈtʃek.meɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "(chess, noun) a winning position in which the player to move is in check and has no legal move that removes the check",
+        "(noun, figurative) a decisive defeat or situation in which an opponent's plan has been completely thwarted",
+        "(verb) to put an opponent or their king in checkmate; figuratively, to defeat or conclusively thwart an opponent or plan"
+      ],
+      "ja": [
+        "（チェス・名詞）チェックメイト、手番側のキングがチェックされ、その状態を脱する合法手がなく勝敗が決まる局面",
+        "（名詞・比喩）決定的な敗北、相手の計画が打つ手なく阻止された状態",
+        "（動詞）相手をチェックメイトする、決定的に打ち負かす、計画を完全に阻止する"
+      ]
+    },
+    "nuance": {
+      "en": "In chess, checkmate ends the game with a winner; the king is not actually captured. Check alone does not end the game if a legal response exists. Stalemate is a draw because the player to move has no legal move but is not in check. Figurative checkmate suggests decisive defeat or that a plan has been completely thwarted, rather than the unresolved opposition expressed by deadlock and stalemate. The standalone interjection Checkmate! can sound playful or triumphantly final outside chess. The word's history does not require interpreting it as an ordinary English combination of check and mate meaning a friend.",
+      "ja": "チェスではチェックメイトで勝敗が決まり、キングを実際に取るわけではない。check は合法的に回避できるならゲーム終了ではない。stalemate は手番側に合法手がないもののチェックされていないため引き分け。比喩では決定的に相手を打ち負かす、または計画を完全に阻止することで、未解決の対立を表す deadlock や stalemate と異なる。単独の Checkmate! はチェス以外で冗談めいた勝利宣言や決め台詞にもなる。語源上の mate は現代英語の「友人」という mate を組み合わせたものではない。"
+    },
+    "minimal": {
+      "en": [
+        "checkmate",
+        "mate",
+        "defeat",
+        "thwart",
+        "outmaneuver"
+      ],
+      "ja": [
+        "checkmate — （チェス・名詞）チェックメイト、手番側のキングがチェックされ、その状態を脱する合法手がなく勝敗が決まる局面",
+        "mate — メイト、チェックメイトの略",
+        "defeat — 打ち負かす、敗北",
+        "thwart — 計画や意図を阻止する",
+        "outmaneuver — 機転・戦略で相手の先を行く"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "mate",
+        "note": {
+          "en": "short chess term for checkmate",
+          "ja": "メイト、チェックメイトの略"
+        }
+      },
+      {
+        "word": "defeat",
+        "note": {
+          "en": "overcome or win against someone; broader than checkmate",
+          "ja": "打ち負かす、敗北"
+        }
+      },
+      {
+        "word": "thwart",
+        "note": {
+          "en": "prevent a plan or intention from succeeding",
+          "ja": "計画や意図を阻止する"
+        }
+      },
+      {
+        "word": "outmaneuver",
+        "note": {
+          "en": "gain an advantage through more skillful planning or action",
+          "ja": "機転・戦略で相手の先を行く"
+        }
+      },
+      {
+        "word": "stalemate",
+        "note": {
+          "en": "a draw in chess when the player to move has no legal move and is not in check; contrast rather than synonym",
+          "ja": "ステイルメイト（チェックメイトとは対照的な引き分け）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Via Old French eschec mat, ultimately connected with the Persian and Arabic chess expression shah mat. Shah means king; the precise historical interpretation of mat is disputed, with helpless or defeated and dead among traditional explanations. The word entered English through chess vocabulary.",
+      "ja": "古フランス語 eschec mat を経由し、ペルシア語・アラビア語のチェス表現 shah mat にさかのぼる。shah は「王」。mat の歴史的解釈には諸説あり、「王は無力になった・敗れた」または「王は死んだ」と説明される。チェス用語として英語に入った。"
+    },
+    "equivalents": {
+      "de": "das Schachmatt; schachmatt setzen",
+      "it": "lo scacco matto; dare scacco matto",
+      "fr": "l'échec et mat (m.); mettre échec et mat",
+      "es": "el jaque mate; dar jaque mate"
+    },
+    "collocations": {
+      "en": [
+        "deliver checkmate",
+        "checkmate the opponent's king",
+        "mate in three",
+        "be checkmated",
+        "checkmate a rival's strategy"
+      ],
+      "ja": [
+        "deliver checkmate — チェックメイトを決める",
+        "checkmate the opponent's king — 相手のキングを詰ませる",
+        "mate in three — 3手でのチェックメイト",
+        "be checkmated — チェックメイトされる、完全に敗れる",
+        "checkmate a rival's strategy — 競争相手の戦略を完全に阻止する"
+      ]
+    },
+    "example": {
+      "en": [
+        "White delivered checkmate and won the game.",
+        "Can you find the checkmate in three moves?",
+        "The position was stalemate, not checkmate, because the king was not in check.",
+        "The opponent checkmated me before I realized the danger.",
+        "The unexpected decision effectively checkmated the rival company's plans."
+      ],
+      "ja": [
+        "White delivered checkmate and won the game. — 白がチェックメイトを決めて対局に勝った。",
+        "Can you find the checkmate in three moves? — 3手でのチェックメイトを見つけられる？",
+        "The position was stalemate, not checkmate, because the king was not in check. — キングがチェックされていなかったため、その局面はチェックメイトではなくステイルメイトだった。",
+        "The opponent checkmated me before I realized the danger. — 危険に気づく前に相手にチェックメイトされた。",
+        "The unexpected decision effectively checkmated the rival company's plans. — 予想外の決定が競争相手の企業の計画を事実上完全に阻止した。"
+      ]
+    }
+  },
+  {
+    "id": "choke",
+    "sid": "2026-04319",
+    "word": "choke",
+    "level": "B2",
+    "freq": "common",
+    "tags": [
+      "verb",
+      "noun",
+      "body",
+      "figurative",
+      "sports",
+      "engineering",
+      "conversation"
+    ],
+    "grammar": {
+      "pos": "transitive or intransitive verb; countable noun (especially technical)",
+      "forms": [
+        "choke; chokes; choked; choked; choking",
+        "choke up (phrasal verb)",
+        "choke off (phrasal verb)",
+        "choking (noun/participle)",
+        "chokepoint (compound noun)"
+      ],
+      "patterns": [
+        "choke on something",
+        "choke with emotion",
+        "be choked with something",
+        "choke off the flow",
+        "choke under pressure",
+        "a carburetor choke"
+      ],
+      "note": "The verb is regular: drop final e before -ing (choking), retain it in choked. Use choke on + food/object when something obstructs breathing. Choke up is often used for becoming unable to speak freely because of emotion; choke off means restrict or stop a flow. In sports choke is intransitive and informal; it may sound critical. The noun can refer to a device controlling airflow in a carbureted engine."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/tʃoʊk/",
+        "uk": "/tʃəʊk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "to have difficulty breathing or be unable to breathe because the throat or airway is obstructed; to cause such obstruction",
+        "to obstruct breathing by constricting someone's throat; to struggle to breathe in smoke or similar conditions",
+        "to be unable to speak normally because of strong emotion, often with up or with emotion",
+        "to block or severely restrict movement, flow or activity; fill a passage until it is obstructed",
+        "(informal, especially sport) to fail at a decisive moment because of pressure or a loss of confidence",
+        "(noun, machinery) a device that restricts the air supply to a carburetor, typically to assist starting a cold engine"
+      ],
+      "ja": [
+        "喉・気道が詰まって息ができなくなる、むせる、窒息させる",
+        "首を絞めて呼吸を妨げる、煙などで息が詰まる",
+        "感情で言葉が詰まる、声を詰まらせる",
+        "流れ・通路・活動を塞ぐ、詰まらせる、抑制する",
+        "（口語・特にスポーツ）プレッシャーに負けて大事な場面で失敗する",
+        "（名詞・機械）チョーク、キャブレターの吸入空気を制限する機構"
+      ]
+    },
+    "nuance": {
+      "en": "Choke usually involves blocked breathing or a restricted passage; it can mean coughing or struggling for breath, not necessarily complete cessation of breathing. Suffocate focuses on lack of breathable air or oxygen, while strangle focuses on constriction of the neck. Gag refers to retching or a reflexive throat response and need not involve blocked airflow. Clog generally describes a pipe, drain or other passage obstructed by material. In informal sports usage, choke under pressure implies failing to perform to one's usual ability at a crucial moment, not simply losing. In business, choke off funding or growth evokes a flow being cut back or stopped. The same restriction image underlies chokepoint.",
+      "ja": "choke は息や流れが妨げられることが中心で、むせたり息苦しくなったりすることも含み、必ずしも呼吸が完全に停止するわけではない。suffocate は呼吸可能な空気・酸素の不足、strangle は首の圧迫、gag はえずきや咽頭反射で気道閉塞を必須としない。clog は配管や排水口などの物質による詰まりを表す。スポーツ口語の choke under pressure は単なる敗北ではなく、大事な局面で緊張のため普段の実力を出せないこと。ビジネスの choke off funding/growth は資金・成長の流れを絞る、止めるイメージ。chokepoint も同じ流れの制限の像を持つ。"
+    },
+    "minimal": {
+      "en": [
+        "choke",
+        "suffocate",
+        "strangle",
+        "gag",
+        "clog"
+      ],
+      "ja": [
+        "choke — 喉・気道が詰まって息ができなくなる、むせる、窒息させる",
+        "suffocate — 窒息する、息ができなくなる（酸素・空気の不足に重点）",
+        "strangle — 首を絞める",
+        "gag — えずく、吐き気を催す",
+        "clog — 詰まらせる、塞ぐ"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "suffocate",
+        "note": {
+          "en": "be deprived of breathable air or oxygen, or cause that state",
+          "ja": "窒息する、息ができなくなる（酸素・空気の不足に重点）"
+        }
+      },
+      {
+        "word": "strangle",
+        "note": {
+          "en": "constrict the neck so as to interfere with breathing or circulation",
+          "ja": "首を絞める"
+        }
+      },
+      {
+        "word": "gag",
+        "note": {
+          "en": "retch or experience a reflex in the throat, not necessarily from airway obstruction",
+          "ja": "えずく、吐き気を催す"
+        }
+      },
+      {
+        "word": "clog",
+        "note": {
+          "en": "block a passage or pipe with accumulated material",
+          "ja": "詰まらせる、塞ぐ"
+        }
+      },
+      {
+        "word": "buckle under pressure",
+        "note": {
+          "en": "give way or fail when subjected to severe pressure",
+          "ja": "圧力に屈する、プレッシャーに負ける"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From Middle English choke, related to earlier forms such as acheken and Old English aceocian meaning to choke or suffocate. A possible connection with Old English ceoke, jaw or cheek, has been proposed. The physical image of obstructed breathing developed into figurative restrictions of flow, speech and performance.",
+      "ja": "中英語 choke は以前の acheken などの形や古英語 aceocian「窒息する・させる」に関連する。さらに古英語 ceoke「顎・頬」との関連が考えられている。呼吸が妨げられる物理的イメージから、流れ・発話・実力発揮が妨げられる比喩に広がった。"
+    },
+    "equivalents": {
+      "de": "sich verschlucken; ersticken; würgen; verstopfen; unter Druck versagen; der Choke",
+      "it": "soffocare; andare di traverso; ostruire; cedere sotto pressione; lo starter",
+      "fr": "s'étouffer; étouffer; obstruer; craquer sous la pression; le starter",
+      "es": "atragantarse; asfixiar; obstruir; venirse abajo bajo presión; el estrangulador del carburador"
+    },
+    "collocations": {
+      "en": [
+        "choke on a piece of food",
+        "choke up with emotion",
+        "a road choked with traffic",
+        "choke off the supply",
+        "choke under pressure"
+      ],
+      "ja": [
+        "choke on a piece of food — 食べ物を喉に詰まらせる",
+        "choke up with emotion — 感情で声を詰まらせる",
+        "a road choked with traffic — 車で詰まった道路",
+        "choke off the supply — 供給を絞る、遮断する",
+        "choke under pressure — プレッシャーに負けて失敗する"
+      ]
+    },
+    "example": {
+      "en": [
+        "He started choking on a piece of bread.",
+        "She choked up when she tried to thank everyone.",
+        "The narrow road was choked with traffic.",
+        "A sudden shortage of funding could choke off further development.",
+        "He played well throughout the tournament but choked under pressure in the final."
+      ],
+      "ja": [
+        "He started choking on a piece of bread. — 彼はパンを喉に詰まらせてむせ始めた。",
+        "She choked up when she tried to thank everyone. — 彼女は皆に感謝を伝えようとして感極まり、声を詰まらせた。",
+        "The narrow road was choked with traffic. — 狭い道路は車でぎっしり詰まっていた。",
+        "A sudden shortage of funding could choke off further development. — 突然の資金不足でさらなる開発が阻まれる可能性がある。",
+        "He played well throughout the tournament but choked under pressure in the final. — 大会を通して好調だったが、決勝ではプレッシャーに負けて実力を出せなかった。"
+      ]
+    }
   }
 ]
