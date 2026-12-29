@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "trees": [
+    {
+      "id": "latin-candere",
+      "root": {
+        "word": "candēre",
+        "language": "la",
+        "gloss": { "ja": "白く輝く", "en": "shine, be white" },
+        "children": [
+          {
+            "word": "candor",
+            "language": "la",
+            "relation": "historical",
+            "gloss": { "ja": "白さ・純粋さ", "en": "whiteness, purity" },
+            "children": [
+              {
+                "word": "candor / candour",
+                "language": "en",
+                "cardId": "candor",
+                "relation": "historical",
+                "gloss": { "ja": "率直さ", "en": "frank honesty" }
+              }
+            ]
+          },
+          {
+            "word": "candidus",
+            "language": "la",
+            "relation": "historical",
+            "gloss": { "ja": "輝くように白い", "en": "bright white" },
+            "children": [
+              {
+                "word": "candid",
+                "language": "en",
+                "cardId": "candid",
+                "relation": "historical",
+                "gloss": { "ja": "率直な", "en": "frank, open" },
+                "children": [
+                  {
+                    "word": "candidly",
+                    "language": "en",
+                    "cardId": "candidly",
+                    "relation": "derivation",
+                    "gloss": { "ja": "率直に", "en": "frankly" }
+                  },
+                  {
+                    "word": "candidness",
+                    "language": "en",
+                    "cardId": "candidness",
+                    "relation": "derivation",
+                    "gloss": { "ja": "率直さ", "en": "openness" }
+                  }
+                ]
+              },
+              {
+                "word": "candidatus",
+                "language": "la",
+                "relation": "historical",
+                "gloss": { "ja": "白衣を着た者・公職志願者", "en": "white-robed office-seeker" },
+                "children": [
+                  {
+                    "word": "candidate",
+                    "language": "en",
+                    "cardId": "candidate",
+                    "relation": "historical",
+                    "gloss": { "ja": "候補者", "en": "person or thing considered" }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "candēla",
+            "language": "la",
+            "relation": "historical",
+            "gloss": { "ja": "ろうそく", "en": "candle" },
+            "children": [
+              {
+                "word": "candle",
+                "language": "en",
+                "cardId": "candle",
+                "relation": "historical",
+                "gloss": { "ja": "ろうそく", "en": "wax light" }
+              }
+            ]
+          },
+          {
+            "word": "candēscere",
+            "language": "la",
+            "relation": "historical",
+            "gloss": { "ja": "輝き始める", "en": "begin to glow" },
+            "children": [
+              {
+                "word": "incandēscere",
+                "language": "la",
+                "relation": "historical",
+                "gloss": { "ja": "熱を帯びて輝く", "en": "become glowing hot" },
+                "children": [
+                  {
+                    "word": "incandescent",
+                    "language": "en",
+                    "cardId": "incandescent",
+                    "relation": "historical",
+                    "gloss": { "ja": "白熱した・鮮烈な", "en": "glowing with heat; brilliant" }
+                  },
+                  {
+                    "word": "incandescence",
+                    "language": "en",
+                    "cardId": "incandescence",
+                    "relation": "historical",
+                    "gloss": { "ja": "白熱・光輝", "en": "light emitted by heat" }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "白さ・輝きから率直さ、公職志願者、ろうそく、熱による発光へ。借用経路や中間形は一部省略。",
+        "en": "Brightness and whiteness connect frankness, office-seeking, candles and thermal light. Some intermediate forms and borrowing routes are omitted."
+      },
+      "sources": [
+        { "label": "Online Etymology Dictionary: candor", "url": "https://www.etymonline.com/word/candor" },
+        { "label": "Online Etymology Dictionary: candidate", "url": "https://www.etymonline.com/word/candidate" },
+        { "label": "Online Etymology Dictionary: incandescent", "url": "https://www.etymonline.com/word/incandescent" },
+        { "label": "Collins English Dictionary: candid", "url": "https://www.collinsdictionary.com/dictionary/english/candid" },
+        { "label": "American Heritage Dictionary: candle", "url": "https://www.ahdictionary.com/word/search.html?q=candle" }
+      ]
+    }
+  ]
+}

@@ -158,3 +158,18 @@ python3 tools/check_duplicates.py   # 既存カード同士の重複だけを確
 ```
 
 アプリ起動時にも同じ正規化で重複を検出し、品詞で分かれた同綴異義語（close など）以外は画面上部に警告を表示します。
+
+## 語源ツリー（Phase 1）
+
+語源ツリーはカードJSONとは独立しています。従来の語彙追加は
+`cards.json`、`data/cards56.json`、以降の `data/cards57.json` などを継続使用します。
+既存カードの `id`、`sid`、語源文章は変更しません。
+
+- `data/etymology/trees.json`：語源ツリー専用データ（schemaVersion 1）。
+- `app.js` の `ETYMOLOGY_FILES`：今後 `data/etymology/trees2.json` などへ分割する場合に追加登録。
+- 各ツリーは一意の `id` と `root` を持ちます。各ノードは `word`、`language`（la/en/fr/gr/de/oe/other）、`gloss.ja`、`gloss.en`、任意の `children` を持ちます。
+- 英語ノードの `cardId` は既存のカードIDをそのまま指定。参照されたカードの語源欄に共有ツリーが表示されます。
+- 子ノードの `relation` は `historical`（歴史的な語源、借用経路を簡略化した関係）または `derivation`（現代英語における直接の派生）。
+- `note.ja/en` と `sources`（label/url）は任意。語源は調査・確認のうえ記録し、単なる綴りや意味の類似を語源関係として扱わないこと。
+- ツリーデータが取得不能または不正な場合でも通常のカード表示は継続します。
+- Phase 1 は candēre 系8語の表示・現在語の強調・折りたたみ・日英切替のみ。カード間の移動機能は次フェーズ。

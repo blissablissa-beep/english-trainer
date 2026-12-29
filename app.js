@@ -47,6 +47,11 @@ const UI = {
     nuance: "語感・ニュアンス",
     minimal: "最小対立（近い語との違い）",
     etymology: "語源",
+    etymologyTree: "語源ツリー",
+    etymologyHistorical: "歴史的な語源関係（経路を簡略化）",
+    etymologyDerivation: "現代英語での派生",
+    etymologyCurrent: "閲覧中",
+    etymologySources: "参照辞書",
     synonyms: "類義語",
     equivalents: "他言語の相当語",
     collocations: "コロケーション",
@@ -104,6 +109,11 @@ const UI = {
     nuance: "Nuance and usage",
     minimal: "Minimal contrast",
     etymology: "Etymology",
+    etymologyTree: "Etymology tree",
+    etymologyHistorical: "Historical origin (simplified)",
+    etymologyDerivation: "Modern English derivation",
+    etymologyCurrent: "Current word",
+    etymologySources: "References",
     synonyms: "Synonyms",
     equivalents: "Equivalents",
     collocations: "Collocations",
@@ -191,6 +201,12 @@ const CARD_FILES = [
   "./data/cards55.json",
   "./data/cards56.json"
 ];
+
+// Separate, optional etymology data. Add another file here when a shard grows.
+const ETYMOLOGY_FILES = [
+  "./data/etymology/trees.json"
+];
+const ETYMOLOGY_BY_CARD = new Map();
 
 const WORDS_PAGE_SIZE = 120;
 const TODAY_CARD_COUNT = 5;
@@ -561,6 +577,71 @@ async function fetchCardFile(file) {
       throw new Error("Expected a JSON array");
     }
     return data;
+  }
+}
+
+// Etymology trees are optional: a missing, malformed or unavailable file
+// must never prevent the vocabulary or learning history from loading.
+function validateEtymologyTree(tree) {
+  const seen = new Set();
+  let count = 0;
+  function visit(node, depth) {
+    if (!node || typeof node !== "object" || depth > 10 || ++count > 250 ||
+        !isNonEmptyString(node.word) || !["la", "en", "fr", "gr", "de", "oe", "other"].includes(node.language) ||
+        !isNonEmptyString(node.gloss?.ja) || !isNonEmptyString(node.gloss?.en) ||
+        (depth > 0 && !["historical", "derivation"].includes(node.relation)) ||
+        (node.children !== undefined && !Array.isArray(node.children))) {
+      throw new Error("Invalid etymology node");
+    }
+    if (node.cardId !== undefined) {
+      if (!isNonEmptyString(node.cardId) || seen.has(node.cardId) || node.language !== "en") {
+        throw new Error("Invalid or duplicate etymology card ID");
+      }
+      seen.add(node.cardId);
+    }
+    for (const child of node.children || []) visit(child, depth + 1);
+  }
+  if (!tree || !isNonEmptyString(tree.id)) throw new Error("Invalid tree ID");
+  visit(tree.root, 0);
+  return seen;
+}
+
+async function loadEtymologyTrees() {
+  ETYMOLOGY_BY_CARD.clear();
+  const files = await Promise.all(ETYMOLOGY_FILES.map(async file => {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 5000);
+    try {
+      const response = await fetch(file, { cache: "no-store", signal: controller.signal });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      if (data?.schemaVersion !== 1 || !Array.isArray(data.trees)) {
+        throw new Error("Unsupported etymology data format");
+      }
+      return data.trees;
+    } catch (error) {
+      console.warn("Optional etymology data unavailable:", file, error);
+      return [];
+    } finally {
+      clearTimeout(timeout);
+    }
+  }));
+  const treeIds = new Set();
+  for (const trees of files) {
+    for (const tree of trees) {
+      try {
+        const cardIds = validateEtymologyTree(tree);
+        if (treeIds.has(tree.id)) throw new Error("Duplicate etymology tree ID");
+        treeIds.add(tree.id);
+        for (const cardId of cardIds) {
+          const groups = ETYMOLOGY_BY_CARD.get(cardId) || [];
+          groups.push(tree);
+          ETYMOLOGY_BY_CARD.set(cardId, groups);
+        }
+      } catch (error) {
+        console.warn("Skipping invalid etymology tree:", error);
+      }
+    }
   }
 }
 
@@ -1709,6 +1790,55 @@ function displayWordHtml(card) {
     escapeHtml(label.slice(card.word.length));
 }
 
+// Render a compact, accessible HTML tree with CSS connectors. No images or
+// graph library: the diagram remains selectable, scalable and readable on iOS.
+function renderEtymologyTree(card, language) {
+  const trees = ETYMOLOGY_BY_CARD.get(card.id);
+  if (!trees?.length) return "";
+
+  const languageLabels = {
+    la: ["ラテン語", "Latin"], en: ["英語", "English"],
+    fr: ["仏語", "French"], gr: ["ギリシャ語", "Greek"],
+    de: ["独語", "German"], oe: ["古英語", "Old English"],
+    other: ["その他", "Other"]
+  };
+  function renderNode(node) {
+    const current = node.cardId === card.id;
+    const lang = languageLabels[node.language][language === "ja" ? 0 : 1];
+    const children = node.children || [];
+    const relation = node.relation === "derivation" ? "derivation" : "historical";
+    return `
+      <li class="etym-branch ${relation}">
+        <div class="etym-node ${current ? "etym-current" : ""}" ${current ? 'aria-current="true"' : ""}>
+          <div class="etym-node-heading">
+            <span class="etym-word">${escapeHtml(node.word)}</span>
+            <span class="etym-language">${escapeHtml(lang)}</span>
+            ${current ? `<span class="etym-current-label">${escapeHtml(text("etymologyCurrent"))}</span>` : ""}
+          </div>
+          <span class="etym-gloss">${escapeHtml(node.gloss[language])}</span>
+        </div>
+        ${children.length ? `<ul class="etym-children">${children.map(renderNode).join("")}</ul>` : ""}
+      </li>`;
+  }
+
+  return trees.map(tree => {
+    const sources = Array.isArray(tree.sources) ? tree.sources.filter(source =>
+      isNonEmptyString(source?.label) && typeof source?.url === "string" && /^https:\/\//i.test(source.url)
+    ) : [];
+    return `
+      <details class="etym-tree" open>
+        <summary>${escapeHtml(text("etymologyTree"))} <span class="etym-summary-root">${escapeHtml(tree.root.word)}</span></summary>
+        <div class="etym-legend">
+          <span><i class="etym-key historical" aria-hidden="true"></i>${escapeHtml(text("etymologyHistorical"))}</span>
+          <span><i class="etym-key derivation" aria-hidden="true"></i>${escapeHtml(text("etymologyDerivation"))}</span>
+        </div>
+        <ul class="etym-root">${renderNode(tree.root)}</ul>
+        ${isNonEmptyString(tree.note?.[language]) ? `<p class="etym-note">${escapeHtml(tree.note[language])}</p>` : ""}
+        ${sources.length ? `<details class="etym-sources"><summary>${escapeHtml(text("etymologySources"))}</summary><ul>${sources.map(source => `<li><a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)}</a></li>`).join("")}</ul></details>` : ""}
+      </details>`;
+  }).join("");
+}
+
 function renderCard(card) {
   const language = getLanguage();
 
@@ -1786,6 +1916,8 @@ function renderCard(card) {
       text("etymology"),
       card.etymology?.[language]
     )}
+
+    ${renderEtymologyTree(card, language)}
 
     ${renderSynonyms(card)}
 
@@ -2740,6 +2872,6 @@ if ("serviceWorker" in navigator) {
 applyTheme(getTheme(), false);
 
 (async () => {
-  await loadCards();
+  await Promise.all([loadCards(), loadEtymologyTrees()]);
   render();
 })();

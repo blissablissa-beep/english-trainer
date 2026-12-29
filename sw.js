@@ -23,9 +23,15 @@ self.addEventListener(
     event.waitUntil(
       caches
         .open(CACHE_NAME)
-        .then(cache =>
-          cache.addAll(APP_FILES)
-        )
+        .then(async cache => {
+          await cache.addAll(APP_FILES);
+          // Optional data must not make installation fail.
+          try {
+            await cache.add("./data/etymology/trees.json");
+          } catch (error) {
+            console.warn("Could not precache optional etymology data.", error);
+          }
+        })
     );
 
     self.skipWaiting();
@@ -73,7 +79,8 @@ self.addEventListener(
     }
 
     const response = fetch(request);
-    const isCardFile = /\/cards\d*\.json$/.test(url.pathname);
+    const isCardFile = /\/cards\d*\.json$/.test(url.pathname) ||
+      /\/data\/etymology\/trees\d*\.json$/.test(url.pathname);
     const cacheUpdate = response.then(async networkResponse => {
       if (networkResponse.ok) {
         const copy = networkResponse.clone();
