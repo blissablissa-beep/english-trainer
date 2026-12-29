@@ -1743,5 +1743,450 @@
         "The population passed through a severe genetic bottleneck, leaving less genetic variation. — その個体群は深刻な遺伝的ボトルネックを経験し、遺伝的多様性が低下した。"
       ]
     }
+  },
+  {
+    "id": "deadlock",
+    "sid": "2026-04313",
+    "word": "deadlock",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "verb",
+      "politics",
+      "negotiation",
+      "business",
+      "computing"
+    ],
+    "grammar": {
+      "pos": "countable or uncountable noun; transitive or intransitive verb",
+      "forms": [
+        "deadlock; deadlocks (noun)",
+        "deadlock; deadlocks; deadlocked; deadlocked; deadlocking (verb)",
+        "deadlocked (adjective/participle)"
+      ],
+      "patterns": [
+        "reach a deadlock",
+        "be in deadlock / be deadlocked",
+        "break the deadlock",
+        "deadlock over something",
+        "end in (a) deadlock",
+        "be deadlocked over an issue"
+      ],
+      "note": "Use a deadlock for a particular unresolved conflict or computing event, and deadlock without an article for the general state. The verb can describe parties becoming deadlocked or something causing a process to be deadlocked. In computing, a deadlock is not merely slow execution or temporary waiting."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈded.lɑːk/",
+        "uk": "/ˈded.lɒk/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a situation in which conflicting parties cannot reach a decision or agreement because they block each other's progress",
+        "(computing) a state in which two or more tasks cannot continue because each depends on another task releasing a resource or otherwise making progress",
+        "(sport) a situation in which the score is tied or neither side has taken the lead",
+        "(verb) to bring or come to a state where agreement or further progress is blocked"
+      ],
+      "ja": [
+        "双方の対立による膠着状態、決着のつかない行き詰まり",
+        "（情報工学）デッドロック、複数の処理が相互の資源解放・進行などを待って停止する状態",
+        "（スポーツ）同点、均衡状態",
+        "（動詞）膠着させる、行き詰まる"
+      ]
+    },
+    "nuance": {
+      "en": "Deadlock often focuses on mutual obstruction: each party is unwilling or unable to yield, so there is no decision. Stalemate highlights neither side being able to gain an advantage, and impasse the point beyond which movement is blocked. Gridlock usually evokes paralysis of a broader network or institution. In computing, deadlock is a technical term for circular or mutually dependent waiting, rather than any frozen application (a hang). For example, two database transactions may each hold a resource needed by the other. A bottleneck limits throughput even when work continues; deadlock prevents the involved tasks from continuing without an intervention or changed conditions. In sport break the deadlock can simply mean scoring to end a tie.",
+      "ja": "deadlock は相互に進行を阻害する点を強調し、双方が譲れない・譲らないため決着できない状況によく使う。stalemate はどちらも優位に立てないこと、impasse はそれ以上進めない地点、gridlock はより広いネットワーク・制度の麻痺を連想させる。情報工学では循環的・相互依存的な待機を表す技術用語で、アプリが応答しない状態（hang）全般ではない。例えば二つのデータベーストランザクションが互いに必要な資源を保持している場合。bottleneck は処理が進んでいても処理量を制限しうるが、deadlock は介入や条件の変化がなければ関係する処理が進まない。スポーツでは break the deadlock が同点を破る得点を表すこともある。"
+    },
+    "minimal": {
+      "en": [
+        "deadlock",
+        "stalemate",
+        "impasse",
+        "gridlock",
+        "standstill"
+      ],
+      "ja": [
+        "deadlock — 双方の対立による膠着状態、決着のつかない行き詰まり",
+        "stalemate — 双方が前進できない膠着状態",
+        "impasse — 交渉などの行き詰まり",
+        "gridlock — 交通網・制度の麻痺",
+        "standstill — 停止、停滞"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "stalemate",
+        "note": {
+          "en": "a contest or dispute in which neither side can gain an advantage",
+          "ja": "双方が前進できない膠着状態"
+        }
+      },
+      {
+        "word": "impasse",
+        "note": {
+          "en": "a point at which progress is blocked, especially in negotiations",
+          "ja": "交渉などの行き詰まり"
+        }
+      },
+      {
+        "word": "gridlock",
+        "note": {
+          "en": "paralysis of a road network or institution",
+          "ja": "交通網・制度の麻痺"
+        }
+      },
+      {
+        "word": "standstill",
+        "note": {
+          "en": "a state in which movement or activity has stopped",
+          "ja": "停止、停滞"
+        }
+      },
+      {
+        "word": "standoff",
+        "note": {
+          "en": "a confrontation in which opposing sides refuse to give way",
+          "ja": "対峙、にらみ合い"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Compound of dead, in the sense of complete cessation or absence of movement, and lock, suggesting something fastened so it cannot move. The combination evokes mutually blocked progress.",
+      "ja": "dead「完全に停止した、動きのない」と lock「固定する、閉ざす」の複合語。双方が進めず動きが止まる状態を連想させる。"
+    },
+    "equivalents": {
+      "de": "die Pattsituation; die Blockade; die Verklemmung (Informatik); der Deadlock",
+      "it": "lo stallo; la situazione di blocco; il deadlock (informatica)",
+      "fr": "l'impasse; le blocage; l'interblocage (informatique)",
+      "es": "el punto muerto; el bloqueo; el interbloqueo (informática)"
+    },
+    "collocations": {
+      "en": [
+        "break the deadlock",
+        "a deadlock over royalties",
+        "reach a deadlock in negotiations",
+        "detect a deadlock",
+        "be deadlocked over the budget"
+      ],
+      "ja": [
+        "break the deadlock — 膠着状態・均衡を打破する",
+        "a deadlock over royalties — ロイヤルティを巡る膠着",
+        "reach a deadlock in negotiations — 交渉で行き詰まる",
+        "detect a deadlock — デッドロックを検出する",
+        "be deadlocked over the budget — 予算を巡り膠着状態にある"
+      ]
+    },
+    "example": {
+      "en": [
+        "The licensing talks reached a deadlock over the royalty rate.",
+        "Neither party was willing to compromise, so a mediator was invited to break the deadlock.",
+        "The two tasks entered a deadlock because each was waiting for a resource held by the other.",
+        "The committee remains deadlocked over how to allocate the funds.",
+        "A late goal finally broke the deadlock."
+      ],
+      "ja": [
+        "The licensing talks reached a deadlock over the royalty rate. — ライセンス交渉はロイヤルティ率を巡り膠着状態に陥った。",
+        "Neither party was willing to compromise, so a mediator was invited to break the deadlock. — どちらも妥協する気がなかったので、膠着打開のため仲介者が呼ばれた。",
+        "The two tasks entered a deadlock because each was waiting for a resource held by the other. — 二つの処理が互いの保持する資源を待ってデッドロックに陥った。",
+        "The committee remains deadlocked over how to allocate the funds. — 委員会は資金配分を巡り膠着状態のままだ。",
+        "A late goal finally broke the deadlock. — 試合終盤の得点がついに均衡を破った。"
+      ]
+    }
+  },
+  {
+    "id": "stalemate",
+    "sid": "2026-04314",
+    "word": "stalemate",
+    "level": "C1",
+    "freq": "common",
+    "tags": [
+      "noun",
+      "verb",
+      "chess",
+      "politics",
+      "negotiation",
+      "figurative"
+    ],
+    "grammar": {
+      "pos": "countable or uncountable noun; less commonly transitive verb",
+      "forms": [
+        "stalemate; stalemates (noun)",
+        "stalemate; stalemates; stalemated; stalemating (verb)",
+        "stalemated (adjective/participle)"
+      ],
+      "patterns": [
+        "reach (a) stalemate",
+        "end in (a) stalemate",
+        "break a stalemate",
+        "be locked in stalemate",
+        "a diplomatic/political stalemate"
+      ],
+      "note": "Use a stalemate for a particular case or stalemate for an ongoing state. In chess, a stalemate is a specific kind of draw: the player whose turn it is has no legal move and their king is not under attack (not in check). The transitive verb means to bring a contest or process into stalemate."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈsteɪl.meɪt/",
+        "uk": "/ˈsteɪl.meɪt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a situation in a dispute, contest or negotiation in which no side can gain a decisive advantage or move forward",
+        "(chess) a position in which the player to move has no legal move while their king is not in check, resulting in a draw",
+        "(verb, less common) to bring to a stalemate"
+      ],
+      "ja": [
+        "（比喩）双方が優位に立てず前進できない膠着状態",
+        "（チェス）ステイルメイト、手番側に合法手がなくキングがチェックされていないため引き分けとなる局面",
+        "（動詞・比較的まれ）膠着状態に陥らせる"
+      ]
+    },
+    "nuance": {
+      "en": "Derived from chess usage, stalemate especially suggests two opposing sides that cannot make meaningful progress or gain an advantage. A deadlock emphasizes mutual blocking or inability to reach agreement; an impasse need not involve two evenly matched opponents, since any process may reach an impasse for lack of a workable route. In chess, stalemate must be distinguished from checkmate, where the king is in check and the player has no legal move to escape; checkmate produces a winner, while stalemate produces a draw. The obsolete chess word stale in this compound is not simply the modern food adjective stale (no longer fresh).",
+      "ja": "チェス由来の表現で、対立する双方が実質的に前進できず優位にも立てない状況を特に連想させる。deadlock は相互阻害や合意不能、impasse は進める道筋の欠如を強調し、互角の対立相手がいなくても使える。チェスでは checkmate と区別する。checkmate はキングがチェックされ合法的に逃れられない状態で勝敗が決まるが、stalemate はチェックされておらず合法手がないので引き分け。複合語内の古いチェス用語 stale は単純に現代の食品の形容詞 stale「新鮮でない」という意味ではない。"
+    },
+    "minimal": {
+      "en": [
+        "stalemate",
+        "deadlock",
+        "impasse",
+        "standoff",
+        "standstill"
+      ],
+      "ja": [
+        "stalemate — （比喩）双方が優位に立てず前進できない膠着状態",
+        "deadlock — 相互阻害による膠着、行き詰まり",
+        "impasse — 進む道がない状況、行き詰まり",
+        "standoff — 対峙、にらみ合い",
+        "standstill — 活動・動きの停止"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "deadlock",
+        "note": {
+          "en": "a state of mutual obstruction, especially in negotiations or voting",
+          "ja": "相互阻害による膠着、行き詰まり"
+        }
+      },
+      {
+        "word": "impasse",
+        "note": {
+          "en": "a point where further progress is impossible",
+          "ja": "進む道がない状況、行き詰まり"
+        }
+      },
+      {
+        "word": "standoff",
+        "note": {
+          "en": "a confrontation without a resolution in which neither side yields",
+          "ja": "対峙、にらみ合い"
+        }
+      },
+      {
+        "word": "standstill",
+        "note": {
+          "en": "a complete stop in activity or movement",
+          "ja": "活動・動きの停止"
+        }
+      },
+      {
+        "word": "draw",
+        "note": {
+          "en": "a game result without a winner; stalemate is one cause in chess",
+          "ja": "引き分け（チェスでは stalemate はその一因）"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "From obsolete chess noun stale, probably via Anglo-Norman estale referring to a position or standstill, and mate in the chess sense. The chess term later acquired the figurative meaning of a contest or conflict that cannot progress.",
+      "ja": "古いチェス用語 stale（アングロ・ノルマン語 estale「位置・停止状態」由来とされる）とチェスの mate の組合せ。後に争いや交渉が進まないという比喩的な意味を獲得した。"
+    },
+    "equivalents": {
+      "de": "die Pattsituation; das Patt (Schach)",
+      "it": "lo stallo; la patta per stallo (scacchi)",
+      "fr": "l'impasse; le pat (échecs)",
+      "es": "el empate; el punto muerto; el ahogado (ajedrez)"
+    },
+    "collocations": {
+      "en": [
+        "a diplomatic stalemate",
+        "break the stalemate",
+        "remain locked in stalemate",
+        "end in stalemate",
+        "a stalemate position in chess"
+      ],
+      "ja": [
+        "a diplomatic stalemate — 外交上の膠着",
+        "break the stalemate — 膠着状態を打開する",
+        "remain locked in stalemate — 膠着状態のままでいる",
+        "end in stalemate — 膠着・引き分けに終わる",
+        "a stalemate position in chess — チェスのステイルメイト局面"
+      ]
+    },
+    "example": {
+      "en": [
+        "Negotiations between management and the union ended in stalemate.",
+        "Neither side could gain an advantage, resulting in a prolonged stalemate.",
+        "A new proposal could break the diplomatic stalemate.",
+        "The chess game ended in stalemate rather than checkmate.",
+        "The dispute has left both companies locked in stalemate."
+      ],
+      "ja": [
+        "Negotiations between management and the union ended in stalemate. — 経営陣と労働組合の交渉は膠着状態に終わった。",
+        "Neither side could gain an advantage, resulting in a prolonged stalemate. — 双方が優位に立てず、長期の膠着状態になった。",
+        "A new proposal could break the diplomatic stalemate. — 新たな提案が外交上の膠着を打開するかもしれない。",
+        "The chess game ended in stalemate rather than checkmate. — そのチェスの対局はチェックメイトではなくステイルメイトに終わった。",
+        "The dispute has left both companies locked in stalemate. — その争いで両社は膠着状態に陥ったままだ。"
+      ]
+    }
+  },
+  {
+    "id": "chokepoint",
+    "sid": "2026-04315",
+    "word": "chokepoint",
+    "level": "C2",
+    "freq": "sometimes",
+    "tags": [
+      "noun",
+      "geography",
+      "trade",
+      "logistics",
+      "infrastructure",
+      "business",
+      "technology"
+    ],
+    "grammar": {
+      "pos": "countable noun",
+      "forms": [
+        "a chokepoint; chokepoints",
+        "choke point; choke points (alternative spelling)"
+      ],
+      "patterns": [
+        "a strategic/maritime chokepoint",
+        "a chokepoint in a supply chain",
+        "pass through a chokepoint",
+        "a potential chokepoint",
+        "identify or avoid chokepoints"
+      ],
+      "note": "Both chokepoint and choke point are established spellings. Use a/an article or plural form as appropriate. Often modified by strategic, maritime, logistical or critical. In figurative use, in or for identifies the network or flow affected. The verb choke is not inflected as part of this noun."
+    },
+    "pronunciation": {
+      "ipa": {
+        "us": "/ˈtʃoʊk.pɔɪnt/",
+        "uk": "/ˈtʃəʊk.pɔɪnt/"
+      }
+    },
+    "meaning": {
+      "en": [
+        "a narrow or restricted passage through which traffic, shipping or other flows must pass",
+        "a critical point in a system or network where movement, access or progress can be restricted"
+      ],
+      "ja": [
+        "（地理・交通・物流）隘路、狭隘な通過点、流れが集中する狭い要所",
+        "（比喩）流れやアクセスを制限しうる重要箇所、チョークポイント"
+      ]
+    },
+    "nuance": {
+      "en": "Chokepoint and bottleneck overlap, but a chokepoint emphasizes concentration of movement or access through a restricted point. A chokepoint may function normally yet still be a critical dependency; a bottleneck emphasizes an actual capacity restriction slowing the overall process. Maritime and supply-chain writing often uses chokepoint for passages or connections on which flows depend. In contrast, gridlock is the state of network paralysis, not a particular location, while deadlock involves mutual obstruction. The term may occur in geography, transportation, infrastructure, trade, computing and organizational analysis.",
+      "ja": "chokepoint と bottleneck は重なるが、chokepoint は狭い通過点への移動・アクセスの集中を強調。平常時に流れが滞っていなくても重要な依存箇所なら chokepoint となりうる。bottleneck は全体の処理を遅くする実際の容量制約に焦点がある。海運・サプライチェーンでは流れが依存する通路や接続箇所に使われる。gridlock はネットワーク全体の麻痺状態で、特定箇所ではない。deadlock は相互阻害を表す。地理、交通、インフラ、貿易、情報工学、組織分析で使われる。"
+    },
+    "minimal": {
+      "en": [
+        "chokepoint",
+        "bottleneck",
+        "narrow passage",
+        "constraint",
+        "pinch point"
+      ],
+      "ja": [
+        "chokepoint — （地理・交通・物流）隘路、狭隘な通過点、流れが集中する狭い要所",
+        "bottleneck — ボトルネック、処理能力を制約する箇所",
+        "narrow passage — 狭い通路、隘路",
+        "constraint — 制約、制限要因",
+        "pinch point — 狭窄箇所、混雑や制約が集中する点"
+      ]
+    },
+    "synonyms": [
+      {
+        "word": "bottleneck",
+        "note": {
+          "en": "a point or stage that limits throughput or slows progress",
+          "ja": "ボトルネック、処理能力を制約する箇所"
+        }
+      },
+      {
+        "word": "narrow passage",
+        "note": {
+          "en": "a physically restricted route through which movement occurs",
+          "ja": "狭い通路、隘路"
+        }
+      },
+      {
+        "word": "constraint",
+        "note": {
+          "en": "a limitation on what a system can do; need not be a location",
+          "ja": "制約、制限要因"
+        }
+      },
+      {
+        "word": "pinch point",
+        "note": {
+          "en": "a point where space, capacity or freedom of movement is restricted",
+          "ja": "狭窄箇所、混雑や制約が集中する点"
+        }
+      },
+      {
+        "word": "critical junction",
+        "note": {
+          "en": "an important connection or intersection in a transport or organizational network",
+          "ja": "重要な接続点、結節点"
+        }
+      }
+    ],
+    "etymology": {
+      "en": "Compound of choke, referring to restricting or obstructing flow, and point. The physical image of a passage being narrowed or obstructed extends to critical access points and flows in systems.",
+      "ja": "choke「（流れを）絞る、妨げる」と point「地点」の複合語。通路が狭まり流れが制限されるイメージが、システムの重要なアクセス箇所や流れにも広がった。"
+    },
+    "equivalents": {
+      "de": "die Engstelle; der Engpass; die Schlüsselstelle",
+      "it": "la strozzatura; il passaggio obbligato; il punto critico",
+      "fr": "le goulet d'étranglement; le point de passage stratégique",
+      "es": "el punto de estrangulamiento; el paso obligado; el punto crítico"
+    },
+    "collocations": {
+      "en": [
+        "a maritime chokepoint",
+        "a strategic chokepoint",
+        "a chokepoint in the supply chain",
+        "a potential chokepoint",
+        "identify chokepoints in a network"
+      ],
+      "ja": [
+        "a maritime chokepoint — 海上交通が集中する狭隘な要所",
+        "a strategic chokepoint — 重要な通過要所",
+        "a chokepoint in the supply chain — 供給網の流れが集中する重要箇所",
+        "a potential chokepoint — 潜在的に流れを制限しうる箇所",
+        "identify chokepoints in a network — ネットワークの重要な制約箇所を特定する"
+      ]
+    },
+    "example": {
+      "en": [
+        "A narrow entrance became a chokepoint when the conference ended.",
+        "The report examines maritime chokepoints in global trade.",
+        "The company reviewed potential chokepoints in its supply chain.",
+        "A single approval step can become a chokepoint in a complex workflow.",
+        "The designers widened the corridor to ease congestion at the chokepoint."
+      ],
+      "ja": [
+        "A narrow entrance became a chokepoint when the conference ended. — 会議が終わると狭い出入口に人の流れが集中した。",
+        "The report examines maritime chokepoints in global trade. — その報告書は世界貿易における海上交通の狭隘な要所を検討している。",
+        "The company reviewed potential chokepoints in its supply chain. — その企業は供給網の潜在的な制約箇所を見直した。",
+        "A single approval step can become a chokepoint in a complex workflow. — 複雑な業務フローでは一つの承認工程が流れの制約箇所になりうる。",
+        "The designers widened the corridor to ease congestion at the chokepoint. — 設計者たちは狭窄箇所の混雑を緩和するため廊下を広げた。"
+      ]
+    }
   }
 ]
