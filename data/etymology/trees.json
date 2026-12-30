@@ -1207,6 +1207,648 @@
           "url": "https://www.etymonline.com/word/intermittent"
         }
       ]
+    },
+    {
+      "id": "latin-cedere",
+      "root": {
+        "word": "cēdere",
+        "language": "la",
+        "gloss": {
+          "ja": "進む・退く・譲る",
+          "en": "go, withdraw, yield"
+        },
+        "children": [
+          {
+            "word": "cede",
+            "language": "en",
+            "gloss": {
+              "ja": "譲渡する・譲る",
+              "en": "surrender, transfer"
+            },
+            "relation": "historical",
+            "cardId": "cede"
+          },
+          {
+            "word": "cession",
+            "language": "en",
+            "gloss": {
+              "ja": "譲渡・割譲",
+              "en": "formal transfer"
+            },
+            "relation": "historical",
+            "cardId": "cession"
+          },
+          {
+            "word": "accēdere",
+            "language": "la",
+            "gloss": {
+              "ja": "近づく・入る",
+              "en": "approach, enter"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "accede",
+                "language": "en",
+                "gloss": {
+                  "ja": "同意する・加盟する",
+                  "en": "agree formally, join"
+                },
+                "relation": "historical",
+                "cardId": "accede"
+              },
+              {
+                "word": "accession",
+                "language": "en",
+                "gloss": {
+                  "ja": "加盟・即位",
+                  "en": "joining, accession to office"
+                },
+                "relation": "historical",
+                "cardId": "accession"
+              },
+              {
+                "word": "access",
+                "language": "en",
+                "gloss": {
+                  "ja": "接近・利用権",
+                  "en": "entry, right of use"
+                },
+                "relation": "historical",
+                "cardId": "access"
+              },
+              {
+                "word": "accessible",
+                "language": "en",
+                "gloss": {
+                  "ja": "利用可能な・理解しやすい",
+                  "en": "reachable, understandable"
+                },
+                "relation": "historical",
+                "cardId": "accessible"
+              }
+            ]
+          },
+          {
+            "word": "concēdere",
+            "language": "la",
+            "gloss": {
+              "ja": "譲る・認める",
+              "en": "give way, grant"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "concede",
+                "language": "en",
+                "gloss": {
+                  "ja": "認める・譲歩する",
+                  "en": "admit, yield"
+                },
+                "relation": "historical",
+                "cardId": "concede"
+              },
+              {
+                "word": "concession",
+                "language": "en",
+                "gloss": {
+                  "ja": "譲歩・許可",
+                  "en": "concession, grant"
+                },
+                "relation": "historical",
+                "cardId": "concession"
+              }
+            ]
+          },
+          {
+            "word": "praecēdere",
+            "language": "la",
+            "gloss": {
+              "ja": "先に行く",
+              "en": "go before"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "precede",
+                "language": "en",
+                "gloss": {
+                  "ja": "先行する",
+                  "en": "come before"
+                },
+                "relation": "historical",
+                "cardId": "precede"
+              },
+              {
+                "word": "precedent",
+                "language": "en",
+                "gloss": {
+                  "ja": "先例・判例",
+                  "en": "prior example, legal precedent"
+                },
+                "relation": "historical",
+                "cardId": "precedent",
+                "children": [
+                  {
+                    "word": "unprecedented",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "前例のない",
+                      "en": "without precedent"
+                    },
+                    "relation": "derivation",
+                    "cardId": "unprecedented"
+                  }
+                ]
+              },
+              {
+                "word": "precedence",
+                "language": "en",
+                "gloss": {
+                  "ja": "優先・先行",
+                  "en": "priority, precedence"
+                },
+                "relation": "historical",
+                "cardId": "precedence"
+              }
+            ]
+          },
+          {
+            "word": "dēcēdere",
+            "language": "la",
+            "gloss": {
+              "ja": "立ち去る・死ぬ",
+              "en": "depart, die"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "decease",
+                "language": "en",
+                "gloss": {
+                  "ja": "死去",
+                  "en": "death, decease"
+                },
+                "relation": "historical",
+                "cardId": "decease",
+                "children": [
+                  {
+                    "word": "deceased",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "故人・死亡した",
+                      "en": "dead, deceased"
+                    },
+                    "relation": "derivation",
+                    "cardId": "deceased"
+                  }
+                ]
+              },
+              {
+                "word": "praedecessor",
+                "language": "la",
+                "gloss": {
+                  "ja": "先に去った者・前任者",
+                  "en": "one who went before"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "predecessor",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "前任者・前身",
+                      "en": "previous holder or model"
+                    },
+                    "relation": "historical",
+                    "cardId": "predecessor"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "prōcēdere",
+            "language": "la",
+            "gloss": {
+              "ja": "前へ進む",
+              "en": "go forward"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "proceed",
+                "language": "en",
+                "gloss": {
+                  "ja": "進行する・続行する",
+                  "en": "go on, continue"
+                },
+                "relation": "historical",
+                "cardId": "proceed",
+                "children": [
+                  {
+                    "word": "proceeding",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "進行・手続",
+                      "en": "act of proceeding"
+                    },
+                    "relation": "derivation",
+                    "cardId": "proceeding",
+                    "children": [
+                      {
+                        "word": "proceedings",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "議事・訴訟手続",
+                          "en": "formal proceedings"
+                        },
+                        "relation": "derivation",
+                        "cardId": "proceedings"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "process",
+                "language": "en",
+                "gloss": {
+                  "ja": "過程・処理する",
+                  "en": "course of action, process"
+                },
+                "relation": "historical",
+                "cardId": "process"
+              },
+              {
+                "word": "procedure",
+                "language": "en",
+                "gloss": {
+                  "ja": "手続・手順",
+                  "en": "established method"
+                },
+                "relation": "historical",
+                "cardId": "procedure"
+              }
+            ]
+          },
+          {
+            "word": "recēdere",
+            "language": "la",
+            "gloss": {
+              "ja": "引き返す・後退する",
+              "en": "go back, withdraw"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "recede",
+                "language": "en",
+                "gloss": {
+                  "ja": "後退する・遠ざかる",
+                  "en": "move back, diminish"
+                },
+                "relation": "historical",
+                "cardId": "recede"
+              },
+              {
+                "word": "recession",
+                "language": "en",
+                "gloss": {
+                  "ja": "後退・景気後退",
+                  "en": "withdrawal, economic downturn"
+                },
+                "relation": "historical",
+                "cardId": "recession"
+              },
+              {
+                "word": "recess",
+                "language": "en",
+                "gloss": {
+                  "ja": "休会・くぼみ",
+                  "en": "break, indentation"
+                },
+                "relation": "historical",
+                "cardId": "recess"
+              }
+            ]
+          },
+          {
+            "word": "sēcēdere",
+            "language": "la",
+            "gloss": {
+              "ja": "離れて行く",
+              "en": "go apart, withdraw"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "secede",
+                "language": "en",
+                "gloss": {
+                  "ja": "離脱する",
+                  "en": "withdraw formally"
+                },
+                "relation": "historical",
+                "cardId": "secede"
+              },
+              {
+                "word": "secession",
+                "language": "en",
+                "gloss": {
+                  "ja": "離脱・分離独立",
+                  "en": "formal withdrawal"
+                },
+                "relation": "historical",
+                "cardId": "secession"
+              }
+            ]
+          },
+          {
+            "word": "succēdere",
+            "language": "la",
+            "gloss": {
+              "ja": "後に続く・うまくいく",
+              "en": "follow, come after"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "succeed",
+                "language": "en",
+                "gloss": {
+                  "ja": "成功する・継承する",
+                  "en": "prosper, take over"
+                },
+                "relation": "historical",
+                "cardId": "succeed"
+              },
+              {
+                "word": "success",
+                "language": "en",
+                "gloss": {
+                  "ja": "成功",
+                  "en": "favorable outcome"
+                },
+                "relation": "historical",
+                "cardId": "success",
+                "children": [
+                  {
+                    "word": "successful",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "成功した",
+                      "en": "achieving success"
+                    },
+                    "relation": "derivation",
+                    "cardId": "successful",
+                    "children": [
+                      {
+                        "word": "successfully",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "成功裏に",
+                          "en": "with success"
+                        },
+                        "relation": "derivation",
+                        "cardId": "successfully"
+                      },
+                      {
+                        "word": "unsuccessful",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "成功しなかった",
+                          "en": "not successful"
+                        },
+                        "relation": "derivation",
+                        "cardId": "unsuccessful",
+                        "children": [
+                          {
+                            "word": "unsuccessfully",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "不成功に終わって",
+                              "en": "without success"
+                            },
+                            "relation": "derivation",
+                            "cardId": "unsuccessfully"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "successor",
+                "language": "en",
+                "gloss": {
+                  "ja": "後継者",
+                  "en": "one who follows"
+                },
+                "relation": "historical",
+                "cardId": "successor"
+              },
+              {
+                "word": "succession",
+                "language": "en",
+                "gloss": {
+                  "ja": "継承・連続",
+                  "en": "following, succession"
+                },
+                "relation": "historical",
+                "cardId": "succession"
+              },
+              {
+                "word": "successive",
+                "language": "en",
+                "gloss": {
+                  "ja": "連続した",
+                  "en": "following in order"
+                },
+                "relation": "historical",
+                "cardId": "successive",
+                "children": [
+                  {
+                    "word": "successively",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "相次いで",
+                      "en": "in succession"
+                    },
+                    "relation": "derivation",
+                    "cardId": "successively"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "excēdere",
+            "language": "la",
+            "gloss": {
+              "ja": "限度を越える・出て行く",
+              "en": "go beyond, depart"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "exceed",
+                "language": "en",
+                "gloss": {
+                  "ja": "超える",
+                  "en": "surpass"
+                },
+                "relation": "historical",
+                "cardId": "exceed"
+              },
+              {
+                "word": "excess",
+                "language": "en",
+                "gloss": {
+                  "ja": "超過・過剰",
+                  "en": "surplus, excess"
+                },
+                "relation": "historical",
+                "cardId": "excess"
+              },
+              {
+                "word": "excessive",
+                "language": "en",
+                "gloss": {
+                  "ja": "過度の",
+                  "en": "too much"
+                },
+                "relation": "historical",
+                "cardId": "excessive"
+              }
+            ]
+          },
+          {
+            "word": "cessāre",
+            "language": "la",
+            "gloss": {
+              "ja": "やめる・休止する",
+              "en": "stop, leave off"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "cease",
+                "language": "en",
+                "gloss": {
+                  "ja": "やめる・停止する",
+                  "en": "stop"
+                },
+                "relation": "historical",
+                "cardId": "cease",
+                "children": [
+                  {
+                    "word": "ceasefire",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "停戦",
+                      "en": "cessation of fighting"
+                    },
+                    "relation": "derivation",
+                    "cardId": "ceasefire"
+                  }
+                ]
+              },
+              {
+                "word": "cessation",
+                "language": "en",
+                "gloss": {
+                  "ja": "停止・中止",
+                  "en": "ending, cessation"
+                },
+                "relation": "historical",
+                "cardId": "cessation"
+              },
+              {
+                "word": "incessant",
+                "language": "en",
+                "gloss": {
+                  "ja": "絶え間ない",
+                  "en": "unceasing"
+                },
+                "relation": "historical",
+                "cardId": "incessant"
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "「進む・退く・譲る」が接頭辞によって、接近（ac-）、譲歩（con-）、先行（prae-）、前進（pro-）、後退（re-）、離脱（sē-）、継承（suc-）、超過（ex-）などに展開した。-cede / -ceed / -cess- はラテン語の語幹と借用経路の違いを反映する。predecessor は praecēdere ではなく dēcēdere 系の praedecessor に由来する。precedence には複数の語源経路が提案されている。unprecedented は歴史的な英語の動詞 precedent を介した派生。借用経路・中間形は一部省略。",
+        "en": "Prefixes on cēdere developed meanings of approach, concession, precedence, advance, retreat, separation, succession and excess. The forms -cede, -ceed and -cess- reflect Latin stems and borrowing routes. Predecessor belongs to the dēcēdere branch via praedecessor, not directly to praecēdere. Alternative origins have been proposed for precedence. Unprecedented is formed via the historical English verb precedent. Some borrowing routes and intermediate forms are omitted."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: cede",
+          "url": "https://www.etymonline.com/word/cede"
+        },
+        {
+          "label": "Online Etymology Dictionary: accession",
+          "url": "https://www.etymonline.com/word/accession"
+        },
+        {
+          "label": "Online Etymology Dictionary: concede",
+          "url": "https://www.etymonline.com/word/concede"
+        },
+        {
+          "label": "Online Etymology Dictionary: precedent",
+          "url": "https://www.etymonline.com/word/precedent"
+        },
+        {
+          "label": "Online Etymology Dictionary: precedence",
+          "url": "https://www.etymonline.com/word/precedence"
+        },
+        {
+          "label": "Online Etymology Dictionary: unprecedented",
+          "url": "https://www.etymonline.com/word/unprecedented"
+        },
+        {
+          "label": "Online Etymology Dictionary: predecessor",
+          "url": "https://www.etymonline.com/word/predecessor"
+        },
+        {
+          "label": "Online Etymology Dictionary: decease",
+          "url": "https://www.etymonline.com/word/decease"
+        },
+        {
+          "label": "Online Etymology Dictionary: proceed",
+          "url": "https://www.etymonline.com/word/proceed"
+        },
+        {
+          "label": "Online Etymology Dictionary: procedure",
+          "url": "https://www.etymonline.com/word/procedure"
+        },
+        {
+          "label": "Online Etymology Dictionary: recess",
+          "url": "https://www.etymonline.com/word/recess"
+        },
+        {
+          "label": "Online Etymology Dictionary: secede",
+          "url": "https://www.etymonline.com/word/secede"
+        },
+        {
+          "label": "Online Etymology Dictionary: successive",
+          "url": "https://www.etymonline.com/word/successive"
+        },
+        {
+          "label": "Online Etymology Dictionary: excessive",
+          "url": "https://www.etymonline.com/word/excessive"
+        },
+        {
+          "label": "Online Etymology Dictionary: cease-fire",
+          "url": "https://www.etymonline.com/word/cease-fire"
+        },
+        {
+          "label": "Online Etymology Dictionary: incessant",
+          "url": "https://www.etymonline.com/word/incessant"
+        }
+      ]
     }
   ]
 }
