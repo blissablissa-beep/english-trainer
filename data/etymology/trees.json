@@ -3938,6 +3938,888 @@
           "url": "https://www.etymonline.com/word/infertility"
         }
       ]
+    },
+    {
+      "id": "latin-trahere",
+      "root": {
+        "word": "trahere",
+        "language": "la",
+        "gloss": {
+          "ja": "引く・引っ張る",
+          "en": "pull, draw"
+        },
+        "children": [
+          {
+            "word": "attrahere",
+            "language": "la",
+            "gloss": {
+              "ja": "引き寄せる",
+              "en": "draw toward"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "attract",
+                "language": "en",
+                "gloss": {
+                  "ja": "引きつける",
+                  "en": "attract"
+                },
+                "relation": "historical",
+                "cardId": "attract"
+              },
+              {
+                "word": "attraction",
+                "language": "en",
+                "gloss": {
+                  "ja": "魅力・引力",
+                  "en": "attraction"
+                },
+                "relation": "historical",
+                "cardId": "attraction"
+              },
+              {
+                "word": "attractive",
+                "language": "en",
+                "gloss": {
+                  "ja": "魅力的な",
+                  "en": "appealing"
+                },
+                "relation": "historical",
+                "cardId": "attractive"
+              }
+            ]
+          },
+          {
+            "word": "distrahere",
+            "language": "la",
+            "gloss": {
+              "ja": "別方向に引く",
+              "en": "pull apart"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "distract",
+                "language": "en",
+                "gloss": {
+                  "ja": "注意をそらす",
+                  "en": "divert attention"
+                },
+                "relation": "historical",
+                "cardId": "distract",
+                "children": [
+                  {
+                    "word": "distracted",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "気が散った",
+                      "en": "unable to focus"
+                    },
+                    "relation": "derivation",
+                    "cardId": "distracted"
+                  }
+                ]
+              },
+              {
+                "word": "distraction",
+                "language": "en",
+                "gloss": {
+                  "ja": "気晴らし・注意散漫",
+                  "en": "diversion; distraction"
+                },
+                "relation": "historical",
+                "cardId": "distraction"
+              },
+              {
+                "word": "distraught",
+                "language": "en",
+                "gloss": {
+                  "ja": "ひどく動揺した",
+                  "en": "deeply distressed"
+                },
+                "relation": "historical",
+                "cardId": "distraught"
+              }
+            ]
+          },
+          {
+            "word": "extrahere",
+            "language": "la",
+            "gloss": {
+              "ja": "外へ引く",
+              "en": "draw out"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "extract",
+                "language": "en",
+                "gloss": {
+                  "ja": "抽出する・抜粋",
+                  "en": "extract; excerpt"
+                },
+                "relation": "historical",
+                "cardId": "extract"
+              },
+              {
+                "word": "extraction",
+                "language": "en",
+                "gloss": {
+                  "ja": "抽出・採取",
+                  "en": "extraction"
+                },
+                "relation": "historical",
+                "cardId": "extraction"
+              }
+            ]
+          },
+          {
+            "word": "contrahere",
+            "language": "la",
+            "gloss": {
+              "ja": "共に引く・契約する",
+              "en": "draw together; make an agreement"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "contract",
+                "language": "en",
+                "gloss": {
+                  "ja": "契約・縮む",
+                  "en": "agreement; contract"
+                },
+                "relation": "historical",
+                "cardId": "contract",
+                "children": [
+                  {
+                    "word": "contractual",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "契約上の",
+                      "en": "relating to a contract"
+                    },
+                    "relation": "derivation",
+                    "cardId": "contractual"
+                  }
+                ]
+              },
+              {
+                "word": "contraction",
+                "language": "en",
+                "gloss": {
+                  "ja": "収縮・短縮形",
+                  "en": "contraction"
+                },
+                "relation": "historical",
+                "cardId": "contraction"
+              },
+              {
+                "word": "contractor",
+                "language": "en",
+                "gloss": {
+                  "ja": "請負業者",
+                  "en": "contractor"
+                },
+                "relation": "historical",
+                "cardId": "contractor"
+              },
+              {
+                "word": "contracter",
+                "language": "fr",
+                "gloss": {
+                  "ja": "契約を結ぶ",
+                  "en": "make a contract"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "contractant",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "契約当事者（稀）",
+                      "en": "contracting party (rare)"
+                    },
+                    "relation": "historical",
+                    "cardId": "contractant"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "detrahere",
+            "language": "la",
+            "gloss": {
+              "ja": "引き去る・そしる",
+              "en": "draw away; disparage"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "detract",
+                "language": "en",
+                "gloss": {
+                  "ja": "価値を損なう",
+                  "en": "diminish value"
+                },
+                "relation": "historical",
+                "cardId": "detract"
+              },
+              {
+                "word": "detractor",
+                "language": "en",
+                "gloss": {
+                  "ja": "批判者",
+                  "en": "critic; detractor"
+                },
+                "relation": "historical",
+                "cardId": "detractor"
+              }
+            ]
+          },
+          {
+            "word": "abstrahere",
+            "language": "la",
+            "gloss": {
+              "ja": "引き離す",
+              "en": "draw away; separate"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "abstract",
+                "language": "en",
+                "gloss": {
+                  "ja": "抽象的な・要旨",
+                  "en": "abstract; summary"
+                },
+                "relation": "historical",
+                "cardId": "abstract"
+              },
+              {
+                "word": "abstraction",
+                "language": "en",
+                "gloss": {
+                  "ja": "抽象化・抽象概念",
+                  "en": "abstraction"
+                },
+                "relation": "historical",
+                "cardId": "abstraction"
+              }
+            ]
+          },
+          {
+            "word": "subtrahere",
+            "language": "la",
+            "gloss": {
+              "ja": "下から引き去る",
+              "en": "draw away from below"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "subtract",
+                "language": "en",
+                "gloss": {
+                  "ja": "差し引く",
+                  "en": "subtract"
+                },
+                "relation": "historical",
+                "cardId": "subtract"
+              },
+              {
+                "word": "subtraction",
+                "language": "en",
+                "gloss": {
+                  "ja": "減算",
+                  "en": "subtraction"
+                },
+                "relation": "historical",
+                "cardId": "subtraction"
+              }
+            ]
+          },
+          {
+            "word": "protrahere",
+            "language": "la",
+            "gloss": {
+              "ja": "前に引く・引き延ばす",
+              "en": "draw forth; prolong"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "protract",
+                "language": "en",
+                "gloss": {
+                  "ja": "長引かせる",
+                  "en": "prolong"
+                },
+                "relation": "historical",
+                "cardId": "protract",
+                "children": [
+                  {
+                    "word": "protracted",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "長引いた",
+                      "en": "prolonged"
+                    },
+                    "relation": "derivation",
+                    "cardId": "protracted"
+                  }
+                ]
+              },
+              {
+                "word": "portraire",
+                "language": "fr",
+                "gloss": {
+                  "ja": "描く・描写する",
+                  "en": "draw; depict"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "portray",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "描写する",
+                      "en": "portray"
+                    },
+                    "relation": "historical",
+                    "cardId": "portray"
+                  },
+                  {
+                    "word": "portret / portrait",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "描かれた像",
+                      "en": "depicted image"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "portrait",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "肖像・人物描写",
+                          "en": "portrait"
+                        },
+                        "relation": "historical",
+                        "cardId": "portrait"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "retrahere",
+            "language": "la",
+            "gloss": {
+              "ja": "後方に引く",
+              "en": "draw back"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "retract",
+                "language": "en",
+                "gloss": {
+                  "ja": "撤回する・引っ込める",
+                  "en": "withdraw; draw back"
+                },
+                "relation": "historical",
+                "cardId": "retract"
+              },
+              {
+                "word": "retrait",
+                "language": "fr",
+                "gloss": {
+                  "ja": "後退・撤退",
+                  "en": "withdrawal"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "retreat",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "退却・静養",
+                      "en": "retreat"
+                    },
+                    "relation": "historical",
+                    "cardId": "retreat"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "tractus",
+            "language": "la",
+            "gloss": {
+              "ja": "引くこと・経路（過去分詞語幹 tract-）",
+              "en": "drawing; course (participial stem tract-)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "tract",
+                "language": "en",
+                "gloss": {
+                  "ja": "土地の広がり・身体の管",
+                  "en": "extent of land; bodily passage"
+                },
+                "relation": "historical",
+                "cardId": "tract"
+              },
+              {
+                "word": "traction",
+                "language": "en",
+                "gloss": {
+                  "ja": "牽引力・支持の拡大",
+                  "en": "traction; momentum"
+                },
+                "relation": "historical",
+                "cardId": "traction"
+              },
+              {
+                "word": "tractor",
+                "language": "en",
+                "gloss": {
+                  "ja": "トラクター・牽引車",
+                  "en": "tractor"
+                },
+                "relation": "historical",
+                "cardId": "tractor"
+              },
+              {
+                "word": "trait",
+                "language": "fr",
+                "gloss": {
+                  "ja": "描いた線・特徴",
+                  "en": "stroke; feature"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "trait",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "特徴・特性",
+                      "en": "distinguishing feature"
+                    },
+                    "relation": "historical",
+                    "cardId": "trait"
+                  }
+                ]
+              },
+              {
+                "word": "*tractiāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "線を引く（再建形）",
+                  "en": "delineate (reconstructed)"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "tracier",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "線を引く・追跡する",
+                      "en": "trace; pursue"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "trace",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "跡をたどる・痕跡",
+                          "en": "trace; vestige"
+                        },
+                        "relation": "historical",
+                        "cardId": "trace",
+                        "children": [
+                          {
+                            "word": "retrace",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "跡をたどり直す",
+                              "en": "trace again"
+                            },
+                            "relation": "derivation",
+                            "cardId": "retrace"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "*tragere → *tragināre",
+                "language": "la",
+                "gloss": {
+                  "ja": "引きずる（再建形）",
+                  "en": "drag (reconstructed)"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "train / trainer",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "引き連なるもの・引く",
+                      "en": "sequence; draw along"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "train",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "列車・訓練する",
+                          "en": "train; instruct"
+                        },
+                        "relation": "historical",
+                        "cardId": "train",
+                        "children": [
+                          {
+                            "word": "training",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "訓練・研修",
+                              "en": "training"
+                            },
+                            "relation": "derivation",
+                            "cardId": "training"
+                          },
+                          {
+                            "word": "trainer",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "指導者",
+                              "en": "trainer"
+                            },
+                            "relation": "derivation",
+                            "cardId": "trainer"
+                          },
+                          {
+                            "word": "trainee",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "研修生",
+                              "en": "trainee"
+                            },
+                            "relation": "derivation",
+                            "cardId": "trainee"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "tractāre",
+            "language": "la",
+            "gloss": {
+              "ja": "引き回す・扱う",
+              "en": "handle; deal with"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "tractābilis",
+                "language": "la",
+                "gloss": {
+                  "ja": "扱うことができる",
+                  "en": "manageable"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "tractable",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "扱いやすい・解決可能な",
+                      "en": "manageable; solvable"
+                    },
+                    "relation": "historical",
+                    "cardId": "tractable"
+                  },
+                  {
+                    "word": "intractābilis",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "扱えない",
+                      "en": "unmanageable"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "intractable",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "扱いにくい・解決困難な",
+                          "en": "intractable"
+                        },
+                        "relation": "historical",
+                        "cardId": "intractable"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "traitier / traiter",
+                "language": "fr",
+                "gloss": {
+                  "ja": "扱う・交渉する",
+                  "en": "deal with; negotiate"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "treat",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "扱う・治療する・おごる",
+                      "en": "treat; pay for"
+                    },
+                    "relation": "historical",
+                    "cardId": "treat",
+                    "children": [
+                      {
+                        "word": "treatment",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "治療・待遇",
+                          "en": "treatment"
+                        },
+                        "relation": "derivation",
+                        "cardId": "treatment"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "treatise",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "体系的な論考",
+                      "en": "systematic written work"
+                    },
+                    "relation": "historical",
+                    "cardId": "treatise"
+                  },
+                  {
+                    "word": "entraiter",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "働きかける",
+                      "en": "deal with; beseech"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "entreat",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "懇願する",
+                          "en": "plead earnestly"
+                        },
+                        "relation": "historical",
+                        "cardId": "entreat"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "tractātus",
+                "language": "la",
+                "gloss": {
+                  "ja": "取り扱い・論考",
+                  "en": "handling; discussion"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "treaty",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "条約・協定",
+                      "en": "formal international agreement"
+                    },
+                    "relation": "historical",
+                    "cardId": "treaty"
+                  },
+                  {
+                    "word": "tract",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "小冊子・短い論説（別経路）",
+                      "en": "pamphlet (separate route)"
+                    },
+                    "relation": "historical"
+                  }
+                ]
+              },
+              {
+                "word": "retractāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "再考する・取り消す",
+                  "en": "reconsider; revoke"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "retraction",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "撤回・取り消し",
+                      "en": "retraction"
+                    },
+                    "relation": "historical",
+                    "cardId": "retraction"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "「引く」から、注意を引く・離す・抽出・契約・撤回・抽象化・減算へ。過去分詞語幹 tract- の形だけでなく、フランス語を経由する trait・trace・train・portray・portrait・retreat、頻用形 tractāre から発達した treat・treaty なども含む。* は再建形。retraction はラテン語 retractāre に由来する経路を示した。tract の土地・身体の管と小冊子の語義は異なる経路を持つため二箇所に示し、同一カードへの閲覧中表示は前者にのみ付く。句・イディオムは対象外。借用経路・中間形は一部省略。",
+        "en": "From pulling and drawing to attraction, distraction, extraction, agreement, withdrawal, abstraction and subtraction. Alongside participial tract-, the tree includes French-mediated forms such as trait, trace, train, portray, portrait and retreat, and the tractāre family including treat and treaty. * marks reconstructed forms. Retraction is shown via Latin retractāre. The land/body-passage and pamphlet senses of tract have different routes and are shown separately; only the former carries the current-card marker. Phrases and idioms are excluded. Some borrowing routes and intermediate forms are simplified."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: tract",
+          "url": "https://www.etymonline.com/word/tract"
+        },
+        {
+          "label": "Online Etymology Dictionary: attractive",
+          "url": "https://www.etymonline.com/word/attractive"
+        },
+        {
+          "label": "Online Etymology Dictionary: attraction",
+          "url": "https://www.etymonline.com/word/attraction"
+        },
+        {
+          "label": "Online Etymology Dictionary: distraught",
+          "url": "https://www.etymonline.com/word/distraught"
+        },
+        {
+          "label": "Online Etymology Dictionary: distract",
+          "url": "https://www.etymonline.com/word/distract"
+        },
+        {
+          "label": "Online Etymology Dictionary: distracted",
+          "url": "https://www.etymonline.com/word/distracted"
+        },
+        {
+          "label": "Online Etymology Dictionary: contractor",
+          "url": "https://www.etymonline.com/word/contractor"
+        },
+        {
+          "label": "Online Etymology Dictionary: contractual",
+          "url": "https://www.etymonline.com/word/contractual"
+        },
+        {
+          "label": "Online Etymology Dictionary: detractor",
+          "url": "https://www.etymonline.com/word/detractor"
+        },
+        {
+          "label": "Online Etymology Dictionary: abstract",
+          "url": "https://www.etymonline.com/word/abstract"
+        },
+        {
+          "label": "Online Etymology Dictionary: subtraction",
+          "url": "https://www.etymonline.com/word/subtraction"
+        },
+        {
+          "label": "Online Etymology Dictionary: protract",
+          "url": "https://www.etymonline.com/word/protract"
+        },
+        {
+          "label": "Online Etymology Dictionary: portray",
+          "url": "https://www.etymonline.com/word/portray"
+        },
+        {
+          "label": "Online Etymology Dictionary: portrait",
+          "url": "https://www.etymonline.com/word/portrait"
+        },
+        {
+          "label": "Online Etymology Dictionary: retract",
+          "url": "https://www.etymonline.com/word/retract"
+        },
+        {
+          "label": "Online Etymology Dictionary: retraction",
+          "url": "https://www.etymonline.com/word/retraction"
+        },
+        {
+          "label": "Online Etymology Dictionary: retreat",
+          "url": "https://www.etymonline.com/word/retreat"
+        },
+        {
+          "label": "Online Etymology Dictionary: trace",
+          "url": "https://www.etymonline.com/word/trace"
+        },
+        {
+          "label": "Online Etymology Dictionary: trait",
+          "url": "https://www.etymonline.com/word/trait"
+        },
+        {
+          "label": "Online Etymology Dictionary: train",
+          "url": "https://www.etymonline.com/word/train"
+        },
+        {
+          "label": "Online Etymology Dictionary: traction",
+          "url": "https://www.etymonline.com/word/traction"
+        },
+        {
+          "label": "Online Etymology Dictionary: tractor",
+          "url": "https://www.etymonline.com/word/tractor"
+        },
+        {
+          "label": "Online Etymology Dictionary: tractable",
+          "url": "https://www.etymonline.com/word/tractable"
+        },
+        {
+          "label": "Online Etymology Dictionary: intractable",
+          "url": "https://www.etymonline.com/word/intractable"
+        },
+        {
+          "label": "Online Etymology Dictionary: treat",
+          "url": "https://www.etymonline.com/word/treat"
+        },
+        {
+          "label": "Online Etymology Dictionary: treatment",
+          "url": "https://www.etymonline.com/word/treatment"
+        },
+        {
+          "label": "Online Etymology Dictionary: treaty",
+          "url": "https://www.etymonline.com/word/treaty"
+        },
+        {
+          "label": "Online Etymology Dictionary: treatise",
+          "url": "https://www.etymonline.com/word/treatise"
+        },
+        {
+          "label": "Online Etymology Dictionary: entreat",
+          "url": "https://www.etymonline.com/word/entreat"
+        }
+      ]
     }
   ]
 }
