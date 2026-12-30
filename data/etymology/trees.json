@@ -3289,6 +3289,655 @@
           "url": "https://www.etymonline.com/word/partake"
         }
       ]
+    },
+    {
+      "id": "latin-ferre",
+      "root": {
+        "word": "ferre",
+        "language": "la",
+        "gloss": {
+          "ja": "運ぶ・担う・産む",
+          "en": "carry, bear, bring"
+        },
+        "children": [
+          {
+            "word": "conferre",
+            "language": "la",
+            "gloss": {
+              "ja": "共に運ぶ・持ち寄る",
+              "en": "bring together"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "confer",
+                "language": "en",
+                "gloss": {
+                  "ja": "協議する・授与する",
+                  "en": "consult; bestow"
+                },
+                "relation": "historical",
+                "cardId": "confer"
+              },
+              {
+                "word": "conference",
+                "language": "en",
+                "gloss": {
+                  "ja": "会議・協議",
+                  "en": "meeting; consultation"
+                },
+                "relation": "historical",
+                "cardId": "conference"
+              }
+            ]
+          },
+          {
+            "word": "differre",
+            "language": "la",
+            "gloss": {
+              "ja": "別々に運ぶ・延期する",
+              "en": "carry apart; postpone"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "differ",
+                "language": "en",
+                "gloss": {
+                  "ja": "異なる",
+                  "en": "be different"
+                },
+                "relation": "historical",
+                "cardId": "differ"
+              },
+              {
+                "word": "difference",
+                "language": "en",
+                "gloss": {
+                  "ja": "相違・差",
+                  "en": "distinction; difference"
+                },
+                "relation": "historical",
+                "cardId": "difference"
+              },
+              {
+                "word": "differential",
+                "language": "en",
+                "gloss": {
+                  "ja": "差の・差異",
+                  "en": "relating to differences; difference"
+                },
+                "relation": "historical",
+                "cardId": "differential"
+              },
+              {
+                "word": "defer",
+                "language": "en",
+                "gloss": {
+                  "ja": "延期する",
+                  "en": "postpone"
+                },
+                "relation": "historical",
+                "cardId": "defer"
+              }
+            ]
+          },
+          {
+            "word": "dēferre",
+            "language": "la",
+            "gloss": {
+              "ja": "運び去る・譲り渡す",
+              "en": "carry away; hand over"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "defer",
+                "language": "en",
+                "gloss": {
+                  "ja": "判断を委ねる・従う",
+                  "en": "yield to another's judgment"
+                },
+                "relation": "historical"
+              },
+              {
+                "word": "deference",
+                "language": "en",
+                "gloss": {
+                  "ja": "敬意・服従",
+                  "en": "respectful submission"
+                },
+                "relation": "historical",
+                "cardId": "deference"
+              }
+            ]
+          },
+          {
+            "word": "inferre",
+            "language": "la",
+            "gloss": {
+              "ja": "中へ運ぶ・もたらす",
+              "en": "bring in; bring upon"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "infer",
+                "language": "en",
+                "gloss": {
+                  "ja": "推論する",
+                  "en": "draw a conclusion"
+                },
+                "relation": "historical",
+                "cardId": "infer"
+              },
+              {
+                "word": "inference",
+                "language": "en",
+                "gloss": {
+                  "ja": "推論・推論結果",
+                  "en": "inference; conclusion"
+                },
+                "relation": "historical",
+                "cardId": "inference"
+              }
+            ]
+          },
+          {
+            "word": "referre",
+            "language": "la",
+            "gloss": {
+              "ja": "持ち帰る・報告する",
+              "en": "bring back; report"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "refer",
+                "language": "en",
+                "gloss": {
+                  "ja": "言及する・参照する",
+                  "en": "mention; direct to"
+                },
+                "relation": "historical",
+                "cardId": "refer",
+                "children": [
+                  {
+                    "word": "referral",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "紹介・照会",
+                      "en": "act of referring"
+                    },
+                    "relation": "derivation",
+                    "cardId": "referral"
+                  }
+                ]
+              },
+              {
+                "word": "reference",
+                "language": "en",
+                "gloss": {
+                  "ja": "参照・言及",
+                  "en": "reference; mention"
+                },
+                "relation": "historical",
+                "cardId": "reference"
+              },
+              {
+                "word": "relātus",
+                "language": "la",
+                "gloss": {
+                  "ja": "持ち帰られた・報告された",
+                  "en": "brought back; reported"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "relātiō",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "報告・関係",
+                      "en": "report; relation"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "relation",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "関係・関連",
+                          "en": "relation; connection"
+                        },
+                        "relation": "historical",
+                        "cardId": "relation",
+                        "children": [
+                          {
+                            "word": "relationship",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "関係・間柄",
+                              "en": "relationship"
+                            },
+                            "relation": "derivation",
+                            "cardId": "relationship"
+                          }
+                        ]
+                      },
+                      {
+                        "word": "correlation",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "相関関係",
+                          "en": "correlation"
+                        },
+                        "relation": "historical",
+                        "cardId": "correlation"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "transferre",
+            "language": "la",
+            "gloss": {
+              "ja": "向こうへ運ぶ",
+              "en": "carry across"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "transfer",
+                "language": "en",
+                "gloss": {
+                  "ja": "移す・移転する",
+                  "en": "move across; transfer"
+                },
+                "relation": "historical",
+                "cardId": "transfer",
+                "children": [
+                  {
+                    "word": "transference",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "移転・転移",
+                      "en": "transference; displacement"
+                    },
+                    "relation": "derivation",
+                    "cardId": "transference"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "praeferre",
+            "language": "la",
+            "gloss": {
+              "ja": "前に運ぶ・優先する",
+              "en": "carry before; prefer"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "prefer",
+                "language": "en",
+                "gloss": {
+                  "ja": "好む・優先する",
+                  "en": "prefer"
+                },
+                "relation": "historical",
+                "cardId": "prefer"
+              },
+              {
+                "word": "preference",
+                "language": "en",
+                "gloss": {
+                  "ja": "好み・優先",
+                  "en": "preference"
+                },
+                "relation": "historical",
+                "cardId": "preference"
+              },
+              {
+                "word": "preferable",
+                "language": "en",
+                "gloss": {
+                  "ja": "より望ましい",
+                  "en": "more desirable"
+                },
+                "relation": "historical",
+                "cardId": "preferable"
+              }
+            ]
+          },
+          {
+            "word": "offerre",
+            "language": "la",
+            "gloss": {
+              "ja": "差し出す・提示する",
+              "en": "bring before; present"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "offer",
+                "language": "en",
+                "gloss": {
+                  "ja": "申し出る・提供する",
+                  "en": "offer; provide"
+                },
+                "relation": "historical",
+                "cardId": "offer"
+              },
+              {
+                "word": "offrir",
+                "language": "fr",
+                "gloss": {
+                  "ja": "差し出す",
+                  "en": "offer"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "poroffrir",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "前に差し出す",
+                      "en": "offer forth"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "proffer",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "差し出す・申し出る",
+                          "en": "offer for acceptance"
+                        },
+                        "relation": "historical",
+                        "cardId": "proffer"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "sufferre",
+            "language": "la",
+            "gloss": {
+              "ja": "下から支える・耐える",
+              "en": "bear up; endure"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "suffer",
+                "language": "en",
+                "gloss": {
+                  "ja": "苦しむ・被る",
+                  "en": "suffer; undergo"
+                },
+                "relation": "historical",
+                "cardId": "suffer"
+              }
+            ]
+          },
+          {
+            "word": "efferre",
+            "language": "la",
+            "gloss": {
+              "ja": "外へ・高く運ぶ",
+              "en": "carry out; raise"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "ēlātus",
+                "language": "la",
+                "gloss": {
+                  "ja": "持ち上げられた・高揚した",
+                  "en": "raised; elevated"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "elate",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "大いに喜ばせる",
+                      "en": "fill with joy"
+                    },
+                    "relation": "historical",
+                    "cardId": "elate",
+                    "children": [
+                      {
+                        "word": "elated",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "大喜びした",
+                          "en": "overjoyed"
+                        },
+                        "relation": "derivation",
+                        "cardId": "elated"
+                      },
+                      {
+                        "word": "elating",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "大いに喜ばせるような",
+                          "en": "exhilarating"
+                        },
+                        "relation": "derivation",
+                        "cardId": "elating"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "elation",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "大喜び・高揚",
+                      "en": "great joy; exhilaration"
+                    },
+                    "relation": "historical",
+                    "cardId": "elation"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "lātus",
+            "language": "la",
+            "gloss": {
+              "ja": "運ばれた（不規則な過去分詞）",
+              "en": "borne; irregular past participle"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "lēgis lātio / lēgis lātor",
+                "language": "la",
+                "gloss": {
+                  "ja": "法の提案・法律の提案者",
+                  "en": "proposal of a law; proposer of a law"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "legislation",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "立法・法令",
+                      "en": "legislation"
+                    },
+                    "relation": "historical",
+                    "cardId": "legislation"
+                  },
+                  {
+                    "word": "legislative",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "立法の",
+                      "en": "legislative"
+                    },
+                    "relation": "historical",
+                    "cardId": "legislative"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "fertilis",
+            "language": "la",
+            "gloss": {
+              "ja": "実り豊かな・生産力のある",
+              "en": "fruitful; productive"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "fertility",
+                "language": "en",
+                "gloss": {
+                  "ja": "繁殖力・肥沃度",
+                  "en": "fertility"
+                },
+                "relation": "historical",
+                "cardId": "fertility"
+              },
+              {
+                "word": "fertilization",
+                "language": "en",
+                "gloss": {
+                  "ja": "受精・施肥",
+                  "en": "fertilization"
+                },
+                "relation": "historical",
+                "cardId": "fertilization"
+              },
+              {
+                "word": "infertilis",
+                "language": "la",
+                "gloss": {
+                  "ja": "実りのない",
+                  "en": "unfruitful"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "infertility",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "不妊・不毛",
+                      "en": "infertility"
+                    },
+                    "relation": "historical",
+                    "cardId": "infertility"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "「運ぶ・担う」から協議・相違・延期・参照・移転・優先・忍耐・繁殖へ。ferre の不規則な過去分詞 lātus とその接頭辞付きの形（relātus・ēlātus）も同じ語族に含めた。defer は「延期する」と「判断を委ねる」で異なる語源経路を持ち、同一カードに二義が収録されているため閲覧中の印は延期の枝にのみ付く。借用経路や中間形は一部省略し、複数の語形成経路が考えられる語は歴史的な関連として示した。",
+        "en": "From carrying and bearing to consultation, difference, postponement, reference, transfer, preference, endurance and fertility. The irregular past participle lātus and its prefixed forms (relātus and ēlātus) belong to the same family. Defer has two distinct historical paths; both senses share one card, so its current-word marker appears only on the postponement branch. Some intermediate forms and borrowing routes are omitted; words with alternative formation histories are shown as historical relationships."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: difference",
+          "url": "https://www.etymonline.com/word/difference"
+        },
+        {
+          "label": "Online Etymology Dictionary: inference",
+          "url": "https://www.etymonline.com/word/inference"
+        },
+        {
+          "label": "Online Etymology Dictionary: preference",
+          "url": "https://www.etymonline.com/word/preference"
+        },
+        {
+          "label": "Online Etymology Dictionary: conference",
+          "url": "https://www.etymonline.com/word/conference"
+        },
+        {
+          "label": "Online Etymology Dictionary: transference",
+          "url": "https://www.etymonline.com/word/transference"
+        },
+        {
+          "label": "Online Etymology Dictionary: suffer",
+          "url": "https://www.etymonline.com/word/suffer"
+        },
+        {
+          "label": "Online Etymology Dictionary: reference",
+          "url": "https://www.etymonline.com/word/reference"
+        },
+        {
+          "label": "Online Etymology Dictionary: deference",
+          "url": "https://www.etymonline.com/word/deference"
+        },
+        {
+          "label": "Online Etymology Dictionary: defer",
+          "url": "https://www.etymonline.com/word/defer"
+        },
+        {
+          "label": "Online Etymology Dictionary: preferable",
+          "url": "https://www.etymonline.com/word/preferable"
+        },
+        {
+          "label": "Online Etymology Dictionary: differential",
+          "url": "https://www.etymonline.com/word/differential"
+        },
+        {
+          "label": "Online Etymology Dictionary: referral",
+          "url": "https://www.etymonline.com/word/referral"
+        },
+        {
+          "label": "Online Etymology Dictionary: proffer",
+          "url": "https://www.etymonline.com/word/proffer"
+        },
+        {
+          "label": "Online Etymology Dictionary: fertilization",
+          "url": "https://www.etymonline.com/word/fertilization"
+        },
+        {
+          "label": "Online Etymology Dictionary: correlation",
+          "url": "https://www.etymonline.com/word/correlation"
+        },
+        {
+          "label": "Online Etymology Dictionary: elation",
+          "url": "https://www.etymonline.com/word/elation"
+        },
+        {
+          "label": "Online Etymology Dictionary: elate",
+          "url": "https://www.etymonline.com/word/elate"
+        },
+        {
+          "label": "Online Etymology Dictionary: fertility",
+          "url": "https://www.etymonline.com/word/fertility"
+        },
+        {
+          "label": "Online Etymology Dictionary: legislation",
+          "url": "https://www.etymonline.com/word/legislation"
+        },
+        {
+          "label": "Online Etymology Dictionary: legislative",
+          "url": "https://www.etymonline.com/word/legislative"
+        },
+        {
+          "label": "Online Etymology Dictionary: infertility",
+          "url": "https://www.etymonline.com/word/infertility"
+        }
+      ]
     }
   ]
 }
