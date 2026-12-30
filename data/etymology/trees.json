@@ -127,6 +127,1086 @@
         { "label": "Collins English Dictionary: candid", "url": "https://www.collinsdictionary.com/dictionary/english/candid" },
         { "label": "American Heritage Dictionary: candle", "url": "https://www.ahdictionary.com/word/search.html?q=candle" }
       ]
+    },
+    {
+      "id": "latin-specere",
+      "root": {
+        "word": "specere / spicere",
+        "language": "la",
+        "gloss": {
+          "ja": "見る・観察する",
+          "en": "look, observe"
+        },
+        "children": [
+          {
+            "word": "prospicere",
+            "language": "la",
+            "gloss": {
+              "ja": "前方を見る",
+              "en": "look ahead"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "prospect",
+                "language": "en",
+                "gloss": {
+                  "ja": "見通し・可能性",
+                  "en": "outlook, possibility"
+                },
+                "relation": "historical",
+                "cardId": "prospect"
+              },
+              {
+                "word": "prospective",
+                "language": "en",
+                "gloss": {
+                  "ja": "将来の・見込みの",
+                  "en": "future, expected"
+                },
+                "relation": "historical",
+                "cardId": "prospective"
+              }
+            ]
+          },
+          {
+            "word": "inspicere",
+            "language": "la",
+            "gloss": {
+              "ja": "中をよく見る",
+              "en": "look into, examine"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "inspect",
+                "language": "en",
+                "gloss": {
+                  "ja": "検査する",
+                  "en": "examine"
+                },
+                "relation": "historical",
+                "cardId": "inspect"
+              },
+              {
+                "word": "inspection",
+                "language": "en",
+                "gloss": {
+                  "ja": "検査",
+                  "en": "examination"
+                },
+                "relation": "historical",
+                "cardId": "inspection"
+              }
+            ]
+          },
+          {
+            "word": "respicere",
+            "language": "la",
+            "gloss": {
+              "ja": "振り返る・顧みる",
+              "en": "look back, regard"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "respect",
+                "language": "en",
+                "gloss": {
+                  "ja": "尊敬・尊重",
+                  "en": "esteem, regard"
+                },
+                "relation": "historical",
+                "cardId": "respect"
+              }
+            ]
+          },
+          {
+            "word": "introspicere",
+            "language": "la",
+            "gloss": {
+              "ja": "内を見る",
+              "en": "look within"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "introspection",
+                "language": "en",
+                "gloss": {
+                  "ja": "内省",
+                  "en": "self-examination"
+                },
+                "relation": "historical",
+                "cardId": "introspection"
+              },
+              {
+                "word": "introspective",
+                "language": "en",
+                "gloss": {
+                  "ja": "内省的な",
+                  "en": "self-examining"
+                },
+                "relation": "historical",
+                "cardId": "introspective"
+              }
+            ]
+          },
+          {
+            "word": "retrospicere",
+            "language": "la",
+            "gloss": {
+              "ja": "後方を見る",
+              "en": "look backward"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "retrospection",
+                "language": "en",
+                "gloss": {
+                  "ja": "回顧",
+                  "en": "looking back"
+                },
+                "relation": "historical",
+                "cardId": "retrospection"
+              },
+              {
+                "word": "retrospect",
+                "language": "en",
+                "gloss": {
+                  "ja": "回顧",
+                  "en": "review of the past"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "retrospective",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "回顧的な",
+                      "en": "looking back"
+                    },
+                    "relation": "derivation",
+                    "cardId": "retrospective"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "conspicere",
+            "language": "la",
+            "gloss": {
+              "ja": "はっきり見る",
+              "en": "catch sight of"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "conspicuous",
+                "language": "en",
+                "gloss": {
+                  "ja": "目立つ",
+                  "en": "noticeable"
+                },
+                "relation": "historical",
+                "cardId": "conspicuous",
+                "children": [
+                  {
+                    "word": "inconspicuous",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "目立たない",
+                      "en": "not noticeable"
+                    },
+                    "relation": "derivation",
+                    "cardId": "inconspicuous"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "despicere",
+            "language": "la",
+            "gloss": {
+              "ja": "見下す",
+              "en": "look down on"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "despicable",
+                "language": "en",
+                "gloss": {
+                  "ja": "卑劣な",
+                  "en": "contemptible"
+                },
+                "relation": "historical",
+                "cardId": "despicable"
+              }
+            ]
+          },
+          {
+            "word": "auspex / auspicium",
+            "language": "la",
+            "gloss": {
+              "ja": "鳥の兆しを読む者・鳥占い",
+              "en": "bird-diviner, augury"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "auspicious",
+                "language": "en",
+                "gloss": {
+                  "ja": "幸先のよい",
+                  "en": "favorable"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "inauspicious",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "不吉な",
+                      "en": "unfavorable"
+                    },
+                    "relation": "derivation",
+                    "cardId": "inauspicious"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "speculārī",
+            "language": "la",
+            "gloss": {
+              "ja": "見張る・観察する",
+              "en": "watch, observe"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "speculate",
+                "language": "en",
+                "gloss": {
+                  "ja": "推測する・投機する",
+                  "en": "conjecture, speculate"
+                },
+                "relation": "historical",
+                "cardId": "speculate"
+              },
+              {
+                "word": "speculation",
+                "language": "en",
+                "gloss": {
+                  "ja": "推測・投機",
+                  "en": "conjecture, speculation"
+                },
+                "relation": "historical",
+                "cardId": "speculation"
+              },
+              {
+                "word": "speculative",
+                "language": "en",
+                "gloss": {
+                  "ja": "推測的な・投機的な",
+                  "en": "conjectural, speculative"
+                },
+                "relation": "historical",
+                "cardId": "speculative"
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "視線の向きが、将来の見通し、検査、尊重、内省、回顧、軽蔑などの抽象的意味に広がった。specere は複合語で -spicere となることがある。auspex は avis（鳥）との複合に由来する。借用経路・中間形は一部省略。",
+        "en": "Looking in different directions developed into outlook, scrutiny, regard, introspection, retrospection and contempt. Specere appears as -spicere in compounds. Auspex also contains avis (bird). Some borrowing routes and intermediate forms are omitted."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: inspect",
+          "url": "https://www.etymonline.com/word/inspect"
+        },
+        {
+          "label": "Online Etymology Dictionary: respect",
+          "url": "https://www.etymonline.com/word/respect"
+        },
+        {
+          "label": "Online Etymology Dictionary: prospective",
+          "url": "https://www.etymonline.com/word/prospective"
+        },
+        {
+          "label": "Online Etymology Dictionary: introspection",
+          "url": "https://www.etymonline.com/word/introspection"
+        },
+        {
+          "label": "Online Etymology Dictionary: retrospective",
+          "url": "https://www.etymonline.com/word/retrospective"
+        },
+        {
+          "label": "Online Etymology Dictionary: conspicuous",
+          "url": "https://www.etymonline.com/word/conspicuous"
+        },
+        {
+          "label": "Online Etymology Dictionary: despicable",
+          "url": "https://www.etymonline.com/word/despicable"
+        },
+        {
+          "label": "Online Etymology Dictionary: auspicious",
+          "url": "https://www.etymonline.com/word/auspicious"
+        },
+        {
+          "label": "Online Etymology Dictionary: speculate",
+          "url": "https://www.etymonline.com/word/speculate"
+        },
+        {
+          "label": "Online Etymology Dictionary: speculation",
+          "url": "https://www.etymonline.com/word/speculation"
+        }
+      ]
+    },
+    {
+      "id": "latin-ducere",
+      "root": {
+        "word": "dūcere",
+        "language": "la",
+        "gloss": {
+          "ja": "導く・引く",
+          "en": "lead, draw"
+        },
+        "children": [
+          {
+            "word": "condūcere",
+            "language": "la",
+            "gloss": {
+              "ja": "共に導く・集める",
+              "en": "lead together"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "conduct",
+                "language": "en",
+                "gloss": {
+                  "ja": "行動・指揮",
+                  "en": "behavior, direction"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "misconduct",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "不正行為",
+                      "en": "improper behavior"
+                    },
+                    "relation": "derivation",
+                    "cardId": "misconduct"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "dēdūcere",
+            "language": "la",
+            "gloss": {
+              "ja": "引き下ろす・導き出す",
+              "en": "lead away, derive"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "deduce",
+                "language": "en",
+                "gloss": {
+                  "ja": "推論する",
+                  "en": "infer"
+                },
+                "relation": "historical",
+                "cardId": "deduce"
+              },
+              {
+                "word": "deductive",
+                "language": "en",
+                "gloss": {
+                  "ja": "演繹的な",
+                  "en": "based on deduction"
+                },
+                "relation": "historical",
+                "cardId": "deductive"
+              }
+            ]
+          },
+          {
+            "word": "indūcere",
+            "language": "la",
+            "gloss": {
+              "ja": "中へ導く",
+              "en": "lead into"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "inductive",
+                "language": "en",
+                "gloss": {
+                  "ja": "帰納的な",
+                  "en": "based on induction"
+                },
+                "relation": "historical",
+                "cardId": "inductive"
+              },
+              {
+                "word": "induct",
+                "language": "en",
+                "gloss": {
+                  "ja": "就任させる・入会させる",
+                  "en": "admit formally"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "inductee",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "新規加入者",
+                      "en": "person inducted"
+                    },
+                    "relation": "derivation",
+                    "cardId": "inductee"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "redūcere",
+            "language": "la",
+            "gloss": {
+              "ja": "引き戻す",
+              "en": "lead back"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "reduce",
+                "language": "en",
+                "gloss": {
+                  "ja": "減らす",
+                  "en": "make less"
+                },
+                "relation": "historical",
+                "cardId": "reduce"
+              },
+              {
+                "word": "reduction",
+                "language": "en",
+                "gloss": {
+                  "ja": "削減・縮小",
+                  "en": "decrease"
+                },
+                "relation": "historical",
+                "cardId": "reduction"
+              }
+            ]
+          },
+          {
+            "word": "prōdūcere",
+            "language": "la",
+            "gloss": {
+              "ja": "前へ導く・生み出す",
+              "en": "bring forth"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "productive",
+                "language": "en",
+                "gloss": {
+                  "ja": "生産的な",
+                  "en": "productive"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "productivity",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "生産性",
+                      "en": "productiveness"
+                    },
+                    "relation": "derivation",
+                    "cardId": "productivity"
+                  },
+                  {
+                    "word": "counterproductive",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "逆効果の",
+                      "en": "having the opposite effect"
+                    },
+                    "relation": "derivation",
+                    "cardId": "counterproductive"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "ēdūcere / ēducāre",
+            "language": "la",
+            "gloss": {
+              "ja": "導き出す／育てる",
+              "en": "lead out / rear, nurture"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "educate",
+                "language": "en",
+                "gloss": {
+                  "ja": "教育する",
+                  "en": "teach, train"
+                },
+                "relation": "historical",
+                "cardId": "educate"
+              },
+              {
+                "word": "education",
+                "language": "en",
+                "gloss": {
+                  "ja": "教育",
+                  "en": "instruction"
+                },
+                "relation": "historical",
+                "cardId": "education",
+                "children": [
+                  {
+                    "word": "re-education",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "再教育",
+                      "en": "educating anew"
+                    },
+                    "relation": "derivation",
+                    "cardId": "re-education"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "「導く」という動作が、行動・推論・生産・削減・教育に広がった。ēducāre（育てる）と ēdūcere（導き出す）は語源上関連するが、「能力を引き出す」は education の直接の語源的訳ではない。借用経路・中間形は一部省略。",
+        "en": "Leading develops into conduct, inference, production, reduction and education. Latin ēducāre (rear) is related to ēdūcere (lead out), but 'draw out abilities' is not a literal etymological translation of education. Some borrowing routes and intermediate forms are omitted."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: conduct",
+          "url": "https://www.etymonline.com/word/conduct"
+        },
+        {
+          "label": "Online Etymology Dictionary: deduce",
+          "url": "https://www.etymonline.com/word/deduce"
+        },
+        {
+          "label": "Online Etymology Dictionary: deductive",
+          "url": "https://www.etymonline.com/word/deductive"
+        },
+        {
+          "label": "Online Etymology Dictionary: induce",
+          "url": "https://www.etymonline.com/word/induce"
+        },
+        {
+          "label": "Online Etymology Dictionary: inductee",
+          "url": "https://www.etymonline.com/word/inductee"
+        },
+        {
+          "label": "Online Etymology Dictionary: reduce",
+          "url": "https://www.etymonline.com/word/reduce"
+        },
+        {
+          "label": "Online Etymology Dictionary: productive",
+          "url": "https://www.etymonline.com/word/productive"
+        },
+        {
+          "label": "Online Etymology Dictionary: educate",
+          "url": "https://www.etymonline.com/word/educate"
+        },
+        {
+          "label": "Online Etymology Dictionary: education",
+          "url": "https://www.etymonline.com/word/education"
+        }
+      ]
+    },
+    {
+      "id": "latin-scribere",
+      "root": {
+        "word": "scrībere",
+        "language": "la",
+        "gloss": {
+          "ja": "書く",
+          "en": "write"
+        },
+        "children": [
+          {
+            "word": "dēscrībere",
+            "language": "la",
+            "gloss": {
+              "ja": "書き写す・描写する",
+              "en": "copy, describe"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "describe",
+                "language": "en",
+                "gloss": {
+                  "ja": "描写する",
+                  "en": "depict"
+                },
+                "relation": "historical",
+                "cardId": "describe",
+                "children": [
+                  {
+                    "word": "describable",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "描写できる",
+                      "en": "able to be described"
+                    },
+                    "relation": "derivation",
+                    "children": [
+                      {
+                        "word": "indescribable",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "言葉にできない",
+                          "en": "beyond description"
+                        },
+                        "relation": "derivation",
+                        "cardId": "indescribable"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "description",
+                "language": "en",
+                "gloss": {
+                  "ja": "描写・説明",
+                  "en": "account, depiction"
+                },
+                "relation": "historical",
+                "cardId": "description"
+              }
+            ]
+          },
+          {
+            "word": "circumscrībere",
+            "language": "la",
+            "gloss": {
+              "ja": "周囲に線を書く・制限する",
+              "en": "write around, limit"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "circumscribe",
+                "language": "en",
+                "gloss": {
+                  "ja": "制限する・囲む",
+                  "en": "restrict, surround"
+                },
+                "relation": "historical",
+                "cardId": "circumscribe"
+              }
+            ]
+          },
+          {
+            "word": "ascrībere",
+            "language": "la",
+            "gloss": {
+              "ja": "書き加える・帰する",
+              "en": "write to, attribute"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "ascribe",
+                "language": "en",
+                "gloss": {
+                  "ja": "〜に帰する",
+                  "en": "attribute"
+                },
+                "relation": "historical",
+                "cardId": "ascribe"
+              }
+            ]
+          },
+          {
+            "word": "conscrībere",
+            "language": "la",
+            "gloss": {
+              "ja": "書き集める・登録する",
+              "en": "enroll, write together"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "conscript",
+                "language": "en",
+                "gloss": {
+                  "ja": "徴兵する・徴集兵",
+                  "en": "enroll compulsorily; draftee"
+                },
+                "relation": "historical",
+                "cardId": "conscript"
+              }
+            ]
+          },
+          {
+            "word": "trānscrībere",
+            "language": "la",
+            "gloss": {
+              "ja": "書き写す",
+              "en": "copy across"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "transcribe",
+                "language": "en",
+                "gloss": {
+                  "ja": "文字に起こす・転写する",
+                  "en": "write out, copy"
+                },
+                "relation": "historical",
+                "cardId": "transcribe"
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "「書く」から、描写、境界を定める、原因を帰属させる、名簿への登録、転写へと発展した。英語の -scribe と -script- はラテン語の異なる語幹形を反映する。借用経路・中間形は一部省略。",
+        "en": "Writing develops into description, delimitation, attribution, enrollment and transcription. English -scribe and -script- reflect different Latin stem forms. Some borrowing routes and intermediate forms are omitted."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: describe",
+          "url": "https://www.etymonline.com/word/describe"
+        },
+        {
+          "label": "Online Etymology Dictionary: description",
+          "url": "https://www.etymonline.com/word/description"
+        },
+        {
+          "label": "Online Etymology Dictionary: indescribable",
+          "url": "https://www.etymonline.com/word/indescribable"
+        },
+        {
+          "label": "Online Etymology Dictionary: circumscribe",
+          "url": "https://www.etymonline.com/word/circumscribe"
+        },
+        {
+          "label": "Online Etymology Dictionary: ascribe",
+          "url": "https://www.etymonline.com/word/ascribe"
+        },
+        {
+          "label": "Online Etymology Dictionary: conscript",
+          "url": "https://www.etymonline.com/word/conscript"
+        },
+        {
+          "label": "Online Etymology Dictionary: transcribe",
+          "url": "https://www.etymonline.com/word/transcribe"
+        }
+      ]
+    },
+    {
+      "id": "latin-mittere",
+      "root": {
+        "word": "mittere",
+        "language": "la",
+        "gloss": {
+          "ja": "送る・放つ",
+          "en": "send, let go"
+        },
+        "children": [
+          {
+            "word": "remittere",
+            "language": "la",
+            "gloss": {
+              "ja": "送り返す・緩める",
+              "en": "send back, relax"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "remit",
+                "language": "en",
+                "gloss": {
+                  "ja": "送金する・免除する",
+                  "en": "send payment, waive"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "remittance",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "送金・送金額",
+                      "en": "payment sent"
+                    },
+                    "relation": "derivation",
+                    "cardId": "remittance"
+                  }
+                ]
+              },
+              {
+                "word": "remiss",
+                "language": "en",
+                "gloss": {
+                  "ja": "怠慢な",
+                  "en": "negligent"
+                },
+                "relation": "historical",
+                "cardId": "remiss"
+              }
+            ]
+          },
+          {
+            "word": "ēmittere",
+            "language": "la",
+            "gloss": {
+              "ja": "外に放つ",
+              "en": "send out"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "emit",
+                "language": "en",
+                "gloss": {
+                  "ja": "放出する",
+                  "en": "give off"
+                },
+                "relation": "historical",
+                "cardId": "emit"
+              },
+              {
+                "word": "emission",
+                "language": "en",
+                "gloss": {
+                  "ja": "放出・排出",
+                  "en": "release"
+                },
+                "relation": "historical",
+                "cardId": "emission"
+              }
+            ]
+          },
+          {
+            "word": "admittere",
+            "language": "la",
+            "gloss": {
+              "ja": "中に入れる",
+              "en": "let in"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "admission",
+                "language": "en",
+                "gloss": {
+                  "ja": "入場・承認",
+                  "en": "entry, acknowledgment"
+                },
+                "relation": "historical",
+                "cardId": "admission"
+              }
+            ]
+          },
+          {
+            "word": "omittere",
+            "language": "la",
+            "gloss": {
+              "ja": "手放す・省く",
+              "en": "let go, leave out"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "omission",
+                "language": "en",
+                "gloss": {
+                  "ja": "省略・脱落",
+                  "en": "leaving out"
+                },
+                "relation": "historical",
+                "cardId": "omission"
+              }
+            ]
+          },
+          {
+            "word": "committere",
+            "language": "la",
+            "gloss": {
+              "ja": "一緒にする・委ねる",
+              "en": "join, entrust"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "commit",
+                "language": "en",
+                "gloss": {
+                  "ja": "委ねる・行う",
+                  "en": "entrust, carry out"
+                },
+                "relation": "historical",
+                "cardId": "commit",
+                "children": [
+                  {
+                    "word": "commitment",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "約束・献身",
+                      "en": "pledge, dedication"
+                    },
+                    "relation": "derivation",
+                    "cardId": "commitment"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "dīmittere",
+            "language": "la",
+            "gloss": {
+              "ja": "送り去る・解放する",
+              "en": "send away, release"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "dismiss",
+                "language": "en",
+                "gloss": {
+                  "ja": "解雇する・退ける",
+                  "en": "send away, reject"
+                },
+                "relation": "historical",
+                "cardId": "dismiss",
+                "children": [
+                  {
+                    "word": "dismissal",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "解雇・却下",
+                      "en": "discharge, rejection"
+                    },
+                    "relation": "derivation",
+                    "cardId": "dismissal"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "intermittere",
+            "language": "la",
+            "gloss": {
+              "ja": "途中でやめる",
+              "en": "interrupt, suspend"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "intermit",
+                "language": "en",
+                "gloss": {
+                  "ja": "中断する",
+                  "en": "suspend temporarily"
+                },
+                "relation": "historical",
+                "cardId": "intermit"
+              },
+              {
+                "word": "intermission",
+                "language": "en",
+                "gloss": {
+                  "ja": "休憩・中断",
+                  "en": "interval, break"
+                },
+                "relation": "historical",
+                "cardId": "intermission"
+              },
+              {
+                "word": "intermittent",
+                "language": "en",
+                "gloss": {
+                  "ja": "断続的な",
+                  "en": "stopping and starting"
+                },
+                "relation": "historical",
+                "cardId": "intermittent"
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "「送る・放つ」に前綴りが加わり、送金、放出、受け入れ、省略、委任、退去、中断などへ発展した。-mit と -miss- はラテン語の異なる語幹形を反映する。借用経路・中間形は一部省略。",
+        "en": "Prefixes on 'send, let go' develop meanings of remittance, emission, admission, omission, entrusting, dismissal and interruption. -mit and -miss- reflect different Latin stem forms. Some borrowing routes and intermediate forms are omitted."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: remit",
+          "url": "https://www.etymonline.com/word/remit"
+        },
+        {
+          "label": "Online Etymology Dictionary: remiss",
+          "url": "https://www.etymonline.com/word/remiss"
+        },
+        {
+          "label": "Online Etymology Dictionary: emit",
+          "url": "https://www.etymonline.com/word/emit"
+        },
+        {
+          "label": "Online Etymology Dictionary: admission",
+          "url": "https://www.etymonline.com/word/admission"
+        },
+        {
+          "label": "Online Etymology Dictionary: omission",
+          "url": "https://www.etymonline.com/word/omission"
+        },
+        {
+          "label": "Online Etymology Dictionary: commit",
+          "url": "https://www.etymonline.com/word/commit"
+        },
+        {
+          "label": "Online Etymology Dictionary: dismiss",
+          "url": "https://www.etymonline.com/word/dismiss"
+        },
+        {
+          "label": "Online Etymology Dictionary: intermit",
+          "url": "https://www.etymonline.com/word/intermit"
+        },
+        {
+          "label": "Online Etymology Dictionary: intermittent",
+          "url": "https://www.etymonline.com/word/intermittent"
+        }
+      ]
     }
   ]
 }
