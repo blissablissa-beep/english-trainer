@@ -2461,6 +2461,834 @@
           "url": "https://www.etymonline.com/word/impertinent"
         }
       ]
+    },
+    {
+      "id": "latin-capere",
+      "root": {
+        "word": "capere",
+        "language": "la",
+        "gloss": {
+          "ja": "取る・つかむ・収める",
+          "en": "take, grasp, hold"
+        },
+        "children": [
+          {
+            "word": "captus",
+            "language": "la",
+            "gloss": {
+              "ja": "捕らえられた・取られた",
+              "en": "taken, seized"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "capture",
+                "language": "en",
+                "gloss": {
+                  "ja": "捕獲する・記録する",
+                  "en": "seize, record"
+                },
+                "relation": "historical",
+                "cardId": "capture"
+              },
+              {
+                "word": "captīvus",
+                "language": "la",
+                "gloss": {
+                  "ja": "捕らわれた",
+                  "en": "taken prisoner"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "captive",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "捕らわれた・捕虜",
+                      "en": "imprisoned; prisoner"
+                    },
+                    "relation": "historical",
+                    "cardId": "captive"
+                  },
+                  {
+                    "word": "captivity",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "捕囚・飼育下",
+                      "en": "confinement, captivity"
+                    },
+                    "relation": "historical",
+                    "cardId": "captivity"
+                  },
+                  {
+                    "word": "captivate",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "心を奪う・魅了する",
+                      "en": "enchant, enthrall"
+                    },
+                    "relation": "historical",
+                    "cardId": "captivate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "capāx",
+            "language": "la",
+            "gloss": {
+              "ja": "多くを収められる",
+              "en": "able to hold much"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "capacity",
+                "language": "en",
+                "gloss": {
+                  "ja": "容量・能力・資格",
+                  "en": "capacity, ability, role"
+                },
+                "relation": "historical",
+                "cardId": "capacity"
+              },
+              {
+                "word": "capābilis",
+                "language": "la",
+                "gloss": {
+                  "ja": "受け入れられる・能力のある",
+                  "en": "able to receive or hold"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "capable",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "能力のある",
+                      "en": "able, competent"
+                    },
+                    "relation": "historical",
+                    "cardId": "capable",
+                    "children": [
+                      {
+                        "word": "capability",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "実行能力・機能",
+                          "en": "functional ability"
+                        },
+                        "relation": "derivation",
+                        "cardId": "capability"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "incapable",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "能力がない",
+                      "en": "unable"
+                    },
+                    "relation": "historical",
+                    "cardId": "incapable"
+                  }
+                ]
+              },
+              {
+                "word": "incapāx",
+                "language": "la",
+                "gloss": {
+                  "ja": "保持する能力がない",
+                  "en": "unable to hold"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "incapacity",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "能力の欠如・不能",
+                      "en": "lack of ability"
+                    },
+                    "relation": "historical",
+                    "cardId": "incapacity"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "accipere",
+            "language": "la",
+            "gloss": {
+              "ja": "受け取る・受け入れる",
+              "en": "receive, take in"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "acceptāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "受け入れる",
+                  "en": "accept, receive"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "accept",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "受け入れる・受諾する",
+                      "en": "accept, agree to take"
+                    },
+                    "relation": "historical",
+                    "cardId": "accept"
+                  },
+                  {
+                    "word": "acceptance",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "受諾・受容",
+                      "en": "accepting, approval"
+                    },
+                    "relation": "historical",
+                    "cardId": "acceptance"
+                  },
+                  {
+                    "word": "acceptable",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "許容できる",
+                      "en": "satisfactory, permissible"
+                    },
+                    "relation": "historical",
+                    "cardId": "acceptable"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "excipere",
+            "language": "la",
+            "gloss": {
+              "ja": "取り出す・除く",
+              "en": "take out, exclude"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "except",
+                "language": "en",
+                "gloss": {
+                  "ja": "〜を除いて",
+                  "en": "excluding"
+                },
+                "relation": "historical",
+                "cardId": "except"
+              },
+              {
+                "word": "exception",
+                "language": "en",
+                "gloss": {
+                  "ja": "例外・異議",
+                  "en": "exception, objection"
+                },
+                "relation": "historical",
+                "cardId": "exception",
+                "children": [
+                  {
+                    "word": "exceptional",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "例外的な・卓越した",
+                      "en": "unusual, outstanding"
+                    },
+                    "relation": "derivation",
+                    "cardId": "exceptional"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "concipere",
+            "language": "la",
+            "gloss": {
+              "ja": "取り込む・心に抱く",
+              "en": "take in, conceive"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "conceive",
+                "language": "en",
+                "gloss": {
+                  "ja": "思いつく・受胎する",
+                  "en": "form an idea, conceive"
+                },
+                "relation": "historical",
+                "cardId": "conceive",
+                "children": [
+                  {
+                    "word": "misconceive",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "誤解する",
+                      "en": "misunderstand"
+                    },
+                    "relation": "derivation",
+                    "cardId": "misconceive"
+                  }
+                ]
+              },
+              {
+                "word": "concept",
+                "language": "en",
+                "gloss": {
+                  "ja": "概念・構想",
+                  "en": "idea, concept"
+                },
+                "relation": "historical",
+                "cardId": "concept"
+              },
+              {
+                "word": "conception",
+                "language": "en",
+                "gloss": {
+                  "ja": "構想・観念・受胎",
+                  "en": "formation of an idea, conception"
+                },
+                "relation": "historical",
+                "cardId": "conception",
+                "children": [
+                  {
+                    "word": "misconception",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "思い違い・誤解",
+                      "en": "erroneous belief"
+                    },
+                    "relation": "derivation",
+                    "cardId": "misconception"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "dēcipere",
+            "language": "la",
+            "gloss": {
+              "ja": "罠にかける・欺く",
+              "en": "ensnare, deceive"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "deceive",
+                "language": "en",
+                "gloss": {
+                  "ja": "だます・欺く",
+                  "en": "mislead"
+                },
+                "relation": "historical",
+                "cardId": "deceive"
+              },
+              {
+                "word": "deception",
+                "language": "en",
+                "gloss": {
+                  "ja": "欺瞞・策略",
+                  "en": "deceit, deception"
+                },
+                "relation": "historical",
+                "cardId": "deception"
+              }
+            ]
+          },
+          {
+            "word": "recipere",
+            "language": "la",
+            "gloss": {
+              "ja": "取り戻す・受け取る",
+              "en": "take back, receive"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "receive",
+                "language": "en",
+                "gloss": {
+                  "ja": "受け取る・迎える",
+                  "en": "receive, welcome"
+                },
+                "relation": "historical",
+                "cardId": "receive"
+              },
+              {
+                "word": "reception",
+                "language": "en",
+                "gloss": {
+                  "ja": "受付・歓迎会・受信",
+                  "en": "reception, welcome"
+                },
+                "relation": "historical",
+                "cardId": "reception"
+              },
+              {
+                "word": "receptive",
+                "language": "en",
+                "gloss": {
+                  "ja": "受け入れやすい",
+                  "en": "open to ideas"
+                },
+                "relation": "historical",
+                "cardId": "receptive"
+              },
+              {
+                "word": "recipient",
+                "language": "en",
+                "gloss": {
+                  "ja": "受取人・受益者",
+                  "en": "receiver, beneficiary"
+                },
+                "relation": "historical",
+                "cardId": "recipient"
+              },
+              {
+                "word": "receipt",
+                "language": "en",
+                "gloss": {
+                  "ja": "領収書・受領",
+                  "en": "proof of payment, receiving"
+                },
+                "relation": "historical",
+                "cardId": "receipt"
+              }
+            ]
+          },
+          {
+            "word": "percipere",
+            "language": "la",
+            "gloss": {
+              "ja": "完全につかむ・理解する",
+              "en": "grasp thoroughly, perceive"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "perceive",
+                "language": "en",
+                "gloss": {
+                  "ja": "知覚する・捉える",
+                  "en": "notice, perceive"
+                },
+                "relation": "historical",
+                "cardId": "perceive"
+              },
+              {
+                "word": "perception",
+                "language": "en",
+                "gloss": {
+                  "ja": "知覚・認識",
+                  "en": "awareness, perception"
+                },
+                "relation": "historical",
+                "cardId": "perception"
+              },
+              {
+                "word": "perceptive",
+                "language": "en",
+                "gloss": {
+                  "ja": "洞察力のある",
+                  "en": "insightful"
+                },
+                "relation": "historical",
+                "cardId": "perceptive"
+              }
+            ]
+          },
+          {
+            "word": "intercipere",
+            "language": "la",
+            "gloss": {
+              "ja": "途中で奪う",
+              "en": "seize in passing"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "intercept",
+                "language": "en",
+                "gloss": {
+                  "ja": "途中で捕らえる・傍受する",
+                  "en": "stop in transit, intercept"
+                },
+                "relation": "historical",
+                "cardId": "intercept"
+              },
+              {
+                "word": "interception",
+                "language": "en",
+                "gloss": {
+                  "ja": "捕捉・傍受",
+                  "en": "seizing in transit"
+                },
+                "relation": "historical",
+                "cardId": "interception"
+              }
+            ]
+          },
+          {
+            "word": "suscipere",
+            "language": "la",
+            "gloss": {
+              "ja": "下から取り上げる・受け入れる",
+              "en": "take up, receive"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "susceptible",
+                "language": "en",
+                "gloss": {
+                  "ja": "影響を受けやすい",
+                  "en": "easily affected"
+                },
+                "relation": "historical",
+                "cardId": "susceptible",
+                "children": [
+                  {
+                    "word": "susceptibility",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "感受性・影響の受けやすさ",
+                      "en": "sensitivity, vulnerability"
+                    },
+                    "relation": "derivation",
+                    "cardId": "susceptibility"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "anticipāre",
+            "language": "la",
+            "gloss": {
+              "ja": "前もって取る",
+              "en": "take beforehand"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "anticipate",
+                "language": "en",
+                "gloss": {
+                  "ja": "予期する・先を見越す",
+                  "en": "expect, foresee"
+                },
+                "relation": "historical",
+                "cardId": "anticipate"
+              },
+              {
+                "word": "anticipation",
+                "language": "en",
+                "gloss": {
+                  "ja": "予期・期待",
+                  "en": "expectation"
+                },
+                "relation": "historical",
+                "cardId": "anticipation"
+              }
+            ]
+          },
+          {
+            "word": "particeps",
+            "language": "la",
+            "gloss": {
+              "ja": "分け前を取る者",
+              "en": "partaker, sharer"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "participāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "分け合う・参加する",
+                  "en": "share in, take part"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "participate",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "参加する",
+                      "en": "take part"
+                    },
+                    "relation": "historical",
+                    "cardId": "participate",
+                    "children": [
+                      {
+                        "word": "participatory",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "参加型の",
+                          "en": "involving participation"
+                        },
+                        "relation": "derivation",
+                        "cardId": "participatory"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "participation",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "参加・参画",
+                      "en": "taking part"
+                    },
+                    "relation": "historical",
+                    "cardId": "participation"
+                  },
+                  {
+                    "word": "participant",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "参加者",
+                      "en": "person taking part"
+                    },
+                    "relation": "historical",
+                    "cardId": "participant"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "occupāre",
+            "language": "la",
+            "gloss": {
+              "ja": "占有する・場所を取る",
+              "en": "seize, take possession"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "occupy",
+                "language": "en",
+                "gloss": {
+                  "ja": "占める・占有する",
+                  "en": "take up, occupy"
+                },
+                "relation": "historical",
+                "cardId": "occupy"
+              },
+              {
+                "word": "occupation",
+                "language": "en",
+                "gloss": {
+                  "ja": "職業・占領・占有",
+                  "en": "job, occupation"
+                },
+                "relation": "historical",
+                "cardId": "occupation",
+                "children": [
+                  {
+                    "word": "occupational",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "職業上の",
+                      "en": "work-related"
+                    },
+                    "relation": "derivation",
+                    "cardId": "occupational"
+                  }
+                ]
+              },
+              {
+                "word": "praeoccupāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "先に占める",
+                  "en": "seize beforehand"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "preoccupy",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "心を占める",
+                      "en": "absorb the attention"
+                    },
+                    "relation": "historical",
+                    "cardId": "preoccupy",
+                    "children": [
+                      {
+                        "word": "preoccupied",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "心を奪われた・上の空の",
+                          "en": "absorbed, distracted"
+                        },
+                        "relation": "derivation",
+                        "cardId": "preoccupied"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "preoccupation",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "没頭・関心事",
+                      "en": "absorption, concern"
+                    },
+                    "relation": "historical",
+                    "cardId": "preoccupation"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "「取る・つかむ・収める」から、捕獲、能力、受諾、例外、概念、欺瞞、受領、知覚、捕捉、感受性、予期、参加、占有などに意味が展開した。-cap-, -capt-, -cip-, -cept-, -ceive などはラテン語の語幹・分詞形およびフランス語などを介した借用の違いを反映する。anticipate・participate はラテン語からの借用または英語での逆成という説があり、preoccupy も英語内部での形成とラテン語・フランス語との関係が考えられるため、歴史的関係として示した。partake はラテン語 particeps の翻訳に関連する英語の複合語で、capere の直接の子孫ではないため除外した。中間形・借用経路は一部省略。",
+        "en": "Taking, grasping and holding developed into capture, capacity, acceptance, exception, conception, deception, reception, perception, interception, susceptibility, anticipation, participation and occupation. The forms -cap-, -capt-, -cip-, -cept- and -ceive reflect Latin stems, participles and borrowing routes including French. Anticipate and participate may be borrowings or English back-formations; preoccupy also has alternative accounts involving English formation and Latin or French. These are marked as historical relationships. Partake is related by translation of Latin particeps rather than direct descent from capere and is excluded. Some intermediate forms and borrowing routes are omitted."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: capture",
+          "url": "https://www.etymonline.com/word/capture"
+        },
+        {
+          "label": "Online Etymology Dictionary: captivate",
+          "url": "https://www.etymonline.com/word/captivate"
+        },
+        {
+          "label": "Online Etymology Dictionary: captivity",
+          "url": "https://www.etymonline.com/word/captivity"
+        },
+        {
+          "label": "Online Etymology Dictionary: capable",
+          "url": "https://www.etymonline.com/word/capable"
+        },
+        {
+          "label": "Online Etymology Dictionary: capacity",
+          "url": "https://www.etymonline.com/word/capacity"
+        },
+        {
+          "label": "Online Etymology Dictionary: incapable",
+          "url": "https://www.etymonline.com/word/incapable"
+        },
+        {
+          "label": "Online Etymology Dictionary: incapacity",
+          "url": "https://www.etymonline.com/word/incapacity"
+        },
+        {
+          "label": "Online Etymology Dictionary: acceptance",
+          "url": "https://www.etymonline.com/word/acceptance"
+        },
+        {
+          "label": "Online Etymology Dictionary: acceptable",
+          "url": "https://www.etymonline.com/word/acceptable"
+        },
+        {
+          "label": "Online Etymology Dictionary: exception",
+          "url": "https://www.etymonline.com/word/exception"
+        },
+        {
+          "label": "Online Etymology Dictionary: exceptional",
+          "url": "https://www.etymonline.com/word/exceptional"
+        },
+        {
+          "label": "Online Etymology Dictionary: concept",
+          "url": "https://www.etymonline.com/word/concept"
+        },
+        {
+          "label": "Online Etymology Dictionary: conception",
+          "url": "https://www.etymonline.com/word/conception"
+        },
+        {
+          "label": "Online Etymology Dictionary: misconception",
+          "url": "https://www.etymonline.com/word/misconception"
+        },
+        {
+          "label": "Online Etymology Dictionary: deception",
+          "url": "https://www.etymonline.com/word/deception"
+        },
+        {
+          "label": "Online Etymology Dictionary: receive",
+          "url": "https://www.etymonline.com/word/receive"
+        },
+        {
+          "label": "Online Etymology Dictionary: reception",
+          "url": "https://www.etymonline.com/word/reception"
+        },
+        {
+          "label": "Online Etymology Dictionary: recipient",
+          "url": "https://www.etymonline.com/word/recipient"
+        },
+        {
+          "label": "Online Etymology Dictionary: receipt",
+          "url": "https://www.etymonline.com/word/receipt"
+        },
+        {
+          "label": "Online Etymology Dictionary: perception",
+          "url": "https://www.etymonline.com/word/perception"
+        },
+        {
+          "label": "Online Etymology Dictionary: perceptive",
+          "url": "https://www.etymonline.com/word/perceptive"
+        },
+        {
+          "label": "Online Etymology Dictionary: interception",
+          "url": "https://www.etymonline.com/word/interception"
+        },
+        {
+          "label": "Online Etymology Dictionary: susceptibility",
+          "url": "https://www.etymonline.com/word/susceptibility"
+        },
+        {
+          "label": "Online Etymology Dictionary: anticipate",
+          "url": "https://www.etymonline.com/word/anticipate"
+        },
+        {
+          "label": "Online Etymology Dictionary: participate",
+          "url": "https://www.etymonline.com/word/participate"
+        },
+        {
+          "label": "Online Etymology Dictionary: participation",
+          "url": "https://www.etymonline.com/word/participation"
+        },
+        {
+          "label": "Online Etymology Dictionary: participatory",
+          "url": "https://www.etymonline.com/word/participatory"
+        },
+        {
+          "label": "Online Etymology Dictionary: occupy",
+          "url": "https://www.etymonline.com/word/occupy"
+        },
+        {
+          "label": "Online Etymology Dictionary: preoccupy",
+          "url": "https://www.etymonline.com/word/preoccupy"
+        },
+        {
+          "label": "Online Etymology Dictionary: preoccupation",
+          "url": "https://www.etymonline.com/word/preoccupation"
+        },
+        {
+          "label": "Online Etymology Dictionary: partake",
+          "url": "https://www.etymonline.com/word/partake"
+        }
+      ]
     }
   ]
 }
