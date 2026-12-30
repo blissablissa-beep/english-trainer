@@ -7,7 +7,7 @@ const APP_FILES = [
   "./",
   "./index.html",
   "./styles.css",
-  "./styles.css?v=2026-12-30-etym1",
+  "./styles.css?v=2026-12-30-etym2",
   "./app.js",
   "./app.js?v=2026-12-30-etym1",
   "./cards.json",

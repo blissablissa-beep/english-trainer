@@ -538,9 +538,19 @@ footer {
   color: var(--muted);
 }
 .etym-legend span { display: inline-flex; align-items: center; gap: 5px; }
-.etym-key { display: inline-block; width: 20px; border-top: 2px solid var(--gold); flex-shrink: 0; }
-.etym-key.historical { border-top-style: dashed; }
-.etym-key.derivation { border-color: var(--green); }
+/* Explicit-width gradient strokes avoid thin/vanishing dashed borders on mobile Safari. */
+.etym-tree { --etym-history-line: var(--terracotta); --etym-stroke: 2px; }
+html.dark .etym-tree { --etym-history-line: var(--gold); }
+.etym-key {
+  display: inline-block;
+  width: 24px;
+  height: var(--etym-stroke);
+  flex-shrink: 0;
+}
+.etym-key.historical {
+  background: repeating-linear-gradient(to right, var(--etym-history-line) 0 5px, transparent 5px 8px);
+}
+.etym-key.derivation { background: var(--green); }
 .etym-root, .etym-children { list-style: none; padding: 0; margin: 0; min-width: 0; }
 .etym-children { margin-left: 12px; }
 .etym-branch { position: relative; min-width: 0; }
@@ -551,7 +561,9 @@ footer {
   top: 0;
   bottom: 0;
   left: 0;
-  border-left: 1.5px dashed var(--gold);
+  width: var(--etym-stroke);
+  background: repeating-linear-gradient(to bottom, var(--etym-history-line) 0 5px, transparent 5px 8px);
+  pointer-events: none;
 }
 .etym-children > .etym-branch::after {
   content: "";
@@ -559,11 +571,13 @@ footer {
   top: 19px;
   left: 0;
   width: 15px;
-  border-top: 1.5px dashed var(--gold);
+  height: var(--etym-stroke);
+  background: repeating-linear-gradient(to right, var(--etym-history-line) 0 5px, transparent 5px 8px);
+  pointer-events: none;
 }
-.etym-children > .etym-branch:last-child::before { bottom: auto; height: 19px; }
+.etym-children > .etym-branch:last-child::before { bottom: auto; height: calc(19px + var(--etym-stroke)); }
 .etym-children > .etym-branch.derivation::before,
-.etym-children > .etym-branch.derivation::after { border-style: solid; border-color: var(--green); }
+.etym-children > .etym-branch.derivation::after { background: var(--green); }
 .etym-node {
   display: flex;
   flex-wrap: wrap;
