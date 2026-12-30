@@ -1849,6 +1849,618 @@
           "url": "https://www.etymonline.com/word/incessant"
         }
       ]
+    },
+    {
+      "id": "latin-tenere",
+      "root": {
+        "word": "tenēre",
+        "language": "la",
+        "gloss": {
+          "ja": "保つ・つかむ",
+          "en": "hold, grasp, keep"
+        },
+        "children": [
+          {
+            "word": "tenet",
+            "language": "la",
+            "gloss": {
+              "ja": "彼・彼女は保持する",
+              "en": "he or she holds"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "tenet",
+                "language": "en",
+                "gloss": {
+                  "ja": "信条・基本原理",
+                  "en": "fundamental belief"
+                },
+                "relation": "historical",
+                "cardId": "tenet"
+              }
+            ]
+          },
+          {
+            "word": "tenāx",
+            "language": "la",
+            "gloss": {
+              "ja": "しっかり保持する・堅固な",
+              "en": "holding fast, steadfast"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "tenacious",
+                "language": "en",
+                "gloss": {
+                  "ja": "粘り強い・固く保持する",
+                  "en": "persistent, holding fast"
+                },
+                "relation": "historical",
+                "cardId": "tenacious"
+              },
+              {
+                "word": "tenacity",
+                "language": "en",
+                "gloss": {
+                  "ja": "粘り強さ",
+                  "en": "persistence"
+                },
+                "relation": "historical",
+                "cardId": "tenacity"
+              }
+            ]
+          },
+          {
+            "word": "tenir",
+            "language": "fr",
+            "gloss": {
+              "ja": "保つ・所有する",
+              "en": "hold, possess"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "tenant",
+                "language": "en",
+                "gloss": {
+                  "ja": "賃借人・借地人",
+                  "en": "renter, leaseholder"
+                },
+                "relation": "historical",
+                "cardId": "tenant"
+              },
+              {
+                "word": "tenure",
+                "language": "en",
+                "gloss": {
+                  "ja": "在任期間・保有権",
+                  "en": "term of office, holding"
+                },
+                "relation": "historical",
+                "cardId": "tenure"
+              },
+              {
+                "word": "tenable",
+                "language": "en",
+                "gloss": {
+                  "ja": "擁護可能な・成り立つ",
+                  "en": "defensible, maintainable"
+                },
+                "relation": "historical",
+                "cardId": "tenable",
+                "children": [
+                  {
+                    "word": "untenable",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "擁護できない・維持不能な",
+                      "en": "indefensible, untenable"
+                    },
+                    "relation": "derivation",
+                    "cardId": "untenable"
+                  }
+                ]
+              },
+              {
+                "word": "entretenir",
+                "language": "fr",
+                "gloss": {
+                  "ja": "一緒に保つ・支える",
+                  "en": "hold together, sustain"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "entertain",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "楽しませる・考えを抱く",
+                      "en": "amuse, consider"
+                    },
+                    "relation": "historical",
+                    "cardId": "entertain",
+                    "children": [
+                      {
+                        "word": "entertainment",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "娯楽・接待",
+                          "en": "amusement, hospitality"
+                        },
+                        "relation": "derivation",
+                        "cardId": "entertainment"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "tenementum",
+            "language": "la",
+            "gloss": {
+              "ja": "保有地・保有財産",
+              "en": "holding, estate"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "tenement",
+                "language": "en",
+                "gloss": {
+                  "ja": "集合住宅・保有不動産",
+                  "en": "tenement, property"
+                },
+                "relation": "historical",
+                "cardId": "tenement"
+              }
+            ]
+          },
+          {
+            "word": "retinēre",
+            "language": "la",
+            "gloss": {
+              "ja": "引き留める・保持する",
+              "en": "hold back, retain"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "retain",
+                "language": "en",
+                "gloss": {
+                  "ja": "保持する・留める",
+                  "en": "keep, retain"
+                },
+                "relation": "historical",
+                "cardId": "retain"
+              },
+              {
+                "word": "retention",
+                "language": "en",
+                "gloss": {
+                  "ja": "保持・定着",
+                  "en": "retaining, retention"
+                },
+                "relation": "historical",
+                "cardId": "retention"
+              }
+            ]
+          },
+          {
+            "word": "dētinēre",
+            "language": "la",
+            "gloss": {
+              "ja": "引き留める・拘束する",
+              "en": "hold back, detain"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "detain",
+                "language": "en",
+                "gloss": {
+                  "ja": "拘束する・引き留める",
+                  "en": "detain, delay"
+                },
+                "relation": "historical",
+                "cardId": "detain"
+              },
+              {
+                "word": "detention",
+                "language": "en",
+                "gloss": {
+                  "ja": "拘束・留置",
+                  "en": "confinement, detention"
+                },
+                "relation": "historical",
+                "cardId": "detention"
+              }
+            ]
+          },
+          {
+            "word": "continēre",
+            "language": "la",
+            "gloss": {
+              "ja": "一緒に保つ・内に収める",
+              "en": "hold together, enclose"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "contain",
+                "language": "en",
+                "gloss": {
+                  "ja": "含む・封じ込める",
+                  "en": "include, restrain"
+                },
+                "relation": "historical",
+                "cardId": "contain",
+                "children": [
+                  {
+                    "word": "container",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "容器・コンテナ",
+                      "en": "receptacle"
+                    },
+                    "relation": "derivation",
+                    "cardId": "container"
+                  },
+                  {
+                    "word": "containment",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "封じ込め・抑制",
+                      "en": "confinement, control"
+                    },
+                    "relation": "derivation",
+                    "cardId": "containment"
+                  }
+                ]
+              },
+              {
+                "word": "content",
+                "language": "en",
+                "gloss": {
+                  "ja": "満足した・内容",
+                  "en": "satisfied; contents"
+                },
+                "relation": "historical",
+                "cardId": "content"
+              }
+            ]
+          },
+          {
+            "word": "manū tenēre",
+            "language": "la",
+            "gloss": {
+              "ja": "手に保つ",
+              "en": "hold in the hand"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "maintenir",
+                "language": "fr",
+                "gloss": {
+                  "ja": "保つ・支える",
+                  "en": "maintain, uphold"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "maintain",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "維持する・主張する",
+                      "en": "keep up, assert"
+                    },
+                    "relation": "historical",
+                    "cardId": "maintain"
+                  },
+                  {
+                    "word": "maintenance",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "維持・保守・扶養",
+                      "en": "upkeep, support"
+                    },
+                    "relation": "historical",
+                    "cardId": "maintenance"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "sustinēre",
+            "language": "la",
+            "gloss": {
+              "ja": "下から支える・耐える",
+              "en": "hold up, endure"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "sustain",
+                "language": "en",
+                "gloss": {
+                  "ja": "支える・持続させる",
+                  "en": "support, maintain"
+                },
+                "relation": "historical",
+                "cardId": "sustain",
+                "children": [
+                  {
+                    "word": "sustainable",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "持続可能な",
+                      "en": "able to be maintained"
+                    },
+                    "relation": "derivation",
+                    "cardId": "sustainable",
+                    "children": [
+                      {
+                        "word": "sustainability",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "持続可能性",
+                          "en": "ability to be sustained"
+                        },
+                        "relation": "derivation",
+                        "cardId": "sustainability"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "sustenance",
+                "language": "en",
+                "gloss": {
+                  "ja": "生計・栄養",
+                  "en": "means of support, nourishment"
+                },
+                "relation": "historical",
+                "cardId": "sustenance"
+              }
+            ]
+          },
+          {
+            "word": "abstinēre",
+            "language": "la",
+            "gloss": {
+              "ja": "自らを引き留める",
+              "en": "hold back, refrain"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "abstain",
+                "language": "en",
+                "gloss": {
+                  "ja": "控える・棄権する",
+                  "en": "refrain, abstain"
+                },
+                "relation": "historical",
+                "cardId": "abstain"
+              },
+              {
+                "word": "abstention",
+                "language": "en",
+                "gloss": {
+                  "ja": "自制・棄権",
+                  "en": "refraining, non-voting"
+                },
+                "relation": "historical",
+                "cardId": "abstention"
+              }
+            ]
+          },
+          {
+            "word": "obtinēre",
+            "language": "la",
+            "gloss": {
+              "ja": "しっかり保持する・獲得する",
+              "en": "hold fast, acquire"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "obtain",
+                "language": "en",
+                "gloss": {
+                  "ja": "得る・取得する",
+                  "en": "acquire"
+                },
+                "relation": "historical",
+                "cardId": "obtain",
+                "children": [
+                  {
+                    "word": "obtainable",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "取得可能な",
+                      "en": "possible to obtain"
+                    },
+                    "relation": "derivation",
+                    "cardId": "obtainable"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "pertinēre",
+            "language": "la",
+            "gloss": {
+              "ja": "関係する・属する",
+              "en": "relate, concern"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "pertain",
+                "language": "en",
+                "gloss": {
+                  "ja": "関係する・属する",
+                  "en": "relate to"
+                },
+                "relation": "historical",
+                "cardId": "pertain"
+              },
+              {
+                "word": "pertinent",
+                "language": "en",
+                "gloss": {
+                  "ja": "関連する・的を射た",
+                  "en": "relevant, apposite"
+                },
+                "relation": "historical",
+                "cardId": "pertinent"
+              },
+              {
+                "word": "pertinence",
+                "language": "en",
+                "gloss": {
+                  "ja": "関連性・的確さ",
+                  "en": "relevance"
+                },
+                "relation": "historical",
+                "cardId": "pertinence"
+              },
+              {
+                "word": "impertinēns",
+                "language": "la",
+                "gloss": {
+                  "ja": "関係のない・不適切な",
+                  "en": "irrelevant, inappropriate"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "impertinent",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "無礼な・出過ぎた",
+                      "en": "rude, presumptuous"
+                    },
+                    "relation": "historical",
+                    "cardId": "impertinent"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "「保つ・つかむ」から、信条・所有・拘束・包含・維持・支援・自制・獲得・関連性などへと意味が広がった。tenir・maintenir・entretenir はフランス語を介した語形成を示す。pertinence はフランス語からの借用または英語の pertinent からの派生という説があり、確定的な英語内部の形成とは区別した。impertinent は「関係のない」から「出過ぎた・無礼な」へ変化した。tendere（伸ばす）などはさらに古い共通祖先を持つが、tenēre の直接の語族ではないため本図から除外。借用経路・中間形は一部省略。",
+        "en": "Holding and grasping developed into belief, possession, restraint, containment, maintenance, support, abstention, acquisition and relevance. French tenir, maintenir and entretenir show French-mediated formations. Pertinence may derive from French or from English pertinent, so it is not marked as an unequivocal English formation. Impertinent shifted from irrelevant to presumptuous or rude. Tendere (stretch) shares an older ancestor but is not directly descended from tenēre; its family is excluded. Some borrowing routes and intermediate forms are omitted."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: tenet",
+          "url": "https://www.etymonline.com/word/tenet"
+        },
+        {
+          "label": "Online Etymology Dictionary: tenacious",
+          "url": "https://www.etymonline.com/word/tenacious"
+        },
+        {
+          "label": "Online Etymology Dictionary: tenacity",
+          "url": "https://www.etymonline.com/word/tenacity"
+        },
+        {
+          "label": "Online Etymology Dictionary: tenant",
+          "url": "https://www.etymonline.com/word/tenant"
+        },
+        {
+          "label": "Online Etymology Dictionary: tenure",
+          "url": "https://www.etymonline.com/word/tenure"
+        },
+        {
+          "label": "Online Etymology Dictionary: tenement",
+          "url": "https://www.etymonline.com/word/tenement"
+        },
+        {
+          "label": "Online Etymology Dictionary: tenable",
+          "url": "https://www.etymonline.com/word/tenable"
+        },
+        {
+          "label": "Online Etymology Dictionary: retain",
+          "url": "https://www.etymonline.com/word/retain"
+        },
+        {
+          "label": "Online Etymology Dictionary: retention",
+          "url": "https://www.etymonline.com/word/retention"
+        },
+        {
+          "label": "Online Etymology Dictionary: detain",
+          "url": "https://www.etymonline.com/word/detain"
+        },
+        {
+          "label": "Online Etymology Dictionary: contain",
+          "url": "https://www.etymonline.com/word/contain"
+        },
+        {
+          "label": "Online Etymology Dictionary: content",
+          "url": "https://www.etymonline.com/word/content"
+        },
+        {
+          "label": "Online Etymology Dictionary: maintenance",
+          "url": "https://www.etymonline.com/word/maintenance"
+        },
+        {
+          "label": "Online Etymology Dictionary: maintain",
+          "url": "https://www.etymonline.com/word/maintain"
+        },
+        {
+          "label": "Online Etymology Dictionary: sustain",
+          "url": "https://www.etymonline.com/word/sustain"
+        },
+        {
+          "label": "Online Etymology Dictionary: sustenance",
+          "url": "https://www.etymonline.com/word/sustenance"
+        },
+        {
+          "label": "Online Etymology Dictionary: abstain",
+          "url": "https://www.etymonline.com/word/abstain"
+        },
+        {
+          "label": "Online Etymology Dictionary: abstention",
+          "url": "https://www.etymonline.com/word/abstention"
+        },
+        {
+          "label": "Online Etymology Dictionary: obtain",
+          "url": "https://www.etymonline.com/word/obtain"
+        },
+        {
+          "label": "Online Etymology Dictionary: entertain",
+          "url": "https://www.etymonline.com/word/entertain"
+        },
+        {
+          "label": "Online Etymology Dictionary: entertainment",
+          "url": "https://www.etymonline.com/word/entertainment"
+        },
+        {
+          "label": "Online Etymology Dictionary: pertain",
+          "url": "https://www.etymonline.com/word/pertain"
+        },
+        {
+          "label": "Online Etymology Dictionary: pertinence",
+          "url": "https://www.etymonline.com/word/pertinence"
+        },
+        {
+          "label": "Online Etymology Dictionary: impertinent",
+          "url": "https://www.etymonline.com/word/impertinent"
+        }
+      ]
     }
   ]
 }
