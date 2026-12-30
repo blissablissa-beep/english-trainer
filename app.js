@@ -4,7 +4,7 @@
 // Constants
 // ==================================================
 
-const CARDS_VERSION = "2026-12-30-1";
+const CARDS_VERSION = "2026-12-31-1";
 
 const STORAGE = {
   language: "et_language",
@@ -199,7 +199,8 @@ const CARD_FILES = [
   "./data/cards53.json",
   "./data/cards54.json",
   "./data/cards55.json",
-  "./data/cards56.json"
+  "./data/cards56.json",
+  "./data/cards57.json"
 ];
 
 // Separate, optional etymology data. Add another file here when a shard grows.
