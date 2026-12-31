@@ -201,7 +201,8 @@ const CARD_FILES = [
   "./data/cards55.json",
   "./data/cards56.json",
   "./data/cards57.json",
-  "./data/cards58.json"
+  "./data/cards58.json",
+  "./data/cards59.json"
 ];
 
 // Separate, optional etymology data. Add another file here when a shard grows.
