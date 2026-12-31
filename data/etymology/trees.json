@@ -4820,6 +4820,1107 @@
           "url": "https://www.etymonline.com/word/entreat"
         }
       ]
+    },
+    {
+      "id": "latin-ponere",
+      "root": {
+        "word": "pōnere / pausāre",
+        "language": "la",
+        "gloss": {
+          "ja": "別語源の二系統（フランス語で意味が合流）",
+          "en": "Two distinct origins that converged semantically in French"
+        },
+        "children": [
+          {
+            "word": "pōnere",
+            "language": "la",
+            "gloss": {
+              "ja": "置く・配置する（直接の語族）",
+              "en": "put, place (direct family)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "positus",
+                "language": "la",
+                "gloss": {
+                  "ja": "置かれた（過去分詞）",
+                  "en": "placed (past participle)"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "posit",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "仮定する・前提を提示する",
+                      "en": "posit; postulate"
+                    },
+                    "relation": "historical",
+                    "cardId": "posit"
+                  },
+                  {
+                    "word": "positiō",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "配置・位置",
+                      "en": "placing; position"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "position",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "位置・地位・立場",
+                          "en": "position; stance"
+                        },
+                        "relation": "historical",
+                        "cardId": "position"
+                      },
+                      {
+                        "word": "juxtaposition",
+                        "language": "fr",
+                        "gloss": {
+                          "ja": "隣への配置（juxta ＋ position）",
+                          "en": "placing side by side (juxta + position)"
+                        },
+                        "relation": "historical",
+                        "children": [
+                          {
+                            "word": "juxtaposition",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "並置・対比",
+                              "en": "juxtaposition"
+                            },
+                            "relation": "historical",
+                            "cardId": "juxtaposition",
+                            "children": [
+                              {
+                                "word": "juxtapose",
+                                "language": "en",
+                                "gloss": {
+                                  "ja": "並置する（逆成または仏語由来）",
+                                  "en": "juxtapose (back-formation or French loan)"
+                                },
+                                "relation": "historical",
+                                "cardId": "juxtapose"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "positīvus",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "定められた・肯定的な",
+                      "en": "laid down; affirmative"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "positive",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "前向きな・肯定的な・陽性の",
+                          "en": "positive"
+                        },
+                        "relation": "historical",
+                        "cardId": "positive"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "positūra",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "姿勢・位置",
+                      "en": "position; posture"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "posture",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "姿勢・態度",
+                          "en": "posture"
+                        },
+                        "relation": "historical",
+                        "cardId": "posture"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "compōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "共に置く・構成する",
+                  "en": "put together; arrange"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "compound",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "混合物・複合の・悪化させる",
+                      "en": "compound; combine; worsen"
+                    },
+                    "relation": "historical",
+                    "cardId": "compound"
+                  },
+                  {
+                    "word": "component",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "構成要素・部品",
+                      "en": "component"
+                    },
+                    "relation": "historical",
+                    "cardId": "component"
+                  },
+                  {
+                    "word": "composite",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "複合の・複合材料",
+                      "en": "composite"
+                    },
+                    "relation": "historical",
+                    "cardId": "composite"
+                  },
+                  {
+                    "word": "composition",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "構成・組成・楽曲",
+                      "en": "composition"
+                    },
+                    "relation": "historical",
+                    "cardId": "composition",
+                    "children": [
+                      {
+                        "word": "decomposition",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "分解・腐敗",
+                          "en": "decomposition"
+                        },
+                        "relation": "derivation",
+                        "cardId": "decomposition"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "prōpōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "前に置く・提示する",
+                  "en": "put forward"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "proponent",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "提唱者・支持者",
+                      "en": "proponent"
+                    },
+                    "relation": "historical",
+                    "cardId": "proponent"
+                  },
+                  {
+                    "word": "proposition",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "命題・提案",
+                      "en": "proposition"
+                    },
+                    "relation": "historical",
+                    "cardId": "proposition"
+                  }
+                ]
+              },
+              {
+                "word": "oppōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "向かいに置く・反対する",
+                  "en": "set against"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "opponent",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "対戦相手・反対者",
+                      "en": "opponent"
+                    },
+                    "relation": "historical",
+                    "cardId": "opponent"
+                  },
+                  {
+                    "word": "opposition",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "反対・野党",
+                      "en": "opposition"
+                    },
+                    "relation": "historical",
+                    "cardId": "opposition"
+                  },
+                  {
+                    "word": "opposite",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "反対の・向かいの",
+                      "en": "opposite"
+                    },
+                    "relation": "historical",
+                    "cardId": "opposite"
+                  }
+                ]
+              },
+              {
+                "word": "suppōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "下に置く・前提とする",
+                  "en": "put under; suppose"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "supposition",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "仮定・推測",
+                      "en": "supposition"
+                    },
+                    "relation": "historical",
+                    "cardId": "supposition"
+                  },
+                  {
+                    "word": "suposer",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "仮定する（poser の影響）",
+                      "en": "suppose (influenced by poser)"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "suppose",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "〜と思う・仮定する",
+                          "en": "suppose"
+                        },
+                        "relation": "historical",
+                        "cardId": "suppose",
+                        "children": [
+                          {
+                            "word": "supposedly",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "〜だとされる",
+                              "en": "supposedly"
+                            },
+                            "relation": "derivation",
+                            "cardId": "supposedly"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "dispōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "分けて置く・整える",
+                  "en": "arrange; distribute"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "disposition",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "気質・性向・処分",
+                      "en": "disposition"
+                    },
+                    "relation": "historical",
+                    "cardId": "disposition",
+                    "children": [
+                      {
+                        "word": "predisposition",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "素因・傾向",
+                          "en": "predisposition"
+                        },
+                        "relation": "derivation",
+                        "cardId": "predisposition",
+                        "children": [
+                          {
+                            "word": "predispose",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "素因を与える（逆成または仏語由来）",
+                              "en": "predispose (back-formation or French loan)"
+                            },
+                            "relation": "historical",
+                            "cardId": "predispose"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "indisposed",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "気分がすぐれない・気が進まない",
+                      "en": "indisposed"
+                    },
+                    "relation": "historical",
+                    "cardId": "indisposed"
+                  },
+                  {
+                    "word": "disposer",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "配置する（poser の影響）",
+                      "en": "arrange (influenced by poser)"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "dispose",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "配置する・処分する",
+                          "en": "dispose"
+                        },
+                        "relation": "historical",
+                        "cardId": "dispose",
+                        "children": [
+                          {
+                            "word": "disposal",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "処分・廃棄",
+                              "en": "disposal"
+                            },
+                            "relation": "derivation",
+                            "cardId": "disposal"
+                          },
+                          {
+                            "word": "disposable",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "使い捨ての・可処分の",
+                              "en": "disposable"
+                            },
+                            "relation": "derivation",
+                            "cardId": "disposable"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "expōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "外に置く・説明する",
+                  "en": "set forth; explain"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "exposition",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "解説・博覧会",
+                      "en": "exposition"
+                    },
+                    "relation": "historical",
+                    "cardId": "exposition"
+                  },
+                  {
+                    "word": "exponent",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "指数・提唱者",
+                      "en": "exponent"
+                    },
+                    "relation": "historical",
+                    "cardId": "exponent",
+                    "children": [
+                      {
+                        "word": "exponential",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "指数関数的な",
+                          "en": "exponential"
+                        },
+                        "relation": "derivation",
+                        "cardId": "exponential"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "espondre",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "詳しく説明する",
+                      "en": "explain"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "expound",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "詳説する・説く",
+                          "en": "expound"
+                        },
+                        "relation": "historical",
+                        "cardId": "expound"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "exposer",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "さらす（poser の影響）",
+                      "en": "expose (influenced by poser)"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "expose",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "さらす・暴露する",
+                          "en": "expose"
+                        },
+                        "relation": "historical",
+                        "cardId": "expose",
+                        "children": [
+                          {
+                            "word": "exposure",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "曝露・露出",
+                              "en": "exposure"
+                            },
+                            "relation": "derivation",
+                            "cardId": "exposure"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "impōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "上に置く・課す",
+                  "en": "put upon; impose"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "imposition",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "賦課・押し付け",
+                      "en": "imposition"
+                    },
+                    "relation": "historical",
+                    "cardId": "imposition"
+                  },
+                  {
+                    "word": "impostor",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "欺く者（後期ラテン語）",
+                      "en": "deceiver (Late Latin)"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "imposter",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "詐欺師・なりすまし（impostor も可）",
+                          "en": "imposter; impostor"
+                        },
+                        "relation": "historical",
+                        "cardId": "imposter"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "dēpōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "下に置く・預ける",
+                  "en": "lay down; deposit"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "deposit",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "預金・堆積物・預ける",
+                      "en": "deposit"
+                    },
+                    "relation": "historical",
+                    "cardId": "deposit"
+                  },
+                  {
+                    "word": "deposition",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "宣誓証言・堆積・成膜",
+                      "en": "deposition"
+                    },
+                    "relation": "historical",
+                    "cardId": "deposition"
+                  },
+                  {
+                    "word": "deponent",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "宣誓証言者・異相動詞",
+                      "en": "deponent"
+                    },
+                    "relation": "historical",
+                    "cardId": "deponent"
+                  }
+                ]
+              },
+              {
+                "word": "repōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "元に置く・保管する",
+                  "en": "put back; store"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "repository",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "保管庫・リポジトリ",
+                      "en": "repository"
+                    },
+                    "relation": "historical",
+                    "cardId": "repository"
+                  }
+                ]
+              },
+              {
+                "word": "trānspōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "別の場所へ置く",
+                  "en": "place across; transpose"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "transpose",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "転置する・移調する（仏語の影響も）",
+                      "en": "transpose (also via French)"
+                    },
+                    "relation": "historical",
+                    "cardId": "transpose"
+                  }
+                ]
+              },
+              {
+                "word": "praepōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "前に置く",
+                  "en": "put before"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "preposition",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "前置詞",
+                      "en": "preposition"
+                    },
+                    "relation": "historical",
+                    "cardId": "preposition"
+                  }
+                ]
+              },
+              {
+                "word": "postpōnere",
+                "language": "la",
+                "gloss": {
+                  "ja": "後に置く",
+                  "en": "put after"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "postpone",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "延期する",
+                      "en": "postpone"
+                    },
+                    "relation": "historical",
+                    "cardId": "postpone",
+                    "children": [
+                      {
+                        "word": "postponement",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "延期",
+                          "en": "postponement"
+                        },
+                        "relation": "derivation",
+                        "cardId": "postponement"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "pausāre",
+            "language": "la",
+            "gloss": {
+              "ja": "休止する・休止させる（別起源）",
+              "en": "rest; cause to rest (distinct origin)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "poser",
+                "language": "fr",
+                "gloss": {
+                  "ja": "置く・配置する（pōnere の意味的影響）",
+                  "en": "put, place (semantic influence of pōnere)"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "pose",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "ポーズを取る・問題を提起する",
+                      "en": "pose"
+                    },
+                    "relation": "historical",
+                    "cardId": "pose"
+                  },
+                  {
+                    "word": "composer",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "共に置く（compōnere の意味的影響）",
+                      "en": "put together (semantic influence of compōnere)"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "compose",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "作曲する・構成する",
+                          "en": "compose"
+                        },
+                        "relation": "historical",
+                        "cardId": "compose",
+                        "children": [
+                          {
+                            "word": "composer",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "作曲家",
+                              "en": "composer"
+                            },
+                            "relation": "derivation",
+                            "cardId": "composer"
+                          },
+                          {
+                            "word": "composure",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "平静・落ち着き",
+                              "en": "composure"
+                            },
+                            "relation": "derivation",
+                            "cardId": "composure"
+                          },
+                          {
+                            "word": "decompose",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "分解する・腐敗する",
+                              "en": "decompose"
+                            },
+                            "relation": "derivation",
+                            "cardId": "decompose"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "proposer",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "前に置く（prōpōnere に対応）",
+                      "en": "put forward (counterpart of prōpōnere)"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "propose",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "提案する・求婚する",
+                          "en": "propose"
+                        },
+                        "relation": "historical",
+                        "cardId": "propose",
+                        "children": [
+                          {
+                            "word": "proposal",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "提案・求婚",
+                              "en": "proposal"
+                            },
+                            "relation": "derivation",
+                            "cardId": "proposal"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "porposer",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "前に置く（prōpōnere に対応）",
+                      "en": "put forward (counterpart of prōpōnere)"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "porpos",
+                        "language": "fr",
+                        "gloss": {
+                          "ja": "意図・目的",
+                          "en": "aim; intention"
+                        },
+                        "relation": "historical",
+                        "children": [
+                          {
+                            "word": "purpose",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "目的・意図",
+                              "en": "purpose"
+                            },
+                            "relation": "historical",
+                            "cardId": "purpose",
+                            "children": [
+                              {
+                                "word": "purposeless",
+                                "language": "en",
+                                "gloss": {
+                                  "ja": "目的のない",
+                                  "en": "purposeless"
+                                },
+                                "relation": "derivation",
+                                "cardId": "purposeless"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "oposer",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "反対する（oppōnere の意味と合流）",
+                      "en": "oppose (semantic convergence with oppōnere)"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "oppose",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "反対する",
+                          "en": "oppose"
+                        },
+                        "relation": "historical",
+                        "cardId": "oppose"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "imposer",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "課す（impōnere に対応）",
+                      "en": "impose (counterpart of impōnere)"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "impose",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "課す・押し付ける",
+                          "en": "impose"
+                        },
+                        "relation": "historical",
+                        "cardId": "impose",
+                        "children": [
+                          {
+                            "word": "imposing",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "堂々とした・威厳のある",
+                              "en": "imposing"
+                            },
+                            "relation": "derivation",
+                            "cardId": "imposing"
+                          },
+                          {
+                            "word": "superimpose",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "重ね合わせる",
+                              "en": "superimpose"
+                            },
+                            "relation": "derivation",
+                            "cardId": "superimpose"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "deposer",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "退ける（dēpōnere に対応）",
+                      "en": "remove (counterpart of dēpōnere)"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "depose",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "退位させる・宣誓証言する",
+                          "en": "depose"
+                        },
+                        "relation": "historical",
+                        "cardId": "depose"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "本図は pōnere（置く）と pausāre（休止する）の二つの独立した語源を一つの学習図に収めたもの。最上段は共通祖語ではなく便宜的な見出し。後期ラテン語 pausāre 由来の仏語 poser は、pōnere の意味と合流した。compose・propose・oppose・impose・depose・purpose は poser 系の枝に、composition・proposition・opposition・imposition・deposition は pōnere 系の枝に示す。expose・dispose・suppose・transpose には仏語での形の変化や意味的影響もある。点線は歴史的な関連、実線は英語内部の語形成。借用経路・中間形は一部省略し、複数説のある語は点線で示した。compound は組み合わせる意味の語義に限る。句・イディオムは対象外。",
+        "en": "This learning tree brings together two distinct origins, pōnere (put, place) and pausāre (rest, cause to rest). The top node is a grouping header, not a common ancestor. French poser, from Late Latin pausāre, acquired the sense of pōnere. Compose, propose, oppose, impose, depose and purpose are shown on the poser branch, whereas composition, proposition, opposition, imposition and deposition are on the pōnere branch. Expose, dispose, suppose and transpose also show French form or semantic influence. Dashed lines indicate historical relationships; solid lines indicate word formation within English. Some intermediate forms and possible alternative routes are simplified. Compound refers here to the combination senses, not the separate enclosure word. Phrases and idioms are excluded."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: position",
+          "url": "https://www.etymonline.com/word/position"
+        },
+        {
+          "label": "Online Etymology Dictionary: pose",
+          "url": "https://www.etymonline.com/word/pose"
+        },
+        {
+          "label": "Online Etymology Dictionary: compose",
+          "url": "https://www.etymonline.com/word/compose"
+        },
+        {
+          "label": "Online Etymology Dictionary: composition",
+          "url": "https://www.etymonline.com/word/composition"
+        },
+        {
+          "label": "Online Etymology Dictionary: compound",
+          "url": "https://www.etymonline.com/word/compound"
+        },
+        {
+          "label": "Online Etymology Dictionary: composer",
+          "url": "https://www.etymonline.com/word/composer"
+        },
+        {
+          "label": "Online Etymology Dictionary: composure",
+          "url": "https://www.etymonline.com/word/composure"
+        },
+        {
+          "label": "Online Etymology Dictionary: decompose",
+          "url": "https://www.etymonline.com/word/decompose"
+        },
+        {
+          "label": "Online Etymology Dictionary: decomposition",
+          "url": "https://www.etymonline.com/word/decomposition"
+        },
+        {
+          "label": "Online Etymology Dictionary: purpose",
+          "url": "https://www.etymonline.com/word/purpose"
+        },
+        {
+          "label": "Online Etymology Dictionary: propose",
+          "url": "https://www.etymonline.com/word/propose"
+        },
+        {
+          "label": "Online Etymology Dictionary: oppose",
+          "url": "https://www.etymonline.com/word/oppose"
+        },
+        {
+          "label": "Online Etymology Dictionary: impose",
+          "url": "https://www.etymonline.com/word/impose"
+        },
+        {
+          "label": "Online Etymology Dictionary: depose",
+          "url": "https://www.etymonline.com/word/depose"
+        },
+        {
+          "label": "Online Etymology Dictionary: disposition",
+          "url": "https://www.etymonline.com/word/disposition"
+        },
+        {
+          "label": "Online Etymology Dictionary: dispose",
+          "url": "https://www.etymonline.com/word/dispose"
+        },
+        {
+          "label": "Online Etymology Dictionary: predispose",
+          "url": "https://www.etymonline.com/word/predispose"
+        },
+        {
+          "label": "Online Etymology Dictionary: predisposition",
+          "url": "https://www.etymonline.com/word/predisposition"
+        },
+        {
+          "label": "Online Etymology Dictionary: indisposed",
+          "url": "https://www.etymonline.com/word/indisposed"
+        },
+        {
+          "label": "Online Etymology Dictionary: suppose",
+          "url": "https://www.etymonline.com/word/suppose"
+        },
+        {
+          "label": "Online Etymology Dictionary: expose",
+          "url": "https://www.etymonline.com/word/expose"
+        },
+        {
+          "label": "Online Etymology Dictionary: exponent",
+          "url": "https://www.etymonline.com/word/exponent"
+        },
+        {
+          "label": "Online Etymology Dictionary: expound",
+          "url": "https://www.etymonline.com/word/expound"
+        },
+        {
+          "label": "Online Etymology Dictionary: posture",
+          "url": "https://www.etymonline.com/word/posture"
+        },
+        {
+          "label": "Online Etymology Dictionary: positive",
+          "url": "https://www.etymonline.com/word/positive"
+        },
+        {
+          "label": "Online Etymology Dictionary: posit",
+          "url": "https://www.etymonline.com/word/posit"
+        },
+        {
+          "label": "Online Etymology Dictionary: deposition",
+          "url": "https://www.etymonline.com/word/deposition"
+        },
+        {
+          "label": "Online Etymology Dictionary: deponent",
+          "url": "https://www.etymonline.com/word/deponent"
+        },
+        {
+          "label": "Online Etymology Dictionary: impostor",
+          "url": "https://www.etymonline.com/word/impostor"
+        },
+        {
+          "label": "Online Etymology Dictionary: repository",
+          "url": "https://www.etymonline.com/word/repository"
+        },
+        {
+          "label": "Online Etymology Dictionary: transpose",
+          "url": "https://www.etymonline.com/word/transpose"
+        },
+        {
+          "label": "Online Etymology Dictionary: preposition",
+          "url": "https://www.etymonline.com/word/preposition"
+        },
+        {
+          "label": "Online Etymology Dictionary: postpone",
+          "url": "https://www.etymonline.com/word/postpone"
+        },
+        {
+          "label": "Online Etymology Dictionary: juxtaposition",
+          "url": "https://www.etymonline.com/word/juxtaposition"
+        },
+        {
+          "label": "Online Etymology Dictionary: juxtapose",
+          "url": "https://www.etymonline.com/word/juxtapose"
+        },
+        {
+          "label": "Online Etymology Dictionary: superimpose",
+          "url": "https://www.etymonline.com/word/superimpose"
+        }
+      ]
     }
   ]
 }
