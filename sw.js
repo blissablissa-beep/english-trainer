@@ -1,7 +1,7 @@
 "use strict";
 
 const CACHE_NAME =
-  "english-trainer-v99";
+  "english-trainer-v100";
 
 const APP_FILES = [
   "./",
@@ -9,7 +9,7 @@ const APP_FILES = [
   "./styles.css",
   "./styles.css?v=2026-12-30-etym2",
   "./app.js",
-  "./app.js?v=2026-12-31-4",
+  "./app.js?v=2026-12-31-5",
   "./cards.json",
   "./manifest.webmanifest",
   "./manifest.webmanifest?v=3",
@@ -28,10 +28,12 @@ self.addEventListener(
         .then(async cache => {
           await cache.addAll(APP_FILES);
           // Optional data must not make installation fail.
-          try {
-            await cache.add("./data/etymology/trees.json");
-          } catch (error) {
-            console.warn("Could not precache optional etymology data.", error);
+          for (const file of ["./data/etymology/trees.json", "./data/etymology/trees2.json"]) {
+            try {
+              await cache.add(file);
+            } catch (error) {
+              console.warn("Could not precache optional etymology data.", file, error);
+            }
           }
         })
     );
