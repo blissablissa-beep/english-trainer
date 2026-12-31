@@ -7317,6 +7317,1100 @@
           "url": "https://www.etymonline.com/word/ambivert"
         }
       ]
+    },
+    {
+      "id": "latin-premere",
+      "root": {
+        "word": "premere",
+        "language": "la",
+        "gloss": {
+          "ja": "押す・圧する",
+          "en": "press; apply pressure"
+        },
+        "children": [
+          {
+            "word": "pressus",
+            "language": "la",
+            "gloss": {
+              "ja": "押された（過去分詞）",
+              "en": "pressed (past participle)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "pressāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "繰り返し押す・絞る",
+                  "en": "press repeatedly; squeeze"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "press",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "押す・報道機関",
+                      "en": "press; news media"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "pressing",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "差し迫った・緊急の",
+                          "en": "urgent; pressing"
+                        },
+                        "relation": "derivation",
+                        "cardId": "pressing"
+                      }
+                    ],
+                    "cardId": "press"
+                  }
+                ]
+              },
+              {
+                "word": "pressūra",
+                "language": "la",
+                "gloss": {
+                  "ja": "圧すること",
+                  "en": "act of pressing"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "pressure",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "圧力・重圧",
+                      "en": "pressure; stress"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "pressurize",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "加圧する・圧力をかける",
+                          "en": "pressurize"
+                        },
+                        "relation": "derivation",
+                        "cardId": "pressurize"
+                      },
+                      {
+                        "word": "pressurization",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "加圧・与圧",
+                          "en": "pressurization"
+                        },
+                        "relation": "derivation",
+                        "cardId": "pressurization"
+                      }
+                    ],
+                    "cardId": "pressure"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "preindre / preinte",
+            "language": "fr",
+            "gloss": {
+              "ja": "押す／押し跡",
+              "en": "press; an impression"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "print",
+                "language": "en",
+                "gloss": {
+                  "ja": "印刷する・印刷物・跡",
+                  "en": "print; mark"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "printing",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "印刷",
+                      "en": "printing"
+                    },
+                    "relation": "derivation",
+                    "cardId": "printing"
+                  },
+                  {
+                    "word": "printer",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "プリンター・印刷業者",
+                      "en": "printer"
+                    },
+                    "relation": "derivation",
+                    "cardId": "printer"
+                  },
+                  {
+                    "word": "printable",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "印刷可能な",
+                      "en": "printable"
+                    },
+                    "relation": "derivation",
+                    "cardId": "printable"
+                  },
+                  {
+                    "word": "preprint",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "出版前の論文",
+                      "en": "preprint"
+                    },
+                    "relation": "derivation",
+                    "cardId": "preprint"
+                  },
+                  {
+                    "word": "reprint",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "再版・再印刷",
+                      "en": "reprint"
+                    },
+                    "relation": "derivation",
+                    "cardId": "reprint"
+                  },
+                  {
+                    "word": "footprint",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "足跡・占有面積",
+                      "en": "footprint"
+                    },
+                    "relation": "derivation",
+                    "cardId": "footprint"
+                  },
+                  {
+                    "word": "fingerprint",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "指紋・識別の痕跡",
+                      "en": "fingerprint"
+                    },
+                    "relation": "derivation",
+                    "cardId": "fingerprint"
+                  },
+                  {
+                    "word": "thumbprint",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "親指の指紋",
+                      "en": "thumbprint"
+                    },
+                    "relation": "derivation",
+                    "cardId": "thumbprint"
+                  }
+                ],
+                "cardId": "print"
+              }
+            ]
+          },
+          {
+            "word": "imprimere",
+            "language": "la",
+            "gloss": {
+              "ja": "押し付ける・刻印する（in-）",
+              "en": "press into; stamp"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "impressus",
+                "language": "la",
+                "gloss": {
+                  "ja": "押し付けられた",
+                  "en": "pressed into"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "impress",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "感銘を与える・刻み込む",
+                      "en": "impress; stamp in mind"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "impressed",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "感銘を受けた",
+                          "en": "impressed"
+                        },
+                        "relation": "derivation",
+                        "cardId": "impressed"
+                      },
+                      {
+                        "word": "impressive",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "印象的な・見事な",
+                          "en": "impressive"
+                        },
+                        "relation": "derivation",
+                        "children": [
+                          {
+                            "word": "impressively",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "印象的に・見事に",
+                              "en": "impressively"
+                            },
+                            "relation": "derivation",
+                            "cardId": "impressively"
+                          }
+                        ],
+                        "cardId": "impressive"
+                      }
+                    ],
+                    "cardId": "impress"
+                  }
+                ]
+              },
+              {
+                "word": "impressiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "押し跡・心に残る印象",
+                  "en": "imprint; mental impression"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "impression",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "印象・押し跡",
+                      "en": "impression"
+                    },
+                    "relation": "historical",
+                    "cardId": "impression"
+                  },
+                  {
+                    "word": "impression",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "印象・刻印",
+                      "en": "impression; imprint"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "impressionnable",
+                        "language": "fr",
+                        "gloss": {
+                          "ja": "影響を受けやすい",
+                          "en": "susceptible to impressions"
+                        },
+                        "relation": "historical",
+                        "children": [
+                          {
+                            "word": "impressionable",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "影響を受けやすい",
+                              "en": "impressionable"
+                            },
+                            "relation": "historical",
+                            "cardId": "impressionable"
+                          }
+                        ]
+                      },
+                      {
+                        "word": "impressionniste",
+                        "language": "fr",
+                        "gloss": {
+                          "ja": "印象派の画家・印象派の",
+                          "en": "Impressionist"
+                        },
+                        "relation": "historical",
+                        "children": [
+                          {
+                            "word": "impressionist",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "印象派の画家・物まね芸人",
+                              "en": "Impressionist; impersonator"
+                            },
+                            "relation": "historical",
+                            "cardId": "impressionist"
+                          },
+                          {
+                            "word": "impressionnisme",
+                            "language": "fr",
+                            "relation": "historical",
+                            "gloss": {
+                              "ja": "印象主義・印象派",
+                              "en": "Impressionism"
+                            },
+                            "children": [
+                              {
+                                "word": "impressionism",
+                                "language": "en",
+                                "gloss": {
+                                  "ja": "印象主義・印象派",
+                                  "en": "Impressionism"
+                                },
+                                "relation": "historical",
+                                "cardId": "impressionism"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "empreinte / empreinter",
+                "language": "fr",
+                "gloss": {
+                  "ja": "押し跡／刻印する",
+                  "en": "imprint; stamp"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "imprint",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "刻印・痕跡・出版情報",
+                      "en": "imprint"
+                    },
+                    "relation": "historical",
+                    "cardId": "imprint"
+                  }
+                ]
+              },
+              {
+                "word": "imprimātur",
+                "language": "la",
+                "gloss": {
+                  "ja": "印刷を許可せよ（近世ラテン語）",
+                  "en": "let it be printed (Modern Latin)"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "imprimatur",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "出版許可・公的なお墨付き",
+                      "en": "imprimatur; official approval"
+                    },
+                    "relation": "historical",
+                    "cardId": "imprimatur"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "exprimere",
+            "language": "la",
+            "gloss": {
+              "ja": "外へ押し出す・表現する（ex-）",
+              "en": "press out; represent"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "express",
+                "language": "en",
+                "gloss": {
+                  "ja": "表現する・急行の",
+                  "en": "express; convey; express service"
+                },
+                "relation": "historical",
+                "cardId": "express"
+              },
+              {
+                "word": "expressiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "押し出すこと・表現",
+                  "en": "expression"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "expression",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "表現・表情・言い回し",
+                      "en": "expression"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "expressionless",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "無表情な",
+                          "en": "expressionless"
+                        },
+                        "relation": "derivation",
+                        "cardId": "expressionless"
+                      },
+                      {
+                        "word": "expressionism",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "表現主義（独仏語と関連）",
+                          "en": "Expressionism (related German and French terms)"
+                        },
+                        "relation": "derivation",
+                        "cardId": "expressionism"
+                      }
+                    ],
+                    "cardId": "expression"
+                  }
+                ]
+              },
+              {
+                "word": "expressif",
+                "language": "fr",
+                "gloss": {
+                  "ja": "表現する・明確に示す",
+                  "en": "expressive"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "expressive",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "表現力豊かな",
+                      "en": "expressive"
+                    },
+                    "relation": "historical",
+                    "cardId": "expressive"
+                  }
+                ]
+              },
+              {
+                "word": "esprimere / espresso",
+                "language": "other",
+                "gloss": {
+                  "ja": "イタリア語：押し出す／押し出された",
+                  "en": "Italian: press out; pressed out"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "espresso",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "エスプレッソ",
+                      "en": "espresso"
+                    },
+                    "relation": "historical",
+                    "cardId": "espresso"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "comprimere",
+            "language": "la",
+            "gloss": {
+              "ja": "一緒に押す・圧縮する（com-）",
+              "en": "press together; compress"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "compress",
+                "language": "en",
+                "gloss": {
+                  "ja": "圧縮する",
+                  "en": "compress"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "compressed",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "圧縮された",
+                      "en": "compressed"
+                    },
+                    "relation": "derivation",
+                    "cardId": "compressed"
+                  },
+                  {
+                    "word": "compressible",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "圧縮可能な",
+                      "en": "compressible"
+                    },
+                    "relation": "derivation",
+                    "cardId": "compressible"
+                  },
+                  {
+                    "word": "decompress",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "減圧する・解凍する",
+                      "en": "decompress"
+                    },
+                    "relation": "derivation",
+                    "cardId": "decompress"
+                  }
+                ],
+                "cardId": "compress"
+              },
+              {
+                "word": "compressiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "圧縮",
+                  "en": "compression"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "compression",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "圧縮・データ圧縮",
+                      "en": "compression"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "decompression",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "減圧・解凍",
+                          "en": "decompression"
+                        },
+                        "relation": "derivation",
+                        "cardId": "decompression"
+                      }
+                    ],
+                    "cardId": "compression"
+                  }
+                ]
+              },
+              {
+                "word": "compressor",
+                "language": "la",
+                "gloss": {
+                  "ja": "押し縮めるもの",
+                  "en": "one that compresses"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "compressor",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "圧縮機",
+                      "en": "compressor"
+                    },
+                    "relation": "historical",
+                    "cardId": "compressor"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "dēprimere",
+            "language": "la",
+            "gloss": {
+              "ja": "下に押す・押し下げる（dē-）",
+              "en": "press down"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "depress",
+                "language": "en",
+                "gloss": {
+                  "ja": "落ち込ませる・低下させる",
+                  "en": "depress"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "depressed",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "落ち込んだ・低迷した",
+                      "en": "depressed"
+                    },
+                    "relation": "derivation",
+                    "cardId": "depressed"
+                  },
+                  {
+                    "word": "depressing",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "気が滅入る",
+                      "en": "depressing"
+                    },
+                    "relation": "derivation",
+                    "cardId": "depressing"
+                  },
+                  {
+                    "word": "depressant",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "中枢神経抑制物質",
+                      "en": "depressant"
+                    },
+                    "relation": "derivation",
+                    "children": [
+                      {
+                        "word": "antidepressant",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "抗うつ薬",
+                          "en": "antidepressant"
+                        },
+                        "relation": "derivation",
+                        "cardId": "antidepressant"
+                      }
+                    ],
+                    "cardId": "depressant"
+                  }
+                ],
+                "cardId": "depress"
+              },
+              {
+                "word": "dēpressiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "押し下げること（中世ラテン語）",
+                  "en": "lowering (Medieval Latin)"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "depression",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "抑うつ・不況・くぼみ",
+                      "en": "depression"
+                    },
+                    "relation": "historical",
+                    "cardId": "depression"
+                  }
+                ]
+              },
+              {
+                "word": "depressive",
+                "language": "en",
+                "gloss": {
+                  "ja": "抑うつの・抑うつ傾向の（ラテン語幹 depress-＋-ive）",
+                  "en": "depressive (Latin stem depress- + -ive)"
+                },
+                "relation": "historical",
+                "cardId": "depressive"
+              }
+            ]
+          },
+          {
+            "word": "supprimere",
+            "language": "la",
+            "gloss": {
+              "ja": "下に押さえる・抑える（sub-）",
+              "en": "press down; restrain"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "suppress",
+                "language": "en",
+                "gloss": {
+                  "ja": "抑制する・鎮圧する",
+                  "en": "suppress"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "suppressant",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "抑制剤",
+                      "en": "suppressant"
+                    },
+                    "relation": "derivation",
+                    "cardId": "suppressant"
+                  }
+                ],
+                "cardId": "suppress"
+              },
+              {
+                "word": "suppressiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "抑制・抑圧",
+                  "en": "suppression"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "suppression",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "抑制・鎮圧",
+                      "en": "suppression"
+                    },
+                    "relation": "historical",
+                    "cardId": "suppression"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "reprimere",
+            "language": "la",
+            "gloss": {
+              "ja": "押し戻す・制止する（re-）",
+              "en": "press back; restrain"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "repress",
+                "language": "en",
+                "gloss": {
+                  "ja": "抑圧する・弾圧する",
+                  "en": "repress"
+                },
+                "relation": "historical",
+                "cardId": "repress"
+              },
+              {
+                "word": "repressiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "抑制（中世ラテン語）",
+                  "en": "restraint (Medieval Latin)"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "repression",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "心理的抑圧・弾圧",
+                      "en": "repression (possibly also from repress)"
+                    },
+                    "relation": "historical",
+                    "cardId": "repression"
+                  }
+                ]
+              },
+              {
+                "word": "repressīvus",
+                "language": "la",
+                "gloss": {
+                  "ja": "抑制する（中世ラテン語）",
+                  "en": "restraining (Medieval Latin)"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "repressive",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "抑圧的な・弾圧的な",
+                      "en": "repressive"
+                    },
+                    "relation": "historical",
+                    "cardId": "repressive"
+                  }
+                ]
+              },
+              {
+                "word": "reprimenda",
+                "language": "la",
+                "gloss": {
+                  "ja": "制止されるべきもの",
+                  "en": "that which should be restrained"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "réprimande",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "叱責",
+                      "en": "reproof"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "reprimand",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "叱責する・叱責",
+                          "en": "reprimand"
+                        },
+                        "relation": "historical",
+                        "cardId": "reprimand"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "opprimere",
+            "language": "la",
+            "gloss": {
+              "ja": "押しつぶす・圧倒する（ob-）",
+              "en": "press against; overwhelm"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "oppress",
+                "language": "en",
+                "gloss": {
+                  "ja": "抑圧する・虐げる",
+                  "en": "oppress"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "oppressed",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "抑圧された",
+                      "en": "oppressed"
+                    },
+                    "relation": "derivation",
+                    "cardId": "oppressed"
+                  }
+                ],
+                "cardId": "oppress"
+              },
+              {
+                "word": "oppressiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "圧迫・圧制",
+                  "en": "oppression"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "oppression",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "抑圧・圧政",
+                      "en": "oppression"
+                    },
+                    "relation": "historical",
+                    "cardId": "oppression"
+                  }
+                ]
+              },
+              {
+                "word": "oppressor",
+                "language": "la",
+                "gloss": {
+                  "ja": "押しつぶす者",
+                  "en": "one who crushes"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "oppressor",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "抑圧者",
+                      "en": "oppressor"
+                    },
+                    "relation": "historical",
+                    "cardId": "oppressor"
+                  }
+                ]
+              },
+              {
+                "word": "oppressīvus",
+                "language": "la",
+                "gloss": {
+                  "ja": "圧迫する（中世ラテン語）",
+                  "en": "burdensome (Medieval Latin)"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "oppressive",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "抑圧的な・重苦しい",
+                      "en": "oppressive"
+                    },
+                    "relation": "historical",
+                    "cardId": "oppressive"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "「押す」という動作が、押し跡・印刷、心への印象、表現、圧縮、抑制・圧政へ展開する。接頭辞付きの形は -primere、過去分詞語幹は -press-。print は古フランス語を経た premere 族で、imprint は imprimere 族の別の借用経路。espresso はイタリア語を経由する。印象派の impressionism は仏語 impressionnisme との関係もあり、英語 impressionist からの語形成としても説明される。repression は repress からの語形成説もある。expressive、impressionable、repressive、oppressive、compressor は単純な英語内部の派生としてではなく歴史的借用の枝に置いた。antidepressant は薬理学上の depressant の単純な反対語ではない。借用経路・中間形は一部省略。句・イディオムは除外。",
+        "en": "From physical pressure to marks, printing, mental impressions, expression, compression, restraint and oppression. Compounds show -primere and participial -press-. Print and imprint traveled through different French routes; espresso came through Italian. Artistic impressionism is also associated with French impressionnisme and is explained as formed from English impressionist by some sources. Repression may also be formed from repress. Expressive, impressionable, repressive, oppressive and compressor are shown along historical borrowing routes rather than merely as formations within English. Antidepressant is not the simple pharmacological opposite of depressant. Intermediate forms and borrowing routes are simplified. Phrases and idioms are excluded."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: press",
+          "url": "https://www.etymonline.com/word/press"
+        },
+        {
+          "label": "Online Etymology Dictionary: pressure",
+          "url": "https://www.etymonline.com/word/pressure"
+        },
+        {
+          "label": "Online Etymology Dictionary: pressurize",
+          "url": "https://www.etymonline.com/word/pressurize"
+        },
+        {
+          "label": "Online Etymology Dictionary: pressurization",
+          "url": "https://www.etymonline.com/word/pressurization"
+        },
+        {
+          "label": "Online Etymology Dictionary: print",
+          "url": "https://www.etymonline.com/word/print"
+        },
+        {
+          "label": "Online Etymology Dictionary: imprint",
+          "url": "https://www.etymonline.com/word/imprint"
+        },
+        {
+          "label": "Online Etymology Dictionary: impress",
+          "url": "https://www.etymonline.com/word/impress"
+        },
+        {
+          "label": "Online Etymology Dictionary: impression",
+          "url": "https://www.etymonline.com/word/impression"
+        },
+        {
+          "label": "Online Etymology Dictionary: impressive",
+          "url": "https://www.etymonline.com/word/impressive"
+        },
+        {
+          "label": "Online Etymology Dictionary: impressionable",
+          "url": "https://www.etymonline.com/word/impressionable"
+        },
+        {
+          "label": "Online Etymology Dictionary: impressionist",
+          "url": "https://www.etymonline.com/word/impressionist"
+        },
+        {
+          "label": "Online Etymology Dictionary: impressionism",
+          "url": "https://www.etymonline.com/word/impressionism"
+        },
+        {
+          "label": "Online Etymology Dictionary: imprimatur",
+          "url": "https://www.etymonline.com/word/imprimatur"
+        },
+        {
+          "label": "Online Etymology Dictionary: express",
+          "url": "https://www.etymonline.com/word/express"
+        },
+        {
+          "label": "Online Etymology Dictionary: expressive",
+          "url": "https://www.etymonline.com/word/expressive"
+        },
+        {
+          "label": "Online Etymology Dictionary: espresso",
+          "url": "https://www.etymonline.com/word/espresso"
+        },
+        {
+          "label": "Online Etymology Dictionary: compressor",
+          "url": "https://www.etymonline.com/word/compressor"
+        },
+        {
+          "label": "Online Etymology Dictionary: decompression",
+          "url": "https://www.etymonline.com/word/decompression"
+        },
+        {
+          "label": "Online Etymology Dictionary: depressive",
+          "url": "https://www.etymonline.com/word/depressive"
+        },
+        {
+          "label": "Online Etymology Dictionary: depressant",
+          "url": "https://www.etymonline.com/word/depressant"
+        },
+        {
+          "label": "Online Etymology Dictionary: suppress",
+          "url": "https://www.etymonline.com/word/suppress"
+        },
+        {
+          "label": "Online Etymology Dictionary: suppression",
+          "url": "https://www.etymonline.com/word/suppression"
+        },
+        {
+          "label": "Online Etymology Dictionary: repress",
+          "url": "https://www.etymonline.com/word/repress"
+        },
+        {
+          "label": "Online Etymology Dictionary: repression",
+          "url": "https://www.etymonline.com/word/repression"
+        },
+        {
+          "label": "Online Etymology Dictionary: repressive",
+          "url": "https://www.etymonline.com/word/repressive"
+        },
+        {
+          "label": "Online Etymology Dictionary: reprimand",
+          "url": "https://www.etymonline.com/word/reprimand"
+        },
+        {
+          "label": "Online Etymology Dictionary: oppression",
+          "url": "https://www.etymonline.com/word/oppression"
+        },
+        {
+          "label": "Online Etymology Dictionary: oppressor",
+          "url": "https://www.etymonline.com/word/oppressor"
+        },
+        {
+          "label": "Online Etymology Dictionary: oppressive",
+          "url": "https://www.etymonline.com/word/oppressive"
+        },
+        {
+          "label": "Oxford Advanced Learner's Dictionary: impressionism",
+          "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/impressionism"
+        },
+        {
+          "label": "CNRTL: expressionnisme",
+          "url": "https://www.cnrtl.fr/etymologie/expressionnisme"
+        },
+        {
+          "label": "Online Etymology Dictionary: depression",
+          "url": "https://www.etymonline.com/word/depression"
+        }
+      ]
     }
   ]
 }
