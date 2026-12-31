@@ -208,7 +208,8 @@ const CARD_FILES = [
 
 // Separate, optional etymology data. Add another file here when a shard grows.
 const ETYMOLOGY_FILES = [
-  "./data/etymology/trees.json"
+  "./data/etymology/trees.json",
+  "./data/etymology/trees2.json"
 ];
 const ETYMOLOGY_BY_CARD = new Map();
 
