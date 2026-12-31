@@ -5921,6 +5921,1402 @@
           "url": "https://www.etymonline.com/word/superimpose"
         }
       ]
+    },
+    {
+      "id": "latin-vertere",
+      "root": {
+        "word": "vertere",
+        "language": "la",
+        "gloss": {
+          "ja": "回す・向きを変える",
+          "en": "turn; change direction"
+        },
+        "children": [
+          {
+            "word": "versus",
+            "language": "la",
+            "gloss": {
+              "ja": "向けられた（過去分詞）・列・詩行（名詞）",
+              "en": "turned (participle); line of verse (noun)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "verse",
+                "language": "en",
+                "gloss": {
+                  "ja": "韻文・詩句・節",
+                  "en": "verse; poetry"
+                },
+                "relation": "historical",
+                "cardId": "verse"
+              },
+              {
+                "word": "versus",
+                "language": "en",
+                "gloss": {
+                  "ja": "〜対・〜と比較して",
+                  "en": "against; compared with"
+                },
+                "relation": "historical",
+                "cardId": "versus"
+              },
+              {
+                "word": "versiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "向きを変えること・翻訳",
+                  "en": "turning; translation"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "version",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "版・説明",
+                      "en": "version; account"
+                    },
+                    "relation": "historical",
+                    "cardId": "version"
+                  }
+                ]
+              },
+              {
+                "word": "anniversārius",
+                "language": "la",
+                "gloss": {
+                  "ja": "毎年巡る（annus＋versus）",
+                  "en": "returning annually"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "anniversary",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "記念日・周年",
+                      "en": "anniversary"
+                    },
+                    "relation": "historical",
+                    "cardId": "anniversary"
+                  }
+                ]
+              },
+              {
+                "word": "ūniversus",
+                "language": "la",
+                "gloss": {
+                  "ja": "一つに向けられた・全体",
+                  "en": "turned into one; whole"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "ūniversum",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "万物・全世界",
+                      "en": "all things; cosmos"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "universe",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "宇宙・世界",
+                          "en": "universe"
+                        },
+                        "relation": "historical",
+                        "cardId": "universe"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "ūniversālis",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "全体に属する",
+                      "en": "belonging to all"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "universal",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "普遍的な",
+                          "en": "universal"
+                        },
+                        "relation": "historical",
+                        "cardId": "universal"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "ūniversitās",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "全体・共同体",
+                      "en": "whole; community"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "university",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "大学（学者・学生の共同体）",
+                          "en": "university"
+                        },
+                        "relation": "historical",
+                        "cardId": "university"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "provorsus → prōrsus",
+                "language": "la",
+                "gloss": {
+                  "ja": "まっすぐ前に向く",
+                  "en": "straightforward; direct"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "prōsa ōrātiō",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "韻律のない言葉",
+                      "en": "direct, unmetrical speech"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "prose",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "散文",
+                          "en": "prose"
+                        },
+                        "relation": "historical",
+                        "cardId": "prose"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "contrōversus",
+                "language": "la",
+                "gloss": {
+                  "ja": "反対方向に向けられた",
+                  "en": "turned against"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "contrōversia",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "論争・対立",
+                      "en": "dispute; contention"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "controversy",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "論争・物議",
+                          "en": "controversy"
+                        },
+                        "relation": "historical",
+                        "cardId": "controversy",
+                        "children": [
+                          {
+                            "word": "controversial",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "物議を醸す",
+                              "en": "controversial"
+                            },
+                            "relation": "derivation",
+                            "cardId": "controversial"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "versāre",
+            "language": "la",
+            "gloss": {
+              "ja": "繰り返し回す・向きを変える",
+              "en": "turn repeatedly"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "versātilis",
+                "language": "la",
+                "gloss": {
+                  "ja": "向きを変えられる",
+                  "en": "able to turn"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "versatile",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "多才な・多用途の",
+                      "en": "versatile"
+                    },
+                    "relation": "historical",
+                    "cardId": "versatile",
+                    "children": [
+                      {
+                        "word": "versatility",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "多才さ・汎用性",
+                          "en": "versatility"
+                        },
+                        "relation": "derivation",
+                        "cardId": "versatility"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "conversārī",
+                "language": "la",
+                "gloss": {
+                  "ja": "共に過ごす・交わる",
+                  "en": "associate with; dwell"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "converse",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "会話する（動詞）",
+                      "en": "talk (verb)"
+                    },
+                    "relation": "historical",
+                    "cardId": "converse"
+                  },
+                  {
+                    "word": "conversātiō",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "付き合い・交流",
+                      "en": "association; intercourse"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "conversation",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "会話・談話",
+                          "en": "conversation"
+                        },
+                        "relation": "historical",
+                        "cardId": "conversation"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "vertex / vortex",
+            "language": "la",
+            "gloss": {
+              "ja": "回転点・渦・頭頂（ラテン語の異形）",
+              "en": "turning point; whirling mass; summit (Latin variants)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "vertex",
+                "language": "en",
+                "gloss": {
+                  "ja": "頂点",
+                  "en": "vertex"
+                },
+                "relation": "historical",
+                "cardId": "vertex"
+              },
+              {
+                "word": "verticālis",
+                "language": "la",
+                "gloss": {
+                  "ja": "頭上の・頂点の",
+                  "en": "overhead; of the vertex"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "vertical",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "垂直の・縦の",
+                      "en": "vertical"
+                    },
+                    "relation": "historical",
+                    "cardId": "vertical"
+                  }
+                ]
+              },
+              {
+                "word": "vortex",
+                "language": "en",
+                "gloss": {
+                  "ja": "渦・渦流",
+                  "en": "vortex"
+                },
+                "relation": "historical",
+                "cardId": "vortex"
+              }
+            ]
+          },
+          {
+            "word": "vertīgō",
+            "language": "la",
+            "gloss": {
+              "ja": "回転・めまい",
+              "en": "whirling; dizziness"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "vertigo",
+                "language": "en",
+                "gloss": {
+                  "ja": "回転性めまい",
+                  "en": "vertigo"
+                },
+                "relation": "historical",
+                "cardId": "vertigo"
+              }
+            ]
+          },
+          {
+            "word": "vertebra",
+            "language": "la",
+            "gloss": {
+              "ja": "関節・椎骨（vertere との関連は推定）",
+              "en": "joint; spinal bone (possible link to vertere)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "vertebra",
+                "language": "en",
+                "gloss": {
+                  "ja": "椎骨",
+                  "en": "vertebra"
+                },
+                "relation": "historical",
+                "cardId": "vertebra"
+              },
+              {
+                "word": "vertebrātus",
+                "language": "la",
+                "gloss": {
+                  "ja": "椎骨を持つ",
+                  "en": "having vertebrae"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "vertebrate",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "脊椎動物・脊椎を持つ",
+                      "en": "vertebrate"
+                    },
+                    "relation": "historical",
+                    "cardId": "vertebrate"
+                  },
+                  {
+                    "word": "invertebrate",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "無脊椎動物・無脊椎の",
+                      "en": "invertebrate"
+                    },
+                    "relation": "historical",
+                    "cardId": "invertebrate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "convertere",
+            "language": "la",
+            "gloss": {
+              "ja": "向きを変える・変換する",
+              "en": "turn around; transform"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "convert",
+                "language": "en",
+                "gloss": {
+                  "ja": "変換する・改宗する",
+                  "en": "convert"
+                },
+                "relation": "historical",
+                "cardId": "convert"
+              },
+              {
+                "word": "conversion",
+                "language": "en",
+                "gloss": {
+                  "ja": "変換・転用・改宗",
+                  "en": "conversion"
+                },
+                "relation": "historical",
+                "cardId": "conversion"
+              },
+              {
+                "word": "convertible",
+                "language": "en",
+                "gloss": {
+                  "ja": "変換可能な・オープンカー",
+                  "en": "convertible"
+                },
+                "relation": "historical",
+                "cardId": "convertible"
+              },
+              {
+                "word": "conversus",
+                "language": "la",
+                "gloss": {
+                  "ja": "逆向きにされた",
+                  "en": "turned around"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "converse",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "逆の・逆の関係（形容詞・名詞）",
+                      "en": "converse (adjective/noun)"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "conversely",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "逆に・反対に",
+                          "en": "conversely"
+                        },
+                        "relation": "derivation",
+                        "cardId": "conversely"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "revertere",
+            "language": "la",
+            "gloss": {
+              "ja": "後ろに回す・元に戻る",
+              "en": "turn back; return"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "revert",
+                "language": "en",
+                "gloss": {
+                  "ja": "元に戻る・復帰する",
+                  "en": "revert"
+                },
+                "relation": "historical",
+                "cardId": "revert"
+              },
+              {
+                "word": "reversion",
+                "language": "en",
+                "gloss": {
+                  "ja": "復帰・逆戻り",
+                  "en": "reversion"
+                },
+                "relation": "historical",
+                "cardId": "reversion"
+              },
+              {
+                "word": "reversāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "逆方向へ回す",
+                  "en": "turn back"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "reverse",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "逆にする・覆す",
+                      "en": "reverse"
+                    },
+                    "relation": "historical",
+                    "cardId": "reverse",
+                    "children": [
+                      {
+                        "word": "reversal",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "逆転・取消し",
+                          "en": "reversal"
+                        },
+                        "relation": "derivation",
+                        "cardId": "reversal"
+                      },
+                      {
+                        "word": "reversible",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "可逆的な",
+                          "en": "reversible"
+                        },
+                        "relation": "derivation",
+                        "cardId": "reversible",
+                        "children": [
+                          {
+                            "word": "irreversible",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "不可逆的な",
+                              "en": "irreversible"
+                            },
+                            "relation": "derivation",
+                            "cardId": "irreversible"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "invertere",
+            "language": "la",
+            "gloss": {
+              "ja": "ひっくり返す・逆にする",
+              "en": "turn upside down"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "invert",
+                "language": "en",
+                "gloss": {
+                  "ja": "反転する・倒置する",
+                  "en": "invert"
+                },
+                "relation": "historical",
+                "cardId": "invert"
+              },
+              {
+                "word": "inversion",
+                "language": "en",
+                "gloss": {
+                  "ja": "反転・倒置",
+                  "en": "inversion"
+                },
+                "relation": "historical",
+                "cardId": "inversion"
+              },
+              {
+                "word": "inverse",
+                "language": "en",
+                "gloss": {
+                  "ja": "逆の・逆元",
+                  "en": "inverse"
+                },
+                "relation": "historical",
+                "cardId": "inverse"
+              }
+            ]
+          },
+          {
+            "word": "dīvertere",
+            "language": "la",
+            "gloss": {
+              "ja": "別方向へ向ける・分離する",
+              "en": "turn apart; separate"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "divert",
+                "language": "en",
+                "gloss": {
+                  "ja": "迂回させる・注意をそらす（dēvertere の影響も）",
+                  "en": "divert (also influenced by devertere)"
+                },
+                "relation": "historical",
+                "cardId": "divert"
+              },
+              {
+                "word": "diversion",
+                "language": "en",
+                "gloss": {
+                  "ja": "迂回・転用・気晴らし",
+                  "en": "diversion"
+                },
+                "relation": "historical",
+                "cardId": "diversion"
+              },
+              {
+                "word": "dīversus",
+                "language": "la",
+                "gloss": {
+                  "ja": "異なる方向を向いた",
+                  "en": "turned different ways"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "diverse",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "多様な",
+                      "en": "diverse"
+                    },
+                    "relation": "historical",
+                    "cardId": "diverse"
+                  },
+                  {
+                    "word": "dīversitās",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "相違・多様性",
+                      "en": "difference; variety"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "diversity",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "多様性",
+                          "en": "diversity"
+                        },
+                        "relation": "historical",
+                        "cardId": "diversity",
+                        "children": [
+                          {
+                            "word": "biodiversity",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "生物多様性",
+                              "en": "biodiversity"
+                            },
+                            "relation": "derivation",
+                            "cardId": "biodiversity"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "diversifier",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "多様にする",
+                      "en": "make varied"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "diversify",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "多様化する・分散する",
+                          "en": "diversify"
+                        },
+                        "relation": "historical",
+                        "cardId": "diversify"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "dīvortium",
+                "language": "la",
+                "gloss": {
+                  "ja": "分離・離婚",
+                  "en": "separation; dissolution of marriage"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "divorce",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "離婚・切り離す",
+                      "en": "divorce"
+                    },
+                    "relation": "historical",
+                    "cardId": "divorce"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "āvertere",
+            "language": "la",
+            "gloss": {
+              "ja": "背を向ける・そらす",
+              "en": "turn away"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "āversus",
+                "language": "la",
+                "gloss": {
+                  "ja": "背を向けた",
+                  "en": "turned away"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "averse",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "〜を嫌う・気が進まない",
+                      "en": "averse"
+                    },
+                    "relation": "historical",
+                    "cardId": "averse"
+                  },
+                  {
+                    "word": "aversion",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "嫌悪・忌避",
+                      "en": "aversion"
+                    },
+                    "relation": "historical",
+                    "cardId": "aversion"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "advertere",
+            "language": "la",
+            "gloss": {
+              "ja": "〜に向ける・注意を向ける",
+              "en": "turn toward; attend to"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "adversus",
+                "language": "la",
+                "gloss": {
+                  "ja": "向かい合う・敵対する",
+                  "en": "facing; hostile"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "adverse",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "不利な・有害な",
+                      "en": "adverse"
+                    },
+                    "relation": "historical",
+                    "cardId": "adverse"
+                  },
+                  {
+                    "word": "adversity",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "逆境・困難",
+                      "en": "adversity"
+                    },
+                    "relation": "historical",
+                    "cardId": "adversity"
+                  },
+                  {
+                    "word": "adversary",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "敵・対立者",
+                      "en": "adversary"
+                    },
+                    "relation": "historical",
+                    "cardId": "adversary"
+                  }
+                ]
+              },
+              {
+                "word": "avertir / advertir",
+                "language": "fr",
+                "gloss": {
+                  "ja": "向ける・注意を喚起する",
+                  "en": "direct; make aware"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "avert",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "回避する・未然に防ぐ（āvertere の意味の影響）",
+                      "en": "avert (semantic influence of avertere)"
+                    },
+                    "relation": "historical",
+                    "cardId": "avert"
+                  },
+                  {
+                    "word": "advertise",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "宣伝する・広告する",
+                      "en": "advertise"
+                    },
+                    "relation": "historical",
+                    "cardId": "advertise",
+                    "children": [
+                      {
+                        "word": "advertising",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "広告・宣伝活動",
+                          "en": "advertising"
+                        },
+                        "relation": "derivation",
+                        "cardId": "advertising"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "avertissement",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "注意・通知",
+                      "en": "notice; warning"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "advertisement",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "広告・告知",
+                          "en": "advertisement"
+                        },
+                        "relation": "historical",
+                        "cardId": "advertisement"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "inadvertent",
+                "language": "en",
+                "gloss": {
+                  "ja": "不注意による・意図しない",
+                  "en": "inadvertent"
+                },
+                "relation": "historical",
+                "cardId": "inadvertent",
+                "children": [
+                  {
+                    "word": "inadvertently",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "うっかり・意図せず",
+                      "en": "inadvertently"
+                    },
+                    "relation": "derivation",
+                    "cardId": "inadvertently"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "pervertere",
+            "language": "la",
+            "gloss": {
+              "ja": "徹底的に回す・歪める",
+              "en": "turn about; distort"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "pervert",
+                "language": "en",
+                "gloss": {
+                  "ja": "歪める・悪用する",
+                  "en": "pervert"
+                },
+                "relation": "historical",
+                "cardId": "pervert"
+              },
+              {
+                "word": "perversion",
+                "language": "en",
+                "gloss": {
+                  "ja": "歪曲・逸脱",
+                  "en": "perversion"
+                },
+                "relation": "historical",
+                "cardId": "perversion"
+              }
+            ]
+          },
+          {
+            "word": "subvertere",
+            "language": "la",
+            "gloss": {
+              "ja": "下から覆す",
+              "en": "overturn from below"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "subvert",
+                "language": "en",
+                "gloss": {
+                  "ja": "転覆させる・損なう",
+                  "en": "subvert"
+                },
+                "relation": "historical",
+                "cardId": "subvert"
+              },
+              {
+                "word": "subversion",
+                "language": "en",
+                "gloss": {
+                  "ja": "転覆・規範の転覆",
+                  "en": "subversion"
+                },
+                "relation": "historical",
+                "cardId": "subversion"
+              },
+              {
+                "word": "subversive",
+                "language": "en",
+                "gloss": {
+                  "ja": "体制・規範を覆すような",
+                  "en": "subversive"
+                },
+                "relation": "historical",
+                "cardId": "subversive"
+              }
+            ]
+          },
+          {
+            "word": "trānsvertere",
+            "language": "la",
+            "gloss": {
+              "ja": "横に向ける",
+              "en": "turn across"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "trānsversus",
+                "language": "la",
+                "gloss": {
+                  "ja": "横向きにされた",
+                  "en": "turned across"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "transverse",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "横方向の",
+                      "en": "transverse"
+                    },
+                    "relation": "historical",
+                    "cardId": "transverse"
+                  },
+                  {
+                    "word": "traverser",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "横切る・通過する",
+                      "en": "cross"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "traverse",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "横断する・たどる",
+                          "en": "traverse"
+                        },
+                        "relation": "historical",
+                        "cardId": "traverse"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "intro- ＋ vertere",
+            "language": "la",
+            "gloss": {
+              "ja": "内側に向ける（ラテン語要素）",
+              "en": "turn inward (Latin elements)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "introversion",
+                "language": "en",
+                "gloss": {
+                  "ja": "内向性",
+                  "en": "introversion"
+                },
+                "relation": "historical",
+                "cardId": "introversion"
+              },
+              {
+                "word": "introvert",
+                "language": "en",
+                "gloss": {
+                  "ja": "内向型の人（動詞の歴史も）",
+                  "en": "introvert (also historical verb)"
+                },
+                "relation": "historical",
+                "cardId": "introvert",
+                "children": [
+                  {
+                    "word": "introverted",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "内向的な（動詞 introvert 由来）",
+                      "en": "introverted (from the verb introvert)"
+                    },
+                    "relation": "derivation",
+                    "cardId": "introverted"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "extra- ＋ vertere",
+            "language": "la",
+            "gloss": {
+              "ja": "外側に向ける（ラテン語要素）",
+              "en": "turn outward (Latin elements)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "extroversion",
+                "language": "en",
+                "gloss": {
+                  "ja": "外向性（extraversion）",
+                  "en": "extroversion; extraversion"
+                },
+                "relation": "historical",
+                "cardId": "extroversion"
+              },
+              {
+                "word": "extrovert",
+                "language": "en",
+                "gloss": {
+                  "ja": "外向型の人（extravert）",
+                  "en": "extrovert; extravert"
+                },
+                "relation": "historical",
+                "cardId": "extrovert",
+                "children": [
+                  {
+                    "word": "extroverted",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "外向的な",
+                      "en": "extroverted"
+                    },
+                    "relation": "derivation",
+                    "cardId": "extroverted"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "-vert",
+            "language": "en",
+            "gloss": {
+              "ja": "向く・回す（ラテン語由来の語形成要素）",
+              "en": "turn (Latin-derived word-forming element)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "ambivert",
+                "language": "en",
+                "gloss": {
+                  "ja": "内向性・外向性の両方を持つ人（ambi-＋-vert）",
+                  "en": "ambivert (ambi- + -vert)"
+                },
+                "relation": "derivation",
+                "cardId": "ambivert"
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "「回す・向きを変える」から、方向転換・変換・反対・回帰・交流へ。過去分詞語幹 vers- の形を含む。verse（韻文）と prose（散文）、vertex（頂点）と vortex（渦）、universe（宇宙）と university（大学）も同根。vertebra と vertere の関係は推定であり、その枝のみに明記した。converse は動詞と形容詞・名詞の二つの経路を示し、同一カードへの閲覧中表示は動詞の枝にのみ付く。avert はフランス語 avertir を介する形の歴史と āvertere の意味的影響を区別した。intro-／extra- はラテン語要素の組み合わせで、古典ラテン語の確立した動詞として示しているわけではない。借用経路・中間形は一部省略。句・イディオムは対象外。",
+        "en": "From turning and changing direction to conversion, opposition, return and social interaction. Includes participial vers-. Verse and prose, vertex and vortex, and universe and university are historically related. The link between Latin vertebra and vertere is tentative, marked on that branch. Converse has separate verb and adjective/noun routes; only the verb node carries the current-card marker. Avert is shown via French avertir, distinguishing the formal history from semantic influence of avertere. Intro-/extra- combinations denote Latin elements, not necessarily attested Classical Latin verbs. Some intermediate forms and borrowing routes are simplified. Phrases and idioms are excluded."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: versus",
+          "url": "https://www.etymonline.com/word/versus"
+        },
+        {
+          "label": "Online Etymology Dictionary: verse",
+          "url": "https://www.etymonline.com/word/verse"
+        },
+        {
+          "label": "Online Etymology Dictionary: version",
+          "url": "https://www.etymonline.com/word/version"
+        },
+        {
+          "label": "Online Etymology Dictionary: versatile",
+          "url": "https://www.etymonline.com/word/versatile"
+        },
+        {
+          "label": "Online Etymology Dictionary: versatility",
+          "url": "https://www.etymonline.com/word/versatility"
+        },
+        {
+          "label": "Online Etymology Dictionary: vertex",
+          "url": "https://www.etymonline.com/word/vertex"
+        },
+        {
+          "label": "Online Etymology Dictionary: vertical",
+          "url": "https://www.etymonline.com/word/vertical"
+        },
+        {
+          "label": "Online Etymology Dictionary: vortex",
+          "url": "https://www.etymonline.com/word/vortex"
+        },
+        {
+          "label": "Online Etymology Dictionary: vertigo",
+          "url": "https://www.etymonline.com/word/vertigo"
+        },
+        {
+          "label": "Online Etymology Dictionary: vertebra",
+          "url": "https://www.etymonline.com/word/vertebra"
+        },
+        {
+          "label": "Online Etymology Dictionary: vertebrate",
+          "url": "https://www.etymonline.com/word/vertebrate"
+        },
+        {
+          "label": "Online Etymology Dictionary: invertebrate",
+          "url": "https://www.etymonline.com/word/invertebrate"
+        },
+        {
+          "label": "Online Etymology Dictionary: anniversary",
+          "url": "https://www.etymonline.com/word/anniversary"
+        },
+        {
+          "label": "Online Etymology Dictionary: universe",
+          "url": "https://www.etymonline.com/word/universe"
+        },
+        {
+          "label": "Online Etymology Dictionary: university",
+          "url": "https://www.etymonline.com/word/university"
+        },
+        {
+          "label": "Online Etymology Dictionary: prose",
+          "url": "https://www.etymonline.com/word/prose"
+        },
+        {
+          "label": "Online Etymology Dictionary: controversy",
+          "url": "https://www.etymonline.com/word/controversy"
+        },
+        {
+          "label": "Online Etymology Dictionary: controversial",
+          "url": "https://www.etymonline.com/word/controversial"
+        },
+        {
+          "label": "Online Etymology Dictionary: convert",
+          "url": "https://www.etymonline.com/word/convert"
+        },
+        {
+          "label": "Online Etymology Dictionary: conversion",
+          "url": "https://www.etymonline.com/word/conversion"
+        },
+        {
+          "label": "Online Etymology Dictionary: converse",
+          "url": "https://www.etymonline.com/word/converse"
+        },
+        {
+          "label": "Online Etymology Dictionary: conversation",
+          "url": "https://www.etymonline.com/word/conversation"
+        },
+        {
+          "label": "Online Etymology Dictionary: conversely",
+          "url": "https://www.etymonline.com/word/conversely"
+        },
+        {
+          "label": "Online Etymology Dictionary: revert",
+          "url": "https://www.etymonline.com/word/revert"
+        },
+        {
+          "label": "Online Etymology Dictionary: reverse",
+          "url": "https://www.etymonline.com/word/reverse"
+        },
+        {
+          "label": "Online Etymology Dictionary: reversal",
+          "url": "https://www.etymonline.com/word/reversal"
+        },
+        {
+          "label": "Online Etymology Dictionary: reversible",
+          "url": "https://www.etymonline.com/word/reversible"
+        },
+        {
+          "label": "Online Etymology Dictionary: irreversible",
+          "url": "https://www.etymonline.com/word/irreversible"
+        },
+        {
+          "label": "Online Etymology Dictionary: divert",
+          "url": "https://www.etymonline.com/word/divert"
+        },
+        {
+          "label": "Online Etymology Dictionary: diverse",
+          "url": "https://www.etymonline.com/word/diverse"
+        },
+        {
+          "label": "Online Etymology Dictionary: diversity",
+          "url": "https://www.etymonline.com/word/diversity"
+        },
+        {
+          "label": "Online Etymology Dictionary: diversify",
+          "url": "https://www.etymonline.com/word/diversify"
+        },
+        {
+          "label": "Online Etymology Dictionary: divorce",
+          "url": "https://www.etymonline.com/word/divorce"
+        },
+        {
+          "label": "Online Etymology Dictionary: avert",
+          "url": "https://www.etymonline.com/word/avert"
+        },
+        {
+          "label": "Online Etymology Dictionary: averse",
+          "url": "https://www.etymonline.com/word/averse"
+        },
+        {
+          "label": "Online Etymology Dictionary: aversion",
+          "url": "https://www.etymonline.com/word/aversion"
+        },
+        {
+          "label": "Online Etymology Dictionary: adverse",
+          "url": "https://www.etymonline.com/word/adverse"
+        },
+        {
+          "label": "Online Etymology Dictionary: adversity",
+          "url": "https://www.etymonline.com/word/adversity"
+        },
+        {
+          "label": "Online Etymology Dictionary: adversary",
+          "url": "https://www.etymonline.com/word/adversary"
+        },
+        {
+          "label": "Online Etymology Dictionary: advertise",
+          "url": "https://www.etymonline.com/word/advertise"
+        },
+        {
+          "label": "Online Etymology Dictionary: advertisement",
+          "url": "https://www.etymonline.com/word/advertisement"
+        },
+        {
+          "label": "Online Etymology Dictionary: inadvertent",
+          "url": "https://www.etymonline.com/word/inadvertent"
+        },
+        {
+          "label": "Online Etymology Dictionary: subvert",
+          "url": "https://www.etymonline.com/word/subvert"
+        },
+        {
+          "label": "Online Etymology Dictionary: traverse",
+          "url": "https://www.etymonline.com/word/traverse"
+        },
+        {
+          "label": "Online Etymology Dictionary: transverse",
+          "url": "https://www.etymonline.com/word/transverse"
+        },
+        {
+          "label": "Online Etymology Dictionary: introvert",
+          "url": "https://www.etymonline.com/word/introvert"
+        },
+        {
+          "label": "Online Etymology Dictionary: introversion",
+          "url": "https://www.etymonline.com/word/introversion"
+        },
+        {
+          "label": "Online Etymology Dictionary: introverted",
+          "url": "https://www.etymonline.com/word/introverted"
+        },
+        {
+          "label": "Online Etymology Dictionary: extrovert",
+          "url": "https://www.etymonline.com/word/extrovert"
+        },
+        {
+          "label": "Online Etymology Dictionary: extroversion",
+          "url": "https://www.etymonline.com/word/extroversion"
+        },
+        {
+          "label": "Online Etymology Dictionary: ambivert",
+          "url": "https://www.etymonline.com/word/ambivert"
+        }
+      ]
     }
   ]
 }
