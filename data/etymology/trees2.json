@@ -1,0 +1,3003 @@
+{
+  "schemaVersion": 1,
+  "trees": [
+    {
+      "id": "latin-facere",
+      "root": {
+        "word": "facere",
+        "language": "la",
+        "gloss": {
+          "ja": "作る・行う",
+          "en": "make; do"
+        },
+        "children": [
+          {
+            "word": "factus / factum",
+            "language": "la",
+            "gloss": {
+              "ja": "なされた・なされたこと",
+              "en": "done; deed"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "fact",
+                "language": "en",
+                "gloss": {
+                  "ja": "事実",
+                  "en": "fact; known truth"
+                },
+                "relation": "historical",
+                "cardId": "fact",
+                "children": [
+                  {
+                    "word": "factual",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "事実に基づく",
+                      "en": "based on or concerned with facts"
+                    },
+                    "relation": "derivation",
+                    "cardId": "factual",
+                    "children": [
+                      {
+                        "word": "factually",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "事実の上では",
+                          "en": "in terms of facts"
+                        },
+                        "relation": "derivation",
+                        "cardId": "factually"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "factoid",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "（本来）事実のように広まった作り話・誤情報",
+                      "en": "originally, a false statement presented as fact and repeated until widely believed"
+                    },
+                    "relation": "derivation",
+                    "cardId": "factoid"
+                  }
+                ]
+              },
+              {
+                "word": "feat",
+                "language": "en",
+                "gloss": {
+                  "ja": "偉業・離れ業",
+                  "en": "achievement"
+                },
+                "relation": "historical",
+                "cardId": "feat"
+              },
+              {
+                "word": "factitious",
+                "language": "en",
+                "gloss": {
+                  "ja": "人為的な・作為的な",
+                  "en": "artificially contrived"
+                },
+                "relation": "historical",
+                "cardId": "factitious"
+              },
+              {
+                "word": "factor",
+                "language": "la",
+                "gloss": {
+                  "ja": "作る者・行う者",
+                  "en": "maker; doer"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "factor",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "要因",
+                      "en": "a circumstance contributing to a result"
+                    },
+                    "relation": "historical",
+                    "cardId": "factor"
+                  },
+                  {
+                    "word": "factory",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "工場",
+                      "en": "a building or site where goods are made"
+                    },
+                    "relation": "historical",
+                    "cardId": "factory"
+                  }
+                ]
+              },
+              {
+                "word": "factiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "行為・共同で行動する集団",
+                  "en": "action; group acting together"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "faction",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "派閥",
+                      "en": "an organized group within a larger group with differing aims"
+                    },
+                    "relation": "historical",
+                    "cardId": "faction"
+                  },
+                  {
+                    "word": "factious",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "党派的な",
+                      "en": "inclined to form or promote contentious factions"
+                    },
+                    "relation": "historical",
+                    "cardId": "factious"
+                  },
+                  {
+                    "word": "fashion",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "流行",
+                      "en": "a popular style or trend"
+                    },
+                    "relation": "historical",
+                    "cardId": "fashion",
+                    "children": [
+                      {
+                        "word": "fashionable",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "流行の",
+                          "en": "popular or stylish at a particular time"
+                        },
+                        "relation": "derivation",
+                        "cardId": "fashionable",
+                        "children": [
+                          {
+                            "word": "fashionably",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "流行に合わせて",
+                              "en": "in a stylish or fashionable manner"
+                            },
+                            "relation": "derivation",
+                            "cardId": "fashionably"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "factūra",
+                "language": "la",
+                "gloss": {
+                  "ja": "作ること・形づくり",
+                  "en": "making; formation"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "feature",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "人・物・場所などを特徴づける、目立った部分・特徴",
+                      "en": "a noticeable or important part or characteristic of someone or something"
+                    },
+                    "relation": "historical",
+                    "cardId": "feature"
+                  },
+                  {
+                    "word": "manufacture",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "製造する",
+                      "en": "to produce goods on a large scale"
+                    },
+                    "relation": "historical",
+                    "cardId": "manufacture",
+                    "children": [
+                      {
+                        "word": "manufacturer",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "製造業者",
+                          "en": "a company or person that makes goods"
+                        },
+                        "relation": "derivation",
+                        "cardId": "manufacturer"
+                      },
+                      {
+                        "word": "manufacturing",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "製造業",
+                          "en": "the business or process of making goods"
+                        },
+                        "relation": "derivation",
+                        "cardId": "manufacturing"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "fac simile / fac tōtum",
+            "language": "la",
+            "gloss": {
+              "ja": "ラテン語の命令形 fac：似たものを作れ／すべて行え",
+              "en": "Latin imperative fac: make similar / do everything"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "facsimile",
+                "language": "en",
+                "gloss": {
+                  "ja": "精密な複製",
+                  "en": "exact reproduction"
+                },
+                "relation": "historical",
+                "cardId": "facsimile"
+              },
+              {
+                "word": "factotum",
+                "language": "en",
+                "gloss": {
+                  "ja": "何でも屋・雑務全般担当",
+                  "en": "person who handles many tasks"
+                },
+                "relation": "historical",
+                "cardId": "factotum"
+              }
+            ]
+          },
+          {
+            "word": "facilis",
+            "language": "la",
+            "gloss": {
+              "ja": "行いやすい・容易な",
+              "en": "easy to do"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "facile",
+                "language": "en",
+                "gloss": {
+                  "ja": "安易な・浅薄な",
+                  "en": "ignoring the complexity of an issue"
+                },
+                "relation": "historical",
+                "cardId": "facile"
+              },
+              {
+                "word": "facilitās / facultās",
+                "language": "la",
+                "gloss": {
+                  "ja": "容易さ・能力",
+                  "en": "ease; ability"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "facility",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "施設・設備",
+                      "en": "a place or equipment provided for a purpose"
+                    },
+                    "relation": "historical",
+                    "cardId": "facility"
+                  },
+                  {
+                    "word": "faculty",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "（主に米）大学・学校の教員団、教員全体",
+                      "en": "(mainly US) the teaching staff of a university, college, or school, considered as a group"
+                    },
+                    "relation": "historical",
+                    "cardId": "faculty"
+                  }
+                ]
+              },
+              {
+                "word": "facilitate",
+                "language": "en",
+                "gloss": {
+                  "ja": "手続き・活動などを容易にする、円滑に進められるようにする。",
+                  "en": "to make a process or action easier to carry out"
+                },
+                "relation": "historical",
+                "cardId": "facilitate",
+                "children": [
+                  {
+                    "word": "facilitator",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "進行役",
+                      "en": "someone who helps a group or process work smoothly"
+                    },
+                    "relation": "derivation",
+                    "cardId": "facilitator"
+                  },
+                  {
+                    "word": "facilitation",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "活動や手続きを進めやすくすること、円滑化、促進。",
+                      "en": "the process of making an activity easier to carry out or helping it run more smoothly"
+                    },
+                    "relation": "derivation",
+                    "cardId": "facilitation"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "faire",
+            "language": "fr",
+            "gloss": {
+              "ja": "作る・行う",
+              "en": "make; do"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "feasible",
+                "language": "en",
+                "gloss": {
+                  "ja": "実行可能な、実現可能な",
+                  "en": "possible to do successfully under realistic conditions"
+                },
+                "relation": "historical",
+                "cardId": "feasible",
+                "children": [
+                  {
+                    "word": "feasibility",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "実現可能性",
+                      "en": "the degree to which something can practically be done"
+                    },
+                    "relation": "derivation",
+                    "cardId": "feasibility"
+                  },
+                  {
+                    "word": "infeasible",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "実行不可能な",
+                      "en": "not practical or possible to carry out"
+                    },
+                    "relation": "derivation",
+                    "cardId": "infeasible"
+                  }
+                ]
+              },
+              {
+                "word": "desfaire / desfait",
+                "language": "fr",
+                "gloss": {
+                  "ja": "元に戻す・破壊する",
+                  "en": "undo; destroy"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "defeat",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "敗北",
+                      "en": "failure to win"
+                    },
+                    "relation": "historical",
+                    "cardId": "defeat",
+                    "children": [
+                      {
+                        "word": "self-defeating",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "自滅的な",
+                          "en": "undermining one's own goal"
+                        },
+                        "relation": "derivation",
+                        "cardId": "self_defeating"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "défaitiste",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "敗北主義的な",
+                      "en": "defeatist"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "defeatist",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "敗北主義者・敗北主義的な",
+                          "en": "person expecting defeat"
+                        },
+                        "relation": "historical",
+                        "cardId": "defeatist"
+                      },
+                      {
+                        "word": "defeatism",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "敗北主義",
+                          "en": "an attitude of expecting defeat and accepting failure in advance"
+                        },
+                        "relation": "historical",
+                        "cardId": "defeatism"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "counterfeit",
+                "language": "en",
+                "gloss": {
+                  "ja": "真正な商品・通貨・文書などに見せかけて作られた偽造の",
+                  "en": "made in imitation of genuine goods, currency, or documents with the intention of deceiving"
+                },
+                "relation": "historical",
+                "cardId": "counterfeit"
+              },
+              {
+                "word": "forfaire / forfait",
+                "language": "fr",
+                "gloss": {
+                  "ja": "不正を行う・権利を失う",
+                  "en": "commit wrongdoing; forfeiture"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "forfeit",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "違反・失敗などの結果として財産・権利・資格などを失う",
+                      "en": "to lose property, money, rights, or privileges as a penalty or consequence"
+                    },
+                    "relation": "historical",
+                    "cardId": "forfeit"
+                  },
+                  {
+                    "word": "forfeiture",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "（違反・犯罪などによる）財産・権利の没収、喪失",
+                      "en": "the loss of property, money, or rights as a penalty or legal consequence"
+                    },
+                    "relation": "historical",
+                    "cardId": "forfeiture"
+                  }
+                ]
+              },
+              {
+                "word": "faisance",
+                "language": "fr",
+                "gloss": {
+                  "ja": "行為（法的語彙の構成要素）",
+                  "en": "doing (legal word element)"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "malfeasance",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "不正行為・職務上の違法行為",
+                      "en": "wrongful official conduct"
+                    },
+                    "relation": "historical",
+                    "cardId": "malfeasance"
+                  },
+                  {
+                    "word": "misfeasance",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "不適切な職務遂行",
+                      "en": "improper performance of a duty"
+                    },
+                    "relation": "historical",
+                    "cardId": "misfeasance"
+                  },
+                  {
+                    "word": "nonfeasance",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "不作為・職務不履行",
+                      "en": "failure to perform a required duty"
+                    },
+                    "relation": "historical",
+                    "cardId": "nonfeasance"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "ars + facere",
+            "language": "la",
+            "gloss": {
+              "ja": "技術を用いて作る",
+              "en": "make by skill"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "artifact",
+                "language": "en",
+                "gloss": {
+                  "ja": "人間によって作られ、加工され、または使用された物",
+                  "en": "an object made, modified, or used by human beings"
+                },
+                "relation": "historical",
+                "cardId": "artifact"
+              },
+              {
+                "word": "artifex / artificium",
+                "language": "la",
+                "gloss": {
+                  "ja": "職人・技巧",
+                  "en": "craftsperson; craft"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "artifice",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "策略",
+                      "en": "a clever trick or contrivance"
+                    },
+                    "relation": "historical",
+                    "cardId": "artifice"
+                  },
+                  {
+                    "word": "artificer",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "職人",
+                      "en": "a skilled maker or craftsperson"
+                    },
+                    "relation": "historical",
+                    "cardId": "artificer"
+                  },
+                  {
+                    "word": "artificial",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "人工の",
+                      "en": "made by people rather than occurring naturally"
+                    },
+                    "relation": "historical",
+                    "cardId": "artificial",
+                    "children": [
+                      {
+                        "word": "artificially",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "人工的に",
+                          "en": "by artificial means"
+                        },
+                        "relation": "derivation",
+                        "cardId": "artificially"
+                      },
+                      {
+                        "word": "artificiality",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "人工性・不自然さ",
+                          "en": "artificiality; contrivance"
+                        },
+                        "relation": "derivation",
+                        "cardId": "artificiality"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "afficere",
+            "language": "la",
+            "gloss": {
+              "ja": "〜に働きかける（ad-）",
+              "en": "act upon; influence"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "affectus",
+                "language": "la",
+                "gloss": {
+                  "ja": "影響を受けた状態・情動",
+                  "en": "disposition; emotional state"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "affect",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "人・物・状況に影響を与え、何らかの変化を生じさせる",
+                      "en": "to influence someone or something and produce some kind of change"
+                    },
+                    "relation": "historical",
+                    "cardId": "affect",
+                    "children": [
+                      {
+                        "word": "affected",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "影響を受けた",
+                          "en": "influenced or harmed by something"
+                        },
+                        "relation": "derivation",
+                        "cardId": "affected"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "affective",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "感情の・情動の",
+                      "en": "relating to emotion"
+                    },
+                    "relation": "historical",
+                    "cardId": "affective"
+                  }
+                ]
+              },
+              {
+                "word": "affection",
+                "language": "en",
+                "gloss": {
+                  "ja": "愛情",
+                  "en": "a feeling of fondness or love"
+                },
+                "relation": "historical",
+                "cardId": "affection",
+                "children": [
+                  {
+                    "word": "affectionate",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "愛情深い",
+                      "en": "showing love or fondness openly"
+                    },
+                    "relation": "derivation",
+                    "cardId": "affectionate",
+                    "children": [
+                      {
+                        "word": "affectionately",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "愛情を込めて",
+                          "en": "in a manner showing affection"
+                        },
+                        "relation": "derivation",
+                        "cardId": "affectionately"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "affectāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "求める・装う（別の affect の経路）",
+                  "en": "strive after; assume"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "affect (pretend)",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "装う・ふりをする（同じ見出し語の別義）",
+                      "en": "pretend; assume a manner"
+                    },
+                    "relation": "historical"
+                  },
+                  {
+                    "word": "affectation",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "気取り",
+                      "en": "artificial behavior intended to impress others"
+                    },
+                    "relation": "historical",
+                    "cardId": "affectation"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "efficere",
+            "language": "la",
+            "gloss": {
+              "ja": "成し遂げる・結果を生じさせる（ex-）",
+              "en": "accomplish; bring about"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "effectus",
+                "language": "la",
+                "gloss": {
+                  "ja": "結果・達成",
+                  "en": "result; accomplishment"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "effect",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "行為・出来事・条件などによって生じる結果・影響",
+                      "en": "a result or change produced by an action, event, or condition"
+                    },
+                    "relation": "historical",
+                    "cardId": "effect"
+                  },
+                  {
+                    "word": "effective",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "効果的な",
+                      "en": "producing the intended result"
+                    },
+                    "relation": "historical",
+                    "cardId": "effective",
+                    "children": [
+                      {
+                        "word": "effectively",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "効果的に",
+                          "en": "in a way that achieves results"
+                        },
+                        "relation": "derivation",
+                        "cardId": "effectively"
+                      },
+                      {
+                        "word": "effectiveness",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "有効性",
+                          "en": "the degree to which something achieves its intended result"
+                        },
+                        "relation": "derivation",
+                        "cardId": "effectiveness"
+                      },
+                      {
+                        "word": "ineffective",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "効果のない",
+                          "en": "not producing the intended result"
+                        },
+                        "relation": "derivation",
+                        "cardId": "ineffective"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "effectual",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "意図した効果を上げる、有効な、実効性のある",
+                      "en": "producing the intended effect or capable of bringing about the desired result"
+                    },
+                    "relation": "historical",
+                    "cardId": "effectual",
+                    "children": [
+                      {
+                        "word": "ineffectual",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "効果がない、実効性に乏しい",
+                          "en": "failing to produce the intended result or having too little effect to make a difference"
+                        },
+                        "relation": "derivation",
+                        "cardId": "ineffectual"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "effectuate",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "実現する・発効させる",
+                      "en": "bring into effect"
+                    },
+                    "relation": "historical",
+                    "cardId": "effectuate"
+                  }
+                ]
+              },
+              {
+                "word": "efficiēns / efficientia",
+                "language": "la",
+                "gloss": {
+                  "ja": "効果を生む・効率",
+                  "en": "producing; efficiency"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "efficient",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "時間・費用・労力などの無駄が少なく、効率的な",
+                      "en": "working with little waste of time, money, effort, or other resources"
+                    },
+                    "relation": "historical",
+                    "cardId": "efficient",
+                    "children": [
+                      {
+                        "word": "efficiently",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "効率的に",
+                          "en": "with little wasted time, effort or resources"
+                        },
+                        "relation": "derivation",
+                        "cardId": "efficiently"
+                      },
+                      {
+                        "word": "inefficient",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "非効率な",
+                          "en": "wasting time, effort or resources"
+                        },
+                        "relation": "derivation",
+                        "cardId": "inefficient"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "efficiency",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "効率",
+                      "en": "the ability to achieve results with minimal waste"
+                    },
+                    "relation": "historical",
+                    "cardId": "efficiency",
+                    "children": [
+                      {
+                        "word": "inefficiency",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "非効率",
+                          "en": "lack of efficiency"
+                        },
+                        "relation": "derivation",
+                        "cardId": "inefficiency"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "efficāx / efficācia",
+                "language": "la",
+                "gloss": {
+                  "ja": "効力のある・効力",
+                  "en": "efficacious; efficacy"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "efficacy",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "効力",
+                      "en": "the ability to produce an intended effect"
+                    },
+                    "relation": "historical",
+                    "cardId": "efficacy"
+                  },
+                  {
+                    "word": "efficacious",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "効力のある",
+                      "en": "capable of producing the intended effect"
+                    },
+                    "relation": "historical",
+                    "cardId": "efficacious"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "dēficere",
+            "language": "la",
+            "gloss": {
+              "ja": "欠ける・離れる（dē-）",
+              "en": "fail; fall short; desert"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "dēfectus / dēfectiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "欠如・離反",
+                  "en": "failure; desertion"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "defect",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "欠陥",
+                      "en": "a flaw or fault"
+                    },
+                    "relation": "historical",
+                    "cardId": "defect",
+                    "children": [
+                      {
+                        "word": "defector",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "離反者",
+                          "en": "a person who abandons allegiance to a group or country"
+                        },
+                        "relation": "derivation",
+                        "cardId": "defector"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "defective",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "欠陥のある",
+                      "en": "having a fault or not functioning properly"
+                    },
+                    "relation": "historical",
+                    "cardId": "defective"
+                  },
+                  {
+                    "word": "defection",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "離反",
+                      "en": "the act of abandoning allegiance to a group or country"
+                    },
+                    "relation": "historical",
+                    "cardId": "defection"
+                  }
+                ]
+              },
+              {
+                "word": "dēficiēns / dēficientia",
+                "language": "la",
+                "gloss": {
+                  "ja": "不足している・不足",
+                  "en": "lacking; deficiency"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "deficient",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "不足している",
+                      "en": "lacking something necessary"
+                    },
+                    "relation": "historical",
+                    "cardId": "deficient"
+                  },
+                  {
+                    "word": "deficiency",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "不足、欠乏",
+                      "en": "a lack or shortage of something necessary"
+                    },
+                    "relation": "historical",
+                    "cardId": "deficiency"
+                  }
+                ]
+              },
+              {
+                "word": "deficit",
+                "language": "en",
+                "gloss": {
+                  "ja": "赤字、収支不足",
+                  "en": "the amount by which expenditure exceeds income"
+                },
+                "relation": "historical",
+                "cardId": "deficit"
+              }
+            ]
+          },
+          {
+            "word": "inficere",
+            "language": "la",
+            "gloss": {
+              "ja": "染み込ませる・汚染する（in-）",
+              "en": "stain; taint"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "infectus / infectiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "汚染された・感染",
+                  "en": "tainted; infection"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "infect",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "感染させる",
+                      "en": "to transmit an infection to someone or something"
+                    },
+                    "relation": "historical",
+                    "cardId": "infect"
+                  },
+                  {
+                    "word": "infection",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "感染",
+                      "en": "the invasion and multiplication of pathogens"
+                    },
+                    "relation": "historical",
+                    "cardId": "infection",
+                    "children": [
+                      {
+                        "word": "infectious",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "感染性の、感染を引き起こす",
+                          "en": "capable of causing or spreading infection"
+                        },
+                        "relation": "derivation",
+                        "cardId": "infectious"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "désinfecter",
+                    "language": "fr",
+                    "gloss": {
+                      "ja": "感染・汚染を除く",
+                      "en": "disinfect"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "disinfect",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "消毒する",
+                          "en": "to remove or inactivate harmful microorganisms on an object or surface"
+                        },
+                        "relation": "historical",
+                        "cardId": "disinfect"
+                      },
+                      {
+                        "word": "disinfectant",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "消毒剤",
+                          "en": "a substance used to disinfect surfaces"
+                        },
+                        "relation": "historical",
+                        "cardId": "disinfectant"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "perficere",
+            "language": "la",
+            "gloss": {
+              "ja": "完全に成し遂げる（per-）",
+              "en": "complete thoroughly"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "perfectus",
+                "language": "la",
+                "gloss": {
+                  "ja": "完成された",
+                  "en": "completed"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "perfect",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "完璧な",
+                      "en": "without faults"
+                    },
+                    "relation": "historical",
+                    "cardId": "perfect",
+                    "children": [
+                      {
+                        "word": "perfectly",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "完璧に",
+                          "en": "without fault"
+                        },
+                        "relation": "derivation",
+                        "cardId": "perfectly"
+                      },
+                      {
+                        "word": "letter-perfect",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "一字一句正確な",
+                          "en": "correct to the last detail"
+                        },
+                        "relation": "derivation",
+                        "cardId": "letter-perfect"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "imperfectus",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "完全でない",
+                      "en": "imperfect"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "imperfect",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "不完全な",
+                          "en": "not perfect"
+                        },
+                        "relation": "historical",
+                        "cardId": "imperfect"
+                      },
+                      {
+                        "word": "imperfection",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "不完全、不完全さ",
+                          "en": "the state of not being perfect"
+                        },
+                        "relation": "historical",
+                        "cardId": "imperfection"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "perfectiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "完成・完全性",
+                  "en": "completion; perfection"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "perfection",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "完璧",
+                      "en": "the state of being perfect"
+                    },
+                    "relation": "historical",
+                    "cardId": "perfection",
+                    "children": [
+                      {
+                        "word": "perfectionist",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "完璧主義者",
+                          "en": "a person who insists on very high or flawless standards"
+                        },
+                        "relation": "derivation",
+                        "cardId": "perfectionist"
+                      },
+                      {
+                        "word": "perfectionism",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "完璧主義",
+                          "en": "the tendency to demand extremely high or flawless standards"
+                        },
+                        "relation": "derivation",
+                        "cardId": "perfectionism"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "prōficere",
+            "language": "la",
+            "gloss": {
+              "ja": "前進する・役に立つ（prō-）",
+              "en": "make progress; be useful"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "prōfectus",
+                "language": "la",
+                "gloss": {
+                  "ja": "進歩・利益",
+                  "en": "progress; benefit"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "profit",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "売上・収益から費用を差し引いた後に残る利益",
+                      "en": "the money remaining after costs and expenses are deducted from revenue"
+                    },
+                    "relation": "historical",
+                    "cardId": "profit",
+                    "children": [
+                      {
+                        "word": "profitable",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "利益を出す、黒字の、利益が見込める",
+                          "en": "making or likely to make a financial profit"
+                        },
+                        "relation": "derivation",
+                        "cardId": "profitable",
+                        "children": [
+                          {
+                            "word": "profitability",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "企業・製品・事業などが利益を生み出す能力、収益性",
+                              "en": "the ability of a company, product, or activity to generate profit"
+                            },
+                            "relation": "derivation",
+                            "cardId": "profitability"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "prōficiēns",
+                "language": "la",
+                "gloss": {
+                  "ja": "前進する・上達する（proficiency と proficient の関係には複数説）",
+                  "en": "making progress (the two English forms have alternative historical accounts)"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "proficient",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "熟達した・堪能な",
+                      "en": "skilled; competent"
+                    },
+                    "relation": "historical",
+                    "cardId": "proficient"
+                  },
+                  {
+                    "word": "proficiency",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "熟達度・技能",
+                      "en": "skill; competence"
+                    },
+                    "relation": "historical",
+                    "cardId": "proficiency"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "sufficere",
+            "language": "la",
+            "gloss": {
+              "ja": "十分に供給する・足りる（sub-）",
+              "en": "supply adequately; suffice"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "suffice",
+                "language": "en",
+                "gloss": {
+                  "ja": "十分である",
+                  "en": "to be enough for a purpose"
+                },
+                "relation": "historical",
+                "cardId": "suffice"
+              },
+              {
+                "word": "sufficiēns",
+                "language": "la",
+                "gloss": {
+                  "ja": "十分な",
+                  "en": "sufficient"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "sufficient",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "十分な",
+                      "en": "enough for a particular purpose or requirement"
+                    },
+                    "relation": "historical",
+                    "cardId": "sufficient",
+                    "children": [
+                      {
+                        "word": "sufficiently",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "十分に",
+                          "en": "to an adequate degree or extent"
+                        },
+                        "relation": "derivation",
+                        "cardId": "sufficiently"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "insufficiēns",
+                    "language": "la",
+                    "gloss": {
+                      "ja": "不十分な",
+                      "en": "insufficient"
+                    },
+                    "relation": "historical",
+                    "children": [
+                      {
+                        "word": "insufficient",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "不十分な",
+                          "en": "not enough for a particular purpose"
+                        },
+                        "relation": "historical",
+                        "cardId": "insufficient"
+                      },
+                      {
+                        "word": "insufficiency",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "不足",
+                          "en": "the state of being insufficient"
+                        },
+                        "relation": "historical",
+                        "cardId": "insufficiency"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "satisfacere",
+            "language": "la",
+            "gloss": {
+              "ja": "十分に行う・償う（satis）",
+              "en": "do enough; make amends"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "satisfy",
+                "language": "en",
+                "gloss": {
+                  "ja": "満たす",
+                  "en": "to meet a need or requirement"
+                },
+                "relation": "historical",
+                "cardId": "satisfy",
+                "children": [
+                  {
+                    "word": "satisfied",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "満足した",
+                      "en": "pleased because a need or expectation has been met"
+                    },
+                    "relation": "derivation",
+                    "cardId": "satisfied",
+                    "children": [
+                      {
+                        "word": "dissatisfied",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "不満を抱いた",
+                          "en": "not happy because expectations have not been met"
+                        },
+                        "relation": "derivation",
+                        "cardId": "dissatisfied"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "satisfying",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "満足感を与える",
+                      "en": "giving pleasure or a sense of fulfillment"
+                    },
+                    "relation": "derivation",
+                    "cardId": "satisfying"
+                  }
+                ]
+              },
+              {
+                "word": "satisfaction",
+                "language": "en",
+                "gloss": {
+                  "ja": "満足",
+                  "en": "a feeling of pleasure when expectations are met"
+                },
+                "relation": "historical",
+                "cardId": "satisfaction",
+                "children": [
+                  {
+                    "word": "dissatisfaction",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "不満",
+                      "en": "a feeling of discontent when expectations are not met"
+                    },
+                    "relation": "derivation",
+                    "cardId": "dissatisfaction"
+                  }
+                ]
+              },
+              {
+                "word": "satisfactory",
+                "language": "en",
+                "gloss": {
+                  "ja": "満足のいく",
+                  "en": "good enough to meet a standard or expectation"
+                },
+                "relation": "historical",
+                "cardId": "satisfactory",
+                "children": [
+                  {
+                    "word": "unsatisfactory",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "不満足な",
+                      "en": "not good enough to meet expectations or standards"
+                    },
+                    "relation": "derivation",
+                    "cardId": "unsatisfactory"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "benefacere / bene facere",
+            "language": "la",
+            "gloss": {
+              "ja": "善いことを行う",
+              "en": "do good"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "benefactum",
+                "language": "la",
+                "gloss": {
+                  "ja": "善行",
+                  "en": "good deed"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "benefit",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "利点、恩恵、利益",
+                      "en": "an advantage, positive effect, or useful result"
+                    },
+                    "relation": "historical",
+                    "cardId": "benefit"
+                  }
+                ]
+              },
+              {
+                "word": "benefactor / benefactiō",
+                "language": "la",
+                "gloss": {
+                  "ja": "恩人・善行",
+                  "en": "benefactor; good deed"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "benefactor",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "恩人",
+                      "en": "someone who provides financial or other help"
+                    },
+                    "relation": "historical",
+                    "cardId": "benefactor"
+                  },
+                  {
+                    "word": "benefaction",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "善行",
+                      "en": "a charitable act or gift"
+                    },
+                    "relation": "historical",
+                    "cardId": "benefaction"
+                  }
+                ]
+              },
+              {
+                "word": "beneficium",
+                "language": "la",
+                "gloss": {
+                  "ja": "恩恵",
+                  "en": "favor; benefit"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "beneficial",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "有益な",
+                      "en": "producing a helpful or favorable result"
+                    },
+                    "relation": "historical",
+                    "cardId": "beneficial"
+                  },
+                  {
+                    "word": "beneficiary",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "受益者",
+                      "en": "someone who receives an advantage or benefit"
+                    },
+                    "relation": "historical",
+                    "cardId": "beneficiary"
+                  }
+                ]
+              },
+              {
+                "word": "beneficēns / beneficentia",
+                "language": "la",
+                "gloss": {
+                  "ja": "善行をする・慈善",
+                  "en": "doing good; kindness"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "beneficent",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "善をもたらす、恩恵を与える",
+                      "en": "doing or producing good"
+                    },
+                    "relation": "historical",
+                    "cardId": "beneficent"
+                  },
+                  {
+                    "word": "beneficence",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "善を行うこと、善行",
+                      "en": "the quality or practice of doing good or benefiting others"
+                    },
+                    "relation": "historical",
+                    "cardId": "beneficence"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "malefacere / male facere",
+            "language": "la",
+            "gloss": {
+              "ja": "悪いことを行う",
+              "en": "do evil"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "malefactor",
+                "language": "en",
+                "gloss": {
+                  "ja": "悪事を働く者",
+                  "en": "a person who commits a crime or wrongdoing"
+                },
+                "relation": "historical",
+                "cardId": "malefactor"
+              },
+              {
+                "word": "maleficēns / maleficentia",
+                "language": "la",
+                "gloss": {
+                  "ja": "悪を行う・害",
+                  "en": "doing harm; evil"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "maleficent",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "害をもたらす、有害な",
+                      "en": "causing harm or evil"
+                    },
+                    "relation": "historical",
+                    "cardId": "maleficent"
+                  },
+                  {
+                    "word": "maleficence",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "害悪を行うこと、他者に害を及ぼすこと",
+                      "en": "the act or practice of causing harm or evil"
+                    },
+                    "relation": "historical",
+                    "cardId": "maleficence",
+                    "children": [
+                      {
+                        "word": "nonmaleficence",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "無危害・無加害",
+                          "en": "principle of avoiding harm"
+                        },
+                        "relation": "derivation",
+                        "cardId": "nonmaleficence"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "conficere",
+            "language": "la",
+            "gloss": {
+              "ja": "まとめて作る・仕上げる（con-）",
+              "en": "make together; complete"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "confection",
+                "language": "en",
+                "gloss": {
+                  "ja": "菓子",
+                  "en": "a sweet food"
+                },
+                "relation": "historical",
+                "cardId": "confection",
+                "children": [
+                  {
+                    "word": "confectioner",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "菓子職人",
+                      "en": "a person or business making or selling sweets"
+                    },
+                    "relation": "derivation",
+                    "cardId": "confectioner",
+                    "children": [
+                      {
+                        "word": "confectionery",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "菓子類",
+                          "en": "sweets and other sugar-based products"
+                        },
+                        "relation": "derivation",
+                        "cardId": "confectionery"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "reficere",
+            "language": "la",
+            "gloss": {
+              "ja": "作り直す・回復させる（re-）",
+              "en": "restore; refresh"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "refectory",
+                "language": "en",
+                "gloss": {
+                  "ja": "共同食堂・修道院の食堂",
+                  "en": "communal dining hall"
+                },
+                "relation": "historical",
+                "cardId": "refectory"
+              }
+            ]
+          },
+          {
+            "word": "praeficere",
+            "language": "la",
+            "gloss": {
+              "ja": "前に置く・任命する（prae-）",
+              "en": "put in charge"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "prefect",
+                "language": "en",
+                "gloss": {
+                  "ja": "行政長官",
+                  "en": "a senior administrative official"
+                },
+                "relation": "historical",
+                "cardId": "prefect"
+              }
+            ]
+          },
+          {
+            "word": "officium",
+            "language": "la",
+            "gloss": {
+              "ja": "職務・奉仕（opificium：仕事を行う）",
+              "en": "duty; service (from opificium)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "office",
+                "language": "en",
+                "gloss": {
+                  "ja": "事務所",
+                  "en": "a place where people work"
+                },
+                "relation": "historical",
+                "cardId": "office"
+              },
+              {
+                "word": "official",
+                "language": "en",
+                "gloss": {
+                  "ja": "公式の",
+                  "en": "authorized or formally approved"
+                },
+                "relation": "historical",
+                "cardId": "official",
+                "children": [
+                  {
+                    "word": "officially",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "公式に",
+                      "en": "in an official or formally recognized manner"
+                    },
+                    "relation": "derivation",
+                    "cardId": "officially"
+                  }
+                ]
+              },
+              {
+                "word": "officer",
+                "language": "en",
+                "gloss": {
+                  "ja": "職員",
+                  "en": "a person holding an official or leadership position"
+                },
+                "relation": "historical",
+                "cardId": "officer"
+              },
+              {
+                "word": "officious",
+                "language": "en",
+                "gloss": {
+                  "ja": "おせっかいな・出しゃばりな",
+                  "en": "meddlesome; intrusive"
+                },
+                "relation": "historical",
+                "cardId": "officious"
+              },
+              {
+                "word": "officiate",
+                "language": "en",
+                "gloss": {
+                  "ja": "式典を執り行う",
+                  "en": "to perform an official duty at a ceremony or sporting event"
+                },
+                "relation": "historical",
+                "cardId": "officiate"
+              }
+            ]
+          },
+          {
+            "word": "sacrificium",
+            "language": "la",
+            "gloss": {
+              "ja": "聖なるものにすること（sacer）",
+              "en": "sacrifice; sacred offering"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "sacrifice",
+                "language": "en",
+                "gloss": {
+                  "ja": "犠牲",
+                  "en": "giving up something valuable for a purpose"
+                },
+                "relation": "historical",
+                "cardId": "sacrifice"
+              },
+              {
+                "word": "sacrificial",
+                "language": "en",
+                "gloss": {
+                  "ja": "犠牲の",
+                  "en": "relating to an offering or something deliberately given up"
+                },
+                "relation": "historical",
+                "cardId": "sacrificial"
+              }
+            ]
+          },
+          {
+            "word": "pacificāre / pacificus",
+            "language": "la",
+            "gloss": {
+              "ja": "平和にする・平和を作る（pax）",
+              "en": "pacify; peace-making"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "pacify",
+                "language": "en",
+                "gloss": {
+                  "ja": "なだめる",
+                  "en": "to calm a person or group"
+                },
+                "relation": "historical",
+                "cardId": "pacify"
+              },
+              {
+                "word": "pacification",
+                "language": "en",
+                "gloss": {
+                  "ja": "鎮静",
+                  "en": "the process of bringing peace or suppressing unrest"
+                },
+                "relation": "historical",
+                "cardId": "pacification"
+              },
+              {
+                "word": "pacifique",
+                "language": "fr",
+                "gloss": {
+                  "ja": "平和的な",
+                  "en": "peaceful"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "pacifist",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "平和主義者",
+                      "en": "a person who opposes war and violence"
+                    },
+                    "relation": "historical",
+                    "cardId": "pacifist"
+                  },
+                  {
+                    "word": "pacifism",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "平和主義",
+                      "en": "the belief that war and violence should be opposed or avoided"
+                    },
+                    "relation": "historical",
+                    "cardId": "pacifism"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "word": "-ficāre / -ficus",
+            "language": "la",
+            "gloss": {
+              "ja": "〜にする・〜を生む（語形成要素）",
+              "en": "make or cause (word-forming elements)"
+            },
+            "relation": "historical",
+            "children": [
+              {
+                "word": "qualificāre",
+                "language": "la",
+                "relation": "historical",
+                "gloss": {
+                  "ja": "ある性質を与える",
+                  "en": "give a quality"
+                },
+                "children": [
+                  {
+                    "word": "qualify",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "資格を得る・与える",
+                      "en": "to meet the conditions for something"
+                    },
+                    "relation": "historical",
+                    "cardId": "qualify",
+                    "children": [
+                      {
+                        "word": "qualified",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "資格のある",
+                          "en": "having the necessary skills or credentials"
+                        },
+                        "relation": "derivation",
+                        "cardId": "qualified"
+                      },
+                      {
+                        "word": "disqualify",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "失格にする",
+                          "en": "to make someone ineligible or exclude them under a rule"
+                        },
+                        "relation": "derivation",
+                        "cardId": "disqualify",
+                        "children": [
+                          {
+                            "word": "disqualification",
+                            "language": "en",
+                            "gloss": {
+                              "ja": "失格",
+                              "en": "the act or state of being disqualified"
+                            },
+                            "relation": "derivation",
+                            "cardId": "disqualification"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "word": "qualification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "資格・条件・留保",
+                      "en": "credential; reservation"
+                    },
+                    "relation": "historical",
+                    "cardId": "qualification"
+                  }
+                ]
+              },
+              {
+                "word": "certificāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "確かにする",
+                  "en": "make certain"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "certify",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "証明する",
+                      "en": "to attest formally that something is true or meets a standard"
+                    },
+                    "relation": "historical",
+                    "cardId": "certify",
+                    "children": [
+                      {
+                        "word": "certified",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "認証済みの",
+                          "en": "officially verified or recognized"
+                        },
+                        "relation": "derivation",
+                        "cardId": "certified"
+                      },
+                      {
+                        "word": "certification",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "正式な証明、認証",
+                          "en": "the formal process of confirming that something meets specified standards"
+                        },
+                        "relation": "derivation",
+                        "cardId": "certification"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "certificate",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "証明書・資格証",
+                      "en": "official certificate"
+                    },
+                    "relation": "historical",
+                    "cardId": "certificate"
+                  }
+                ]
+              },
+              {
+                "word": "verify",
+                "language": "en",
+                "gloss": {
+                  "ja": "情報・主張・説明などが真実であるかを証拠によって確かめる",
+                  "en": "to establish through evidence whether information, a claim, or an explanation is true"
+                },
+                "relation": "historical",
+                "cardId": "verify",
+                "children": [
+                  {
+                    "word": "verification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "確認、検証",
+                      "en": "the process of checking that something is true, accurate, or correct"
+                    },
+                    "relation": "derivation",
+                    "cardId": "verification"
+                  }
+                ]
+              },
+              {
+                "word": "rectificāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "正す・まっすぐにする",
+                  "en": "make right"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "rectify",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "誤り・間違いを正す",
+                      "en": "to correct an error or mistake"
+                    },
+                    "relation": "historical",
+                    "cardId": "rectify"
+                  },
+                  {
+                    "word": "rectification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "誤り・間違いの訂正、修正",
+                      "en": "the act of correcting an error or mistake"
+                    },
+                    "relation": "historical",
+                    "cardId": "rectification"
+                  }
+                ]
+              },
+              {
+                "word": "iūstificāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "正当とする",
+                  "en": "make just"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "justify",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "行動・判断・費用などに十分な理由を示す、十分な理由となる、正当化する",
+                      "en": "to give or constitute a good reason for an action, decision, or cost"
+                    },
+                    "relation": "historical",
+                    "cardId": "justify"
+                  },
+                  {
+                    "word": "justification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "行動・判断・信念などを妥当と認めるための理由、根拠",
+                      "en": "a reason or set of grounds that makes an action, decision, or belief seem reasonable or acceptable"
+                    },
+                    "relation": "historical",
+                    "cardId": "justification"
+                  }
+                ]
+              },
+              {
+                "word": "modificāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "尺度・形を変える",
+                  "en": "modify"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "modify",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "修正する",
+                      "en": "to change something partly"
+                    },
+                    "relation": "historical",
+                    "cardId": "modify"
+                  },
+                  {
+                    "word": "modification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "修正",
+                      "en": "a change or adjustment made to something"
+                    },
+                    "relation": "historical",
+                    "cardId": "modification"
+                  }
+                ]
+              },
+              {
+                "word": "nōtificāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "知られるようにする",
+                  "en": "make known"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "notify",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "通知する",
+                      "en": "to inform someone officially or formally"
+                    },
+                    "relation": "historical",
+                    "cardId": "notify"
+                  },
+                  {
+                    "word": "notification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "通知",
+                      "en": "an official notice"
+                    },
+                    "relation": "historical",
+                    "cardId": "notification"
+                  }
+                ]
+              },
+              {
+                "word": "specificāre / specificus",
+                "language": "la",
+                "gloss": {
+                  "ja": "種類を特定する",
+                  "en": "specify; distinguish by kind"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "specify",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "明記する",
+                      "en": "to state or identify precisely"
+                    },
+                    "relation": "historical",
+                    "cardId": "specify"
+                  },
+                  {
+                    "word": "specification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "製品・材料・システムなどが満たすべき詳細な要件・仕様",
+                      "en": "a detailed requirement that a product, material, or system must satisfy"
+                    },
+                    "relation": "historical",
+                    "cardId": "specification"
+                  },
+                  {
+                    "word": "specific",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "具体的な",
+                      "en": "clearly defined or particular"
+                    },
+                    "relation": "historical",
+                    "cardId": "specific",
+                    "children": [
+                      {
+                        "word": "specificity",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "具体性・特異性",
+                          "en": "specificity; precision"
+                        },
+                        "relation": "derivation",
+                        "cardId": "specificity"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "word": "significāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "しるしで示す",
+                  "en": "indicate by a sign"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "signify",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "何かを意味する、表す、示す。特に記号や象徴によって示す。",
+                      "en": "to mean, represent or indicate something, especially by being a sign or symbol"
+                    },
+                    "relation": "historical",
+                    "cardId": "signify"
+                  },
+                  {
+                    "word": "signification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "語・記号・象徴が伝える意味、意味内容。特に改まった、理論的な文脈。",
+                      "en": "the meaning conveyed by a word, sign or symbol, especially in formal or theoretical contexts"
+                    },
+                    "relation": "historical",
+                    "cardId": "signification"
+                  },
+                  {
+                    "word": "significant",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "注意・検討に値するほど重要な、意義のある",
+                      "en": "important enough to deserve attention or influence a situation"
+                    },
+                    "relation": "historical",
+                    "cardId": "significant",
+                    "children": [
+                      {
+                        "word": "insignificant",
+                        "language": "en",
+                        "gloss": {
+                          "ja": "重要でない、取るに足らない、微々たる、影響が小さすぎる。",
+                          "en": "too small, unimportant or lacking influence to deserve much attention"
+                        },
+                        "relation": "derivation",
+                        "cardId": "insignificant"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "significance",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "重要性、重大性、意義。",
+                      "en": "the importance or meaningful influence of something"
+                    },
+                    "relation": "historical",
+                    "cardId": "significance"
+                  }
+                ]
+              },
+              {
+                "word": "amplify",
+                "language": "en",
+                "gloss": {
+                  "ja": "音を大きくする、信号を増幅する",
+                  "en": "to make a sound louder or a signal stronger"
+                },
+                "relation": "historical",
+                "cardId": "amplify"
+              },
+              {
+                "word": "clarify",
+                "language": "en",
+                "gloss": {
+                  "ja": "曖昧な説明・発言・文言などを明確にする",
+                  "en": "to make an ambiguous statement, explanation, or wording clear"
+                },
+                "relation": "historical",
+                "cardId": "clarify"
+              },
+              {
+                "word": "mollify",
+                "language": "en",
+                "gloss": {
+                  "ja": "怒っている人をなだめ、気持ちを和らげる",
+                  "en": "to calm someone who is angry or upset"
+                },
+                "relation": "historical",
+                "cardId": "mollify"
+              },
+              {
+                "word": "pūrificāre",
+                "language": "la",
+                "gloss": {
+                  "ja": "清くする",
+                  "en": "purify"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "purify",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "（空気・水などを）浄化する、（物質から不純物を除いて）精製する",
+                      "en": "to remove unwanted substances from water, air, or another material, making it cleaner or purer"
+                    },
+                    "relation": "historical",
+                    "cardId": "purify"
+                  },
+                  {
+                    "word": "purification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "水・空気などに含まれる不要なものを除くこと、浄化。物質から不純物を除いて純度を高めること、精製。",
+                      "en": "the process of making water, air, or a material purer by removing unwanted substances"
+                    },
+                    "relation": "historical",
+                    "cardId": "purification"
+                  }
+                ]
+              },
+              {
+                "word": "gratify",
+                "language": "en",
+                "gloss": {
+                  "ja": "喜ばせる（中間語）",
+                  "en": "give pleasure"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "gratification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "満足・喜び",
+                      "en": "satisfaction; pleasure"
+                    },
+                    "relation": "derivation",
+                    "cardId": "gratification"
+                  }
+                ]
+              },
+              {
+                "word": "magnificent",
+                "language": "en",
+                "gloss": {
+                  "ja": "壮麗な、見事な、圧倒されるほど美しい。",
+                  "en": "extremely beautiful or impressive in appearance or scale"
+                },
+                "relation": "historical",
+                "cardId": "magnificent"
+              },
+              {
+                "word": "terrific",
+                "language": "en",
+                "gloss": {
+                  "ja": "人・物・出来事などが非常にすばらしい、最高の",
+                  "en": "extremely good, enjoyable, attractive, or impressive"
+                },
+                "relation": "historical",
+                "cardId": "terrific"
+              },
+              {
+                "word": "edifice",
+                "language": "en",
+                "gloss": {
+                  "ja": "大きく堂々とした建物、壮麗な建築物",
+                  "en": "a large or imposing building"
+                },
+                "relation": "historical",
+                "cardId": "edifice"
+              },
+              {
+                "word": "identifier",
+                "language": "fr",
+                "gloss": {
+                  "ja": "同一と認める",
+                  "en": "identify"
+                },
+                "relation": "historical",
+                "children": [
+                  {
+                    "word": "identify",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "人や物が誰・何であるかを特定する、見分ける、同定する",
+                      "en": "to establish or recognize who someone is or what something is"
+                    },
+                    "relation": "historical",
+                    "cardId": "identify"
+                  },
+                  {
+                    "word": "identification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "特定・識別・身元確認",
+                      "en": "identification"
+                    },
+                    "relation": "historical",
+                    "cardId": "identification"
+                  }
+                ]
+              },
+              {
+                "word": "simplify",
+                "language": "en",
+                "gloss": {
+                  "ja": "簡略化する",
+                  "en": "to make something less complicated or easier to understand"
+                },
+                "relation": "historical",
+                "cardId": "simplify",
+                "children": [
+                  {
+                    "word": "simplification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "簡略化",
+                      "en": "the process of making something simpler"
+                    },
+                    "relation": "derivation",
+                    "cardId": "simplification"
+                  }
+                ]
+              },
+              {
+                "word": "classify",
+                "language": "en",
+                "gloss": {
+                  "ja": "分類する",
+                  "en": "to arrange into categories"
+                },
+                "relation": "historical",
+                "cardId": "classify",
+                "children": [
+                  {
+                    "word": "classification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "共通の性質・基準に従って、人や物を種類・集団に分けること",
+                      "en": "the process of dividing people or things into groups according to shared characteristics or criteria"
+                    },
+                    "relation": "derivation",
+                    "cardId": "classification"
+                  }
+                ]
+              },
+              {
+                "word": "solidify",
+                "language": "en",
+                "gloss": {
+                  "ja": "（液体・気体などが）固化する、凝固する、固体化する；固める",
+                  "en": "to change into a solid or firm state, or to cause such a change"
+                },
+                "relation": "historical",
+                "cardId": "solidify",
+                "children": [
+                  {
+                    "word": "solidification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "固化、凝固、固体化；物質を固体にする過程",
+                      "en": "the physical process in which material becomes solid, or in which something is made solid"
+                    },
+                    "relation": "derivation",
+                    "cardId": "solidification"
+                  }
+                ]
+              },
+              {
+                "word": "diversify",
+                "language": "en",
+                "gloss": {
+                  "ja": "多様化する、分散する",
+                  "en": "make or become more varied"
+                },
+                "relation": "historical",
+                "cardId": "diversify"
+              },
+              {
+                "word": "quantify",
+                "language": "en",
+                "gloss": {
+                  "ja": "定量化する（近世ラテン語 quantificare）",
+                  "en": "quantify (via Modern Latin quantificare)"
+                },
+                "relation": "historical",
+                "cardId": "quantify",
+                "children": [
+                  {
+                    "word": "quantification",
+                    "language": "en",
+                    "gloss": {
+                      "ja": "定量化",
+                      "en": "the process of expressing or measuring something numerically"
+                    },
+                    "relation": "derivation",
+                    "cardId": "quantification"
+                  }
+                ]
+              },
+              {
+                "word": "nullify",
+                "language": "en",
+                "gloss": {
+                  "ja": "無効にする（後期ラテン語 nullificare）",
+                  "en": "nullify (from Late Latin nullificare)"
+                },
+                "relation": "historical",
+                "cardId": "nullify"
+              },
+              {
+                "word": "nullification",
+                "language": "en",
+                "gloss": {
+                  "ja": "無効化",
+                  "en": "the act of making something invalid or without effect"
+                },
+                "relation": "historical",
+                "cardId": "nullification"
+              }
+            ]
+          }
+        ]
+      },
+      "note": {
+        "ja": "「作る・行う」から、事実（fact）、結果（effect）、影響（affect）、不足（defect）、完成（perfect）、進歩（profit）、職務（office）へ。fact- / -fect- は過去分詞系の語幹、-ficere は複合動詞の形。-ficāre / -ficus 由来の -ify / -fy 系は「〜にする・生じさせる」。fashion と faction は factiō の異なる意味から発達し、benefit は benefactum を介する。affect の「影響を与える」と「装う」は異なる借用経路を示し、同じカードへの閲覧中表示は一方のみ。proficient と proficiency の形成順には複数説がある。quantify と nullify はラテン語由来のため点線。法用語3語は伝統的な区別で、具体的適用は法域による。facies（顔・形）と facere の関係には不確実性があるため、この図では face 系を除外した。借用経路・中間形は一部省略。句・イディオムは対象外。",
+        "en": "From making and doing to facts, results, influence, deficiency, completion, progress and duties. Fact- and -fect- are participial stems and -ficere occurs in compounds. The -ify/-fy family ultimately reflects Latin causative elements -ficare/-ficus. Fashion and faction developed from different senses of factio; benefit comes through benefactum. Affect has separate routes for influence and pretense; only one carries the card marker. Proficient and proficiency have alternative accounts of their formation order. Quantify and nullify are shown as historical borrowings from Latin. Traditional distinctions among the three legal terms vary by jurisdiction. The face/facies branch is omitted because the connection to facere is uncertain. Some intermediate forms and borrowing routes are simplified. Phrases and idioms are excluded."
+      },
+      "sources": [
+        {
+          "label": "Online Etymology Dictionary: fact",
+          "url": "https://www.etymonline.com/word/fact"
+        },
+        {
+          "label": "Online Etymology Dictionary: feat",
+          "url": "https://www.etymonline.com/word/feat"
+        },
+        {
+          "label": "Online Etymology Dictionary: factor",
+          "url": "https://www.etymonline.com/word/factor"
+        },
+        {
+          "label": "Online Etymology Dictionary: factory",
+          "url": "https://www.etymonline.com/word/factory"
+        },
+        {
+          "label": "Online Etymology Dictionary: faction",
+          "url": "https://www.etymonline.com/word/faction"
+        },
+        {
+          "label": "Online Etymology Dictionary: factious",
+          "url": "https://www.etymonline.com/word/factious"
+        },
+        {
+          "label": "Online Etymology Dictionary: factitious",
+          "url": "https://www.etymonline.com/word/factitious"
+        },
+        {
+          "label": "Online Etymology Dictionary: fashion",
+          "url": "https://www.etymonline.com/word/fashion"
+        },
+        {
+          "label": "Online Etymology Dictionary: feature",
+          "url": "https://www.etymonline.com/word/feature"
+        },
+        {
+          "label": "Online Etymology Dictionary: facsimile",
+          "url": "https://www.etymonline.com/word/facsimile"
+        },
+        {
+          "label": "Online Etymology Dictionary: factotum",
+          "url": "https://www.etymonline.com/word/factotum"
+        },
+        {
+          "label": "Online Etymology Dictionary: facile",
+          "url": "https://www.etymonline.com/word/facile"
+        },
+        {
+          "label": "Online Etymology Dictionary: facility",
+          "url": "https://www.etymonline.com/word/facility"
+        },
+        {
+          "label": "Online Etymology Dictionary: faculty",
+          "url": "https://www.etymonline.com/word/faculty"
+        },
+        {
+          "label": "Online Etymology Dictionary: feasible",
+          "url": "https://www.etymonline.com/word/feasible"
+        },
+        {
+          "label": "Online Etymology Dictionary: facilitate",
+          "url": "https://www.etymonline.com/word/facilitate"
+        },
+        {
+          "label": "Online Etymology Dictionary: defeat",
+          "url": "https://www.etymonline.com/word/defeat"
+        },
+        {
+          "label": "Online Etymology Dictionary: counterfeit",
+          "url": "https://www.etymonline.com/word/counterfeit"
+        },
+        {
+          "label": "Online Etymology Dictionary: forfeit",
+          "url": "https://www.etymonline.com/word/forfeit"
+        },
+        {
+          "label": "Online Etymology Dictionary: malfeasance",
+          "url": "https://www.etymonline.com/word/malfeasance"
+        },
+        {
+          "label": "Online Etymology Dictionary: misfeasance",
+          "url": "https://www.etymonline.com/word/misfeasance"
+        },
+        {
+          "label": "Online Etymology Dictionary: nonfeasance",
+          "url": "https://www.etymonline.com/word/nonfeasance"
+        },
+        {
+          "label": "Online Etymology Dictionary: artifact",
+          "url": "https://www.etymonline.com/word/artifact"
+        },
+        {
+          "label": "Online Etymology Dictionary: artifice",
+          "url": "https://www.etymonline.com/word/artifice"
+        },
+        {
+          "label": "Online Etymology Dictionary: artificer",
+          "url": "https://www.etymonline.com/word/artificer"
+        },
+        {
+          "label": "Online Etymology Dictionary: manufacture",
+          "url": "https://www.etymonline.com/word/manufacture"
+        },
+        {
+          "label": "Online Etymology Dictionary: affect",
+          "url": "https://www.etymonline.com/word/affect"
+        },
+        {
+          "label": "Online Etymology Dictionary: affection",
+          "url": "https://www.etymonline.com/word/affection"
+        },
+        {
+          "label": "Online Etymology Dictionary: affectionate",
+          "url": "https://www.etymonline.com/word/affectionate"
+        },
+        {
+          "label": "Online Etymology Dictionary: affectation",
+          "url": "https://www.etymonline.com/word/affectation"
+        },
+        {
+          "label": "Online Etymology Dictionary: effect",
+          "url": "https://www.etymonline.com/word/effect"
+        },
+        {
+          "label": "Online Etymology Dictionary: effective",
+          "url": "https://www.etymonline.com/word/effective"
+        },
+        {
+          "label": "Online Etymology Dictionary: efficient",
+          "url": "https://www.etymonline.com/word/efficient"
+        },
+        {
+          "label": "Online Etymology Dictionary: efficacy",
+          "url": "https://www.etymonline.com/word/efficacy"
+        },
+        {
+          "label": "Online Etymology Dictionary: defect",
+          "url": "https://www.etymonline.com/word/defect"
+        },
+        {
+          "label": "Online Etymology Dictionary: deficient",
+          "url": "https://www.etymonline.com/word/deficient"
+        },
+        {
+          "label": "Online Etymology Dictionary: deficit",
+          "url": "https://www.etymonline.com/word/deficit"
+        },
+        {
+          "label": "Online Etymology Dictionary: infect",
+          "url": "https://www.etymonline.com/word/infect"
+        },
+        {
+          "label": "Online Etymology Dictionary: infection",
+          "url": "https://www.etymonline.com/word/infection"
+        },
+        {
+          "label": "Online Etymology Dictionary: infectious",
+          "url": "https://www.etymonline.com/word/infectious"
+        },
+        {
+          "label": "Online Etymology Dictionary: perfect",
+          "url": "https://www.etymonline.com/word/perfect"
+        },
+        {
+          "label": "Online Etymology Dictionary: perfection",
+          "url": "https://www.etymonline.com/word/perfection"
+        },
+        {
+          "label": "Online Etymology Dictionary: imperfection",
+          "url": "https://www.etymonline.com/word/imperfection"
+        },
+        {
+          "label": "Online Etymology Dictionary: profit",
+          "url": "https://www.etymonline.com/word/profit"
+        },
+        {
+          "label": "Online Etymology Dictionary: proficient",
+          "url": "https://www.etymonline.com/word/proficient"
+        },
+        {
+          "label": "Online Etymology Dictionary: proficiency",
+          "url": "https://www.etymonline.com/word/proficiency"
+        },
+        {
+          "label": "Online Etymology Dictionary: suffice",
+          "url": "https://www.etymonline.com/word/suffice"
+        },
+        {
+          "label": "Online Etymology Dictionary: sufficient",
+          "url": "https://www.etymonline.com/word/sufficient"
+        },
+        {
+          "label": "Online Etymology Dictionary: satisfy",
+          "url": "https://www.etymonline.com/word/satisfy"
+        },
+        {
+          "label": "Online Etymology Dictionary: satisfactory",
+          "url": "https://www.etymonline.com/word/satisfactory"
+        },
+        {
+          "label": "Online Etymology Dictionary: benefit",
+          "url": "https://www.etymonline.com/word/benefit"
+        },
+        {
+          "label": "Online Etymology Dictionary: beneficiary",
+          "url": "https://www.etymonline.com/word/beneficiary"
+        },
+        {
+          "label": "Online Etymology Dictionary: benefactor",
+          "url": "https://www.etymonline.com/word/benefactor"
+        },
+        {
+          "label": "Online Etymology Dictionary: malefactor",
+          "url": "https://www.etymonline.com/word/malefactor"
+        },
+        {
+          "label": "Online Etymology Dictionary: confection",
+          "url": "https://www.etymonline.com/word/confection"
+        },
+        {
+          "label": "Online Etymology Dictionary: refectory",
+          "url": "https://www.etymonline.com/word/refectory"
+        },
+        {
+          "label": "Online Etymology Dictionary: prefect",
+          "url": "https://www.etymonline.com/word/prefect"
+        },
+        {
+          "label": "Online Etymology Dictionary: office",
+          "url": "https://www.etymonline.com/word/office"
+        },
+        {
+          "label": "Online Etymology Dictionary: official",
+          "url": "https://www.etymonline.com/word/official"
+        },
+        {
+          "label": "Online Etymology Dictionary: officious",
+          "url": "https://www.etymonline.com/word/officious"
+        },
+        {
+          "label": "Online Etymology Dictionary: sacrifice",
+          "url": "https://www.etymonline.com/word/sacrifice"
+        },
+        {
+          "label": "Online Etymology Dictionary: pacify",
+          "url": "https://www.etymonline.com/word/pacify"
+        },
+        {
+          "label": "Online Etymology Dictionary: pacifism",
+          "url": "https://www.etymonline.com/word/pacifism"
+        },
+        {
+          "label": "Online Etymology Dictionary: -ify",
+          "url": "https://www.etymonline.com/word/-ify"
+        },
+        {
+          "label": "Online Etymology Dictionary: -fy",
+          "url": "https://www.etymonline.com/word/-fy"
+        },
+        {
+          "label": "Online Etymology Dictionary: qualify",
+          "url": "https://www.etymonline.com/word/qualify"
+        },
+        {
+          "label": "Online Etymology Dictionary: qualification",
+          "url": "https://www.etymonline.com/word/qualification"
+        },
+        {
+          "label": "Online Etymology Dictionary: disqualification",
+          "url": "https://www.etymonline.com/word/disqualification"
+        },
+        {
+          "label": "Online Etymology Dictionary: certify",
+          "url": "https://www.etymonline.com/word/certify"
+        },
+        {
+          "label": "Online Etymology Dictionary: verify",
+          "url": "https://www.etymonline.com/word/verify"
+        },
+        {
+          "label": "Online Etymology Dictionary: rectify",
+          "url": "https://www.etymonline.com/word/rectify"
+        },
+        {
+          "label": "Online Etymology Dictionary: justify",
+          "url": "https://www.etymonline.com/word/justify"
+        },
+        {
+          "label": "Online Etymology Dictionary: modify",
+          "url": "https://www.etymonline.com/word/modify"
+        },
+        {
+          "label": "Online Etymology Dictionary: notify",
+          "url": "https://www.etymonline.com/word/notify"
+        },
+        {
+          "label": "Online Etymology Dictionary: specify",
+          "url": "https://www.etymonline.com/word/specify"
+        },
+        {
+          "label": "Online Etymology Dictionary: signify",
+          "url": "https://www.etymonline.com/word/signify"
+        },
+        {
+          "label": "Online Etymology Dictionary: amplify",
+          "url": "https://www.etymonline.com/word/amplify"
+        },
+        {
+          "label": "Online Etymology Dictionary: clarify",
+          "url": "https://www.etymonline.com/word/clarify"
+        },
+        {
+          "label": "Online Etymology Dictionary: mollify",
+          "url": "https://www.etymonline.com/word/mollify"
+        },
+        {
+          "label": "Online Etymology Dictionary: purify",
+          "url": "https://www.etymonline.com/word/purify"
+        },
+        {
+          "label": "Online Etymology Dictionary: gratify",
+          "url": "https://www.etymonline.com/word/gratify"
+        },
+        {
+          "label": "Online Etymology Dictionary: magnificent",
+          "url": "https://www.etymonline.com/word/magnificent"
+        },
+        {
+          "label": "Online Etymology Dictionary: terrific",
+          "url": "https://www.etymonline.com/word/terrific"
+        },
+        {
+          "label": "Online Etymology Dictionary: edifice",
+          "url": "https://www.etymonline.com/word/edifice"
+        },
+        {
+          "label": "Online Etymology Dictionary: identify",
+          "url": "https://www.etymonline.com/word/identify"
+        },
+        {
+          "label": "Online Etymology Dictionary: simplify",
+          "url": "https://www.etymonline.com/word/simplify"
+        },
+        {
+          "label": "Online Etymology Dictionary: classify",
+          "url": "https://www.etymonline.com/word/classify"
+        },
+        {
+          "label": "Online Etymology Dictionary: solidify",
+          "url": "https://www.etymonline.com/word/solidify"
+        },
+        {
+          "label": "Online Etymology Dictionary: diversify",
+          "url": "https://www.etymonline.com/word/diversify"
+        },
+        {
+          "label": "Online Etymology Dictionary: quantify",
+          "url": "https://www.etymonline.com/word/quantify"
+        },
+        {
+          "label": "Online Etymology Dictionary: nullify",
+          "url": "https://www.etymonline.com/word/nullify"
+        }
+      ]
+    }
+  ]
+}
