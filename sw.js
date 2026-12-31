@@ -1,7 +1,7 @@
 "use strict";
 
 const CACHE_NAME =
-  "english-trainer-v96";
+  "english-trainer-v97";
 
 const APP_FILES = [
   "./",
@@ -9,7 +9,7 @@ const APP_FILES = [
   "./styles.css",
   "./styles.css?v=2026-12-30-etym2",
   "./app.js",
-  "./app.js?v=2026-12-31-1",
+  "./app.js?v=2026-12-31-2",
   "./cards.json",
   "./manifest.webmanifest",
   "./manifest.webmanifest?v=3",
